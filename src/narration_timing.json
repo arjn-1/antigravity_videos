@@ -1,27 +1,126 @@
 {
-  "voice": "generic_narrator",
-  "speed": 1.12,
+  "story": "A Field of Gold",
+  "voice": "am_michael",
+  "speed": 0.98,
   "sample_rate": 24000,
-  "total_duration": 52.0,
+  "total_duration": 56.645,
   "fps": 30,
-  "total_frames": 1560,
+  "total_frames": 1700,
   "scenes": {
-    "HOOK": { "start": 0.0, "end": 6.5 },
-    "EXAMPLE": { "start": 6.5, "end": 17.5 },
-    "MECHANISM": { "start": 17.5, "end": 32.0 },
-    "CONTRAST": { "start": 32.0, "end": 42.0 },
-    "RESOLUTION": { "start": 42.0, "end": 52.0 }
+    "SCENE_1": {
+      "name": "The Hook",
+      "start": 0.35,
+      "end": 7.427
+    },
+    "SCENE_2": {
+      "name": "The Court Gathers",
+      "start": 7.427,
+      "end": 12.602
+    },
+    "SCENE_3": {
+      "name": "Birbal's Challenge",
+      "start": 12.602,
+      "end": 24.062
+    },
+    "SCENE_4": {
+      "name": "The Silence",
+      "start": 24.062,
+      "end": 30.723
+    },
+    "SCENE_5": {
+      "name": "Even the Emperor",
+      "start": 30.723,
+      "end": 37.484
+    },
+    "SCENE_6": {
+      "name": "The Revelation",
+      "start": 37.484,
+      "end": 48.744
+    },
+    "SCENE_7": {
+      "name": "Moral",
+      "start": 48.744,
+      "end": 56.645
+    }
   },
   "subtitles": [
-    { "start": 0.3, "end": 3.8, "text": "Have you ever wondered how systems work behind the scenes?" },
-    { "start": 4.0, "end": 6.3, "text": "The answer is simpler than most people think." },
-    { "start": 6.8, "end": 11.5, "text": "Take an everyday example you encounter all the time." },
-    { "start": 11.8, "end": 17.2, "text": "Small unseen factors create massive observable results." },
-    { "start": 17.8, "end": 24.5, "text": "Here is the key mechanism driving the entire process." },
-    { "start": 25.0, "end": 31.5, "text": "Multiple components coordinate to produce this outcome." },
-    { "start": 32.3, "end": 36.8, "text": "Notice the crucial difference between belief and reality." },
-    { "start": 37.0, "end": 41.5, "text": "Correlation does not always equal causation." },
-    { "start": 42.4, "end": 47.0, "text": "The golden rule: always understand the underlying fundamentals." },
-    { "start": 47.5, "end": 51.5, "text": "Follow for more concepts explained simply." }
+    {
+      "scene": "SCENE_1",
+      "start": 0.35,
+      "end": 2.881,
+      "text": "What if a tiny seed could grow pure GOLD\u2014"
+    },
+    {
+      "scene": "SCENE_1",
+      "start": 3.181,
+      "end": 5.977,
+      "text": "but only for someone who had NEVER LIED?"
+    },
+    {
+      "scene": "SCENE_2",
+      "start": 7.427,
+      "end": 10.952,
+      "text": "One day, Emperor Akbar's court gathered around Birbal."
+    },
+    {
+      "scene": "SCENE_3",
+      "start": 12.602,
+      "end": 17.469,
+      "text": "Birbal held up a pouch: 'These magical seeds will grow GOLD,' he said,"
+    },
+    {
+      "scene": "SCENE_3",
+      "start": 17.769,
+      "end": 22.412,
+      "text": "'but only when planted by a person who has NEVER LIED\u2014not even once.'"
+    },
+    {
+      "scene": "SCENE_4",
+      "start": 24.062,
+      "end": 25.465,
+      "text": "The courtiers froze."
+    },
+    {
+      "scene": "SCENE_4",
+      "start": 25.765,
+      "end": 28.873,
+      "text": "Each remembered a lie. Nobody stepped forward."
+    },
+    {
+      "scene": "SCENE_5",
+      "start": 30.723,
+      "end": 32.555,
+      "text": "Even Akbar fell silent."
+    },
+    {
+      "scene": "SCENE_5",
+      "start": 32.855,
+      "end": 35.734,
+      "text": "Had he ever lived a whole life without telling one?"
+    },
+    {
+      "scene": "SCENE_6",
+      "start": 37.484,
+      "end": 42.768,
+      "text": "Birbal smiled: 'The seeds were only a test. Your conscience gave the answer."
+    },
+    {
+      "scene": "SCENE_6",
+      "start": 43.068,
+      "end": 47.294,
+      "text": "No one is perfect\u2014but HONESTY begins when we admit the truth.'"
+    },
+    {
+      "scene": "SCENE_7",
+      "start": 48.744,
+      "end": 50.509,
+      "text": "Akbar admired the lesson."
+    },
+    {
+      "scene": "SCENE_7",
+      "start": 50.809,
+      "end": 53.795,
+      "text": "Moral: Don't pretend to be perfect. BE HONEST."
+    }
   ]
 }

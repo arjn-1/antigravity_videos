@@ -1,63 +1,85 @@
 import React from 'react';
-import { Atmosphere } from './Atmosphere';
+import { CourtBackground } from './CourtBackground';
+import { StickCharacter } from './StickCharacter';
 
 export const Thumbnail: React.FC = () => {
   return (
     <div style={{ position: 'relative', width: 1080, height: 1920, overflow: 'hidden', background: '#070B14' }}>
-      <Atmosphere accentColor="#3B82F6" progress={0} />
+      <CourtBackground glowColor="#FACC15" showThrone={true} />
 
       {/* Series Badge */}
       <div style={{ position: 'absolute', top: 160, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <div
           style={{
-            padding: '14px 34px',
+            padding: '14px 38px',
             borderRadius: 99,
-            background: 'rgba(59, 130, 246, 0.2)',
-            border: '2px solid #3B82F6',
-            color: '#93C5FD',
-            fontSize: 26,
+            background: 'rgba(250, 204, 21, 0.2)',
+            border: '2.5px solid #FACC15',
+            color: '#FEF08A',
+            fontSize: 28,
             fontWeight: 800,
-            letterSpacing: '0.14em',
+            letterSpacing: '0.16em',
             textTransform: 'uppercase',
           }}
         >
-          Visual Explainer
+          Akbar & Birbal Tales
         </div>
       </div>
 
-      {/* Headline */}
-      <div style={{ position: 'absolute', top: 320, left: 60, right: 60, textAlign: 'center' }}>
+      {/* Main Punchy Title */}
+      <div style={{ position: 'absolute', top: 290, left: 60, right: 60, textAlign: 'center' }}>
         <h1
           style={{
-            fontSize: 108,
+            fontSize: 106,
             fontWeight: 900,
             lineHeight: 1.05,
             color: '#FFFFFF',
+            fontFamily: 'Inter Tight, Inter, sans-serif',
             letterSpacing: '-0.02em',
             margin: 0,
-            textShadow: '0 10px 40px rgba(0,0,0,0.8)',
+            textShadow: '0 10px 40px rgba(0,0,0,0.9), 0 0 30px rgba(250, 204, 21, 0.5)',
           }}
         >
-          HOW SYSTEMS
-          <span style={{ color: '#38BDF8', display: 'block' }}>ACTUALLY WORK</span>
+          A FIELD OF
+          <span style={{ color: '#FACC15', display: 'block' }}>GOLD</span>
         </h1>
 
         <div
           style={{
-            marginTop: 40,
+            marginTop: 36,
             display: 'inline-block',
-            padding: '18px 42px',
+            padding: '16px 40px',
             borderRadius: 20,
-            background: '#3B82F6',
-            color: '#FFFFFF',
-            fontSize: 48,
+            background: '#EAB308',
+            color: '#0F172A',
+            fontSize: 44,
             fontWeight: 900,
-            letterSpacing: '0.02em',
-            boxShadow: '0 16px 48px rgba(59, 130, 246, 0.45)',
+            letterSpacing: '0.04em',
+            boxShadow: '0 16px 48px rgba(234, 179, 8, 0.45)',
           }}
         >
-          THE COMPLETE BREAKDOWN
+          BIRBAL'S CLEVER TEST
         </div>
+      </div>
+
+      {/* Central Birbal & Akbar confrontation */}
+      <div style={{ position: 'absolute', left: 160, top: 920 }}>
+        <StickCharacter
+          type="birbal"
+          emotion="confident"
+          armPosition="holding_seed"
+          facing="right"
+          scale={1.35}
+        />
+      </div>
+
+      <div style={{ position: 'absolute', left: 520, top: 860 }}>
+        <StickCharacter
+          type="akbar"
+          emotion="amazed"
+          facing="left"
+          scale={1.38}
+        />
       </div>
     </div>
   );

@@ -1,101 +1,65 @@
-# Antigravity Video Production Framework
+# A Field of Gold – Birbal's Clever Test (Akbar & Birbal Series, Ep. 1)
 
-A generic, automated pipeline for creating high-retention vertical animated explainer videos (9:16, 1080x1920, 30 FPS). Designed for YouTube Shorts, Instagram Reels, and TikTok.
+A 56.7-second animated vertical short video (`1080 × 1920`, 30 FPS) based on the classic Indian folktale of Akbar and Birbal.
 
----
-
-## 1. System Architecture
-
-```
-antigravity_videos/
-├── scripts/
-│   ├── generate_narration.py    # Text-to-Speech synthesis & word timing alignment
-│   └── generate_audio_mix.py    # Procedural scoring, sound effects & sidechain ducking
-├── src/
-│   ├── components/              # Motion graphic primitives (cards, maps, badges, atmosphere)
-│   ├── scenes/                  # Five-beat documentary storytelling scenes
-│   ├── Root.tsx                 # Remotion compositions registration
-│   ├── Video.tsx                # Master timeline & audio synchronization
-│   └── narration_timing.json    # Exact cue points generated from TTS
-├── public/                      # Static assets & webfonts
-└── remotion.config.ts           # Video encoding & browser settings
-```
+Built with **Remotion (React + TypeScript + SVG Canvas)**, **Kokoro Neural TTS (Voice: `am_michael`)**, and **Procedural Royal Indian Audio Synthesis (SciPy/NumPy + FFmpeg)**.
 
 ---
 
-## 2. Storytelling & Narrative Structure
+## 1. Project Deliverables
 
-Videos follow a high-retention 50–55 second structure:
+- `a_field_of_gold.mp4` – Final animated video (`1080×1920`, `30 FPS`, `H.264` + `AAC 48 kHz`, `56.68s`).
+- `voiceover.wav` – Kokoro-generated narration audio (`am_michael`, `24 kHz`, normalized to `-1.0 dBFS`).
+- `subtitles.srt` – English subtitles with golden keyword highlights synchronized to narration cues.
+- `script.txt` – The complete 7-scene narration script.
+- `thumbnail.png` – High-contrast 9:16 vertical cover poster (`1080×1920`).
+- `src/` – Full editable Remotion animation source code.
 
-| Segment | Timing | Objective | Visual Focus |
+---
+
+## 2. Narrative Structure
+
+| Scene | Duration | Beat | Visual Description |
 |---|---|---|---|
-| **Scene 1: Hook** | 0–5s | Pattern interruption, high curiosity gap | Fast camera zoom, bold kinetic typography |
-| **Scene 2: Relatable Example** | 5–18s | Concrete scenario audience relates to | Interactive illustration, animated counters |
-| **Scene 3: Deep Dive / Core Mechanism** | 18–35s | Explain root cause or operational steps | 2.5D infographic cards, connecting flow lines |
-| **Scene 4: Misconception or Transformation** | 35–45s | Contrast common belief vs reality | Flowchart, comparison split, magnifying inspect |
-| **Scene 5: Resolution & CTA** | 45–55s | Big takeaway & action prompt | Macro view (map/ecosystem), pulse CTA |
+| **Scene 1** | 0.0s – 7.4s | The Hook | Glowing radiant golden seed, dramatic camera zoom, amazed stick observer. |
+| **Scene 2** | 7.4s – 12.6s | The Court Gathers | Imperial Delhi courtroom, Emperor Akbar on throne, Birbal standing with folded arms. |
+| **Scene 3** | 12.6s – 24.1s | Birbal's Challenge | Birbal presents golden seed pouch; thought bubble displays imaginary gold-bearing tree. |
+| **Scene 4** | 24.1s – 30.7s | The Silence | Courtiers freeze in guilt: one scratches head, one sweats nervously, another hides. |
+| **Scene 5** | 30.7s – 37.5s | Even the Emperor | Dramatic close-up on Akbar as his hand slowly lowers in self-reflection. |
+| **Scene 6** | 37.5s – 48.7s | The Revelation | Birbal reveals the test; warm golden wisdom aura; Akbar nods in smiling approval. |
+| **Scene 7** | 48.7s – 56.7s | Moral | Title card: *"HONESTY IS GREATER THAN PERFECTION."* with resonant royal chime. |
 
 ---
 
-## 3. Tech Stack & Prerequisites
+## 3. Tech Stack & Dependencies
 
-- **Video Engine:** [Remotion](https://www.remotion.dev/) (React, TypeScript, SVG, CSS Keyframes)
-- **Voiceover Engine:** Kokoro TTS / Local ONNX Neural Voices
-- **Audio Processing:** SciPy, NumPy, FFmpeg
-- **Node.js:** 18+
-- **Python:** 3.10+
-
-### Recommended System Dependencies (macOS)
-```bash
-brew install node ffmpeg python@3.12
-```
+- **Node.js 18+** & **FFmpeg** (`brew install node ffmpeg`)
+- **Python 3.12+** with `kokoro-onnx`, `espeakng-loader`, `soundfile`, `numpy`, `scipy`
+- **Remotion 4.0** (React 18 + TypeScript 5)
 
 ---
 
-## 4. Quickstart Guide
+## 4. Re-rendering Instructions
 
-### 4.1 Install Node Dependencies
+### Step 1: Install Dependencies
 ```bash
 npm install
 ```
 
-### 4.2 Generate Audio & Timings
-1. Write or update your narration text in `scripts/generate_narration.py`.
-2. Run the voice synthesis script:
-   ```bash
-   python3 scripts/generate_narration.py
-   ```
-   This outputs `src/narration_timing.json` with timestamped cues.
-3. Run the procedural audio mixing script:
-   ```bash
-   python3 scripts/generate_audio_mix.py
-   ```
-   This generates `public/mix.wav` with sidechain ducking under the voice.
-
-### 4.3 Live Preview (Remotion Studio)
+### Step 2: Regenerate Voiceover & Audio Mix (Optional)
 ```bash
-npm run studio
-```
-Opens interactive playback at `http://localhost:3000`.
+# Generate voiceover & timing JSON
+python3 scripts/generate_narration.py
 
-### 4.4 Render Production Videos
-```bash
-# Render clean MP4 (no burn-in subtitles)
-npm run render
-
-# Render subtitled MP4 (mobile-optimized captions)
-npm run render:subtitled
-
-# Render vertical thumbnail cover (1080x1920)
-npm run render:thumb
+# Generate royal Indian music & sound effects mix
+python3 scripts/generate_audio_mix.py
 ```
 
----
+### Step 3: Render Final Video & Thumbnail
+```bash
+# Render subtitled production MP4
+npx remotion render src/index.ts ExplainerVideoSubtitled a_field_of_gold.mp4
 
-## 5. Safe Area & Mobile Guidelines
-
-- **Resolution:** 1080 × 1920 (9:16 vertical)
-- **Top Margin:** Keep critical text below 220px (platform header & story rings).
-- **Bottom Margin:** Keep critical text above 420px (engagement icons, captions, audio title).
-- **Side Margins:** Maintain at least 80px padding from left and right edges.
-- **Pacing:** Introduce a camera shift, highlight, or graphic change every 2–4 seconds.
+# Render thumbnail poster
+npx remotion still src/index.ts VideoThumbnail thumbnail.png --frame=0
+```

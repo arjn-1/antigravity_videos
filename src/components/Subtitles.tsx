@@ -3,10 +3,13 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import timing from '../narration_timing.json';
 
 interface SubtitleItem {
+  scene: string;
   start: number;
   end: number;
   text: string;
 }
+
+const HIGHLIGHT_WORDS = ['GOLD', 'NEVER LIED', 'HONESTY', 'BE HONEST', 'EMPEROR AKBAR', 'BIRBAL'];
 
 export const Subtitles: React.FC = () => {
   const frame = useCurrentFrame();
@@ -22,7 +25,7 @@ export const Subtitles: React.FC = () => {
   const pop = spring({
     frame: localFrame,
     fps,
-    config: { damping: 16, stiffness: 220, mass: 0.6 },
+    config: { damping: 15, stiffness: 210, mass: 0.6 },
   });
 
   const fadeOut = interpolate(
@@ -32,42 +35,70 @@ export const Subtitles: React.FC = () => {
     { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
   );
 
+  // Render text with highlighted golden words
+  const renderHighlightedText = (raw: string) => {
+    // Regex pattern matching any highlighted keywords
+    const regex = new RegExp(`(${HIGHLIGHT_WORDS.join('|')})`, 'gi');
+    const parts = raw.split(regex);
+
+    return parts.map((part, i) => {
+      const isHighlight = HIGHLIGHT_WORDS.some((hw) => hw.toLowerCase() === part.toLowerCase());
+      if (isHighlight) {
+        return (
+          <span
+            key={i}
+            style={{
+              color: '#FACC15', // Vibrant golden yellow
+              fontWeight: 900,
+              textShadow: '0 0 16px rgba(250, 204, 21, 0.6), 0 2px 4px #000000',
+            }}
+          >
+            {part}
+          </span>
+        );
+      }
+      return <span key={i}>{part}</span>;
+    });
+  };
+
   return (
     <div
       style={{
         position: 'absolute',
-        left: 72,
-        right: 72,
-        bottom: 360,
+        left: 60,
+        right: 60,
+        bottom: 350, // safe area above UI overlays
         display: 'flex',
         justifyContent: 'center',
         pointerEvents: 'none',
-        zIndex: 50,
+        zIndex: 60,
         opacity: fadeOut,
-        transform: `translateY(${interpolate(pop, [0, 1], [14, 0])}px) scale(${interpolate(pop, [0, 1], [0.96, 1])})`,
+        transform: `translateY(${interpolate(pop, [0, 1], [12, 0])}px) scale(${interpolate(pop, [0, 1], [0.96, 1])})`,
       }}
     >
       <div
         style={{
-          background: 'rgba(10, 14, 23, 0.90)',
-          border: '2px solid rgba(59, 130, 246, 0.5)',
-          boxShadow: '0 16px 36px rgba(0, 0, 0, 0.7)',
-          borderRadius: 18,
-          padding: '16px 30px',
-          maxWidth: 920,
+          background: 'rgba(7, 3, 13, 0.90)',
+          border: '2px solid rgba(250, 204, 21, 0.6)',
+          boxShadow: '0 16px 36px rgba(0, 0, 0, 0.8), 0 0 24px rgba(234, 179, 8, 0.25)',
+          borderRadius: 20,
+          padding: '18px 32px',
+          maxWidth: 960,
           textAlign: 'center',
         }}
       >
         <span
           style={{
-            color: '#F8FAFC',
-            fontSize: 40,
+            color: '#FFFFFF',
+            fontSize: 42,
             fontWeight: 800,
-            lineHeight: 1.28,
+            lineHeight: 1.3,
+            fontFamily: 'Inter, system-ui, sans-serif',
+            textShadow: '0 3px 6px rgba(0, 0, 0, 0.95)',
             letterSpacing: '-0.01em',
           }}
         >
-          {active.text}
+          {renderHighlightedText(active.text)}
         </span>
       </div>
     </div>
