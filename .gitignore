@@ -1,0 +1,44 @@
+# Node / Remotion
+node_modules/
+.remotion/
+out/
+build/
+dist/
+
+# Video & Render Outputs (Never commit large rendered artifacts)
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+thumbnail.png
+preview_stills/
+stills/
+
+# Audio Generation & Model Artifacts
+*.wav
+*.mp3
+*.flac
+*.m4a
+audio_segments/
+audio_samples/
+models/
+.venv/
+__pycache__/
+*.pyc
+
+# Public Media Mixes
+public/mix.wav
+public/vo.wav
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Environment & Credentials
+.env
+.env.local
+*.tmp
