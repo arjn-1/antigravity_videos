@@ -1,0 +1,994 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 52.224,
+ "frames": 1567,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 7.26
+  },
+  "S2": {
+   "start": 7.26,
+   "end": 16.39
+  },
+  "S3": {
+   "start": 16.39,
+   "end": 19.443
+  },
+  "S4": {
+   "start": 19.443,
+   "end": 33.954
+  },
+  "S5": {
+   "start": 33.954,
+   "end": 45.934
+  },
+  "S6": {
+   "start": 45.934,
+   "end": 52.224
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if... all the oceans suddenly disappeared from Earth?",
+   "start": 0.35,
+   "end": 3.45,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.601
+    },
+    {
+     "w": "if",
+     "s": 0.601,
+     "e": 0.76
+    },
+    {
+     "w": "all",
+     "s": 1.0,
+     "e": 1.232
+    },
+    {
+     "w": "the",
+     "s": 1.232,
+     "e": 1.413
+    },
+    {
+     "w": "oceans",
+     "s": 1.413,
+     "e": 1.799
+    },
+    {
+     "w": "suddenly",
+     "s": 1.799,
+     "e": 2.289
+    },
+    {
+     "w": "disappeared",
+     "s": 2.289,
+     "e": 2.882
+    },
+    {
+     "w": "from",
+     "s": 2.882,
+     "e": 3.166
+    },
+    {
+     "w": "Earth",
+     "s": 3.166,
+     "e": 3.45
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if...",
+     "s": 0.35,
+     "e": 0.76
+    },
+    {
+     "text": "{ALL THE OCEANS}",
+     "s": 1.0,
+     "e": 1.799
+    },
+    {
+     "text": "suddenly disappeared",
+     "s": 1.799,
+     "e": 2.882
+    },
+    {
+     "text": "from Earth?",
+     "s": 2.882,
+     "e": 3.45
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Not tomorrow. Not gradually.",
+   "start": 3.7,
+   "end": 5.429,
+   "words": [
+    {
+     "w": "Not",
+     "s": 3.7,
+     "e": 3.99
+    },
+    {
+     "w": "tomorrow",
+     "s": 3.99,
+     "e": 4.44
+    },
+    {
+     "w": "Not",
+     "s": 4.55,
+     "e": 4.834
+    },
+    {
+     "w": "gradually",
+     "s": 4.834,
+     "e": 5.429
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Not tomorrow.",
+     "s": 3.7,
+     "e": 4.44
+    },
+    {
+     "text": "Not gradually.",
+     "s": 4.55,
+     "e": 5.429
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "But right now!",
+   "start": 5.549,
+   "end": 6.51,
+   "words": [
+    {
+     "w": "But",
+     "s": 5.549,
+     "e": 5.89
+    },
+    {
+     "w": "right",
+     "s": 5.89,
+     "e": 6.231
+    },
+    {
+     "w": "now",
+     "s": 6.231,
+     "e": 6.51
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But {RIGHT NOW!}",
+     "s": 5.549,
+     "e": 6.51
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "In seconds, billions of marine creatures would be stranded.",
+   "start": 7.26,
+   "end": 10.652,
+   "words": [
+    {
+     "w": "In",
+     "s": 7.26,
+     "e": 7.435
+    },
+    {
+     "w": "seconds",
+     "s": 7.435,
+     "e": 7.91
+    },
+    {
+     "w": "billions",
+     "s": 8.23,
+     "e": 8.704
+    },
+    {
+     "w": "of",
+     "s": 8.704,
+     "e": 8.879
+    },
+    {
+     "w": "marine",
+     "s": 8.879,
+     "e": 9.254
+    },
+    {
+     "w": "creatures",
+     "s": 9.254,
+     "e": 9.728
+    },
+    {
+     "w": "would",
+     "s": 9.728,
+     "e": 9.953
+    },
+    {
+     "w": "be",
+     "s": 9.953,
+     "e": 10.128
+    },
+    {
+     "w": "stranded",
+     "s": 10.128,
+     "e": 10.652
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In seconds,",
+     "s": 7.26,
+     "e": 7.91
+    },
+    {
+     "text": "{BILLIONS OF MARINE CREATURES}",
+     "s": 8.23,
+     "e": 9.728
+    },
+    {
+     "text": "would be stranded.",
+     "s": 9.728,
+     "e": 10.652
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Whales, sharks, fish, and coral reefs...",
+   "start": 10.852,
+   "end": 13.026,
+   "words": [
+    {
+     "w": "Whales",
+     "s": 10.852,
+     "e": 11.224
+    },
+    {
+     "w": "sharks",
+     "s": 11.224,
+     "e": 11.653
+    },
+    {
+     "w": "fish",
+     "s": 11.653,
+     "e": 11.968
+    },
+    {
+     "w": "and",
+     "s": 11.968,
+     "e": 12.225
+    },
+    {
+     "w": "coral",
+     "s": 12.225,
+     "e": 12.655
+    },
+    {
+     "w": "reefs",
+     "s": 12.655,
+     "e": 13.026
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Whales, sharks,",
+     "s": 10.852,
+     "e": 11.653
+    },
+    {
+     "text": "fish, and coral reefs...",
+     "s": 11.653,
+     "e": 13.026
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "an entire underwater world would collapse.",
+   "start": 13.126,
+   "end": 15.69,
+   "words": [
+    {
+     "w": "an",
+     "s": 13.126,
+     "e": 13.321
+    },
+    {
+     "w": "entire",
+     "s": 13.321,
+     "e": 13.795
+    },
+    {
+     "w": "underwater",
+     "s": 13.795,
+     "e": 14.547
+    },
+    {
+     "w": "world",
+     "s": 14.547,
+     "e": 14.965
+    },
+    {
+     "w": "would",
+     "s": 14.965,
+     "e": 15.216
+    },
+    {
+     "w": "collapse",
+     "s": 15.216,
+     "e": 15.69
+    }
+   ],
+   "chunks": [
+    {
+     "text": "an entire underwater world",
+     "s": 13.126,
+     "e": 14.965
+    },
+    {
+     "text": "would {COLLAPSE.}",
+     "s": 14.965,
+     "e": 15.69
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But here's where things get even scarier...",
+   "start": 16.39,
+   "end": 18.593,
+   "words": [
+    {
+     "w": "But",
+     "s": 16.39,
+     "e": 16.662
+    },
+    {
+     "w": "here's",
+     "s": 16.662,
+     "e": 16.984
+    },
+    {
+     "w": "where",
+     "s": 16.984,
+     "e": 17.256
+    },
+    {
+     "w": "things",
+     "s": 17.256,
+     "e": 17.578
+    },
+    {
+     "w": "get",
+     "s": 17.578,
+     "e": 17.801
+    },
+    {
+     "w": "even",
+     "s": 17.801,
+     "e": 18.123
+    },
+    {
+     "w": "scarier",
+     "s": 18.123,
+     "e": 18.593
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's where",
+     "s": 16.39,
+     "e": 17.256
+    },
+    {
+     "text": "things get {EVEN SCARIER...}",
+     "s": 17.256,
+     "e": 18.593
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Without oceans, Earth's water cycle would be devastated.",
+   "start": 19.443,
+   "end": 22.87,
+   "words": [
+    {
+     "w": "Without",
+     "s": 19.443,
+     "e": 19.903
+    },
+    {
+     "w": "oceans",
+     "s": 19.903,
+     "e": 20.363
+    },
+    {
+     "w": "Earth's",
+     "s": 20.723,
+     "e": 21.048
+    },
+    {
+     "w": "water",
+     "s": 21.048,
+     "e": 21.422
+    },
+    {
+     "w": "cycle",
+     "s": 21.422,
+     "e": 21.797
+    },
+    {
+     "w": "would",
+     "s": 21.797,
+     "e": 22.022
+    },
+    {
+     "w": "be",
+     "s": 22.022,
+     "e": 22.196
+    },
+    {
+     "w": "devastated",
+     "s": 22.196,
+     "e": 22.87
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without oceans,",
+     "s": 19.443,
+     "e": 20.363
+    },
+    {
+     "text": "Earth's {WATER CYCLE}",
+     "s": 20.723,
+     "e": 21.797
+    },
+    {
+     "text": "would be devastated.",
+     "s": 21.797,
+     "e": 22.87
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Far less water would evaporate into the atmosphere.",
+   "start": 23.07,
+   "end": 25.896,
+   "words": [
+    {
+     "w": "Far",
+     "s": 23.07,
+     "e": 23.348
+    },
+    {
+     "w": "less",
+     "s": 23.348,
+     "e": 23.626
+    },
+    {
+     "w": "water",
+     "s": 23.626,
+     "e": 24.004
+    },
+    {
+     "w": "would",
+     "s": 24.004,
+     "e": 24.231
+    },
+    {
+     "w": "evaporate",
+     "s": 24.231,
+     "e": 24.811
+    },
+    {
+     "w": "into",
+     "s": 24.811,
+     "e": 25.139
+    },
+    {
+     "w": "the",
+     "s": 25.139,
+     "e": 25.316
+    },
+    {
+     "w": "atmosphere",
+     "s": 25.316,
+     "e": 25.896
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Far less water",
+     "s": 23.07,
+     "e": 24.004
+    },
+    {
+     "text": "would evaporate",
+     "s": 24.004,
+     "e": 24.811
+    },
+    {
+     "text": "into the atmosphere.",
+     "s": 24.811,
+     "e": 25.896
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Rainfall would collapse in many regions, ecosystems would dry up,",
+   "start": 26.076,
+   "end": 29.821,
+   "words": [
+    {
+     "w": "Rainfall",
+     "s": 26.076,
+     "e": 26.537
+    },
+    {
+     "w": "would",
+     "s": 26.537,
+     "e": 26.756
+    },
+    {
+     "w": "collapse",
+     "s": 26.756,
+     "e": 27.168
+    },
+    {
+     "w": "in",
+     "s": 27.168,
+     "e": 27.338
+    },
+    {
+     "w": "many",
+     "s": 27.338,
+     "e": 27.654
+    },
+    {
+     "w": "regions",
+     "s": 27.654,
+     "e": 28.066
+    },
+    {
+     "w": "ecosystems",
+     "s": 28.446,
+     "e": 29.109
+    },
+    {
+     "w": "would",
+     "s": 29.109,
+     "e": 29.33
+    },
+    {
+     "w": "dry",
+     "s": 29.33,
+     "e": 29.6
+    },
+    {
+     "w": "up",
+     "s": 29.6,
+     "e": 29.821
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{RAINFALL WOULD COLLAPSE}",
+     "s": 26.076,
+     "e": 27.168
+    },
+    {
+     "text": "in many regions,",
+     "s": 27.168,
+     "e": 28.066
+    },
+    {
+     "text": "ecosystems would dry up,",
+     "s": 28.446,
+     "e": 29.821
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "and extreme temperatures would threaten life across the planet.",
+   "start": 29.921,
+   "end": 33.254,
+   "words": [
+    {
+     "w": "and",
+     "s": 29.921,
+     "e": 30.153
+    },
+    {
+     "w": "extreme",
+     "s": 30.153,
+     "e": 30.644
+    },
+    {
+     "w": "temperatures",
+     "s": 30.644,
+     "e": 31.342
+    },
+    {
+     "w": "would",
+     "s": 31.342,
+     "e": 31.574
+    },
+    {
+     "w": "threaten",
+     "s": 31.574,
+     "e": 31.962
+    },
+    {
+     "w": "life",
+     "s": 31.962,
+     "e": 32.246
+    },
+    {
+     "w": "across",
+     "s": 32.246,
+     "e": 32.633
+    },
+    {
+     "w": "the",
+     "s": 32.633,
+     "e": 32.814
+    },
+    {
+     "w": "planet",
+     "s": 32.814,
+     "e": 33.254
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and {EXTREME TEMPERATURES}",
+     "s": 29.921,
+     "e": 31.342
+    },
+    {
+     "text": "would threaten life",
+     "s": 31.342,
+     "e": 32.246
+    },
+    {
+     "text": "across the planet.",
+     "s": 32.246,
+     "e": 33.254
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "And oxygen? Don't worry, we wouldn't suddenly run out.",
+   "start": 33.954,
+   "end": 36.842,
+   "words": [
+    {
+     "w": "And",
+     "s": 33.954,
+     "e": 34.176
+    },
+    {
+     "w": "oxygen",
+     "s": 34.176,
+     "e": 34.645
+    },
+    {
+     "w": "Don't",
+     "s": 34.645,
+     "e": 34.966
+    },
+    {
+     "w": "worry",
+     "s": 34.966,
+     "e": 35.287
+    },
+    {
+     "w": "we",
+     "s": 35.287,
+     "e": 35.46
+    },
+    {
+     "w": "wouldn't",
+     "s": 35.46,
+     "e": 35.879
+    },
+    {
+     "w": "suddenly",
+     "s": 35.879,
+     "e": 36.348
+    },
+    {
+     "w": "run",
+     "s": 36.348,
+     "e": 36.62
+    },
+    {
+     "w": "out",
+     "s": 36.62,
+     "e": 36.842
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And {OXYGEN?}",
+     "s": 33.954,
+     "e": 34.645
+    },
+    {
+     "text": "Don't worry,",
+     "s": 34.645,
+     "e": 35.287
+    },
+    {
+     "text": "we wouldn't suddenly run out.",
+     "s": 35.287,
+     "e": 36.842
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "But ocean ecosystems, which produce a huge share of Earth's oxygen, would be devastated.",
+   "start": 37.042,
+   "end": 42.534,
+   "words": [
+    {
+     "w": "But",
+     "s": 37.042,
+     "e": 37.346
+    },
+    {
+     "w": "ocean",
+     "s": 37.346,
+     "e": 37.706
+    },
+    {
+     "w": "ecosystems",
+     "s": 37.706,
+     "e": 38.452
+    },
+    {
+     "w": "which",
+     "s": 38.682,
+     "e": 38.966
+    },
+    {
+     "w": "produce",
+     "s": 38.966,
+     "e": 39.406
+    },
+    {
+     "w": "a",
+     "s": 39.406,
+     "e": 39.535
+    },
+    {
+     "w": "huge",
+     "s": 39.535,
+     "e": 39.871
+    },
+    {
+     "w": "share",
+     "s": 39.871,
+     "e": 40.155
+    },
+    {
+     "w": "of",
+     "s": 40.155,
+     "e": 40.336
+    },
+    {
+     "w": "Earth's",
+     "s": 40.336,
+     "e": 40.671
+    },
+    {
+     "w": "oxygen",
+     "s": 40.671,
+     "e": 41.162
+    },
+    {
+     "w": "would",
+     "s": 41.522,
+     "e": 41.734
+    },
+    {
+     "w": "be",
+     "s": 41.734,
+     "e": 41.899
+    },
+    {
+     "w": "devastated",
+     "s": 41.899,
+     "e": 42.534
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But ocean ecosystems,",
+     "s": 37.042,
+     "e": 38.452
+    },
+    {
+     "text": "which produce",
+     "s": 38.682,
+     "e": 39.406
+    },
+    {
+     "text": "a {HUGE SHARE}",
+     "s": 39.406,
+     "e": 40.155
+    },
+    {
+     "text": "of Earth's oxygen,",
+     "s": 40.155,
+     "e": 41.162
+    },
+    {
+     "text": "would be devastated.",
+     "s": 41.522,
+     "e": 42.534
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "The long-term consequences would be enormous.",
+   "start": 42.684,
+   "end": 45.234,
+   "words": [
+    {
+     "w": "The",
+     "s": 42.684,
+     "e": 42.874
+    },
+    {
+     "w": "long-term",
+     "s": 42.874,
+     "e": 43.443
+    },
+    {
+     "w": "consequences",
+     "s": 43.443,
+     "e": 44.284
+    },
+    {
+     "w": "would",
+     "s": 44.284,
+     "e": 44.529
+    },
+    {
+     "w": "be",
+     "s": 44.529,
+     "e": 44.718
+    },
+    {
+     "w": "enormous",
+     "s": 44.718,
+     "e": 45.234
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The long-term consequences",
+     "s": 42.684,
+     "e": 44.284
+    },
+    {
+     "text": "would be {ENORMOUS.}",
+     "s": 44.284,
+     "e": 45.234
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Could humanity survive a world without oceans?",
+   "start": 45.934,
+   "end": 48.688,
+   "words": [
+    {
+     "w": "Could",
+     "s": 45.934,
+     "e": 46.184
+    },
+    {
+     "w": "humanity",
+     "s": 46.184,
+     "e": 46.824
+    },
+    {
+     "w": "survive",
+     "s": 46.824,
+     "e": 47.297
+    },
+    {
+     "w": "a",
+     "s": 47.297,
+     "e": 47.436
+    },
+    {
+     "w": "world",
+     "s": 47.436,
+     "e": 47.854
+    },
+    {
+     "w": "without",
+     "s": 47.854,
+     "e": 48.271
+    },
+    {
+     "w": "oceans",
+     "s": 48.271,
+     "e": 48.688
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Could humanity survive",
+     "s": 45.934,
+     "e": 47.297
+    },
+    {
+     "text": "{A WORLD WITHOUT OCEANS?}",
+     "s": 47.297,
+     "e": 48.688
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "What do you think?",
+   "start": 48.988,
+   "end": 50.024,
+   "words": [
+    {
+     "w": "What",
+     "s": 48.988,
+     "e": 49.26
+    },
+    {
+     "w": "do",
+     "s": 49.26,
+     "e": 49.481
+    },
+    {
+     "w": "you",
+     "s": 49.481,
+     "e": 49.703
+    },
+    {
+     "w": "think",
+     "s": 49.703,
+     "e": 50.024
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What do {YOU} think?",
+     "s": 48.988,
+     "e": 50.024
+    }
+   ]
+  }
+ ]
+}
