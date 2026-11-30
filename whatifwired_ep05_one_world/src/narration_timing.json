@@ -1,0 +1,939 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 54.31,
+ "frames": 1630,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 7.987
+  },
+  "S2": {
+   "start": 7.987,
+   "end": 16.51
+  },
+  "S3": {
+   "start": 16.51,
+   "end": 25.714
+  },
+  "S4": {
+   "start": 25.714,
+   "end": 37.846
+  },
+  "S5": {
+   "start": 37.846,
+   "end": 47.506
+  },
+  "S6": {
+   "start": 47.506,
+   "end": 54.31
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if every country on Earth merged into one giant nation?",
+   "start": 0.35,
+   "end": 3.846,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.627
+    },
+    {
+     "w": "if",
+     "s": 0.627,
+     "e": 0.803
+    },
+    {
+     "w": "every",
+     "s": 0.803,
+     "e": 1.18
+    },
+    {
+     "w": "country",
+     "s": 1.18,
+     "e": 1.608
+    },
+    {
+     "w": "on",
+     "s": 1.608,
+     "e": 1.834
+    },
+    {
+     "w": "Earth",
+     "s": 1.834,
+     "e": 2.111
+    },
+    {
+     "w": "merged",
+     "s": 2.111,
+     "e": 2.488
+    },
+    {
+     "w": "into",
+     "s": 2.488,
+     "e": 2.815
+    },
+    {
+     "w": "one",
+     "s": 2.815,
+     "e": 3.092
+    },
+    {
+     "w": "giant",
+     "s": 3.092,
+     "e": 3.469
+    },
+    {
+     "w": "nation",
+     "s": 3.469,
+     "e": 3.846
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if every country",
+     "s": 0.35,
+     "e": 1.608
+    },
+    {
+     "text": "on Earth merged",
+     "s": 1.608,
+     "e": 2.488
+    },
+    {
+     "text": "into {ONE GIANT NATION?}",
+     "s": 2.488,
+     "e": 3.846
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "No borders, no separate countries... just one world!",
+   "start": 4.096,
+   "end": 7.437,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.096,
+     "e": 4.334
+    },
+    {
+     "w": "borders",
+     "s": 4.334,
+     "e": 4.835
+    },
+    {
+     "w": "no",
+     "s": 4.835,
+     "e": 5.073
+    },
+    {
+     "w": "separate",
+     "s": 5.073,
+     "e": 5.575
+    },
+    {
+     "w": "countries",
+     "s": 5.575,
+     "e": 6.076
+    },
+    {
+     "w": "just",
+     "s": 6.396,
+     "e": 6.743
+    },
+    {
+     "w": "one",
+     "s": 6.743,
+     "e": 7.036
+    },
+    {
+     "w": "world",
+     "s": 7.036,
+     "e": 7.437
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{NO BORDERS,}",
+     "s": 4.096,
+     "e": 4.835
+    },
+    {
+     "text": "no separate countries...",
+     "s": 4.835,
+     "e": 6.076
+    },
+    {
+     "text": "just {ONE WORLD!}",
+     "s": 6.396,
+     "e": 7.437
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "You could travel anywhere without international borders.",
+   "start": 7.987,
+   "end": 11.065,
+   "words": [
+    {
+     "w": "You",
+     "s": 7.987,
+     "e": 8.219
+    },
+    {
+     "w": "could",
+     "s": 8.219,
+     "e": 8.452
+    },
+    {
+     "w": "travel",
+     "s": 8.452,
+     "e": 8.892
+    },
+    {
+     "w": "anywhere",
+     "s": 8.892,
+     "e": 9.383
+    },
+    {
+     "w": "without",
+     "s": 9.383,
+     "e": 9.772
+    },
+    {
+     "w": "international",
+     "s": 9.772,
+     "e": 10.573
+    },
+    {
+     "w": "borders",
+     "s": 10.573,
+     "e": 11.065
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could travel anywhere",
+     "s": 7.987,
+     "e": 9.383
+    },
+    {
+     "text": "without {INTERNATIONAL BORDERS.}",
+     "s": 9.383,
+     "e": 11.065
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "People, goods and ideas could move more freely, connecting the entire planet.",
+   "start": 11.245,
+   "end": 15.96,
+   "words": [
+    {
+     "w": "People",
+     "s": 11.245,
+     "e": 11.643
+    },
+    {
+     "w": "goods",
+     "s": 11.643,
+     "e": 11.988
+    },
+    {
+     "w": "and",
+     "s": 11.988,
+     "e": 12.227
+    },
+    {
+     "w": "ideas",
+     "s": 12.227,
+     "e": 12.625
+    },
+    {
+     "w": "could",
+     "s": 12.625,
+     "e": 12.863
+    },
+    {
+     "w": "move",
+     "s": 12.863,
+     "e": 13.155
+    },
+    {
+     "w": "more",
+     "s": 13.155,
+     "e": 13.447
+    },
+    {
+     "w": "freely",
+     "s": 13.447,
+     "e": 13.845
+    },
+    {
+     "w": "connecting",
+     "s": 14.285,
+     "e": 14.852
+    },
+    {
+     "w": "the",
+     "s": 14.852,
+     "e": 15.041
+    },
+    {
+     "w": "entire",
+     "s": 15.041,
+     "e": 15.501
+    },
+    {
+     "w": "planet",
+     "s": 15.501,
+     "e": 15.96
+    }
+   ],
+   "chunks": [
+    {
+     "text": "People, goods and ideas",
+     "s": 11.245,
+     "e": 12.625
+    },
+    {
+     "text": "could move {MORE FREELY,}",
+     "s": 12.625,
+     "e": 13.845
+    },
+    {
+     "text": "connecting",
+     "s": 14.285,
+     "e": 14.852
+    },
+    {
+     "text": "the entire planet.",
+     "s": 14.852,
+     "e": 15.96
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "One global government might coordinate resources and solve problems together.",
+   "start": 16.51,
+   "end": 21.146,
+   "words": [
+    {
+     "w": "One",
+     "s": 16.51,
+     "e": 16.81
+    },
+    {
+     "w": "global",
+     "s": 16.81,
+     "e": 17.274
+    },
+    {
+     "w": "government",
+     "s": 17.274,
+     "e": 17.955
+    },
+    {
+     "w": "might",
+     "s": 17.955,
+     "e": 18.255
+    },
+    {
+     "w": "coordinate",
+     "s": 18.255,
+     "e": 18.883
+    },
+    {
+     "w": "resources",
+     "s": 18.883,
+     "e": 19.455
+    },
+    {
+     "w": "and",
+     "s": 19.455,
+     "e": 19.701
+    },
+    {
+     "w": "solve",
+     "s": 19.701,
+     "e": 20.055
+    },
+    {
+     "w": "problems",
+     "s": 20.055,
+     "e": 20.628
+    },
+    {
+     "w": "together",
+     "s": 20.628,
+     "e": 21.146
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One {GLOBAL GOVERNMENT}",
+     "s": 16.51,
+     "e": 17.955
+    },
+    {
+     "text": "might coordinate resources",
+     "s": 17.955,
+     "e": 19.455
+    },
+    {
+     "text": "and solve problems together.",
+     "s": 19.455,
+     "e": 21.146
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But suddenly, one question becomes enormous... who gets to lead?",
+   "start": 21.346,
+   "end": 25.164,
+   "words": [
+    {
+     "w": "But",
+     "s": 21.346,
+     "e": 21.634
+    },
+    {
+     "w": "suddenly",
+     "s": 21.634,
+     "e": 22.13
+    },
+    {
+     "w": "one",
+     "s": 22.13,
+     "e": 22.418
+    },
+    {
+     "w": "question",
+     "s": 22.418,
+     "e": 22.915
+    },
+    {
+     "w": "becomes",
+     "s": 22.915,
+     "e": 23.359
+    },
+    {
+     "w": "enormous",
+     "s": 23.359,
+     "e": 23.856
+    },
+    {
+     "w": "who",
+     "s": 24.226,
+     "e": 24.437
+    },
+    {
+     "w": "gets",
+     "s": 24.437,
+     "e": 24.742
+    },
+    {
+     "w": "to",
+     "s": 24.742,
+     "e": 24.906
+    },
+    {
+     "w": "lead",
+     "s": 24.906,
+     "e": 25.164
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But suddenly,",
+     "s": 21.346,
+     "e": 22.13
+    },
+    {
+     "text": "one question becomes {ENORMOUS...}",
+     "s": 22.13,
+     "e": 23.856
+    },
+    {
+     "text": "{WHO GETS TO LEAD?}",
+     "s": 24.226,
+     "e": 25.164
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Different languages, cultures, religions and economic needs would make decisions incredibly difficult.",
+   "start": 25.714,
+   "end": 32.278,
+   "words": [
+    {
+     "w": "Different",
+     "s": 25.714,
+     "e": 26.206
+    },
+    {
+     "w": "languages",
+     "s": 26.206,
+     "e": 26.744
+    },
+    {
+     "w": "cultures",
+     "s": 27.114,
+     "e": 27.694
+    },
+    {
+     "w": "religions",
+     "s": 28.014,
+     "e": 28.6
+    },
+    {
+     "w": "and",
+     "s": 28.6,
+     "e": 28.85
+    },
+    {
+     "w": "economic",
+     "s": 28.85,
+     "e": 29.491
+    },
+    {
+     "w": "needs",
+     "s": 29.491,
+     "e": 29.854
+    },
+    {
+     "w": "would",
+     "s": 29.854,
+     "e": 30.104
+    },
+    {
+     "w": "make",
+     "s": 30.104,
+     "e": 30.411
+    },
+    {
+     "w": "decisions",
+     "s": 30.411,
+     "e": 30.996
+    },
+    {
+     "w": "incredibly",
+     "s": 30.996,
+     "e": 31.693
+    },
+    {
+     "w": "difficult",
+     "s": 31.693,
+     "e": 32.278
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Different languages,",
+     "s": 25.714,
+     "e": 26.744
+    },
+    {
+     "text": "cultures, religions",
+     "s": 27.114,
+     "e": 28.6
+    },
+    {
+     "text": "and economic needs",
+     "s": 28.6,
+     "e": 29.854
+    },
+    {
+     "text": "would make decisions",
+     "s": 29.854,
+     "e": 30.996
+    },
+    {
+     "text": "{INCREDIBLY DIFFICULT.}",
+     "s": 30.996,
+     "e": 32.278
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "And a single powerful government could become dangerous if it wasn't held accountable.",
+   "start": 32.478,
+   "end": 37.296,
+   "words": [
+    {
+     "w": "And",
+     "s": 32.478,
+     "e": 32.71
+    },
+    {
+     "w": "a",
+     "s": 32.71,
+     "e": 32.839
+    },
+    {
+     "w": "single",
+     "s": 32.839,
+     "e": 33.277
+    },
+    {
+     "w": "powerful",
+     "s": 33.277,
+     "e": 33.766
+    },
+    {
+     "w": "government",
+     "s": 33.766,
+     "e": 34.41
+    },
+    {
+     "w": "could",
+     "s": 34.41,
+     "e": 34.642
+    },
+    {
+     "w": "become",
+     "s": 34.642,
+     "e": 35.028
+    },
+    {
+     "w": "dangerous",
+     "s": 35.028,
+     "e": 35.569
+    },
+    {
+     "w": "if",
+     "s": 35.569,
+     "e": 35.75
+    },
+    {
+     "w": "it",
+     "s": 35.75,
+     "e": 35.93
+    },
+    {
+     "w": "wasn't",
+     "s": 35.93,
+     "e": 36.368
+    },
+    {
+     "w": "held",
+     "s": 36.368,
+     "e": 36.703
+    },
+    {
+     "w": "accountable",
+     "s": 36.703,
+     "e": 37.296
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And a single",
+     "s": 32.478,
+     "e": 33.277
+    },
+    {
+     "text": "powerful government",
+     "s": 33.277,
+     "e": 34.41
+    },
+    {
+     "text": "could become {DANGEROUS}",
+     "s": 34.41,
+     "e": 35.569
+    },
+    {
+     "text": "if it wasn't",
+     "s": 35.569,
+     "e": 36.368
+    },
+    {
+     "text": "held {ACCOUNTABLE.}",
+     "s": 36.368,
+     "e": 37.296
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Maybe the best solution wouldn't be one government controlling everything, but a united world where regions keep local freedom while cooperating globally.",
+   "start": 37.846,
+   "end": 46.956,
+   "words": [
+    {
+     "w": "Maybe",
+     "s": 37.846,
+     "e": 38.151
+    },
+    {
+     "w": "the",
+     "s": 38.151,
+     "e": 38.315
+    },
+    {
+     "w": "best",
+     "s": 38.315,
+     "e": 38.62
+    },
+    {
+     "w": "solution",
+     "s": 38.62,
+     "e": 39.067
+    },
+    {
+     "w": "wouldn't",
+     "s": 39.067,
+     "e": 39.466
+    },
+    {
+     "w": "be",
+     "s": 39.466,
+     "e": 39.63
+    },
+    {
+     "w": "one",
+     "s": 39.63,
+     "e": 39.888
+    },
+    {
+     "w": "government",
+     "s": 39.888,
+     "e": 40.475
+    },
+    {
+     "w": "controlling",
+     "s": 40.475,
+     "e": 41.015
+    },
+    {
+     "w": "everything",
+     "s": 41.015,
+     "e": 41.556
+    },
+    {
+     "w": "but",
+     "s": 42.196,
+     "e": 42.49
+    },
+    {
+     "w": "a",
+     "s": 42.49,
+     "e": 42.623
+    },
+    {
+     "w": "united",
+     "s": 42.623,
+     "e": 43.132
+    },
+    {
+     "w": "world",
+     "s": 43.132,
+     "e": 43.533
+    },
+    {
+     "w": "where",
+     "s": 43.533,
+     "e": 43.827
+    },
+    {
+     "w": "regions",
+     "s": 43.827,
+     "e": 44.282
+    },
+    {
+     "w": "keep",
+     "s": 44.282,
+     "e": 44.576
+    },
+    {
+     "w": "local",
+     "s": 44.576,
+     "e": 44.977
+    },
+    {
+     "w": "freedom",
+     "s": 44.977,
+     "e": 45.432
+    },
+    {
+     "w": "while",
+     "s": 45.432,
+     "e": 45.726
+    },
+    {
+     "w": "cooperating",
+     "s": 45.726,
+     "e": 46.448
+    },
+    {
+     "w": "globally",
+     "s": 46.448,
+     "e": 46.956
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Maybe the best solution",
+     "s": 37.846,
+     "e": 39.067
+    },
+    {
+     "text": "wouldn't be one government",
+     "s": 39.067,
+     "e": 40.475
+    },
+    {
+     "text": "controlling everything,",
+     "s": 40.475,
+     "e": 41.556
+    },
+    {
+     "text": "but a {UNITED WORLD}",
+     "s": 42.196,
+     "e": 43.533
+    },
+    {
+     "text": "where regions keep",
+     "s": 43.533,
+     "e": 44.576
+    },
+    {
+     "text": "{LOCAL FREEDOM}",
+     "s": 44.576,
+     "e": 45.432
+    },
+    {
+     "text": "while {COOPERATING GLOBALLY.}",
+     "s": 45.432,
+     "e": 46.956
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Would you want to live in one united world?",
+   "start": 47.506,
+   "end": 49.925,
+   "words": [
+    {
+     "w": "Would",
+     "s": 47.506,
+     "e": 47.722
+    },
+    {
+     "w": "you",
+     "s": 47.722,
+     "e": 47.937
+    },
+    {
+     "w": "want",
+     "s": 47.937,
+     "e": 48.248
+    },
+    {
+     "w": "to",
+     "s": 48.248,
+     "e": 48.416
+    },
+    {
+     "w": "live",
+     "s": 48.416,
+     "e": 48.679
+    },
+    {
+     "w": "in",
+     "s": 48.679,
+     "e": 48.847
+    },
+    {
+     "w": "one",
+     "s": 48.847,
+     "e": 49.111
+    },
+    {
+     "w": "united",
+     "s": 49.111,
+     "e": 49.566
+    },
+    {
+     "w": "world",
+     "s": 49.566,
+     "e": 49.925
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you want to live",
+     "s": 47.506,
+     "e": 48.679
+    },
+    {
+     "text": "in {ONE UNITED WORLD?}",
+     "s": 48.679,
+     "e": 49.925
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Or would you keep countries separate?",
+   "start": 50.175,
+   "end": 51.91,
+   "words": [
+    {
+     "w": "Or",
+     "s": 50.175,
+     "e": 50.339
+    },
+    {
+     "w": "would",
+     "s": 50.339,
+     "e": 50.55
+    },
+    {
+     "w": "you",
+     "s": 50.55,
+     "e": 50.761
+    },
+    {
+     "w": "keep",
+     "s": 50.761,
+     "e": 51.019
+    },
+    {
+     "w": "countries",
+     "s": 51.019,
+     "e": 51.464
+    },
+    {
+     "w": "separate",
+     "s": 51.464,
+     "e": 51.91
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Or would you keep",
+     "s": 50.175,
+     "e": 51.019
+    },
+    {
+     "text": "{COUNTRIES SEPARATE?}",
+     "s": 51.019,
+     "e": 51.91
+    }
+   ]
+  }
+ ]
+}
