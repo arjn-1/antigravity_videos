@@ -1,0 +1,21 @@
+{
+  "name": "whatifwired-ep02-insects",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WhatIfWired Ep.02 — What If All Insects Disappeared From Earth? Paper pop-up (animation-styles Style 25) YouTube Short in Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts InsectsDisappeared out/whatifwired_ep02_insects.mp4",
+    "audio": "python3 scripts/generate_audio_mix.py ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

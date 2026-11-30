@@ -1,0 +1,989 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 53.76,
+ "frames": 1613,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 9.164
+  },
+  "S2": {
+   "start": 9.164,
+   "end": 19.182
+  },
+  "S3": {
+   "start": 19.182,
+   "end": 21.848
+  },
+  "S4": {
+   "start": 21.848,
+   "end": 36.655
+  },
+  "S5": {
+   "start": 36.655,
+   "end": 47.301
+  },
+  "S6": {
+   "start": 47.301,
+   "end": 53.76
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if... every single insect on Earth disappeared overnight?",
+   "start": 0.35,
+   "end": 3.968,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.625
+    },
+    {
+     "w": "if",
+     "s": 0.625,
+     "e": 0.8
+    },
+    {
+     "w": "every",
+     "s": 1.1,
+     "e": 1.474
+    },
+    {
+     "w": "single",
+     "s": 1.474,
+     "e": 1.898
+    },
+    {
+     "w": "insect",
+     "s": 1.898,
+     "e": 2.372
+    },
+    {
+     "w": "on",
+     "s": 2.372,
+     "e": 2.597
+    },
+    {
+     "w": "Earth",
+     "s": 2.597,
+     "e": 2.871
+    },
+    {
+     "w": "disappeared",
+     "s": 2.871,
+     "e": 3.445
+    },
+    {
+     "w": "overnight",
+     "s": 3.445,
+     "e": 3.968
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if...",
+     "s": 0.35,
+     "e": 0.8
+    },
+    {
+     "text": "{EVERY SINGLE INSECT}",
+     "s": 1.1,
+     "e": 2.372
+    },
+    {
+     "text": "on Earth",
+     "s": 2.372,
+     "e": 2.871
+    },
+    {
+     "text": "disappeared overnight?",
+     "s": 2.871,
+     "e": 3.968
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "No bees, no butterflies, not even a tiny ant.",
+   "start": 4.218,
+   "end": 7.146,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.218,
+     "e": 4.467
+    },
+    {
+     "w": "bees",
+     "s": 4.467,
+     "e": 4.77
+    },
+    {
+     "w": "no",
+     "s": 4.77,
+     "e": 5.019
+    },
+    {
+     "w": "butterflies",
+     "s": 5.019,
+     "e": 5.708
+    },
+    {
+     "w": "not",
+     "s": 5.938,
+     "e": 6.189
+    },
+    {
+     "w": "even",
+     "s": 6.189,
+     "e": 6.485
+    },
+    {
+     "w": "a",
+     "s": 6.485,
+     "e": 6.599
+    },
+    {
+     "w": "tiny",
+     "s": 6.599,
+     "e": 6.896
+    },
+    {
+     "w": "ant",
+     "s": 6.896,
+     "e": 7.146
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No bees,",
+     "s": 4.218,
+     "e": 4.77
+    },
+    {
+     "text": "no butterflies,",
+     "s": 4.77,
+     "e": 5.708
+    },
+    {
+     "text": "not even a tiny ant.",
+     "s": 5.938,
+     "e": 7.146
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Sounds amazing, right?",
+   "start": 7.296,
+   "end": 8.564,
+   "words": [
+    {
+     "w": "Sounds",
+     "s": 7.296,
+     "e": 7.739
+    },
+    {
+     "w": "amazing",
+     "s": 7.739,
+     "e": 8.24
+    },
+    {
+     "w": "right",
+     "s": 8.24,
+     "e": 8.564
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sounds {AMAZING,} right?",
+     "s": 7.296,
+     "e": 8.564
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "But here's the problem.",
+   "start": 9.164,
+   "end": 10.496,
+   "words": [
+    {
+     "w": "But",
+     "s": 9.164,
+     "e": 9.457
+    },
+    {
+     "w": "here's",
+     "s": 9.457,
+     "e": 9.803
+    },
+    {
+     "w": "the",
+     "s": 9.803,
+     "e": 9.99
+    },
+    {
+     "w": "problem",
+     "s": 9.99,
+     "e": 10.496
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's",
+     "s": 9.164,
+     "e": 9.803
+    },
+    {
+     "text": "the problem.",
+     "s": 9.803,
+     "e": 10.496
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Many plants depend on insects for pollination.",
+   "start": 10.646,
+   "end": 13.29,
+   "words": [
+    {
+     "w": "Many",
+     "s": 10.646,
+     "e": 10.956
+    },
+    {
+     "w": "plants",
+     "s": 10.956,
+     "e": 11.361
+    },
+    {
+     "w": "depend",
+     "s": 11.361,
+     "e": 11.766
+    },
+    {
+     "w": "on",
+     "s": 11.766,
+     "e": 11.98
+    },
+    {
+     "w": "insects",
+     "s": 11.98,
+     "e": 12.48
+    },
+    {
+     "w": "for",
+     "s": 12.48,
+     "e": 12.695
+    },
+    {
+     "w": "pollination",
+     "s": 12.695,
+     "e": 13.29
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Many plants",
+     "s": 10.646,
+     "e": 11.361
+    },
+    {
+     "text": "depend on insects",
+     "s": 11.361,
+     "e": 12.48
+    },
+    {
+     "text": "for {POLLINATION.}",
+     "s": 12.48,
+     "e": 13.29
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Without them, crops like apples, almonds and many other foods would become harder to grow.",
+   "start": 13.44,
+   "end": 18.582,
+   "words": [
+    {
+     "w": "Without",
+     "s": 13.44,
+     "e": 13.735
+    },
+    {
+     "w": "them",
+     "s": 13.735,
+     "e": 13.95
+    },
+    {
+     "w": "crops",
+     "s": 14.34,
+     "e": 14.728
+    },
+    {
+     "w": "like",
+     "s": 14.728,
+     "e": 15.013
+    },
+    {
+     "w": "apples",
+     "s": 15.013,
+     "e": 15.4
+    },
+    {
+     "w": "almonds",
+     "s": 15.59,
+     "e": 16.0
+    },
+    {
+     "w": "and",
+     "s": 16.0,
+     "e": 16.218
+    },
+    {
+     "w": "many",
+     "s": 16.218,
+     "e": 16.531
+    },
+    {
+     "w": "other",
+     "s": 16.531,
+     "e": 16.845
+    },
+    {
+     "w": "foods",
+     "s": 16.845,
+     "e": 17.158
+    },
+    {
+     "w": "would",
+     "s": 17.158,
+     "e": 17.375
+    },
+    {
+     "w": "become",
+     "s": 17.375,
+     "e": 17.737
+    },
+    {
+     "w": "harder",
+     "s": 17.737,
+     "e": 18.147
+    },
+    {
+     "w": "to",
+     "s": 18.147,
+     "e": 18.316
+    },
+    {
+     "w": "grow",
+     "s": 18.316,
+     "e": 18.582
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without them,",
+     "s": 13.44,
+     "e": 13.95
+    },
+    {
+     "text": "crops like {APPLES,}",
+     "s": 14.34,
+     "e": 15.4
+    },
+    {
+     "text": "{ALMONDS}",
+     "s": 15.59,
+     "e": 16.0
+    },
+    {
+     "text": "and many other foods",
+     "s": 16.0,
+     "e": 17.158
+    },
+    {
+     "text": "would become",
+     "s": 17.158,
+     "e": 17.737
+    },
+    {
+     "text": "{HARDER TO GROW.}",
+     "s": 17.737,
+     "e": 18.582
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But that's not even the worst part...",
+   "start": 19.182,
+   "end": 20.948,
+   "words": [
+    {
+     "w": "But",
+     "s": 19.182,
+     "e": 19.416
+    },
+    {
+     "w": "that's",
+     "s": 19.416,
+     "e": 19.692
+    },
+    {
+     "w": "not",
+     "s": 19.692,
+     "e": 19.927
+    },
+    {
+     "w": "even",
+     "s": 19.927,
+     "e": 20.203
+    },
+    {
+     "w": "the",
+     "s": 20.203,
+     "e": 20.352
+    },
+    {
+     "w": "worst",
+     "s": 20.352,
+     "e": 20.672
+    },
+    {
+     "w": "part",
+     "s": 20.672,
+     "e": 20.948
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But that's not",
+     "s": 19.182,
+     "e": 19.927
+    },
+    {
+     "text": "even the {WORST PART...}",
+     "s": 19.927,
+     "e": 20.948
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Birds, frogs, bats and countless other animals depend on insects for food.",
+   "start": 21.848,
+   "end": 26.86,
+   "words": [
+    {
+     "w": "Birds",
+     "s": 21.848,
+     "e": 22.29
+    },
+    {
+     "w": "frogs",
+     "s": 22.29,
+     "e": 22.733
+    },
+    {
+     "w": "bats",
+     "s": 22.733,
+     "e": 23.116
+    },
+    {
+     "w": "and",
+     "s": 23.116,
+     "e": 23.381
+    },
+    {
+     "w": "countless",
+     "s": 23.381,
+     "e": 23.941
+    },
+    {
+     "w": "other",
+     "s": 23.941,
+     "e": 24.324
+    },
+    {
+     "w": "animals",
+     "s": 24.324,
+     "e": 24.885
+    },
+    {
+     "w": "depend",
+     "s": 24.885,
+     "e": 25.386
+    },
+    {
+     "w": "on",
+     "s": 25.386,
+     "e": 25.651
+    },
+    {
+     "w": "insects",
+     "s": 25.651,
+     "e": 26.27
+    },
+    {
+     "w": "for",
+     "s": 26.27,
+     "e": 26.535
+    },
+    {
+     "w": "food",
+     "s": 26.535,
+     "e": 26.86
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Birds, frogs, bats",
+     "s": 21.848,
+     "e": 23.116
+    },
+    {
+     "text": "and countless other animals",
+     "s": 23.116,
+     "e": 24.885
+    },
+    {
+     "text": "depend on insects",
+     "s": 24.885,
+     "e": 26.27
+    },
+    {
+     "text": "for {FOOD.}",
+     "s": 26.27,
+     "e": 26.86
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Without insects, their populations would crash.",
+   "start": 27.04,
+   "end": 29.976,
+   "words": [
+    {
+     "w": "Without",
+     "s": 27.04,
+     "e": 27.431
+    },
+    {
+     "w": "insects",
+     "s": 27.431,
+     "e": 27.98
+    },
+    {
+     "w": "their",
+     "s": 28.25,
+     "e": 28.509
+    },
+    {
+     "w": "populations",
+     "s": 28.509,
+     "e": 29.343
+    },
+    {
+     "w": "would",
+     "s": 29.343,
+     "e": 29.602
+    },
+    {
+     "w": "crash",
+     "s": 29.602,
+     "e": 29.976
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without insects,",
+     "s": 27.04,
+     "e": 27.98
+    },
+    {
+     "text": "their populations",
+     "s": 28.25,
+     "e": 29.343
+    },
+    {
+     "text": "would {CRASH.}",
+     "s": 29.343,
+     "e": 29.976
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Even decomposition and nutrient recycling would slow down, damaging ecosystems everywhere.",
+   "start": 30.176,
+   "end": 36.055,
+   "words": [
+    {
+     "w": "Even",
+     "s": 30.176,
+     "e": 30.519
+    },
+    {
+     "w": "decomposition",
+     "s": 30.519,
+     "e": 31.39
+    },
+    {
+     "w": "and",
+     "s": 31.39,
+     "e": 31.627
+    },
+    {
+     "w": "nutrient",
+     "s": 31.627,
+     "e": 32.182
+    },
+    {
+     "w": "recycling",
+     "s": 32.182,
+     "e": 32.788
+    },
+    {
+     "w": "would",
+     "s": 32.788,
+     "e": 33.026
+    },
+    {
+     "w": "slow",
+     "s": 33.026,
+     "e": 33.316
+    },
+    {
+     "w": "down",
+     "s": 33.316,
+     "e": 33.606
+    },
+    {
+     "w": "damaging",
+     "s": 34.176,
+     "e": 34.709
+    },
+    {
+     "w": "ecosystems",
+     "s": 34.709,
+     "e": 35.466
+    },
+    {
+     "w": "everywhere",
+     "s": 35.466,
+     "e": 36.055
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {DECOMPOSITION}",
+     "s": 30.176,
+     "e": 31.39
+    },
+    {
+     "text": "and nutrient recycling",
+     "s": 31.39,
+     "e": 32.788
+    },
+    {
+     "text": "would slow down,",
+     "s": 32.788,
+     "e": 33.606
+    },
+    {
+     "text": "damaging ecosystems",
+     "s": 34.176,
+     "e": 35.466
+    },
+    {
+     "text": "everywhere.",
+     "s": 35.466,
+     "e": 36.055
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Humanity would face food shortages, rising food prices and damaged ecosystems.",
+   "start": 36.655,
+   "end": 41.839,
+   "words": [
+    {
+     "w": "Humanity",
+     "s": 36.655,
+     "e": 37.201
+    },
+    {
+     "w": "would",
+     "s": 37.201,
+     "e": 37.415
+    },
+    {
+     "w": "face",
+     "s": 37.415,
+     "e": 37.676
+    },
+    {
+     "w": "food",
+     "s": 37.676,
+     "e": 37.937
+    },
+    {
+     "w": "shortages",
+     "s": 37.937,
+     "e": 38.435
+    },
+    {
+     "w": "rising",
+     "s": 38.965,
+     "e": 39.414
+    },
+    {
+     "w": "food",
+     "s": 39.414,
+     "e": 39.744
+    },
+    {
+     "w": "prices",
+     "s": 39.744,
+     "e": 40.252
+    },
+    {
+     "w": "and",
+     "s": 40.252,
+     "e": 40.522
+    },
+    {
+     "w": "damaged",
+     "s": 40.522,
+     "e": 41.031
+    },
+    {
+     "w": "ecosystems",
+     "s": 41.031,
+     "e": 41.839
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humanity would face",
+     "s": 36.655,
+     "e": 37.676
+    },
+    {
+     "text": "{FOOD SHORTAGES,}",
+     "s": 37.676,
+     "e": 38.435
+    },
+    {
+     "text": "rising food prices",
+     "s": 38.965,
+     "e": 40.252
+    },
+    {
+     "text": "and damaged ecosystems.",
+     "s": 40.252,
+     "e": 41.839
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Some crops would survive, but our food systems would become far more vulnerable.",
+   "start": 42.019,
+   "end": 46.701,
+   "words": [
+    {
+     "w": "Some",
+     "s": 42.019,
+     "e": 42.311
+    },
+    {
+     "w": "crops",
+     "s": 42.311,
+     "e": 42.709
+    },
+    {
+     "w": "would",
+     "s": 42.709,
+     "e": 42.948
+    },
+    {
+     "w": "survive",
+     "s": 42.948,
+     "e": 43.399
+    },
+    {
+     "w": "but",
+     "s": 43.949,
+     "e": 44.195
+    },
+    {
+     "w": "our",
+     "s": 44.195,
+     "e": 44.442
+    },
+    {
+     "w": "food",
+     "s": 44.442,
+     "e": 44.688
+    },
+    {
+     "w": "systems",
+     "s": 44.688,
+     "e": 45.113
+    },
+    {
+     "w": "would",
+     "s": 45.113,
+     "e": 45.314
+    },
+    {
+     "w": "become",
+     "s": 45.314,
+     "e": 45.65
+    },
+    {
+     "w": "far",
+     "s": 45.65,
+     "e": 45.896
+    },
+    {
+     "w": "more",
+     "s": 45.896,
+     "e": 46.142
+    },
+    {
+     "w": "vulnerable",
+     "s": 46.142,
+     "e": 46.701
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Some crops would survive,",
+     "s": 42.019,
+     "e": 43.399
+    },
+    {
+     "text": "but our food systems",
+     "s": 43.949,
+     "e": 45.113
+    },
+    {
+     "text": "would become",
+     "s": 45.113,
+     "e": 45.65
+    },
+    {
+     "text": "far more {VULNERABLE.}",
+     "s": 45.65,
+     "e": 46.701
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "So, would a world without insects really be better?",
+   "start": 47.301,
+   "end": 50.158,
+   "words": [
+    {
+     "w": "So",
+     "s": 47.301,
+     "e": 47.651
+    },
+    {
+     "w": "would",
+     "s": 47.801,
+     "e": 48.009
+    },
+    {
+     "w": "a",
+     "s": 48.009,
+     "e": 48.125
+    },
+    {
+     "w": "world",
+     "s": 48.125,
+     "e": 48.471
+    },
+    {
+     "w": "without",
+     "s": 48.471,
+     "e": 48.818
+    },
+    {
+     "w": "insects",
+     "s": 48.818,
+     "e": 49.303
+    },
+    {
+     "w": "really",
+     "s": 49.303,
+     "e": 49.649
+    },
+    {
+     "w": "be",
+     "s": 49.649,
+     "e": 49.811
+    },
+    {
+     "w": "better",
+     "s": 49.811,
+     "e": 50.158
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would",
+     "s": 47.301,
+     "e": 48.009
+    },
+    {
+     "text": "{A WORLD WITHOUT INSECTS}",
+     "s": 48.009,
+     "e": 49.303
+    },
+    {
+     "text": "really be better?",
+     "s": 49.303,
+     "e": 50.158
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Think again!",
+   "start": 50.458,
+   "end": 51.36,
+   "words": [
+    {
+     "w": "Think",
+     "s": 50.458,
+     "e": 50.909
+    },
+    {
+     "w": "again",
+     "s": 50.909,
+     "e": 51.36
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{THINK AGAIN!}",
+     "s": 50.458,
+     "e": 51.36
+    }
+   ]
+  }
+ ]
+}
