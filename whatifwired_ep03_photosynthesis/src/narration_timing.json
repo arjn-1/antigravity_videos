@@ -1,0 +1,949 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 51.022,
+ "frames": 1531,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 7.906
+  },
+  "S2": {
+   "start": 7.906,
+   "end": 16.999
+  },
+  "S3": {
+   "start": 16.999,
+   "end": 25.753
+  },
+  "S4": {
+   "start": 25.753,
+   "end": 37.372
+  },
+  "S5": {
+   "start": 37.372,
+   "end": 45.217
+  },
+  "S6": {
+   "start": 45.217,
+   "end": 51.022
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if humans could make their own food using sunlight, just like plants?",
+   "start": 0.35,
+   "end": 4.647,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.61
+    },
+    {
+     "w": "if",
+     "s": 0.61,
+     "e": 0.776
+    },
+    {
+     "w": "humans",
+     "s": 0.776,
+     "e": 1.226
+    },
+    {
+     "w": "could",
+     "s": 1.226,
+     "e": 1.439
+    },
+    {
+     "w": "make",
+     "s": 1.439,
+     "e": 1.699
+    },
+    {
+     "w": "their",
+     "s": 1.699,
+     "e": 1.912
+    },
+    {
+     "w": "own",
+     "s": 1.912,
+     "e": 2.125
+    },
+    {
+     "w": "food",
+     "s": 2.125,
+     "e": 2.385
+    },
+    {
+     "w": "using",
+     "s": 2.385,
+     "e": 2.74
+    },
+    {
+     "w": "sunlight",
+     "s": 2.74,
+     "e": 3.19
+    },
+    {
+     "w": "just",
+     "s": 3.57,
+     "e": 3.912
+    },
+    {
+     "w": "like",
+     "s": 3.912,
+     "e": 4.201
+    },
+    {
+     "w": "plants",
+     "s": 4.201,
+     "e": 4.647
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans",
+     "s": 0.35,
+     "e": 1.226
+    },
+    {
+     "text": "could make their own food",
+     "s": 1.226,
+     "e": 2.385
+    },
+    {
+     "text": "using {SUNLIGHT,}",
+     "s": 2.385,
+     "e": 3.19
+    },
+    {
+     "text": "just like plants?",
+     "s": 3.57,
+     "e": 4.647
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "No cooking, no groceries, no breakfast!",
+   "start": 4.847,
+   "end": 7.306,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.847,
+     "e": 5.11
+    },
+    {
+     "w": "cooking",
+     "s": 5.11,
+     "e": 5.547
+    },
+    {
+     "w": "no",
+     "s": 5.737,
+     "e": 5.973
+    },
+    {
+     "w": "groceries",
+     "s": 5.973,
+     "e": 6.522
+    },
+    {
+     "w": "no",
+     "s": 6.522,
+     "e": 6.757
+    },
+    {
+     "w": "breakfast",
+     "s": 6.757,
+     "e": 7.306
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No cooking,",
+     "s": 4.847,
+     "e": 5.547
+    },
+    {
+     "text": "no groceries,",
+     "s": 5.737,
+     "e": 6.522
+    },
+    {
+     "text": "{NO BREAKFAST!}",
+     "s": 6.522,
+     "e": 7.306
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Your skin would absorb sunlight, while your body uses water and carbon dioxide to produce sugar.",
+   "start": 7.906,
+   "end": 13.907,
+   "words": [
+    {
+     "w": "Your",
+     "s": 7.906,
+     "e": 8.125
+    },
+    {
+     "w": "skin",
+     "s": 8.125,
+     "e": 8.442
+    },
+    {
+     "w": "would",
+     "s": 8.442,
+     "e": 8.661
+    },
+    {
+     "w": "absorb",
+     "s": 8.661,
+     "e": 9.074
+    },
+    {
+     "w": "sunlight",
+     "s": 9.074,
+     "e": 9.536
+    },
+    {
+     "w": "while",
+     "s": 10.076,
+     "e": 10.359
+    },
+    {
+     "w": "your",
+     "s": 10.359,
+     "e": 10.591
+    },
+    {
+     "w": "body",
+     "s": 10.591,
+     "e": 10.925
+    },
+    {
+     "w": "uses",
+     "s": 10.925,
+     "e": 11.31
+    },
+    {
+     "w": "water",
+     "s": 11.31,
+     "e": 11.696
+    },
+    {
+     "w": "and",
+     "s": 11.696,
+     "e": 11.927
+    },
+    {
+     "w": "carbon",
+     "s": 11.927,
+     "e": 12.365
+    },
+    {
+     "w": "dioxide",
+     "s": 12.365,
+     "e": 12.904
+    },
+    {
+     "w": "to",
+     "s": 12.904,
+     "e": 13.084
+    },
+    {
+     "w": "produce",
+     "s": 13.084,
+     "e": 13.521
+    },
+    {
+     "w": "sugar",
+     "s": 13.521,
+     "e": 13.907
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your skin",
+     "s": 7.906,
+     "e": 8.442
+    },
+    {
+     "text": "would absorb sunlight,",
+     "s": 8.442,
+     "e": 9.536
+    },
+    {
+     "text": "while your body uses water",
+     "s": 10.076,
+     "e": 11.696
+    },
+    {
+     "text": "and carbon dioxide",
+     "s": 11.696,
+     "e": 12.904
+    },
+    {
+     "text": "to produce {SUGAR.}",
+     "s": 12.904,
+     "e": 13.907
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Suddenly, sunbathing becomes breakfast!",
+   "start": 14.107,
+   "end": 16.399,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 14.107,
+     "e": 14.627
+    },
+    {
+     "w": "sunbathing",
+     "s": 14.787,
+     "e": 15.395
+    },
+    {
+     "w": "becomes",
+     "s": 15.395,
+     "e": 15.844
+    },
+    {
+     "w": "breakfast",
+     "s": 15.844,
+     "e": 16.399
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly,",
+     "s": 14.107,
+     "e": 14.627
+    },
+    {
+     "text": "{SUNBATHING}",
+     "s": 14.787,
+     "e": 15.395
+    },
+    {
+     "text": "becomes {BREAKFAST!}",
+     "s": 15.395,
+     "e": 16.399
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Sounds perfect, right?",
+   "start": 16.999,
+   "end": 18.222,
+   "words": [
+    {
+     "w": "Sounds",
+     "s": 16.999,
+     "e": 17.407
+    },
+    {
+     "w": "perfect",
+     "s": 17.407,
+     "e": 17.923
+    },
+    {
+     "w": "right",
+     "s": 17.923,
+     "e": 18.222
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sounds {PERFECT,} right?",
+     "s": 16.999,
+     "e": 18.222
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But here's the problem.",
+   "start": 18.422,
+   "end": 19.893,
+   "words": [
+    {
+     "w": "But",
+     "s": 18.422,
+     "e": 18.746
+    },
+    {
+     "w": "here's",
+     "s": 18.746,
+     "e": 19.128
+    },
+    {
+     "w": "the",
+     "s": 19.128,
+     "e": 19.334
+    },
+    {
+     "w": "problem",
+     "s": 19.334,
+     "e": 19.893
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's",
+     "s": 18.422,
+     "e": 19.128
+    },
+    {
+     "text": "{THE PROBLEM.}",
+     "s": 19.128,
+     "e": 19.893
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Human bodies need far more energy than our skin could realistically produce.",
+   "start": 20.143,
+   "end": 25.153,
+   "words": [
+    {
+     "w": "Human",
+     "s": 20.143,
+     "e": 20.638
+    },
+    {
+     "w": "bodies",
+     "s": 20.638,
+     "e": 21.075
+    },
+    {
+     "w": "need",
+     "s": 21.075,
+     "e": 21.396
+    },
+    {
+     "w": "far",
+     "s": 21.396,
+     "e": 21.716
+    },
+    {
+     "w": "more",
+     "s": 21.716,
+     "e": 22.036
+    },
+    {
+     "w": "energy",
+     "s": 22.036,
+     "e": 22.531
+    },
+    {
+     "w": "than",
+     "s": 22.531,
+     "e": 22.794
+    },
+    {
+     "w": "our",
+     "s": 22.794,
+     "e": 23.114
+    },
+    {
+     "w": "skin",
+     "s": 23.114,
+     "e": 23.492
+    },
+    {
+     "w": "could",
+     "s": 23.492,
+     "e": 23.755
+    },
+    {
+     "w": "realistically",
+     "s": 23.755,
+     "e": 24.657
+    },
+    {
+     "w": "produce",
+     "s": 24.657,
+     "e": 25.153
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Human bodies need",
+     "s": 20.143,
+     "e": 21.396
+    },
+    {
+     "text": "{FAR MORE ENERGY}",
+     "s": 21.396,
+     "e": 22.531
+    },
+    {
+     "text": "than our skin",
+     "s": 22.531,
+     "e": 23.492
+    },
+    {
+     "text": "could realistically produce.",
+     "s": 23.492,
+     "e": 25.153
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Why?",
+   "start": 25.753,
+   "end": 26.3,
+   "words": [
+    {
+     "w": "Why",
+     "s": 25.753,
+     "e": 26.3
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHY?}",
+     "s": 25.753,
+     "e": 26.3
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Plants have specialised structures for capturing sunlight.",
+   "start": 26.55,
+   "end": 29.489,
+   "words": [
+    {
+     "w": "Plants",
+     "s": 26.55,
+     "e": 26.956
+    },
+    {
+     "w": "have",
+     "s": 26.956,
+     "e": 27.171
+    },
+    {
+     "w": "specialised",
+     "s": 27.171,
+     "e": 27.769
+    },
+    {
+     "w": "structures",
+     "s": 27.769,
+     "e": 28.318
+    },
+    {
+     "w": "for",
+     "s": 28.318,
+     "e": 28.533
+    },
+    {
+     "w": "capturing",
+     "s": 28.533,
+     "e": 29.035
+    },
+    {
+     "w": "sunlight",
+     "s": 29.035,
+     "e": 29.489
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Plants have",
+     "s": 26.55,
+     "e": 27.171
+    },
+    {
+     "text": "specialised structures",
+     "s": 27.171,
+     "e": 28.318
+    },
+    {
+     "text": "for capturing sunlight.",
+     "s": 28.318,
+     "e": 29.489
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Humans have much less surface area for photosynthesis, and our muscles and brains burn enormous amounts of energy.",
+   "start": 29.689,
+   "end": 36.772,
+   "words": [
+    {
+     "w": "Humans",
+     "s": 29.689,
+     "e": 30.176
+    },
+    {
+     "w": "have",
+     "s": 30.176,
+     "e": 30.406
+    },
+    {
+     "w": "much",
+     "s": 30.406,
+     "e": 30.687
+    },
+    {
+     "w": "less",
+     "s": 30.687,
+     "e": 30.969
+    },
+    {
+     "w": "surface",
+     "s": 30.969,
+     "e": 31.404
+    },
+    {
+     "w": "area",
+     "s": 31.404,
+     "e": 31.736
+    },
+    {
+     "w": "for",
+     "s": 31.736,
+     "e": 31.966
+    },
+    {
+     "w": "photosynthesis",
+     "s": 31.966,
+     "e": 32.759
+    },
+    {
+     "w": "and",
+     "s": 33.199,
+     "e": 33.439
+    },
+    {
+     "w": "our",
+     "s": 33.439,
+     "e": 33.733
+    },
+    {
+     "w": "muscles",
+     "s": 33.733,
+     "e": 34.186
+    },
+    {
+     "w": "and",
+     "s": 34.186,
+     "e": 34.426
+    },
+    {
+     "w": "brains",
+     "s": 34.426,
+     "e": 34.826
+    },
+    {
+     "w": "burn",
+     "s": 34.826,
+     "e": 35.172
+    },
+    {
+     "w": "enormous",
+     "s": 35.172,
+     "e": 35.679
+    },
+    {
+     "w": "amounts",
+     "s": 35.679,
+     "e": 36.132
+    },
+    {
+     "w": "of",
+     "s": 36.132,
+     "e": 36.319
+    },
+    {
+     "w": "energy",
+     "s": 36.319,
+     "e": 36.772
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humans have",
+     "s": 29.689,
+     "e": 30.406
+    },
+    {
+     "text": "much less {SURFACE AREA}",
+     "s": 30.406,
+     "e": 31.736
+    },
+    {
+     "text": "for photosynthesis,",
+     "s": 31.736,
+     "e": 32.759
+    },
+    {
+     "text": "and our muscles and brains",
+     "s": 33.199,
+     "e": 34.826
+    },
+    {
+     "text": "burn {ENORMOUS}",
+     "s": 34.826,
+     "e": 35.679
+    },
+    {
+     "text": "amounts of energy.",
+     "s": 35.679,
+     "e": 36.772
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "So even with photosynthetic skin, we'd probably still need food.",
+   "start": 37.372,
+   "end": 41.482,
+   "words": [
+    {
+     "w": "So",
+     "s": 37.372,
+     "e": 37.601
+    },
+    {
+     "w": "even",
+     "s": 37.601,
+     "e": 37.932
+    },
+    {
+     "w": "with",
+     "s": 37.932,
+     "e": 38.161
+    },
+    {
+     "w": "photosynthetic",
+     "s": 38.161,
+     "e": 39.001
+    },
+    {
+     "w": "skin",
+     "s": 39.001,
+     "e": 39.332
+    },
+    {
+     "w": "we'd",
+     "s": 39.742,
+     "e": 39.983
+    },
+    {
+     "w": "probably",
+     "s": 39.983,
+     "e": 40.545
+    },
+    {
+     "w": "still",
+     "s": 40.545,
+     "e": 40.893
+    },
+    {
+     "w": "need",
+     "s": 40.893,
+     "e": 41.187
+    },
+    {
+     "w": "food",
+     "s": 41.187,
+     "e": 41.482
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So even with",
+     "s": 37.372,
+     "e": 38.161
+    },
+    {
+     "text": "photosynthetic skin,",
+     "s": 38.161,
+     "e": 39.332
+    },
+    {
+     "text": "we'd probably",
+     "s": 39.742,
+     "e": 40.545
+    },
+    {
+     "text": "{STILL NEED FOOD.}",
+     "s": 40.545,
+     "e": 41.482
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Sunlight might help, but it couldn't replace our meals.",
+   "start": 41.682,
+   "end": 44.617,
+   "words": [
+    {
+     "w": "Sunlight",
+     "s": 41.682,
+     "e": 42.155
+    },
+    {
+     "w": "might",
+     "s": 42.155,
+     "e": 42.428
+    },
+    {
+     "w": "help",
+     "s": 42.428,
+     "e": 42.752
+    },
+    {
+     "w": "but",
+     "s": 43.092,
+     "e": 43.313
+    },
+    {
+     "w": "it",
+     "s": 43.313,
+     "e": 43.453
+    },
+    {
+     "w": "couldn't",
+     "s": 43.453,
+     "e": 43.794
+    },
+    {
+     "w": "replace",
+     "s": 43.794,
+     "e": 44.135
+    },
+    {
+     "w": "our",
+     "s": 44.135,
+     "e": 44.356
+    },
+    {
+     "w": "meals",
+     "s": 44.356,
+     "e": 44.617
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sunlight might help,",
+     "s": 41.682,
+     "e": 42.752
+    },
+    {
+     "text": "but it couldn't",
+     "s": 43.092,
+     "e": 43.794
+    },
+    {
+     "text": "replace {OUR MEALS.}",
+     "s": 43.794,
+     "e": 44.617
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Would you trade your meals for sunshine?",
+   "start": 45.217,
+   "end": 47.287,
+   "words": [
+    {
+     "w": "Would",
+     "s": 45.217,
+     "e": 45.447
+    },
+    {
+     "w": "you",
+     "s": 45.447,
+     "e": 45.677
+    },
+    {
+     "w": "trade",
+     "s": 45.677,
+     "e": 46.009
+    },
+    {
+     "w": "your",
+     "s": 46.009,
+     "e": 46.239
+    },
+    {
+     "w": "meals",
+     "s": 46.239,
+     "e": 46.571
+    },
+    {
+     "w": "for",
+     "s": 46.571,
+     "e": 46.801
+    },
+    {
+     "w": "sunshine",
+     "s": 46.801,
+     "e": 47.287
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you trade",
+     "s": 45.217,
+     "e": 46.009
+    },
+    {
+     "text": "{YOUR MEALS FOR SUNSHINE?}",
+     "s": 46.009,
+     "e": 47.287
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Think about it!",
+   "start": 47.587,
+   "end": 48.622,
+   "words": [
+    {
+     "w": "Think",
+     "s": 47.587,
+     "e": 47.995
+    },
+    {
+     "w": "about",
+     "s": 47.995,
+     "e": 48.402
+    },
+    {
+     "w": "it",
+     "s": 48.402,
+     "e": 48.622
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{THINK ABOUT IT!}",
+     "s": 47.587,
+     "e": 48.622
+    }
+   ]
+  }
+ ]
+}

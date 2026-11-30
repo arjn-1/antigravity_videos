@@ -1,0 +1,407 @@
+// Paper-cut objects for Episode 03 (Earth, sky, trees, flowers and food carried over from Episodes 01–02). Each is plain SVG meant to sit inside a <Card>.
+import React from "react";
+import { PU, blob, crackPath, edge, hash, mixColor } from "./kit";
+
+// ---------- Earth ----------
+const LANDS = [
+  { u: 0.02, lat: -0.45, s: 0.34, seed: 3 },
+  { u: 0.16, lat: 0.32, s: 0.42, seed: 7 },
+  { u: 0.4, lat: -0.15, s: 0.3, seed: 11 },
+  { u: 0.55, lat: 0.5, s: 0.26, seed: 5 },
+  { u: 0.7, lat: -0.42, s: 0.38, seed: 9 },
+  { u: 0.86, lat: 0.18, s: 0.28, seed: 13 },
+  { u: 0.3, lat: 0.78, s: 0.22, seed: 17 },
+];
+
+const landPaths = (cx: number, cy: number, r: number, rot: number) =>
+  LANDS.map((l) => {
+    const th = (l.u + rot) * Math.PI * 2;
+    const c = Math.cos(th);
+    if (c < -0.05) return null;
+    const x = cx + r * 0.95 * Math.sin(th) * Math.cos(l.lat * 1.1);
+    const y = cy + r * 0.92 * Math.sin(l.lat * 1.1);
+    return { d: blob(x, y, r * l.s, l.seed, 9, 0.5, Math.max(0.18, c), 0.9), seed: l.seed, x, y, c };
+  }).filter(Boolean) as { d: string; seed: number; x: number; y: number; c: number }[];
+
+export const GlobeLand: React.FC<{ cx: number; cy: number; r: number; id: string; rot?: number; dry?: number }> = ({ cx, cy, r, id, rot = 0, dry = 0 }) => {
+  const lands = landPaths(cx, cy, r, rot);
+  const green = mixColor(PU.leaf, PU.dryGrass, dry);
+  const greenD = mixColor(PU.leafD, PU.mudD, dry);
+  return (
+    <g>
+      <clipPath id={`${id}-lc`}><circle cx={cx} cy={cy} r={r - 2} /></clipPath>
+      <g clipPath={`url(#${id}-lc)`}>
+        {lands.map((l) => <path key={`e${l.seed}`} d={l.d} fill={PU.card} stroke={PU.card} strokeWidth={14} strokeLinejoin="round" />)}
+        {lands.map((l) => (
+          <g key={l.seed}>
+            <path d={l.d} fill={green} />
+            <path d={blob(l.x + 10, l.y + 10, 40 * l.c + 10, l.seed + 50, 7, 0.4)} fill={greenD} opacity={0.8} />
+          </g>
+        ))}
+      </g>
+    </g>
+  );
+};
+
+// ---------- sky ----------
+export const Cloud: React.FC<{ cx: number; cy: number; s?: number; fill?: string; shade?: string }> = ({ cx, cy, s = 1, fill = "#ffffff", shade = "#d9e6ee" }) => {
+  const C = [[-70, 10, 48], [-20, -22, 62], [45, -8, 52], [88, 18, 38], [10, 22, 50], [-100, 28, 30]];
+  return (
+    <g transform={`translate(${cx} ${cy}) scale(${s})`}>
+      {C.map(([x, y, r], i) => <circle key={`o${i}`} cx={x} cy={y} r={r + 7} fill={PU.card} />)}
+      {C.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill={fill} />)}
+      <path d="M-128,40 Q0,58 124,40 L124,60 L-128,60 Z" fill={shade} opacity={0.0} />
+      {C.slice(0, 5).map(([x, y, r], i) => <circle key={`s${i}`} cx={x + 6} cy={y + 10} r={r * 0.75} fill={shade} opacity={0.55} />)}
+      {C.map(([x, y, r], i) => <circle key={`h${i}`} cx={x - 6} cy={y - 8} r={r * 0.6} fill={fill} />)}
+    </g>
+  );
+};
+
+export const Sun: React.FC<{ cx: number; cy: number; r: number; heat?: number; spin?: number }> = ({ cx, cy, r, heat = 0, spin = 0 }) => {
+  const core = mixColor(PU.sun, "#ff7b2e", heat);
+  const ray = mixColor("#ffe08a", PU.red, heat);
+  return (
+    <g>
+      {Array.from({ length: 16 }, (_, i) => {
+        const a = (i / 16) * Math.PI * 2 + spin;
+        const r1 = r * 1.12, r2 = r * (1.5 + 0.12 * (i % 2)) + heat * r * 0.25;
+        return <path key={i} d={`M${cx + Math.cos(a - 0.1) * r1},${cy + Math.sin(a - 0.1) * r1} L${cx + Math.cos(a) * r2},${cy + Math.sin(a) * r2} L${cx + Math.cos(a + 0.1) * r1},${cy + Math.sin(a + 0.1) * r1} Z`} fill={ray} {...edge} strokeWidth={6} />;
+      })}
+      <circle cx={cx} cy={cy} r={r} fill={core} {...edge} />
+      <circle cx={cx} cy={cy} r={r * 0.72} fill={mixColor("#ffe7a0", "#ffb347", heat)} />
+    </g>
+  );
+};
+
+// ---------- land ----------
+export const Tree: React.FC<{ x: number; y: number; s?: number; bend?: number; dry?: number; seed?: number }> = ({ x, y, s = 1, bend = 0, dry = 0, seed = 1 }) => {
+  const leaf = mixColor(PU.leafL, PU.orange, dry);
+  const leafD = mixColor(PU.leafD, "#a5592a", dry);
+  const sag = 1 - dry * 0.35;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s}) skewX(${bend})`}>
+      <path d="M-14,0 L-10,-150 Q0,-170 10,-150 L14,0 Z" fill="#8a5a36" {...edge} strokeWidth={9} />
+      <g transform={`translate(0 ${-170 + dry * 30}) scale(${1 - dry * 0.15} ${sag})`}>
+        <path d={blob(0, -70, 110, seed, 10, 0.25)} fill={leaf} {...edge} />
+        <path d={blob(18, -50, 64, seed + 9, 8, 0.3)} fill={leafD} opacity={0.75} />
+      </g>
+    </g>
+  );
+};
+
+export const Stars: React.FC<{ n?: number; t?: number; w?: number; h?: number }> = ({ n = 70, t = 0, w = 1080, h = 1920 }) => (
+  <g>
+    {Array.from({ length: n }, (_, i) => {
+      const x = hash(i * 2.1) * w, y = hash(i * 3.7 + 1) * h;
+      const r = 3 + hash(i * 5.3) * 6;
+      const tw = 0.5 + 0.5 * Math.sin(t * 0.1 + i);
+      if (i % 5 === 0) {
+        const R = r * 2.2;
+        return <path key={i} d={`M${x},${y - R} L${x + R * 0.3},${y - R * 0.3} L${x + R},${y} L${x + R * 0.3},${y + R * 0.3} L${x},${y + R} L${x - R * 0.3},${y + R * 0.3} L${x - R},${y} L${x - R * 0.3},${y - R * 0.3} Z`} fill={PU.card} opacity={0.5 + 0.4 * tw} />;
+      }
+      return <circle key={i} cx={x} cy={y} r={r * 0.6} fill={PU.card} opacity={0.25 + 0.4 * tw} />;
+    })}
+  </g>
+);
+
+// The whole Earth: paper ocean, green land, little forests. damage: 0 healthy → 1 brown and cracked.
+export const Earth: React.FC<{ cx: number; cy: number; r: number; id: string; rot?: number; damage?: number }> = ({ cx, cy, r, id, rot = 0, damage = 0 }) => (
+  <g>
+    <circle cx={cx} cy={cy} r={r} fill={mixColor(PU.ocean, "#4f7f93", damage * 0.6)} {...edge} strokeWidth={16} />
+    <clipPath id={`${id}-oc`}><circle cx={cx} cy={cy} r={r - 4} /></clipPath>
+    <g clipPath={`url(#${id}-oc)`}>
+      {Array.from({ length: 7 }, (_, i) => {
+        const y = cy - r + 50 + i * (r / 3.6);
+        let d = `M${cx - r},${y} `;
+        for (let x = cx - r; x <= cx + r; x += 24) d += `L${x},${(y + Math.sin(x / 40 + i + rot * 20) * 6).toFixed(1)} `;
+        return <path key={i} d={d} fill="none" stroke={PU.oceanL} strokeWidth={6} strokeLinecap="round" opacity={0.6} />;
+      })}
+    </g>
+    <GlobeLand cx={cx} cy={cy} r={r} id={id} rot={rot} dry={damage * 0.85} />
+    <g clipPath={`url(#${id}-oc)`}>
+      {damage > 0.05 ? Array.from({ length: 7 }, (_, i) => (
+        <path key={i} d={crackPath(cx - r * 0.7 + (i % 3) * r * 0.6, cy - r * 0.55 + Math.floor(i / 3) * r * 0.5, r * 0.45 * damage, hash(i + 4) * 6, i + 9, 5)} fill="none" stroke="#4a2c14" strokeWidth={4} strokeLinecap="round" opacity={0.8} />
+      )) : null}
+      <circle cx={cx + r * 0.35} cy={cy + r * 0.3} r={r * 1.05} fill="#000" opacity={0.16} />
+      <circle cx={cx - r * 0.35} cy={cy - r * 0.4} r={r * 0.42} fill="#fff" opacity={0.1} />
+    </g>
+  </g>
+);
+
+// ---------- flowers & plants ----------
+export const Flower: React.FC<{ x: number; y: number; h?: number; s?: number; color: string; center?: string; wilt?: number; sway?: number; petals?: number }> = ({ x, y, h = 220, s = 1, color, center = PU.yellow, wilt = 0, sway = 0, petals = 6 }) => {
+  const c = mixColor(color, "#b5a58a", wilt * 0.7);
+  const top = { x: sway * 0.5 + wilt * 40, y: -h * (1 - wilt * 0.15) };
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d={`M0,0 Q${sway * 0.3},${-h * 0.5} ${top.x},${top.y}`} fill="none" stroke={PU.card} strokeWidth={22} strokeLinecap="round" />
+      <path d={`M0,0 Q${sway * 0.3},${-h * 0.5} ${top.x},${top.y}`} fill="none" stroke={mixColor(PU.leafD, "#8a7a4a", wilt)} strokeWidth={12} strokeLinecap="round" />
+      <path d={`M0,${-h * 0.35} C30,${-h * 0.45} 70,${-h * 0.42} 86,${-h * 0.34} C60,${-h * 0.28} 26,${-h * 0.28} 0,${-h * 0.35} Z`} fill={mixColor(PU.leaf, "#9c8a50", wilt)} {...edge} strokeWidth={7} />
+      <g transform={`translate(${top.x} ${top.y}) rotate(${wilt * 70 + sway * 0.2})`}>
+        {Array.from({ length: petals }, (_, i) => (
+          <ellipse key={`e${i}`} cx={0} cy={-42} rx={26} ry={44} transform={`rotate(${(i * 360) / petals})`} fill={PU.card} />
+        ))}
+        {Array.from({ length: petals }, (_, i) => (
+          <ellipse key={i} cx={0} cy={-40} rx={20} ry={37} transform={`rotate(${(i * 360) / petals})`} fill={c} />
+        ))}
+        <circle r={26} fill={center} stroke={PU.card} strokeWidth={6} />
+        {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={Math.cos(i * 1.3) * 12} cy={Math.sin(i * 1.3) * 12} r={3.5} fill={PU.ink} opacity={0.4} />)}
+      </g>
+    </g>
+  );
+};
+
+export const Leaf: React.FC<{ x: number; y: number; s?: number; rot?: number; color?: string }> = ({ x, y, s = 1, rot = 0, color = PU.orange }) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    <path d="M-40,0 C-20,-26 20,-26 40,0 C20,26 -20,26 -40,0 Z" fill={color} {...edge} strokeWidth={6} />
+    <path d="M-36,0 L36,0" stroke={mixColor(color, "#000000", 0.3)} strokeWidth={3} />
+  </g>
+);
+
+// ---------- the dinner table ----------
+export const Food: React.FC<{ kind: string; x: number; y: number; s?: number }> = ({ kind, x, y, s = 1 }) => {
+  const g = (c: React.ReactNode) => <g transform={`translate(${x} ${y}) scale(${s})`}>{c}</g>;
+  switch (kind) {
+    case "apple": return g(<><circle r={34} fill={PU.red} {...edge} strokeWidth={8} /><path d="M0,-32 l6,-18" stroke="#5a3a1a" strokeWidth={6} strokeLinecap="round" /><path d="M6,-44 c14,-10 26,-4 28,2 c-12,6 -22,4 -28,-2 Z" fill={PU.leaf} /><circle cx={-12} cy={-10} r={8} fill="#fff" opacity={0.45} /></>);
+    case "strawberry": return g(<><path d="M0,-30 C30,-30 30,10 0,34 C-30,10 -30,-30 0,-30 Z" fill="#e0384a" {...edge} strokeWidth={8} /><path d="M-18,-30 L0,-40 L18,-30 L0,-22 Z" fill={PU.leaf} />{[[-8, -6], [8, 0], [-4, 14], [10, -16], [-12, 6]].map(([a, b], i) => <circle key={i} cx={a} cy={b} r={2.5} fill="#ffe08a" />)}</>);
+    case "cherries": return g(<><path d="M-16,0 Q-4,-40 14,-56 Q10,-30 18,4" fill="none" stroke="#5a3a1a" strokeWidth={5} /><circle cx={-16} cy={8} r={18} fill="#b0182a" {...edge} strokeWidth={7} /><circle cx={20} cy={10} r={18} fill="#b0182a" {...edge} strokeWidth={7} /></>);
+    case "tomato": return g(<><circle r={32} fill="#e8442e" {...edge} strokeWidth={8} /><path d="M-16,-26 L0,-34 L16,-26 L4,-22 L0,-30 L-4,-22 Z" fill={PU.leafD} /></>);
+    case "almonds": return g(<>{[[-24, 6], [0, -6], [24, 6], [-10, 16], [14, 18]].map(([a, b], i) => <ellipse key={i} cx={a} cy={b} rx={12} ry={18} transform={`rotate(${i * 30} ${a} ${b})`} fill="#c58a4e" stroke={PU.card} strokeWidth={5} />)}</>);
+    case "pumpkin": return g(<><ellipse rx={46} ry={34} fill={PU.orange} {...edge} strokeWidth={8} /><path d="M-16,-30 Q-22,0 -16,30 M16,-30 Q22,0 16,30" fill="none" stroke="#c06420" strokeWidth={4} /><path d="M0,-32 l4,-16" stroke={PU.leafD} strokeWidth={8} strokeLinecap="round" /></>);
+    case "bread": return g(<><path d="M-60,14 C-66,-24 -30,-36 0,-36 C30,-36 66,-24 60,14 Z" fill="#d99a52" {...edge} strokeWidth={8} />{[-24, 0, 24].map((a) => <path key={a} d={`M${a - 8},-20 l14,14`} stroke="#a8682a" strokeWidth={5} strokeLinecap="round" />)}</>);
+    case "egg": return g(<><path d="M-44,4 C-50,-24 -20,-34 0,-30 C30,-36 52,-16 44,8 C36,30 -36,30 -44,4 Z" fill="#ffffff" {...edge} strokeWidth={8} /><circle cx={0} cy={-2} r={16} fill={PU.yellow} stroke="#f2a93b" strokeWidth={3} /></>);
+    case "milk": return g(<><path d="M-24,-50 L24,-50 L20,40 L-20,40 Z" fill="#eaf4fb" {...edge} strokeWidth={8} /><path d="M-22,-20 L22,-20 L20,40 L-20,40 Z" fill="#ffffff" /><path d="M-14,-40 v50" stroke="#fff" strokeWidth={5} opacity={0.7} /></>);
+    case "banana": return g(<><path d="M-50,-10 C-30,30 30,30 50,-14 C40,10 -30,14 -50,-10 Z" fill="#f4d24a" {...edge} strokeWidth={7} /><path d="M46,-14 l8,-8" stroke="#6b4a2e" strokeWidth={6} strokeLinecap="round" /></>);
+    case "rice": return g(<><path d="M-50,-6 C-50,30 50,30 50,-6 Z" fill="#7aa6c9" {...edge} strokeWidth={8} /><path d="M-46,-6 C-40,-34 40,-34 46,-6 Z" fill="#fbfaf2" stroke={PU.card} strokeWidth={4} /></>);
+    default: return null;
+  }
+};
+
+
+// ---------- the photosynthesizing person (one character, used in every scene) ----------
+const SKIN = "#e0a57a";
+const SKIN_GREEN = "#5fbf6a";
+export type Pose = { aL?: number; aR?: number; bL?: number; bR?: number };
+// green: skin 0 → 1 leafy green. leaves: 0 → 1 leaf growth on arms, shoulders and head. glow: halo.
+// tired: 0 → 1 droop and sleepy eyes. sit: bent legs. Arms: a = shoulder angle (0 down, 180 up), b = elbow bend.
+export const Person: React.FC<{
+  x: number; y: number; s?: number; green?: number; leaves?: number; glow?: number; tired?: number; sit?: boolean;
+  pose?: Pose; smile?: number; shirt?: string; hand?: React.ReactNode; wink?: boolean; mouthOpen?: number;
+}> = ({ x, y, s = 1, green = 0, leaves = 0, glow = 0, tired = 0, sit = false, pose = {}, smile = 1, shirt = PU.orange, hand, mouthOpen = 0 }) => {
+  const skin = mixColor(SKIN, SKIN_GREEN, green);
+  const skinD = mixColor("#c4865c", "#3f9b58", green);
+  const { aL = 12, aR = 12, bL = 0, bR = 0 } = pose;
+  const droop = tired * 14;
+  const legH = 120;
+  const off = sit ? 60 : 0;
+  const arm = (side: number, a: number, b: number) => {
+    const rot = side < 0 ? a : -a;
+    const bend = side < 0 ? b : -b;
+    return (
+      <g transform={`translate(${side * 52} ${-232 + droop}) rotate(${rot})`}>
+        <rect x={-15} y={-6} width={30} height={64} rx={15} fill={shirt} {...edge} strokeWidth={7} />
+        <g transform={`translate(0 52) rotate(${bend})`}>
+          <rect x={-13} y={-4} width={26} height={64} rx={13} fill={skin} {...edge} strokeWidth={7} />
+          <circle cx={0} cy={64} r={16} fill={skin} {...edge} strokeWidth={6} />
+          {leaves > 0.02 ? [12, 38].map((ly, i) => (
+            <path key={i} transform={`translate(${side * 12} ${ly}) rotate(${side * (60 + i * 10)}) scale(${leaves})`} d="M0,0 C8,-16 30,-18 40,-6 C28,6 10,8 0,0 Z" fill={PU.leafL} stroke={PU.card} strokeWidth={4} />
+          )) : null}
+          {side > 0 && hand ? <g transform="translate(0 64)">{hand}</g> : null}
+        </g>
+        {leaves > 0.02 ? (
+          <path transform={`translate(${side * 14} 24) rotate(${side * 70}) scale(${leaves})`} d="M0,0 C8,-16 30,-18 40,-6 C28,6 10,8 0,0 Z" fill={PU.leaf} stroke={PU.card} strokeWidth={4} />
+        ) : null}
+      </g>
+    );
+  };
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {glow > 0.01 ? (
+        <g opacity={glow}>
+          <circle cx={0} cy={-190} r={190} fill="#d9ff7a" opacity={0.18} />
+          <circle cx={0} cy={-190} r={140} fill="#e9ff9a" opacity={0.22} />
+        </g>
+      ) : null}
+      {/* legs */}
+      {sit ? (
+        <path d="M-50,0 L-50,-60 L50,-60 L50,0 Z M-56,0 h44 v14 h-44 Z M12,0 h44 v14 h-44 Z" fill="#3e5a8a" {...edge} strokeWidth={8} />
+      ) : (
+        <>
+          <rect x={-40} y={-legH} width={34} height={legH} rx={14} fill="#3e5a8a" {...edge} strokeWidth={8} />
+          <rect x={6} y={-legH} width={34} height={legH} rx={14} fill="#3e5a8a" {...edge} strokeWidth={8} />
+          <path d="M-46,0 h40 v-14 h-34 Z M6,0 h40 l-6,-14 h-34 Z" fill={PU.ink} />
+        </>
+      )}
+      <g transform={`translate(0 ${off})`}>
+      {arm(-1, aL, bL)}
+      {/* torso */}
+      <g>
+        <path d={`M-54,${-legH + 4} C-60,${-180} -62,${-232 + droop} -40,${-244 + droop} L40,${-244 + droop} C62,${-232 + droop} 60,-180 54,${-legH + 4} Z`} fill={shirt} {...edge} strokeWidth={9} />
+        <path d={`M-20,${-244 + droop} Q0,${-226 + droop} 20,${-244 + droop}`} fill={skinD} />
+        {leaves > 0.02 ? [-1, 1].map((sd) => (
+          <path key={sd} transform={`translate(${sd * 44} ${-246 + droop}) rotate(${sd * -40}) scale(${leaves * 1.2})`} d="M0,0 C8,-16 30,-18 40,-6 C28,6 10,8 0,0 Z" fill={PU.leafL} stroke={PU.card} strokeWidth={4} />
+        )) : null}
+      </g>
+      {arm(1, aR, bR)}
+      {/* head */}
+      <g transform={`translate(0 ${droop}) rotate(${tired * 8} 0 -250)`}>
+        <rect x={-14} y={-262} width={28} height={24} fill={skin} />
+        <circle cx={0} cy={-300} r={50} fill={skin} {...edge} strokeWidth={9} />
+        <path d="M-50,-306 C-52,-352 52,-352 50,-306 C40,-330 -40,-330 -50,-306 Z" fill="#3a2a1e" />
+        {tired > 0.5 ? (
+          <path d="M-26,-300 h14 M12,-300 h14" stroke={PU.ink} strokeWidth={5} strokeLinecap="round" />
+        ) : (
+          <><circle cx={-18} cy={-300} r={6} fill={PU.ink} /><circle cx={18} cy={-300} r={6} fill={PU.ink} /></>
+        )}
+        <circle cx={-30} cy={-284} r={8} fill="#ff8a8a" opacity={0.35} /><circle cx={30} cy={-284} r={8} fill="#ff8a8a" opacity={0.35} />
+        {mouthOpen > 0.1 ? <ellipse cx={0} cy={-276} rx={10} ry={8 * mouthOpen} fill="#7a2a22" /> :
+          <path d={smile >= 0 ? `M-14,-280 Q0,${-280 + 12 * smile} 14,-280` : `M-14,-272 Q0,${-272 + 10 * smile} 14,-272`} fill="none" stroke={PU.ink} strokeWidth={4} strokeLinecap="round" />}
+        {leaves > 0.02 ? (
+          <g transform={`translate(0 -350) scale(${leaves})`}>
+            <path d="M0,0 V-26" stroke={PU.leafD} strokeWidth={5} />
+            <path d="M0,-22 C-6,-40 -30,-42 -36,-30 C-24,-20 -8,-20 0,-22 Z" fill={PU.leafL} stroke={PU.card} strokeWidth={4} />
+            <path d="M0,-22 C6,-40 30,-42 36,-30 C24,-20 8,-20 0,-22 Z" fill={PU.leaf} stroke={PU.card} strokeWidth={4} />
+          </g>
+        ) : null}
+      </g>
+      </g>
+    </g>
+  );
+};
+
+// golden sunlight beams from (sx, sy) towards a target
+export const Beams: React.FC<{ sx: number; sy: number; tx: number; ty: number; k?: number; n?: number; spread?: number; t?: number }> = ({ sx, sy, tx, ty, k = 1, n = 5, spread = 160, t = 0 }) => (
+  <g opacity={k}>
+    {Array.from({ length: n }, (_, i) => {
+      const off = (i - (n - 1) / 2) * (spread / Math.max(1, n - 1));
+      const ex = tx + off, ey = ty;
+      const w = 22 + 6 * Math.sin(t * 0.2 + i);
+      return <path key={i} d={`M${sx - 8},${sy} L${sx + 8},${sy} L${ex + w / 2},${ey} L${ex - w / 2},${ey} Z`} fill="#ffe27a" opacity={0.35 + 0.15 * Math.sin(t * 0.15 + i)} />;
+    })}
+  </g>
+);
+
+export const Arrow: React.FC<{ x1: number; y1: number; x2: number; y2: number; color?: string; k?: number; w?: number }> = ({ x1, y1, x2, y2, color = PU.yellow, k = 1, w = 22 }) => {
+  const ex = x1 + (x2 - x1) * k, ey = y1 + (y2 - y1) * k;
+  const a = Math.atan2(ey - y1, ex - x1);
+  const hx = ex - Math.cos(a) * 30, hy = ey - Math.sin(a) * 30;
+  const nx = -Math.sin(a), ny = Math.cos(a);
+  return k <= 0.02 ? null : (
+    <g>
+      <path d={`M${x1},${y1} L${hx},${hy}`} stroke={PU.card} strokeWidth={w + 12} strokeLinecap="round" />
+      <path d={`M${hx + nx * (w + 12)},${hy + ny * (w + 12)} L${ex},${ey} L${hx - nx * (w + 12)},${hy - ny * (w + 12)} Z`} fill={PU.card} stroke={PU.card} strokeWidth={10} strokeLinejoin="round" />
+      <path d={`M${x1},${y1} L${hx},${hy}`} stroke={color} strokeWidth={w} strokeLinecap="round" />
+      <path d={`M${hx + nx * (w + 6)},${hy + ny * (w + 6)} L${ex - Math.cos(a) * 4},${ey - Math.sin(a) * 4} L${hx - nx * (w + 6)},${hy - ny * (w + 6)} Z`} fill={color} />
+    </g>
+  );
+};
+
+// energy meter: a paper battery
+export const Meter: React.FC<{ x: number; y: number; s?: number; level: number; label?: string }> = ({ x, y, s = 1, level, label = "ENERGY" }) => {
+  const c = level < 0.3 ? PU.red : level < 0.6 ? PU.yellow : PU.leafL;
+  const lv = Math.max(0, Math.min(1, level));
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <rect x={-30} y={-20} width={60} height={22} rx={6} fill={PU.ink} />
+      <rect x={-70} y={0} width={140} height={340} rx={20} fill={PU.card} stroke={PU.ink} strokeWidth={8} />
+      <rect x={-54} y={16 + 308 * (1 - lv)} width={108} height={308 * lv} rx={10} fill={c} />
+      {[1, 2, 3].map((i) => <path key={i} d={`M-54,${16 + i * 77} h108`} stroke={PU.card} strokeWidth={6} opacity={0.8} />)}
+      <path d="M8,120 L-22,180 L2,180 L-10,236 L28,166 L4,166 Z" fill={PU.ink} opacity={0.75} />
+      <text x={0} y={400} textAnchor="middle" fontFamily="Lilita One" fontSize={44} fill={PU.card} stroke={PU.ink} strokeWidth={10} paintOrder="stroke">{label}</text>
+    </g>
+  );
+};
+
+export const Bar: React.FC<{ x: number; y: number; h: number; w?: number; color: string; label: string; k?: number }> = ({ x, y, h, w = 150, color, label, k = 1 }) => (
+  <g>
+    <rect x={x - w / 2} y={y - h * k} width={w} height={h * k} rx={12} fill={color} {...edge} />
+    <text x={x} y={y - h * k - 28} textAnchor="middle" fontFamily="Lilita One" fontSize={64} fill={PU.card} stroke={PU.ink} strokeWidth={12} paintOrder="stroke">{label}</text>
+  </g>
+);
+
+// magnifier showing the leaf-like structures (chloroplast-style ovals) in the skin
+export const Magnifier: React.FC<{ x: number; y: number; r?: number; t?: number }> = ({ x, y, r = 150, t = 0 }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <path d={`M${r * 0.7},${r * 0.7} L${r * 1.25},${r * 1.25}`} stroke="#6b4428" strokeWidth={36} strokeLinecap="round" />
+    <circle r={r + 14} fill={PU.ink} />
+    <circle r={r} fill="#cfeec2" />
+    {Array.from({ length: 7 }, (_, i) => {
+      const cx = (i % 3 - 1) * r * 0.55 + (Math.floor(i / 3) % 2) * r * 0.27;
+      const cy = (Math.floor(i / 3) - 1) * r * 0.55;
+      return (
+        <g key={i} transform={`translate(${cx} ${cy}) rotate(${i * 25 + Math.sin(t * 0.1 + i) * 6})`}>
+          <ellipse rx={r * 0.26} ry={r * 0.15} fill={PU.leaf} stroke={PU.card} strokeWidth={4} />
+          {[-1, 0, 1].map((j) => <rect key={j} x={j * r * 0.09 - 5} y={-r * 0.08} width={10} height={r * 0.16} rx={3} fill={PU.leafD} />)}
+        </g>
+      );
+    })}
+    <circle r={r} fill="none" stroke="#fff" strokeOpacity={0.4} strokeWidth={10} strokeDasharray="60 400" transform="rotate(-140)" />
+  </g>
+);
+
+export const Badge: React.FC<{ x: number; y: number; r?: number; children: React.ReactNode; slash?: number; fill?: string }> = ({ x, y, r = 110, children, slash = 0, fill = "#e9f4e4" }) => (
+  <g transform={`translate(${x} ${y})`}>
+    <circle r={r + 14} fill={PU.card} {...edge} />
+    <circle r={r} fill={fill} />
+    {children}
+    {slash > 0 ? (
+      <g transform="rotate(-40)">
+        <rect x={-r - 10} y={-16} width={(2 * r + 20) * slash} height={32} rx={10} fill={PU.card} />
+        <rect x={-r - 6} y={-11} width={(2 * r + 12) * slash} height={22} rx={8} fill={PU.red} />
+      </g>
+    ) : null}
+  </g>
+);
+
+export const Icon: React.FC<{ kind: string; s?: number }> = ({ kind, s = 1 }) => {
+  const g = (c: React.ReactNode) => <g transform={`scale(${s})`}>{c}</g>;
+  switch (kind) {
+    case "pan": return g(<><circle cx={-12} cy={0} r={46} fill="#4a4f58" {...edge} strokeWidth={7} /><rect x={30} y={-10} width={70} height={20} rx={8} fill="#6b4428" stroke={PU.card} strokeWidth={6} /><circle cx={-12} cy={0} r={22} fill="#fff" /><circle cx={-12} cy={0} r={10} fill={PU.yellow} /></>);
+    case "cart": return g(<><path d="M-70,-50 h22 l18,70 h74 l18,-52 h-104" fill="none" stroke={PU.ink} strokeWidth={10} strokeLinejoin="round" strokeLinecap="round" /><circle cx={-20} cy={40} r={11} fill={PU.ink} /><circle cx={40} cy={40} r={11} fill={PU.ink} /><rect x={-36} y={-40} width={30} height={30} rx={4} fill={PU.red} /><circle cx={20} cy={-24} r={16} fill={PU.leafL} /></>);
+    case "breakfast": return g(<><ellipse rx={70} ry={24} cy={20} fill={PU.card} stroke="#d8cfba" strokeWidth={5} /><path d="M-44,10 C-50,-18 -20,-28 0,-24 C30,-30 52,-10 44,14 C36,30 -36,30 -44,10 Z" fill="#fff" stroke={PU.card} strokeWidth={4} /><circle cx={0} cy={2} r={15} fill={PU.yellow} /></>);
+    case "brain": return g(<><path d="M-60,10 C-74,-30 -40,-60 -10,-50 C10,-70 50,-60 56,-30 C80,-20 76,24 50,30 C40,50 -40,50 -50,30 C-66,28 -70,20 -60,10 Z" fill="#f2a7c8" {...edge} strokeWidth={8} /><path d="M-30,-30 q14,10 0,24 q-14,12 4,26 M10,-40 q-10,16 6,26 q16,10 0,28 M40,-16 q-14,8 0,20" fill="none" stroke="#d0709a" strokeWidth={6} strokeLinecap="round" /></>);
+    case "muscle": return g(<><path d="M-70,40 C-74,10 -60,-10 -40,-14 C-30,-50 -6,-66 14,-56 C34,-46 30,-24 14,-20 C36,-14 60,0 62,26 C64,46 40,56 10,52 C-20,50 -50,56 -70,40 Z" fill={SKIN_GREEN} {...edge} strokeWidth={8} /><path d="M-20,10 q24,-24 50,-2" fill="none" stroke="#3f9b58" strokeWidth={6} strokeLinecap="round" /></>);
+    case "flame": return g(<><path d="M0,-50 C24,-20 36,0 28,24 C22,42 -22,42 -28,24 C-36,0 -14,-14 -6,-30 C0,-14 6,-8 10,-6 C10,-24 6,-36 0,-50 Z" fill={PU.orange} stroke={PU.card} strokeWidth={6} /><path d="M0,-6 C10,8 14,18 8,28 C2,34 -10,32 -12,22 C-14,12 -6,6 0,-6 Z" fill={PU.yellow} /></>);
+    case "co2": return g(<><circle r={40} fill="#c7cdd4" {...edge} strokeWidth={7} /><text y={13} textAnchor="middle" fontFamily="Lilita One" fontSize={34} fill={PU.ink}>CO<tspan fontSize={20} dy={6}>2</tspan></text></>);
+    case "drop": return g(<path d="M0,-40 C16,-14 26,2 26,14 C26,30 13,40 0,40 C-13,40 -26,30 -26,14 C-26,2 -16,-14 0,-40 Z" fill={PU.oceanL} {...edge} strokeWidth={7} />);
+    case "sugar": return g(<><path d="M-30,-20 L0,-36 L30,-20 L0,-4 Z" fill="#ffffff" stroke={PU.card} strokeWidth={4} /><path d="M-30,-20 L0,-4 L0,32 L-30,16 Z" fill="#e8e2d4" stroke={PU.card} strokeWidth={4} /><path d="M30,-20 L0,-4 L0,32 L30,16 Z" fill="#d6cfbf" stroke={PU.card} strokeWidth={4} /></>);
+    case "spark": return g(<path d="M0,-30 L7,-7 L30,0 L7,7 L0,30 L-7,7 L-30,0 L-7,-7 Z" fill="#fff6b0" stroke={PU.card} strokeWidth={4} />);
+    default: return null;
+  }
+};
+
+// a small potted plant with a face (it winks in the last scene)
+export const PotPlant: React.FC<{ x: number; y: number; s?: number; wink?: number; happy?: number }> = ({ x, y, s = 1, wink = 0, happy = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M0,-80 C-10,-140 -60,-170 -90,-150 C-70,-120 -30,-100 0,-80 Z" fill={PU.leafL} {...edge} strokeWidth={7} />
+    <path d="M0,-80 C10,-150 70,-180 96,-150 C70,-120 30,-100 0,-80 Z" fill={PU.leaf} {...edge} strokeWidth={7} />
+    <path d="M0,-80 C-4,-150 4,-190 0,-210 C30,-180 20,-120 0,-80 Z" fill={PU.leafL} {...edge} strokeWidth={6} />
+    <path d="M-60,-80 L60,-80 L44,0 L-44,0 Z" fill={PU.coralO} {...edge} />
+    <rect x={-66} y={-92} width={132} height={22} rx={6} fill="#d8603a" stroke={PU.card} strokeWidth={6} />
+    <circle cx={-18} cy={-48} r={6} fill={PU.ink} />
+    {wink > 0.5 ? <path d="M10,-48 q8,-6 16,0" stroke={PU.ink} strokeWidth={5} fill="none" strokeLinecap="round" /> : <circle cx={18} cy={-48} r={6} fill={PU.ink} />}
+    <path d={`M-12,-30 Q0,${-30 + 10 * happy} 12,-30`} stroke={PU.ink} strokeWidth={4} fill="none" strokeLinecap="round" />
+  </g>
+);
+
+// ---------- city ----------
+export const Building: React.FC<{ x: number; w: number; h: number; color: string; base?: number; sign?: string; signColor?: string; seed?: number; lit?: number }> = ({ x, w, h, color, base = 1100, sign, signColor = PU.red, seed = 1, lit = 0.5 }) => {
+  const cols = Math.max(2, Math.floor(w / 60)), rows = Math.max(2, Math.floor((h - (sign ? 120 : 40)) / 70));
+  return (
+    <g>
+      <rect x={x} y={base - h} width={w} height={h} fill={color} {...edge} />
+      {Array.from({ length: cols * rows }, (_, i) => {
+        const cx = x + 22 + (i % cols) * ((w - 44) / Math.max(1, cols - 1)) - 16;
+        const cy = base - h + 30 + Math.floor(i / cols) * 70;
+        return <rect key={i} x={cx} y={cy} width={32} height={42} rx={4} fill={hash(i * 3 + seed) < lit ? "#ffe9a0" : "#9fc7e0"} stroke={PU.card} strokeWidth={4} />;
+      })}
+      {sign ? (
+        <g>
+          <rect x={x + 16} y={base - 120} width={w - 32} height={48} rx={8} fill={signColor} stroke={PU.card} strokeWidth={6} />
+          <text x={x + w / 2} y={base - 84} textAnchor="middle" fontFamily="Lilita One" fontSize={36} fill={PU.card}>{sign}</text>
+          <rect x={x + w / 2 - 40} y={base - 64} width={80} height={64} fill="#5a4030" stroke={PU.card} strokeWidth={5} />
+        </g>
+      ) : null}
+    </g>
+  );
+};
