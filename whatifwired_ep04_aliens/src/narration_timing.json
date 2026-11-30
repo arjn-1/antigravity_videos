@@ -1,0 +1,944 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 51.595,
+ "frames": 1548,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 7.317
+  },
+  "S2": {
+   "start": 7.317,
+   "end": 16.664
+  },
+  "S3": {
+   "start": 16.664,
+   "end": 23.474
+  },
+  "S4": {
+   "start": 23.474,
+   "end": 35.027
+  },
+  "S5": {
+   "start": 35.027,
+   "end": 44.447
+  },
+  "S6": {
+   "start": 44.447,
+   "end": 51.595
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if aliens suddenly invaded Earth?",
+   "start": 0.35,
+   "end": 2.622,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.648
+    },
+    {
+     "w": "if",
+     "s": 0.648,
+     "e": 0.837
+    },
+    {
+     "w": "aliens",
+     "s": 0.837,
+     "e": 1.297
+    },
+    {
+     "w": "suddenly",
+     "s": 1.297,
+     "e": 1.811
+    },
+    {
+     "w": "invaded",
+     "s": 1.811,
+     "e": 2.325
+    },
+    {
+     "w": "Earth",
+     "s": 2.325,
+     "e": 2.622
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if {ALIENS}",
+     "s": 0.35,
+     "e": 1.297
+    },
+    {
+     "text": "suddenly {INVADED EARTH?}",
+     "s": 1.297,
+     "e": 2.622
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "One day, you look up... and an enormous alien fleet is approaching!",
+   "start": 2.922,
+   "end": 6.767,
+   "words": [
+    {
+     "w": "One",
+     "s": 2.922,
+     "e": 3.191
+    },
+    {
+     "w": "day",
+     "s": 3.191,
+     "e": 3.412
+    },
+    {
+     "w": "you",
+     "s": 3.412,
+     "e": 3.632
+    },
+    {
+     "w": "look",
+     "s": 3.632,
+     "e": 3.902
+    },
+    {
+     "w": "up",
+     "s": 3.902,
+     "e": 4.122
+    },
+    {
+     "w": "and",
+     "s": 4.512,
+     "e": 4.74
+    },
+    {
+     "w": "an",
+     "s": 4.74,
+     "e": 4.917
+    },
+    {
+     "w": "enormous",
+     "s": 4.917,
+     "e": 5.399
+    },
+    {
+     "w": "alien",
+     "s": 5.399,
+     "e": 5.779
+    },
+    {
+     "w": "fleet",
+     "s": 5.779,
+     "e": 6.108
+    },
+    {
+     "w": "is",
+     "s": 6.108,
+     "e": 6.285
+    },
+    {
+     "w": "approaching",
+     "s": 6.285,
+     "e": 6.767
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One day,",
+     "s": 2.922,
+     "e": 3.412
+    },
+    {
+     "text": "you look up...",
+     "s": 3.412,
+     "e": 4.122
+    },
+    {
+     "text": "and an {ENORMOUS ALIEN FLEET}",
+     "s": 4.512,
+     "e": 6.108
+    },
+    {
+     "text": "is approaching!",
+     "s": 6.108,
+     "e": 6.767
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Governments declare emergencies.",
+   "start": 7.317,
+   "end": 9.304,
+   "words": [
+    {
+     "w": "Governments",
+     "s": 7.317,
+     "e": 8.094
+    },
+    {
+     "w": "declare",
+     "s": 8.094,
+     "e": 8.584
+    },
+    {
+     "w": "emergencies",
+     "s": 8.584,
+     "e": 9.304
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Governments",
+     "s": 7.317,
+     "e": 8.094
+    },
+    {
+     "text": "declare {EMERGENCIES.}",
+     "s": 8.094,
+     "e": 9.304
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Cities panic.",
+   "start": 9.424,
+   "end": 10.49,
+   "words": [
+    {
+     "w": "Cities",
+     "s": 9.424,
+     "e": 9.957
+    },
+    {
+     "w": "panic",
+     "s": 9.957,
+     "e": 10.49
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Cities {PANIC.}",
+     "s": 9.424,
+     "e": 10.49
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Military forces prepare, while billions of people wonder if humanity is about to end.",
+   "start": 10.64,
+   "end": 16.114,
+   "words": [
+    {
+     "w": "Military",
+     "s": 10.64,
+     "e": 11.257
+    },
+    {
+     "w": "forces",
+     "s": 11.257,
+     "e": 11.714
+    },
+    {
+     "w": "prepare",
+     "s": 11.714,
+     "e": 12.17
+    },
+    {
+     "w": "while",
+     "s": 12.69,
+     "e": 12.965
+    },
+    {
+     "w": "billions",
+     "s": 12.965,
+     "e": 13.44
+    },
+    {
+     "w": "of",
+     "s": 13.44,
+     "e": 13.615
+    },
+    {
+     "w": "people",
+     "s": 13.615,
+     "e": 13.99
+    },
+    {
+     "w": "wonder",
+     "s": 13.99,
+     "e": 14.415
+    },
+    {
+     "w": "if",
+     "s": 14.415,
+     "e": 14.59
+    },
+    {
+     "w": "humanity",
+     "s": 14.59,
+     "e": 15.165
+    },
+    {
+     "w": "is",
+     "s": 15.165,
+     "e": 15.34
+    },
+    {
+     "w": "about",
+     "s": 15.34,
+     "e": 15.664
+    },
+    {
+     "w": "to",
+     "s": 15.664,
+     "e": 15.839
+    },
+    {
+     "w": "end",
+     "s": 15.839,
+     "e": 16.114
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Military forces prepare,",
+     "s": 10.64,
+     "e": 12.17
+    },
+    {
+     "text": "while {BILLIONS} of people",
+     "s": 12.69,
+     "e": 13.99
+    },
+    {
+     "text": "wonder if humanity",
+     "s": 13.99,
+     "e": 15.165
+    },
+    {
+     "text": "is about to {END.}",
+     "s": 15.165,
+     "e": 16.114
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But here's the biggest mystery.",
+   "start": 16.664,
+   "end": 18.353,
+   "words": [
+    {
+     "w": "But",
+     "s": 16.664,
+     "e": 16.942
+    },
+    {
+     "w": "here's",
+     "s": 16.942,
+     "e": 17.269
+    },
+    {
+     "w": "the",
+     "s": 17.269,
+     "e": 17.446
+    },
+    {
+     "w": "biggest",
+     "s": 17.446,
+     "e": 17.874
+    },
+    {
+     "w": "mystery",
+     "s": 17.874,
+     "e": 18.353
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's",
+     "s": 16.664,
+     "e": 17.269
+    },
+    {
+     "text": "the {BIGGEST MYSTERY.}",
+     "s": 17.269,
+     "e": 18.353
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Are they here to communicate, conquer us, or take something from our planet?",
+   "start": 18.703,
+   "end": 22.924,
+   "words": [
+    {
+     "w": "Are",
+     "s": 18.703,
+     "e": 18.866
+    },
+    {
+     "w": "they",
+     "s": 18.866,
+     "e": 19.028
+    },
+    {
+     "w": "here",
+     "s": 19.028,
+     "e": 19.284
+    },
+    {
+     "w": "to",
+     "s": 19.284,
+     "e": 19.446
+    },
+    {
+     "w": "communicate",
+     "s": 19.446,
+     "e": 20.073
+    },
+    {
+     "w": "conquer",
+     "s": 20.353,
+     "e": 20.824
+    },
+    {
+     "w": "us",
+     "s": 20.824,
+     "e": 21.073
+    },
+    {
+     "w": "or",
+     "s": 21.453,
+     "e": 21.589
+    },
+    {
+     "w": "take",
+     "s": 21.589,
+     "e": 21.802
+    },
+    {
+     "w": "something",
+     "s": 21.802,
+     "e": 22.169
+    },
+    {
+     "w": "from",
+     "s": 22.169,
+     "e": 22.382
+    },
+    {
+     "w": "our",
+     "s": 22.382,
+     "e": 22.595
+    },
+    {
+     "w": "planet",
+     "s": 22.595,
+     "e": 22.924
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Are they here",
+     "s": 18.703,
+     "e": 19.284
+    },
+    {
+     "text": "to {COMMUNICATE,}",
+     "s": 19.284,
+     "e": 20.073
+    },
+    {
+     "text": "{CONQUER US,}",
+     "s": 20.353,
+     "e": 21.073
+    },
+    {
+     "text": "or {TAKE SOMETHING}",
+     "s": 21.453,
+     "e": 22.169
+    },
+    {
+     "text": "from our planet?",
+     "s": 22.169,
+     "e": 22.924
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "To survive, countries might have to work together.",
+   "start": 23.474,
+   "end": 26.298,
+   "words": [
+    {
+     "w": "To",
+     "s": 23.474,
+     "e": 23.693
+    },
+    {
+     "w": "survive",
+     "s": 23.693,
+     "e": 24.224
+    },
+    {
+     "w": "countries",
+     "s": 24.514,
+     "e": 24.949
+    },
+    {
+     "w": "might",
+     "s": 24.949,
+     "e": 25.2
+    },
+    {
+     "w": "have",
+     "s": 25.2,
+     "e": 25.406
+    },
+    {
+     "w": "to",
+     "s": 25.406,
+     "e": 25.566
+    },
+    {
+     "w": "work",
+     "s": 25.566,
+     "e": 25.864
+    },
+    {
+     "w": "together",
+     "s": 25.864,
+     "e": 26.298
+    }
+   ],
+   "chunks": [
+    {
+     "text": "To survive,",
+     "s": 23.474,
+     "e": 24.224
+    },
+    {
+     "text": "countries might have to",
+     "s": 24.514,
+     "e": 25.566
+    },
+    {
+     "text": "{WORK TOGETHER.}",
+     "s": 25.566,
+     "e": 26.298
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Scientists would race to understand alien technology, while humanity faces an enemy whose capabilities we cannot even predict.",
+   "start": 26.448,
+   "end": 34.477,
+   "words": [
+    {
+     "w": "Scientists",
+     "s": 26.448,
+     "e": 27.07
+    },
+    {
+     "w": "would",
+     "s": 27.07,
+     "e": 27.314
+    },
+    {
+     "w": "race",
+     "s": 27.314,
+     "e": 27.611
+    },
+    {
+     "w": "to",
+     "s": 27.611,
+     "e": 27.8
+    },
+    {
+     "w": "understand",
+     "s": 27.8,
+     "e": 28.531
+    },
+    {
+     "w": "alien",
+     "s": 28.531,
+     "e": 28.936
+    },
+    {
+     "w": "technology",
+     "s": 28.936,
+     "e": 29.558
+    },
+    {
+     "w": "while",
+     "s": 30.128,
+     "e": 30.418
+    },
+    {
+     "w": "humanity",
+     "s": 30.418,
+     "e": 31.024
+    },
+    {
+     "w": "faces",
+     "s": 31.024,
+     "e": 31.42
+    },
+    {
+     "w": "an",
+     "s": 31.42,
+     "e": 31.604
+    },
+    {
+     "w": "enemy",
+     "s": 31.604,
+     "e": 32.0
+    },
+    {
+     "w": "whose",
+     "s": 32.0,
+     "e": 32.29
+    },
+    {
+     "w": "capabilities",
+     "s": 32.29,
+     "e": 33.054
+    },
+    {
+     "w": "we",
+     "s": 33.054,
+     "e": 33.238
+    },
+    {
+     "w": "cannot",
+     "s": 33.238,
+     "e": 33.634
+    },
+    {
+     "w": "even",
+     "s": 33.634,
+     "e": 33.976
+    },
+    {
+     "w": "predict",
+     "s": 33.976,
+     "e": 34.477
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Scientists would race",
+     "s": 26.448,
+     "e": 27.611
+    },
+    {
+     "text": "to understand",
+     "s": 27.611,
+     "e": 28.531
+    },
+    {
+     "text": "{ALIEN TECHNOLOGY,}",
+     "s": 28.531,
+     "e": 29.558
+    },
+    {
+     "text": "while humanity faces an enemy",
+     "s": 30.128,
+     "e": 32.0
+    },
+    {
+     "text": "whose capabilities",
+     "s": 32.0,
+     "e": 33.054
+    },
+    {
+     "text": "we cannot even {PREDICT.}",
+     "s": 33.054,
+     "e": 34.477
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "And the scariest part?",
+   "start": 35.027,
+   "end": 36.278,
+   "words": [
+    {
+     "w": "And",
+     "s": 35.027,
+     "e": 35.252
+    },
+    {
+     "w": "the",
+     "s": 35.252,
+     "e": 35.427
+    },
+    {
+     "w": "scariest",
+     "s": 35.427,
+     "e": 35.953
+    },
+    {
+     "w": "part",
+     "s": 35.953,
+     "e": 36.278
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And the {SCARIEST PART?}",
+     "s": 35.027,
+     "e": 36.278
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "We might not even understand their intentions.",
+   "start": 36.528,
+   "end": 39.012,
+   "words": [
+    {
+     "w": "We",
+     "s": 36.528,
+     "e": 36.7
+    },
+    {
+     "w": "might",
+     "s": 36.7,
+     "e": 36.971
+    },
+    {
+     "w": "not",
+     "s": 36.971,
+     "e": 37.241
+    },
+    {
+     "w": "even",
+     "s": 37.241,
+     "e": 37.561
+    },
+    {
+     "w": "understand",
+     "s": 37.561,
+     "e": 38.225
+    },
+    {
+     "w": "their",
+     "s": 38.225,
+     "e": 38.447
+    },
+    {
+     "w": "intentions",
+     "s": 38.447,
+     "e": 39.012
+    }
+   ],
+   "chunks": [
+    {
+     "text": "We might not even",
+     "s": 36.528,
+     "e": 37.561
+    },
+    {
+     "text": "understand their {INTENTIONS.}",
+     "s": 37.561,
+     "e": 39.012
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "An invasion could be a war... or something humanity has never imagined.",
+   "start": 39.212,
+   "end": 43.897,
+   "words": [
+    {
+     "w": "An",
+     "s": 39.212,
+     "e": 39.402
+    },
+    {
+     "w": "invasion",
+     "s": 39.402,
+     "e": 39.916
+    },
+    {
+     "w": "could",
+     "s": 39.916,
+     "e": 40.16
+    },
+    {
+     "w": "be",
+     "s": 40.16,
+     "e": 40.349
+    },
+    {
+     "w": "a",
+     "s": 40.349,
+     "e": 40.485
+    },
+    {
+     "w": "war",
+     "s": 40.485,
+     "e": 40.782
+    },
+    {
+     "w": "or",
+     "s": 41.332,
+     "e": 41.528
+    },
+    {
+     "w": "something",
+     "s": 41.528,
+     "e": 42.057
+    },
+    {
+     "w": "humanity",
+     "s": 42.057,
+     "e": 42.698
+    },
+    {
+     "w": "has",
+     "s": 42.698,
+     "e": 42.949
+    },
+    {
+     "w": "never",
+     "s": 42.949,
+     "e": 43.367
+    },
+    {
+     "w": "imagined",
+     "s": 43.367,
+     "e": 43.897
+    }
+   ],
+   "chunks": [
+    {
+     "text": "An invasion",
+     "s": 39.212,
+     "e": 39.916
+    },
+    {
+     "text": "could be a {WAR...}",
+     "s": 39.916,
+     "e": 40.782
+    },
+    {
+     "text": "or something humanity",
+     "s": 41.332,
+     "e": 42.698
+    },
+    {
+     "text": "has {NEVER IMAGINED.}",
+     "s": 42.698,
+     "e": 43.897
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "If aliens arrived tomorrow, would humanity survive?",
+   "start": 44.447,
+   "end": 47.849,
+   "words": [
+    {
+     "w": "If",
+     "s": 44.447,
+     "e": 44.644
+    },
+    {
+     "w": "aliens",
+     "s": 44.644,
+     "e": 45.124
+    },
+    {
+     "w": "arrived",
+     "s": 45.124,
+     "e": 45.547
+    },
+    {
+     "w": "tomorrow",
+     "s": 45.547,
+     "e": 46.027
+    },
+    {
+     "w": "would",
+     "s": 46.437,
+     "e": 46.696
+    },
+    {
+     "w": "humanity",
+     "s": 46.696,
+     "e": 47.359
+    },
+    {
+     "w": "survive",
+     "s": 47.359,
+     "e": 47.849
+    }
+   ],
+   "chunks": [
+    {
+     "text": "If aliens arrived tomorrow,",
+     "s": 44.447,
+     "e": 46.027
+    },
+    {
+     "text": "would humanity {SURVIVE?}",
+     "s": 46.437,
+     "e": 47.849
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "What do you think?",
+   "start": 48.149,
+   "end": 49.195,
+   "words": [
+    {
+     "w": "What",
+     "s": 48.149,
+     "e": 48.423
+    },
+    {
+     "w": "do",
+     "s": 48.423,
+     "e": 48.647
+    },
+    {
+     "w": "you",
+     "s": 48.647,
+     "e": 48.871
+    },
+    {
+     "w": "think",
+     "s": 48.871,
+     "e": 49.195
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What do {YOU} think?",
+     "s": 48.149,
+     "e": 49.195
+    }
+   ]
+  }
+ ]
+}
