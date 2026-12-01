@@ -1,0 +1,564 @@
+#!/usr/bin/env python3
+"""
+WhatIfWired Ep.09 — procedural score + sound effects, mixed under the Kokoro narration.
+Three separate layers, all synthesised here with NumPy/SciPy (no samples, royalty-free):
+  1. voice   public/voiceover.wav
+  2. music   mysterious -> impact -> tense crisis -> uplifting -> hopeful -> cinematic suspense  -> public/music.wav
+  3. sfx     traffic, vanishing, alerts, trains, airports, supermarkets, hospitals,
+             birds, footsteps, bicycle bells, blueprint drawing, whooshes, impacts   -> public/sfx.wav
+and the final mix -> public/mix.wav (48 kHz stereo, 16-bit). Music and SFX dip under the voice.
+"""
+import json, os, sys
+import numpy as np
+from scipy.io import wavfile
+from scipy.signal import butter, sosfilt, resample_poly
+
+P = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SR = 48000
+T = json.load(open(os.path.join(P, "src", "narration_timing.json")))
+DUR = T["total"]
+N = int(DUR * SR)
+t = np.arange(N) / SR
+rng = np.random.default_rng(11)
+W = lambda li, wi: T["lines"][li]["words"][wi]["s"]
+SC = {k: v["start"] for k, v in T["scenes"].items()}
+SC["S1"] = 0.0
+END = DUR
+
+
+def lp(x, f, o=2): return sosfilt(butter(o, f, "low", fs=SR, output="sos"), x)
+def hp(x, f, o=2): return sosfilt(butter(o, f, "high", fs=SR, output="sos"), x)
+def bp(x, lo, hi, o=2): return sosfilt(butter(o, [lo, hi], "band", fs=SR, output="sos"), x)
+def env(a, b, fi=0.5, fo=0.8):
+    return np.clip((t - a) / max(fi, 1e-3), 0, 1) * np.clip((b - t) / max(fo, 1e-3), 0, 1)
+def place(buf, sig, at, gain=1.0, pan=0.0):
+    i = int(max(0, at) * SR); j = min(N, i + len(sig))
+    if j > i:
+        buf[0, i:j] += sig[: j - i] * gain * (1 - max(0, pan))
+        buf[1, i:j] += sig[: j - i] * gain * (1 + min(0, pan))
+def hz(m): return 440 * 2 ** ((m - 69) / 12)
+def mono_to_st(x, w=0.0): return np.stack([x * (1 - w), x * (1 + w)])
+
+# ======================= 1. MUSIC =======================
+def pad(notes, a, b, gain, bright=1200, fi=1.0, fo=1.5, lfo=0.15):
+    s = np.zeros(N)
+    for k, m in enumerate(notes):
+        f = hz(m)
+        for d in (-0.12, 0.0, 0.13):
+            ph = 2 * np.pi * f * (1 + d / 100) * t + k
+            s += (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.18 * np.sin(3 * ph)) / 3
+    s = lp(s, bright) * (0.75 + 0.25 * np.sin(2 * np.pi * lfo * t))
+    return s * env(a, b, fi, fo) * gain
+
+def stab(m, dur=0.22):
+    n = np.arange(int(dur * SR)) / SR
+    ph = 2 * np.pi * hz(m) * n
+    return lp(sum(np.sin(h * ph) / h for h in range(1, 9)), 2400) * np.exp(-n * 9)
+
+def pluck(m, dur=0.5):
+    n = np.arange(int(dur * SR)) / SR
+    ph = 2 * np.pi * hz(m) * n
+    return (np.sin(ph) + 0.3 * np.sin(2 * ph)) * np.exp(-n * 7) * np.minimum(1, n / 0.004)
+
+def addm(sig, at, g=1.0):
+    i0 = int(at * SR); j = min(N, i0 + len(sig))
+    if j > i0: music[i0:j] += sig[: j - i0] * g
+
+music = np.zeros(N)
+nb = np.arange(int(0.3 * SR)) / SR
+beat = np.exp(-nb * 14) * np.sin(2 * np.pi * 50 * nb)
+hat = hp(rng.standard_normal(int(0.05 * SR)), 6000) * np.exp(-np.arange(int(0.05 * SR)) / SR * 80)
+snap = bp(rng.standard_normal(int(0.12 * SR)), 1200, 4000) * np.exp(-np.arange(int(0.12 * SR)) / SR * 40)
+def groove(a, b, step, seq, g_pl, g_beat, every=2, dur=0.3):
+    bt, k = a, 0
+    while bt < b - 0.05:
+        addm(pluck(seq[k % len(seq)], dur), bt, g_pl)
+        if k % every == 0: addm(beat, bt, g_beat)
+        bt += step; k += 1
+S = SC
+V = W(0, 8)   # the moment everything vanishes
+# S1: mysterious and suspenseful under the traffic; total silence at the vanish; a cinematic impact drone after
+music += pad([26, 38, 45, 50, 53], 0.0, V, 0.07, 900, 0.6, 0.05, 0.08)
+bt = 0.3
+while bt < V - 0.1:
+    addm(pluck(86, 0.12), bt, 0.02); bt += 0.4
+music += pad([26, 38, 45, 49], V + 0.45, S["S2"] + 0.4, 0.085, 700, 0.6, 0.4, 0.06)
+music += pad([74, 75], W(1, 0), S["S2"] + 0.2, 0.018, 3000, 0.6, 0.3, 3.0)
+# S2: tense and intense — D minor ostinato with drums
+music += pad([26, 38, 45, 50, 53], S["S2"] - 0.1, S["S3"] + 0.2, 0.075, 1100, 0.3, 0.3, 0.2)
+bt, k = S["S2"], 0
+while bt < S["S3"] - 0.4:
+    addm(stab([50, 50, 53, 50, 57, 50, 53, 52][k % 8], 0.16), bt, 0.055)
+    if k % 4 == 0: addm(beat, bt, 0.45)
+    bt += 0.21; k += 1
+# S3: more serious — G minor pulse that builds
+music += pad([31, 43, 50, 55, 58], S["S3"] - 0.1, S["S4"] + 0.2, 0.075, 1000, 0.3, 0.3, 0.15)
+bt, k = S["S3"], 0
+while bt < S["S4"] - 0.3:
+    addm(stab([55, 58, 55, 62][k % 4], 0.2), bt, 0.05 + 0.02 * (bt - S["S3"]) / (S["S4"] - S["S3"]))
+    if k % 2 == 0: addm(beat, bt, 0.4)
+    bt += 0.3 - 0.08 * (bt - S["S3"]) / (S["S4"] - S["S3"]); k += 1
+# S4: a strong suspenseful build — rising pads, quickening drums, a riser into the mood change
+music += pad([33, 45, 52, 57, 60], S["S4"] - 0.1, S["S5"] - 0.2, 0.08, 1000, 0.3, 0.1, 0.2)
+music += pad([69, 72, 76], S["S4"] + 2.0, S["S5"] - 0.2, 0.03, 2600, 3.0, 0.1) * np.clip((t - S["S4"]) / (S["S5"] - S["S4"]), 0, 1)
+bt = S["S4"]
+while bt < S["S5"] - 0.4:
+    addm(beat, bt, 0.45); addm(hat, bt + 0.1, 0.06)
+    bt += 0.55 - 0.3 * (bt - S["S4"]) / (S["S5"] - S["S4"])
+# S5: uplifting — bright C major, bouncing plucks, gentle beat
+music += pad([36, 48, 52, 55, 60, 64], S["S5"] - 0.1, S["S6"] + 0.3, 0.075, 2200, 0.5, 0.4, 0.12)
+groove(S["S5"] + 0.6, S["S6"] - 0.3, 0.27, [72, 76, 79, 84, 79, 76, 81, 79], 0.045, 0.28, every=4, dur=0.4)
+# S6: hopeful and inspiring — F major, a driving, building rhythm
+music += pad([41, 53, 57, 60, 65], S["S6"] - 0.1, S["S7"] + 0.3, 0.075, 2000, 0.4, 0.4, 0.15)
+groove(S["S6"], S["S7"] - 0.3, 0.22, [65, 69, 72, 77, 72, 69, 74, 72], 0.045, 0.35, every=2, dur=0.3)
+bt, k = S["S6"], 0
+while bt < S["S7"] - 0.3:
+    if k % 4 == 2: addm(snap, bt, 0.1)
+    bt += 0.22; k += 1
+# S7: cinematic suspense — low pad, a held question, a final sting with the logo
+music += pad([28, 40, 47, 52, 55], S["S7"] - 0.1, W(18, 3) + 0.4, 0.085, 900, 0.4, 0.4, 0.08)
+for i, m in enumerate([71, 67, 64, 66, 67, 64]):
+    addm(pluck(m, 1.6), S["S7"] + 0.4 + i * 1.6, 0.04)
+music += pad([40, 47, 52, 55, 59, 64], W(18, 3) + 0.5, END, 0.08, 2200, 0.3, 1.8, 0.08)
+for i, m in enumerate([64, 71, 76, 79]):
+    addm(pluck(m, 1.6), W(18, 3) + 0.8 + i * 0.09, 0.06)
+music_st = mono_to_st(music)
+music_st[0] += hp(music, 200) * 0.1; music_st[1] -= hp(music, 200) * 0.1
+
+# ======================= 2. SOUND EFFECTS =======================
+sfx = np.zeros((2, N))
+
+def buzz(dur, f0=200, g=1.0, seed=0):
+    r = np.random.default_rng(seed)
+    n = np.arange(int(dur * SR)) / SR
+    vib = 1 + 0.04 * np.sin(2 * np.pi * (6 + 3 * r.random()) * n) + 0.02 * np.sin(2 * np.pi * 23 * n)
+    ph = 2 * np.pi * np.cumsum(f0 * vib) / SR
+    saw = sum(np.sin(k * ph) / k for k in range(1, 12))
+    am = 0.6 + 0.4 * np.abs(np.sin(2 * np.pi * (0.7 + r.random()) * n)) ** 0.5
+    e = np.minimum(1, n / 0.15) * np.minimum(1, (dur - n) / 0.3)
+    return bp(saw, 150, 3000) * am * e * g
+
+def chirp(n_syll=3, base=3200, g=1.0, seed=0):
+    r = np.random.default_rng(seed)
+    out = []
+    for k in range(n_syll):
+        d = 0.06 + 0.05 * r.random()
+        n = np.arange(int(d * SR)) / SR
+        f = base * (1 + 0.5 * r.random()) + 1600 * np.sin(np.pi * n / d) * (1 if k % 2 else -0.6)
+        s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * n / d) ** 1.5
+        out += [s, np.zeros(int((0.03 + 0.05 * r.random()) * SR))]
+    return np.concatenate(out) * g
+
+def wind(a, b, g, seed=1):
+    r = np.random.default_rng(seed)
+    x = r.standard_normal(N)
+    w = lp(x, 500) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t + seed)) + bp(x, 700, 1300) * 0.25 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.21 * t))
+    return w * env(a, b, 1.2, 1.2) * g
+
+def whoosh(dur, lo=300, hi=3000):
+    n = int(dur * SR); x = rng.standard_normal(n)
+    return (lp(x, hi) - lp(x, lo) * 0.6) * np.sin(np.linspace(0, np.pi, n)) ** 1.6
+
+def boom(dur=1.6, f0=58):
+    n = np.arange(int(dur * SR)) / SR
+    f = f0 * (1 + 0.8 * np.exp(-n * 9))
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-n * 2.6)
+    return s + lp(rng.standard_normal(len(n)), 180) * np.exp(-n * 6) * 0.5
+
+def paper(dur=0.35):
+    n = int(dur * SR)
+    x = bp(rng.standard_normal(n), 1200, 7000)
+    e = np.exp(-np.arange(n) / SR * 9) * (1 - np.exp(-np.arange(n) / SR * 200))
+    crinkle = (rng.random(n) > 0.985) * rng.standard_normal(n) * 2
+    return (x + hp(crinkle, 3000)) * e
+
+def thud(f0=110, dur=0.35):
+    n = np.arange(int(dur * SR)) / SR
+    return (np.sin(2 * np.pi * f0 * n * (1 - 0.3 * n)) * np.exp(-n * 14) + bp(rng.standard_normal(len(n)), 200, 1500) * np.exp(-n * 30) * 0.4)
+
+def rustle(dur=0.6):
+    n = int(dur * SR)
+    return bp(rng.standard_normal(n), 2000, 8000) * np.exp(-np.arange(n) / SR * 5) * (rng.random(n) > 0.6)
+
+def riser(dur=1.0):
+    n = np.arange(int(dur * SR)) / SR
+    return hp(rng.standard_normal(len(n)), 1500) * (n / dur) ** 2.5 + np.sin(2 * np.pi * np.cumsum(200 + 900 * (n / dur) ** 2) / SR) * (n / dur) ** 3 * 0.3
+
+def magic(dur=1.2):
+    # a rising glassy glissando with sparkly overtones: "turning green" / "sunlight activation"
+    n = np.arange(int(dur * SR)) / SR
+    f = 600 * 2 ** (2.2 * n / dur)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6 + np.sin(2 * np.pi * np.cumsum(f * 1.5) / SR) * 0.3
+    trem = 0.6 + 0.4 * np.sin(2 * np.pi * 14 * n)
+    return s * trem * np.sin(np.pi * n / dur) ** 0.8
+
+def sparkle(dur=0.8, seed=0):
+    r = np.random.default_rng(seed)
+    out = np.zeros(int(dur * SR))
+    for k in range(7):
+        m = int(r.integers(84, 100)); d = 0.25
+        n = np.arange(int(d * SR)) / SR
+        note = np.sin(2 * np.pi * hz(m) * n) * np.exp(-n * 14)
+        i0 = int(r.random() * (len(out) - len(n)))
+        out[i0:i0 + len(n)] += note
+    return out
+
+def charge(dur=1.2, up=True):
+    n = np.arange(int(dur * SR)) / SR
+    f = (180 + 420 * (n / dur) ** 1.3) if up else (600 - 480 * (n / dur))
+    sq = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR))
+    return lp(sq, 2500) * np.minimum(1, n / 0.05) * np.minimum(1, (dur - n) / 0.15)
+
+def wahwah(g=1.0):
+    # the comic "low battery" descending trombone-ish slide
+    out = []
+    for k, (f0, d) in enumerate([(330, 0.28), (311, 0.28), (294, 0.28), (277, 0.7)]):
+        n = np.arange(int(d * SR)) / SR
+        f = f0 * (1 - (0.06 * n / d if k == 3 else 0)) * (1 + 0.012 * np.sin(2 * np.pi * 6 * n) * (k == 3))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        s = sum(np.sin(h * ph) / h for h in range(1, 8))
+        out.append(lp(s, 1600) * np.minimum(1, n / 0.02) * np.minimum(1, (d - n) / 0.06))
+    return np.concatenate(out) * g
+
+def city(a, b, g):
+    x = rng.standard_normal(N)
+    hum = lp(x, 250) * 0.8 + bp(x, 400, 1200) * 0.2 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.3 * t))
+    return hum * env(a, b, 0.8, 0.8) * g
+
+def horn(dur=0.35):
+    n = np.arange(int(dur * SR)) / SR
+    return lp(np.sign(np.sin(2 * np.pi * 415 * n)) + np.sign(np.sin(2 * np.pi * 523 * n)), 1800) * np.minimum(1, n / 0.02) * np.minimum(1, (dur - n) / 0.05) * 0.5
+
+def space(a, b, g):
+    x = rng.standard_normal(N)
+    d = lp(x, 120) * 2.5 + bp(x, 2000, 6000) * 0.05 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.07 * t))
+    return d * env(a, b, 1.5, 1.5) * g
+
+def engine(a, b, g, f0=38):
+    s = np.sin(2 * np.pi * f0 * t) + 0.5 * np.sin(2 * np.pi * f0 * 2.01 * t) + 0.3 * np.sign(np.sin(2 * np.pi * f0 * 0.5 * t))
+    s = lp(s, 300) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.4 * t)) + lp(rng.standard_normal(N), 90) * 0.6
+    return s * env(a, b, 1.0, 1.0) * g
+
+def siren(a, b, g):
+    fr = 700 + 350 * np.sin(2 * np.pi * 0.25 * (t - a))
+    s = np.sin(2 * np.pi * np.cumsum(fr) / SR)
+    return bp(s, 400, 2500) * env(a, b, 0.8, 0.8) * g
+
+def helicopter(a, b, g):
+    chop = (np.sin(2 * np.pi * 11 * t) > 0.6).astype(float)
+    chop = lp(chop, 60)
+    return lp(rng.standard_normal(N), 400) * chop * 3 * env(a, b, 0.8, 0.8) * g
+
+def alien_signal(dur=1.2, seed=0):
+    r = np.random.default_rng(seed)
+    n = np.arange(int(dur * SR)) / SR
+    steps = np.repeat(r.integers(0, 6, int(dur * 12) + 1), int(SR / 12))[: len(n)]
+    f = 400 * 2 ** (steps / 6)
+    mod = np.sin(2 * np.pi * 37 * n)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR + 2.5 * mod)
+    return s * (0.6 + 0.4 * np.sin(2 * np.pi * 6 * n)) * np.minimum(1, n / 0.05) * np.minimum(1, (dur - n) / 0.1)
+
+def beam_snd(dur=1.6):
+    n = np.arange(int(dur * SR)) / SR
+    s = sum(np.sin(2 * np.pi * (220 * h + 40 * n / dur * h) * n) / h for h in (1, 1.5, 2, 3))
+    return s * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * n)) * np.sin(np.pi * n / dur) ** 0.7
+
+def ping(f0=1400, dur=0.5):
+    n = np.arange(int(dur * SR)) / SR
+    return np.sin(2 * np.pi * f0 * n) * np.exp(-n * 7)
+
+def beep(f0=1800, dur=0.08):
+    n = np.arange(int(dur * SR)) / SR
+    return np.sign(np.sin(2 * np.pi * f0 * n)) * 0.5 * np.minimum(1, (dur - n) / 0.01)
+
+def hum(a, b, g, f0=55):
+    s = np.sin(2 * np.pi * f0 * t) + 0.4 * np.sin(2 * np.pi * f0 * 3 * t) + 0.2 * np.sin(2 * np.pi * f0 * 5.02 * t)
+    return s * (0.8 + 0.2 * np.sin(2 * np.pi * 3 * t)) * env(a, b, 0.6, 0.6) * g
+
+def crowd(a, b, g, seed=3, excite=0.0):
+    r = np.random.default_rng(seed)
+    x = r.standard_normal(N)
+    babble = sum(bp(x, f, f * 1.6) * (0.5 + 0.5 * np.sin(2 * np.pi * (2.5 + i * 0.9) * t + i)) for i, f in enumerate((350, 520, 800, 1200)))
+    return lp(babble, 2600) * (1 + excite * 0.6 * np.sin(2 * np.pi * 1.3 * t)) * env(a, b, 0.4, 0.5) * g
+
+def train(a, b, g):
+    clack = np.zeros(N)
+    tt = a
+    while tt < b:
+        for off in (0.0, 0.09):
+            place_mono(clack, thud(160, 0.07), tt + off)
+        tt += 0.42
+    rumble = lp(rng.standard_normal(N), 120) * 0.8
+    return (clack + rumble) * env(a, b, 0.6, 0.8) * g
+
+def place_mono(buf, sig, at):
+    i0 = int(at * SR); j = min(N, i0 + len(sig))
+    if j > i0: buf[i0:j] += sig[: j - i0]
+
+def chime(seq, at, g, step=0.18):
+    for i, m in enumerate(seq):
+        n = np.arange(int(1.4 * SR)) / SR
+        place(sfx, np.sin(2 * np.pi * hz(m) * n) * np.exp(-n * 3) * (1 - np.exp(-n * 80)), at + i * step, g)
+
+def power_down(dur=1.2, f0=220):
+    n = np.arange(int(dur * SR)) / SR
+    f = f0 * np.exp(-n * 2.2)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return lp(np.sign(np.sin(ph)) * 0.5 + np.sin(ph), 1500) * np.exp(-n * 1.5) * np.minimum(1, n / 0.01)
+
+def error_buzz(dur=0.35):
+    n = np.arange(int(dur * SR)) / SR
+    return lp(np.sign(np.sin(2 * np.pi * 110 * n)), 1200) * 0.5 * np.minimum(1, n / 0.01) * np.minimum(1, (dur - n) / 0.03)
+
+def pulse(dur=0.6, f0=80):
+    n = np.arange(int(dur * SR)) / SR
+    return (np.sin(2 * np.pi * f0 * n) + 0.4 * np.sin(2 * np.pi * f0 * 6 * n) * np.exp(-n * 20)) * np.exp(-n * 5)
+
+def bell(dur=1.6, f0=880):
+    n = np.arange(int(dur * SR)) / SR
+    parts = [(1.0, 1.0), (2.76, 0.5), (5.4, 0.3), (8.9, 0.15)]
+    s = sum(a * np.sin(2 * np.pi * f0 * r * n) * np.exp(-n * (2 + r)) for r, a in parts)
+    return s * (0.7 + 0.3 * np.sin(2 * np.pi * 14 * n)) * np.minimum(1, n / 0.003)
+
+def school_bell(dur=1.4):
+    out = np.zeros(int(dur * SR))
+    for k in range(int(dur / 0.07)):
+        b = bell(0.4, 1250) * 0.5
+        i0 = int(k * 0.07 * SR); j = min(len(out), i0 + len(b)); out[i0:j] += b[: j - i0]
+    return out * np.minimum(1, (dur - np.arange(len(out)) / SR) / 0.3)
+
+def scribble(dur=0.8, seed=0):
+    r = np.random.default_rng(seed)
+    n = np.arange(int(dur * SR)) / SR
+    x = bp(r.standard_normal(len(n)), 1500, 6000)
+    zig = np.abs(np.sin(2 * np.pi * (7 + 2 * r.random()) * n)) ** 0.6
+    return x * zig * np.minimum(1, n / 0.02) * np.minimum(1, (dur - n) / 0.05)
+
+def notify(f1=1318, f2=1760):
+    n = np.arange(int(0.5 * SR)) / SR
+    a = np.sin(2 * np.pi * f1 * n) * np.exp(-n * 9) * (n < 0.12)
+    b = np.sin(2 * np.pi * f2 * n) * np.exp(-(n - 0.12).clip(0) * 7) * (n >= 0.12)
+    return (a + b) * 0.6
+
+def activate(dur=1.0):
+    n = np.arange(int(dur * SR)) / SR
+    f = 300 * (1 + 4 * n / dur)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return (np.sin(ph) * 0.5 + np.sin(3 * ph) * 0.15) * np.minimum(1, n / 0.05) * np.exp(-((n - dur * 0.7) ** 2) * 6)
+
+def kids_far(a, b, g):
+    x = rng.standard_normal(N)
+    s = bp(x, 700, 2400) * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 1.7 * t)) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.37 * t)))
+    return lp(s, 3000) * env(a, b, 0.8, 0.8) * g
+
+def alarm(dur=1.2):
+    n = np.arange(int(dur * SR)) / SR
+    on = (np.floor(n * 8) % 2 == 0)
+    return np.sign(np.sin(2 * np.pi * 1760 * n)) * 0.3 * on * np.minimum(1, (dur - n) / 0.05)
+
+def register(dur=0.9):
+    n = np.arange(int(dur * SR)) / SR
+    clack = hp(rng.standard_normal(len(n)), 2000) * np.exp(-n * 60) * 0.8
+    ding = bell(dur, 2350) * 0.8
+    return clack + ding
+
+def coin(seed=0):
+    r = np.random.default_rng(seed)
+    out = np.zeros(int(0.7 * SR))
+    t0 = 0.0
+    for k in range(4):
+        n = np.arange(int(0.25 * SR)) / SR
+        b = (np.sin(2 * np.pi * (3200 + 600 * r.random()) * n) + 0.5 * np.sin(2 * np.pi * 5300 * n)) * np.exp(-n * 30) * (0.8 ** k)
+        i0 = int(t0 * SR); j = min(len(out), i0 + len(b)); out[i0:j] += b[: j - i0]
+        t0 += 0.12 * (0.7 ** k)
+    return out * 0.5
+
+def door(dur=0.6):
+    return thud(90, 0.5) * 0.9 + np.concatenate([np.zeros(int(0.12 * SR)), hp(rng.standard_normal(int(0.08 * SR)), 1500) * np.exp(-np.arange(int(0.08 * SR)) / SR * 50) * 0.5, np.zeros(int(0.4 * SR))])[: int(0.5 * SR)]
+
+def decline():
+    n = np.arange(int(0.6 * SR)) / SR
+    a = np.sign(np.sin(2 * np.pi * 330 * n)) * (n < 0.18)
+    b = np.sign(np.sin(2 * np.pi * 220 * n)) * (n >= 0.22) * (n < 0.5)
+    return lp(a + b, 2000) * 0.35
+
+def news_sting():
+    out = np.zeros(int(1.2 * SR))
+    for i, m in enumerate([76, 79, 84]):
+        b = bell(0.6, hz(m)) * 0.5
+        i0 = int(i * 0.14 * SR); out[i0:i0 + len(b)] += b[: len(out) - i0]
+    return out
+
+def projector(a, b, g):
+    clicks = np.zeros(N)
+    tt = a
+    while tt < b:
+        place_mono(clicks, hp(rng.standard_normal(int(0.012 * SR)), 2500) * np.exp(-np.arange(int(0.012 * SR)) / SR * 300), tt)
+        tt += 1 / 24
+    hiss = hp(rng.standard_normal(N), 3000) * 0.15
+    return (clicks + hiss) * env(a, b, 0.3, 0.3) * g
+
+def engine_stop(dur=1.6, f0=42):
+    n = np.arange(int(dur * SR)) / SR
+    f = f0 * np.maximum(0.2, 1 - n / dur)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return lp(np.sign(np.sin(ph)) * 0.4 + np.sin(ph * 2) * 0.3, 600) * (1 - n / dur)
+
+def engine_start(dur=1.6, f0=40):
+    n = np.arange(int(dur * SR)) / SR
+    f = f0 * (0.4 + 0.6 * np.minimum(1, n / (dur * 0.6)))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return lp(np.sign(np.sin(ph)) * 0.4 + np.sin(ph * 2) * 0.3, 700) * np.minimum(1, n / 0.1)
+
+def bike_bell():
+    out = np.zeros(int(0.9 * SR))
+    for k in range(2):
+        b = bell(0.6, 2600) * 0.6 + bell(0.6, 3480) * 0.3
+        i0 = int(k * 0.16 * SR); out[i0:i0 + len(b)] += b[: len(out) - i0]
+    return out
+
+def steps(n=6, gap=0.38, seed=0):
+    out = np.zeros(int((n * gap + 0.3) * SR))
+    for k in range(n):
+        s = thud(150 + 30 * (k % 2), 0.09) * 0.7
+        s[: int(0.05 * SR)] += hp(rng.standard_normal(int(0.05 * SR)), 2000) * np.exp(-np.arange(int(0.05 * SR)) / SR * 60) * 0.2
+        i0 = int(k * gap * SR); out[i0:i0 + len(s)] += s[: len(out) - i0]
+    return out
+
+def draw_line(dur=0.6, seed=0):
+    r = np.random.default_rng(seed)
+    n = np.arange(int(dur * SR)) / SR
+    return bp(r.standard_normal(len(n)), 2500, 7000) * (0.6 + 0.4 * np.sin(2 * np.pi * 3 * n)) * np.minimum(1, n / 0.03) * np.minimum(1, (dur - n) / 0.05) * 0.6
+
+def flyby(dur=2.5):
+    n = np.arange(int(dur * SR)) / SR
+    x = lp(rng.standard_normal(len(n)), 900) + 0.3 * np.sin(2 * np.pi * 110 * n * (1.1 - 0.2 * n / dur))
+    return x * np.exp(-((n - dur * 0.5) ** 2) * 2.5)
+
+def traffic(a, b, g):
+    x = rng.standard_normal(N)
+    rumble = lp(x, 180) * 1.2 + bp(x, 300, 900) * 0.3 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.23 * t))
+    return rumble * env(a, b, 0.3, 0.02) * g
+
+def monitor(a, b, g):
+    out = np.zeros(N)
+    tt = a
+    while tt < b:
+        n = np.arange(int(0.12 * SR)) / SR
+        place_mono(out, np.sin(2 * np.pi * 1000 * n) * np.exp(-n * 25), tt); tt += 1.0
+    return out * g
+
+# --- S1: city traffic, horns, the train and a plane, then the magical vanish into total silence and an impact
+sfx += mono_to_st(traffic(0.0, V, 0.12), 0.1)
+place(sfx, horn(0.3) * 0.6, 0.5, 0.08, -0.4)
+place(sfx, horn(0.25) * 0.6, W(0, 3) + 0.1, 0.07, 0.5)
+sfx += mono_to_st(train(W(0, 4) - 0.3, W(0, 6) - 0.1, 0.14), -0.3)
+place(sfx, flyby(2.4), W(0, 6) - 0.6, 0.18, 0.3)
+place(sfx, magic(1.0) * 0.8, V - 0.35, 0.35)
+place(sfx, whoosh(0.8, 5000, 300) * 0.5, V - 0.35, 0.35)
+place(sfx, boom(2.4, 34), V + 0.55, 0.75)
+place(sfx, thud(50, 0.8), V + 0.55, 0.4)
+sfx += mono_to_st(wind(V + 0.6, S["S2"] + 0.3, 0.05, 3))
+for i, w in enumerate([1, 2, 4, 5]):
+    place(sfx, whoosh(0.4, 400, 4000), W(1, w) - 0.12, 0.2, [-0.4, 0.4][i % 2])
+place(sfx, steps(4, 0.42), W(1, 5) + 0.3, 0.12)
+
+# --- S2: digital alerts on the map, routes dropping, a station and airport ambience, news transitions
+place(sfx, activate(0.8), S["S2"] - 0.1, 0.12)
+for k in range(12):
+    place(sfx, beep(1500 - k * 60, 0.07), S["S2"] + 0.3 + k * 0.32, 0.05, float(np.sin(k)) * 0.5)
+place(sfx, alarm(1.0), W(3, 0), 0.07)
+for k in range(3):
+    place(sfx, error_buzz(0.15), W(3, 9) + k * 0.2, 0.08)
+sfx += mono_to_st(crowd(W(3, 2), W(4, 0) + 0.5, 0.05, 6), -0.2)
+chime([72, 76, 79], W(3, 2) + 0.2, 0.06, 0.22)
+place(sfx, news_sting(), W(4, 0) - 0.6, 0.12)
+place(sfx, boom(1.4, 44), W(4, 5), 0.45)
+place(sfx, power_down(1.2, 400), W(4, 6), 0.12)
+
+# --- S3: sticker pops, the truck poofing away, supermarket ambience, an empty shelf, a low impact
+place(sfx, boom(1.6, 40), W(5, 3), 0.55)
+place(sfx, whoosh(0.5, 300, 3000), W(5, 3) - 0.2, 0.25)
+place(sfx, engine_stop(1.2), W(6, 0), 0.15)
+place(sfx, magic(0.8), W(6, 2), 0.18)
+sfx += mono_to_st(crowd(W(7, 0), W(7, 5), 0.035, 8), 0.2)
+for k in range(5):
+    place(sfx, paper(0.25), W(7, 0) + 0.4 + k * 0.5, 0.15, [-0.4, 0.4][k % 2])
+place(sfx, chirp(2, 3000, 1.0, 5) * 0.4, W(7, 6), 0.04, -0.5)
+place(sfx, decline(), W(7, 9), 0.12)
+for k in range(4):
+    place(sfx, thud(110, 0.25), W(7, 14) + k * 0.18, 0.15, [-0.4, 0.4][k % 2])
+place(sfx, boom(1.2, 48), W(7, 15), 0.4)
+
+# --- S4: hospital ambience (monitor beeps), red alerts, a distant siren that never arrives, the emergency alarm
+sfx += mono_to_st(monitor(S["S4"], W(9, 0), 0.05))
+place(sfx, news_sting(), S["S4"] - 0.3, 0.1)
+for k in range(6):
+    place(sfx, beep(880, 0.15), W(8, 4) + k * 0.4, 0.06)
+sfx += mono_to_st(siren(W(8, 5), W(8, 10), 0.03), 0.6)
+place(sfx, steps(8, 0.3), W(8, 6), 0.12)
+place(sfx, error_buzz(0.3), W(8, 9), 0.1)
+sfx += mono_to_st(wind(W(9, 6), W(9, 12) + 0.4, 0.05, 4))
+place(sfx, alarm(1.6), W(9, 12) - 0.3, 0.08)
+place(sfx, riser(1.4), S["S5"] - 1.4, 0.22)
+place(sfx, boom(1.8, 40), W(9, 4), 0.45)
+
+# --- S5: the mood change — birds, a quiet breeze, footsteps, children playing, bicycle bells, sparkles
+place(sfx, sparkle(1.2, 2), S["S5"] + 0.05, 0.2)
+place(sfx, magic(1.0), W(10, 3), 0.18)
+for k in range(6):
+    place(sfx, chirp(3, 3000 + 400 * (k % 3), 1.0, k), W(10, 4) + k * 0.9, 0.06, [-0.6, 0.6, -0.2, 0.2][k % 4])
+sfx += mono_to_st(wind(S["S5"], S["S6"], 0.03, 2))
+place(sfx, steps(8, 0.36), W(11, 0), 0.1)
+sfx += mono_to_st(kids_far(W(11, 6), W(12, 7) + 0.6, 0.03), 0.3)
+place(sfx, bike_bell(), W(12, 2), 0.12, -0.3)
+place(sfx, bike_bell(), W(12, 6), 0.1, 0.4)
+
+# --- S6: blueprint drawing sounds, a bell as the bike is drafted, the cart rolling, community bustle
+for k in range(10):
+    place(sfx, draw_line(0.5, 30 + k), S["S6"] + 0.2 + k * 0.6, 0.15, [-0.3, 0.3][k % 2])
+place(sfx, steps(6, 0.35), W(14, 0), 0.1)
+place(sfx, bike_bell(), W(14, 1) + 0.3, 0.14)
+place(sfx, rustle(0.8), W(14, 2) + 0.2, 0.2)
+place(sfx, whoosh(0.6, 400, 5000), W(15, 0) - 0.2, 0.25)
+sfx += mono_to_st(crowd(W(15, 0), S["S7"], 0.035, 12, excite=0.3))
+for k in range(4):
+    place(sfx, paper(0.3), W(15, 4) + k * 0.3, 0.15, [-0.4, 0.4][k % 2])
+place(sfx, sparkle(1.0, 6), W(15, 8), 0.14)
+
+# --- S7: wind over the empty highway, the hologram map pings, the final impact and the closing sting
+sfx += mono_to_st(wind(S["S7"], END - 0.8, 0.05, 9))
+place(sfx, boom(1.6, 42), W(16, 5), 0.5)
+place(sfx, activate(0.8), W(17, 0) - 0.2, 0.12)
+for k in range(10):
+    place(sfx, ping(1400 + 120 * (k % 5), 0.35), W(17, 0) + 0.2 + k * 0.22, 0.045, float(np.sin(k * 1.7)) * 0.6)
+place(sfx, magic(1.0), W(17, 6), 0.14)
+place(sfx, whoosh(1.0, 150, 2000), W(18, 0) - 0.4, 0.25)
+place(sfx, boom(1.8, 40), W(18, 0) - 0.1, 0.5)
+place(sfx, news_sting(), W(18, 3) + 0.8, 0.14)
+
+# ======================= 3. VOICE + MIX =======================
+sr_v, v = wavfile.read(os.path.join(P, "public", "voiceover.wav"))
+v = resample_poly(v.astype(np.float64) / 32768.0, SR, sr_v)
+voice = np.zeros(N); voice[: min(N, len(v))] = v[:N]
+rms = np.sqrt(np.maximum(lp(voice ** 2, 6), 0))
+duck_env = np.clip(lp(np.clip(rms / 0.03, 0, 1), 3), 0, 1)
+music_st *= (1 - 0.85 * duck_env)
+sfx *= 0.7 * (1 - 0.72 * duck_env)
+# stem files so each layer can be adjusted on its own
+peak = 1.0
+def wr(name, x):
+    y = x / max(1e-6, np.abs(x).max()) * 0.891
+    wavfile.write(os.path.join(P, "public", name), SR, (y.T * 32767).astype(np.int16))
+mix = np.stack([voice, voice]) * 1.0 + music_st * 0.55 + sfx * 0.9
+g = 0.891 / np.abs(mix).max()
+wr("music.wav", music_st); wr("sfx.wav", sfx)
+wavfile.write(os.path.join(P, "public", "mix.wav"), SR, ((mix * g).T * 32767).astype(np.int16))
+
+# report: loudness of each layer while the narrator speaks vs. not
+speak = duck_env > 0.5
+def db(x, m): return 20 * np.log10(np.sqrt(np.mean(x[:, m] ** 2)) + 1e-9)
+V = np.stack([voice, voice])
+print(f"mix.wav {DUR:.2f}s")
+print(f"during speech: voice {db(V, speak):.1f} dB, music {db(music_st * 0.55, speak):.1f} dB, sfx {db(sfx * 0.9, speak):.1f} dB")
+print(f"between lines: music {db(music_st * 0.55, ~speak):.1f} dB, sfx {db(sfx * 0.9, ~speak):.1f} dB")

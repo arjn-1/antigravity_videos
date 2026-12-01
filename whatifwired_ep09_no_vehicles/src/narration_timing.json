@@ -1,0 +1,1388 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 87.602,
+ "frames": 2629,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 9.624
+  },
+  "S2": {
+   "start": 9.624,
+   "end": 22.579
+  },
+  "S3": {
+   "start": 22.579,
+   "end": 35.468
+  },
+  "S4": {
+   "start": 35.468,
+   "end": 49.278
+  },
+  "S5": {
+   "start": 49.278,
+   "end": 62.218
+  },
+  "S6": {
+   "start": 62.218,
+   "end": 87.602
+  },
+  "S7": {
+   "start": 74.538,
+   "end": 84.202
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if every car, train and plane suddenly disappeared from Earth?",
+   "start": 1.2,
+   "end": 5.359,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.442
+    },
+    {
+     "w": "if",
+     "s": 1.442,
+     "e": 1.597
+    },
+    {
+     "w": "every",
+     "s": 1.597,
+     "e": 1.928
+    },
+    {
+     "w": "car",
+     "s": 1.928,
+     "e": 2.17
+    },
+    {
+     "w": "train",
+     "s": 2.6,
+     "e": 2.962
+    },
+    {
+     "w": "and",
+     "s": 2.962,
+     "e": 3.213
+    },
+    {
+     "w": "plane",
+     "s": 3.213,
+     "e": 3.576
+    },
+    {
+     "w": "suddenly",
+     "s": 3.576,
+     "e": 4.105
+    },
+    {
+     "w": "disappeared",
+     "s": 4.105,
+     "e": 4.746
+    },
+    {
+     "w": "from",
+     "s": 4.746,
+     "e": 5.053
+    },
+    {
+     "w": "Earth",
+     "s": 5.053,
+     "e": 5.359
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if every car,",
+     "s": 1.2,
+     "e": 2.17
+    },
+    {
+     "text": "train and plane",
+     "s": 2.6,
+     "e": 3.576
+    },
+    {
+     "text": "{SUDDENLY DISAPPEARED}",
+     "s": 3.576,
+     "e": 4.746
+    },
+    {
+     "text": "from Earth?",
+     "s": 4.746,
+     "e": 5.359
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Every road, railway and airport... empty!",
+   "start": 5.959,
+   "end": 8.574,
+   "words": [
+    {
+     "w": "Every",
+     "s": 5.959,
+     "e": 6.409
+    },
+    {
+     "w": "road",
+     "s": 6.409,
+     "e": 6.739
+    },
+    {
+     "w": "railway",
+     "s": 6.839,
+     "e": 7.236
+    },
+    {
+     "w": "and",
+     "s": 7.236,
+     "e": 7.446
+    },
+    {
+     "w": "airport",
+     "s": 7.446,
+     "e": 7.889
+    },
+    {
+     "w": "empty",
+     "s": 8.049,
+     "e": 8.574
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every road, railway",
+     "s": 5.959,
+     "e": 7.236
+    },
+    {
+     "text": "and airport...",
+     "s": 7.236,
+     "e": 7.889
+    },
+    {
+     "text": "{EMPTY!}",
+     "s": 8.049,
+     "e": 8.574
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Millions of people would be stranded.",
+   "start": 9.624,
+   "end": 11.717,
+   "words": [
+    {
+     "w": "Millions",
+     "s": 9.624,
+     "e": 10.134
+    },
+    {
+     "w": "of",
+     "s": 10.134,
+     "e": 10.322
+    },
+    {
+     "w": "people",
+     "s": 10.322,
+     "e": 10.724
+    },
+    {
+     "w": "would",
+     "s": 10.724,
+     "e": 10.966
+    },
+    {
+     "w": "be",
+     "s": 10.966,
+     "e": 11.153
+    },
+    {
+     "w": "stranded",
+     "s": 11.153,
+     "e": 11.717
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Millions of people",
+     "s": 9.624,
+     "e": 10.724
+    },
+    {
+     "text": "would be {STRANDED.}",
+     "s": 10.724,
+     "e": 11.717
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Flights vanish, trains stop existing, and daily travel becomes almost impossible.",
+   "start": 12.017,
+   "end": 17.765,
+   "words": [
+    {
+     "w": "Flights",
+     "s": 12.017,
+     "e": 12.462
+    },
+    {
+     "w": "vanish",
+     "s": 12.462,
+     "e": 12.907
+    },
+    {
+     "w": "trains",
+     "s": 13.307,
+     "e": 13.723
+    },
+    {
+     "w": "stop",
+     "s": 13.723,
+     "e": 14.084
+    },
+    {
+     "w": "existing",
+     "s": 14.084,
+     "e": 14.667
+    },
+    {
+     "w": "and",
+     "s": 14.977,
+     "e": 15.238
+    },
+    {
+     "w": "daily",
+     "s": 15.238,
+     "e": 15.616
+    },
+    {
+     "w": "travel",
+     "s": 15.616,
+     "e": 16.109
+    },
+    {
+     "w": "becomes",
+     "s": 16.109,
+     "e": 16.603
+    },
+    {
+     "w": "almost",
+     "s": 16.603,
+     "e": 17.097
+    },
+    {
+     "w": "impossible",
+     "s": 17.097,
+     "e": 17.765
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FLIGHTS VANISH,}",
+     "s": 12.017,
+     "e": 12.907
+    },
+    {
+     "text": "trains stop existing,",
+     "s": 13.307,
+     "e": 14.667
+    },
+    {
+     "text": "and daily travel becomes",
+     "s": 14.977,
+     "e": 16.603
+    },
+    {
+     "text": "{ALMOST IMPOSSIBLE.}",
+     "s": 16.603,
+     "e": 17.765
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Entire cities could suddenly feel cut off from one another.",
+   "start": 18.065,
+   "end": 21.579,
+   "words": [
+    {
+     "w": "Entire",
+     "s": 18.065,
+     "e": 18.524
+    },
+    {
+     "w": "cities",
+     "s": 18.524,
+     "e": 18.93
+    },
+    {
+     "w": "could",
+     "s": 18.93,
+     "e": 19.173
+    },
+    {
+     "w": "suddenly",
+     "s": 19.173,
+     "e": 19.687
+    },
+    {
+     "w": "feel",
+     "s": 19.687,
+     "e": 19.984
+    },
+    {
+     "w": "cut",
+     "s": 19.984,
+     "e": 20.282
+    },
+    {
+     "w": "off",
+     "s": 20.282,
+     "e": 20.525
+    },
+    {
+     "w": "from",
+     "s": 20.525,
+     "e": 20.822
+    },
+    {
+     "w": "one",
+     "s": 20.822,
+     "e": 21.12
+    },
+    {
+     "w": "another",
+     "s": 21.12,
+     "e": 21.579
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Entire cities",
+     "s": 18.065,
+     "e": 18.93
+    },
+    {
+     "text": "could suddenly feel",
+     "s": 18.93,
+     "e": 19.984
+    },
+    {
+     "text": "{CUT OFF}",
+     "s": 19.984,
+     "e": 20.525
+    },
+    {
+     "text": "from one another.",
+     "s": 20.525,
+     "e": 21.579
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But here's the real disaster.",
+   "start": 22.579,
+   "end": 24.584,
+   "words": [
+    {
+     "w": "But",
+     "s": 22.579,
+     "e": 22.919
+    },
+    {
+     "w": "here's",
+     "s": 22.919,
+     "e": 23.32
+    },
+    {
+     "w": "the",
+     "s": 23.32,
+     "e": 23.535
+    },
+    {
+     "w": "real",
+     "s": 23.535,
+     "e": 23.936
+    },
+    {
+     "w": "disaster",
+     "s": 23.936,
+     "e": 24.584
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's",
+     "s": 22.579,
+     "e": 23.32
+    },
+    {
+     "text": "the {REAL DISASTER.}",
+     "s": 23.32,
+     "e": 24.584
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Trucks have disappeared too.",
+   "start": 25.084,
+   "end": 26.681,
+   "words": [
+    {
+     "w": "Trucks",
+     "s": 25.084,
+     "e": 25.512
+    },
+    {
+     "w": "have",
+     "s": 25.512,
+     "e": 25.768
+    },
+    {
+     "w": "disappeared",
+     "s": 25.768,
+     "e": 26.424
+    },
+    {
+     "w": "too",
+     "s": 26.424,
+     "e": 26.681
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{TRUCKS} have",
+     "s": 25.084,
+     "e": 25.768
+    },
+    {
+     "text": "disappeared too.",
+     "s": 25.768,
+     "e": 26.681
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Food cannot easily reach supermarkets, farms lose access to markets, and supply chains begin breaking down.",
+   "start": 26.981,
+   "end": 34.468,
+   "words": [
+    {
+     "w": "Food",
+     "s": 26.981,
+     "e": 27.308
+    },
+    {
+     "w": "cannot",
+     "s": 27.308,
+     "e": 27.754
+    },
+    {
+     "w": "easily",
+     "s": 27.754,
+     "e": 28.201
+    },
+    {
+     "w": "reach",
+     "s": 28.201,
+     "e": 28.528
+    },
+    {
+     "w": "supermarkets",
+     "s": 28.528,
+     "e": 29.451
+    },
+    {
+     "w": "farms",
+     "s": 29.891,
+     "e": 30.31
+    },
+    {
+     "w": "lose",
+     "s": 30.31,
+     "e": 30.618
+    },
+    {
+     "w": "access",
+     "s": 30.618,
+     "e": 31.093
+    },
+    {
+     "w": "to",
+     "s": 31.093,
+     "e": 31.289
+    },
+    {
+     "w": "markets",
+     "s": 31.289,
+     "e": 31.821
+    },
+    {
+     "w": "and",
+     "s": 32.171,
+     "e": 32.429
+    },
+    {
+     "w": "supply",
+     "s": 32.429,
+     "e": 32.86
+    },
+    {
+     "w": "chains",
+     "s": 32.86,
+     "e": 33.233
+    },
+    {
+     "w": "begin",
+     "s": 33.233,
+     "e": 33.664
+    },
+    {
+     "w": "breaking",
+     "s": 33.664,
+     "e": 34.152
+    },
+    {
+     "w": "down",
+     "s": 34.152,
+     "e": 34.468
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Food cannot easily",
+     "s": 26.981,
+     "e": 28.201
+    },
+    {
+     "text": "reach {SUPERMARKETS,}",
+     "s": 28.201,
+     "e": 29.451
+    },
+    {
+     "text": "farms lose access",
+     "s": 29.891,
+     "e": 31.093
+    },
+    {
+     "text": "to markets,",
+     "s": 31.093,
+     "e": 31.821
+    },
+    {
+     "text": "and {SUPPLY CHAINS}",
+     "s": 32.171,
+     "e": 33.233
+    },
+    {
+     "text": "begin breaking down.",
+     "s": 33.233,
+     "e": 34.468
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Now imagine hospitals without ambulances, emergency transport or regular medical deliveries.",
+   "start": 35.468,
+   "end": 42.465,
+   "words": [
+    {
+     "w": "Now",
+     "s": 35.468,
+     "e": 35.757
+    },
+    {
+     "w": "imagine",
+     "s": 35.757,
+     "e": 36.301
+    },
+    {
+     "w": "hospitals",
+     "s": 36.301,
+     "e": 37.102
+    },
+    {
+     "w": "without",
+     "s": 37.102,
+     "e": 37.583
+    },
+    {
+     "w": "ambulances",
+     "s": 37.583,
+     "e": 38.448
+    },
+    {
+     "w": "emergency",
+     "s": 38.938,
+     "e": 39.626
+    },
+    {
+     "w": "transport",
+     "s": 39.626,
+     "e": 40.373
+    },
+    {
+     "w": "or",
+     "s": 40.373,
+     "e": 40.582
+    },
+    {
+     "w": "regular",
+     "s": 40.582,
+     "e": 41.21
+    },
+    {
+     "w": "medical",
+     "s": 41.21,
+     "e": 41.778
+    },
+    {
+     "w": "deliveries",
+     "s": 41.778,
+     "e": 42.465
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Now imagine {HOSPITALS}",
+     "s": 35.468,
+     "e": 37.102
+    },
+    {
+     "text": "without {AMBULANCES,}",
+     "s": 37.102,
+     "e": 38.448
+    },
+    {
+     "text": "emergency transport",
+     "s": 38.938,
+     "e": 40.373
+    },
+    {
+     "text": "or regular",
+     "s": 40.373,
+     "e": 41.21
+    },
+    {
+     "text": "medical deliveries.",
+     "s": 41.21,
+     "e": 42.465
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Getting help could become much harder, especially for people living far from hospitals.",
+   "start": 42.765,
+   "end": 48.178,
+   "words": [
+    {
+     "w": "Getting",
+     "s": 42.765,
+     "e": 43.116
+    },
+    {
+     "w": "help",
+     "s": 43.116,
+     "e": 43.42
+    },
+    {
+     "w": "could",
+     "s": 43.42,
+     "e": 43.63
+    },
+    {
+     "w": "become",
+     "s": 43.63,
+     "e": 43.981
+    },
+    {
+     "w": "much",
+     "s": 43.981,
+     "e": 44.238
+    },
+    {
+     "w": "harder",
+     "s": 44.238,
+     "e": 44.635
+    },
+    {
+     "w": "especially",
+     "s": 45.165,
+     "e": 45.756
+    },
+    {
+     "w": "for",
+     "s": 45.756,
+     "e": 46.01
+    },
+    {
+     "w": "people",
+     "s": 46.01,
+     "e": 46.432
+    },
+    {
+     "w": "living",
+     "s": 46.432,
+     "e": 46.855
+    },
+    {
+     "w": "far",
+     "s": 46.855,
+     "e": 47.164
+    },
+    {
+     "w": "from",
+     "s": 47.164,
+     "e": 47.474
+    },
+    {
+     "w": "hospitals",
+     "s": 47.474,
+     "e": 48.178
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Getting help could",
+     "s": 42.765,
+     "e": 43.63
+    },
+    {
+     "text": "become {MUCH HARDER,}",
+     "s": 43.63,
+     "e": 44.635
+    },
+    {
+     "text": "especially for people",
+     "s": 45.165,
+     "e": 46.432
+    },
+    {
+     "text": "living {FAR FROM HOSPITALS.}",
+     "s": 46.432,
+     "e": 48.178
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Yet there's a surprising upside.",
+   "start": 49.278,
+   "end": 51.353,
+   "words": [
+    {
+     "w": "Yet",
+     "s": 49.278,
+     "e": 49.619
+    },
+    {
+     "w": "there's",
+     "s": 49.619,
+     "e": 49.959
+    },
+    {
+     "w": "a",
+     "s": 49.959,
+     "e": 50.114
+    },
+    {
+     "w": "surprising",
+     "s": 50.114,
+     "e": 50.827
+    },
+    {
+     "w": "upside",
+     "s": 50.827,
+     "e": 51.354
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Yet there's a",
+     "s": 49.278,
+     "e": 50.114
+    },
+    {
+     "text": "{SURPRISING UPSIDE.}",
+     "s": 50.114,
+     "e": 51.354
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "With far fewer engines running, transport-related air pollution and traffic noise could drop.",
+   "start": 51.853,
+   "end": 57.681,
+   "words": [
+    {
+     "w": "With",
+     "s": 51.854,
+     "e": 52.081
+    },
+    {
+     "w": "far",
+     "s": 52.081,
+     "e": 52.358
+    },
+    {
+     "w": "fewer",
+     "s": 52.358,
+     "e": 52.736
+    },
+    {
+     "w": "engines",
+     "s": 52.736,
+     "e": 53.165
+    },
+    {
+     "w": "running",
+     "s": 53.165,
+     "e": 53.543
+    },
+    {
+     "w": "transport-related",
+     "s": 54.104,
+     "e": 55.287
+    },
+    {
+     "w": "air",
+     "s": 55.287,
+     "e": 55.534
+    },
+    {
+     "w": "pollution",
+     "s": 55.534,
+     "e": 56.057
+    },
+    {
+     "w": "and",
+     "s": 56.057,
+     "e": 56.305
+    },
+    {
+     "w": "traffic",
+     "s": 56.305,
+     "e": 56.773
+    },
+    {
+     "w": "noise",
+     "s": 56.773,
+     "e": 57.076
+    },
+    {
+     "w": "could",
+     "s": 57.076,
+     "e": 57.323
+    },
+    {
+     "w": "drop",
+     "s": 57.323,
+     "e": 57.681
+    }
+   ],
+   "chunks": [
+    {
+     "text": "With far fewer",
+     "s": 51.854,
+     "e": 52.736
+    },
+    {
+     "text": "engines running,",
+     "s": 52.736,
+     "e": 53.543
+    },
+    {
+     "text": "transport-related",
+     "s": 54.104,
+     "e": 55.287
+    },
+    {
+     "text": "{AIR POLLUTION}",
+     "s": 55.287,
+     "e": 56.057
+    },
+    {
+     "text": "and {TRAFFIC NOISE}",
+     "s": 56.057,
+     "e": 57.076
+    },
+    {
+     "text": "could drop.",
+     "s": 57.076,
+     "e": 57.681
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Cities might become quieter and safer for pedestrians.",
+   "start": 57.981,
+   "end": 61.218,
+   "words": [
+    {
+     "w": "Cities",
+     "s": 57.981,
+     "e": 58.386
+    },
+    {
+     "w": "might",
+     "s": 58.386,
+     "e": 58.682
+    },
+    {
+     "w": "become",
+     "s": 58.682,
+     "e": 59.087
+    },
+    {
+     "w": "quieter",
+     "s": 59.087,
+     "e": 59.6
+    },
+    {
+     "w": "and",
+     "s": 59.6,
+     "e": 59.843
+    },
+    {
+     "w": "safer",
+     "s": 59.843,
+     "e": 60.247
+    },
+    {
+     "w": "for",
+     "s": 60.247,
+     "e": 60.49
+    },
+    {
+     "w": "pedestrians",
+     "s": 60.49,
+     "e": 61.218
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Cities might become",
+     "s": 57.981,
+     "e": 59.087
+    },
+    {
+     "text": "{QUIETER AND SAFER}",
+     "s": 59.087,
+     "e": 60.247
+    },
+    {
+     "text": "for pedestrians.",
+     "s": 60.247,
+     "e": 61.218
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "People would have to adapt quickly.",
+   "start": 62.218,
+   "end": 64.085,
+   "words": [
+    {
+     "w": "People",
+     "s": 62.218,
+     "e": 62.607
+    },
+    {
+     "w": "would",
+     "s": 62.607,
+     "e": 62.841
+    },
+    {
+     "w": "have",
+     "s": 62.841,
+     "e": 63.074
+    },
+    {
+     "w": "to",
+     "s": 63.074,
+     "e": 63.256
+    },
+    {
+     "w": "adapt",
+     "s": 63.256,
+     "e": 63.645
+    },
+    {
+     "w": "quickly",
+     "s": 63.645,
+     "e": 64.085
+    }
+   ],
+   "chunks": [
+    {
+     "text": "People would have",
+     "s": 62.218,
+     "e": 63.074
+    },
+    {
+     "text": "to {ADAPT QUICKLY.}",
+     "s": 63.074,
+     "e": 64.085
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Walking, cycling, handcarts and entirely new transport systems could become essential.",
+   "start": 64.385,
+   "end": 70.278,
+   "words": [
+    {
+     "w": "Walking",
+     "s": 64.385,
+     "e": 64.935
+    },
+    {
+     "w": "cycling",
+     "s": 65.095,
+     "e": 65.675
+    },
+    {
+     "w": "handcarts",
+     "s": 65.885,
+     "e": 66.613
+    },
+    {
+     "w": "and",
+     "s": 66.613,
+     "e": 66.874
+    },
+    {
+     "w": "entirely",
+     "s": 66.874,
+     "e": 67.485
+    },
+    {
+     "w": "new",
+     "s": 67.485,
+     "e": 67.747
+    },
+    {
+     "w": "transport",
+     "s": 67.747,
+     "e": 68.474
+    },
+    {
+     "w": "systems",
+     "s": 68.474,
+     "e": 69.027
+    },
+    {
+     "w": "could",
+     "s": 69.027,
+     "e": 69.289
+    },
+    {
+     "w": "become",
+     "s": 69.289,
+     "e": 69.725
+    },
+    {
+     "w": "essential",
+     "s": 69.725,
+     "e": 70.278
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WALKING, CYCLING,}",
+     "s": 64.385,
+     "e": 65.675
+    },
+    {
+     "text": "{HANDCARTS}",
+     "s": 65.885,
+     "e": 66.613
+    },
+    {
+     "text": "and entirely new",
+     "s": 66.613,
+     "e": 67.747
+    },
+    {
+     "text": "transport systems",
+     "s": 67.747,
+     "e": 69.027
+    },
+    {
+     "text": "could become essential.",
+     "s": 69.027,
+     "e": 70.278
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Communities might have to produce and share more locally.",
+   "start": 70.578,
+   "end": 73.538,
+   "words": [
+    {
+     "w": "Communities",
+     "s": 70.578,
+     "e": 71.21
+    },
+    {
+     "w": "might",
+     "s": 71.21,
+     "e": 71.489
+    },
+    {
+     "w": "have",
+     "s": 71.489,
+     "e": 71.716
+    },
+    {
+     "w": "to",
+     "s": 71.716,
+     "e": 71.894
+    },
+    {
+     "w": "produce",
+     "s": 71.894,
+     "e": 72.324
+    },
+    {
+     "w": "and",
+     "s": 72.324,
+     "e": 72.551
+    },
+    {
+     "w": "share",
+     "s": 72.551,
+     "e": 72.83
+    },
+    {
+     "w": "more",
+     "s": 72.83,
+     "e": 73.108
+    },
+    {
+     "w": "locally",
+     "s": 73.108,
+     "e": 73.538
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Communities might have",
+     "s": 70.578,
+     "e": 71.716
+    },
+    {
+     "text": "to produce and share",
+     "s": 71.716,
+     "e": 72.83
+    },
+    {
+     "text": "{MORE LOCALLY.}",
+     "s": 72.83,
+     "e": 73.538
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "But could modern civilisation really survive without vehicles?",
+   "start": 74.538,
+   "end": 78.731,
+   "words": [
+    {
+     "w": "But",
+     "s": 74.538,
+     "e": 74.888
+    },
+    {
+     "w": "could",
+     "s": 74.888,
+     "e": 75.174
+    },
+    {
+     "w": "modern",
+     "s": 75.174,
+     "e": 75.713
+    },
+    {
+     "w": "civilisation",
+     "s": 75.713,
+     "e": 76.634
+    },
+    {
+     "w": "really",
+     "s": 76.634,
+     "e": 77.111
+    },
+    {
+     "w": "survive",
+     "s": 77.111,
+     "e": 77.651
+    },
+    {
+     "w": "without",
+     "s": 77.651,
+     "e": 78.127
+    },
+    {
+     "w": "vehicles",
+     "s": 78.127,
+     "e": 78.731
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But could modern",
+     "s": 74.538,
+     "e": 75.713
+    },
+    {
+     "text": "civilisation really",
+     "s": 75.713,
+     "e": 77.111
+    },
+    {
+     "text": "{SURVIVE WITHOUT VEHICLES?}",
+     "s": 77.111,
+     "e": 78.731
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "Or would we have to completely redesign the way we live?",
+   "start": 79.181,
+   "end": 82.373,
+   "words": [
+    {
+     "w": "Or",
+     "s": 79.181,
+     "e": 79.372
+    },
+    {
+     "w": "would",
+     "s": 79.372,
+     "e": 79.617
+    },
+    {
+     "w": "we",
+     "s": 79.617,
+     "e": 79.808
+    },
+    {
+     "w": "have",
+     "s": 79.808,
+     "e": 80.054
+    },
+    {
+     "w": "to",
+     "s": 80.054,
+     "e": 80.245
+    },
+    {
+     "w": "completely",
+     "s": 80.245,
+     "e": 80.872
+    },
+    {
+     "w": "redesign",
+     "s": 80.872,
+     "e": 81.446
+    },
+    {
+     "w": "the",
+     "s": 81.446,
+     "e": 81.637
+    },
+    {
+     "w": "way",
+     "s": 81.637,
+     "e": 81.882
+    },
+    {
+     "w": "we",
+     "s": 81.882,
+     "e": 82.073
+    },
+    {
+     "w": "live",
+     "s": 82.073,
+     "e": 82.373
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Or would we have to",
+     "s": 79.181,
+     "e": 80.245
+    },
+    {
+     "text": "completely {REDESIGN}",
+     "s": 80.245,
+     "e": 81.446
+    },
+    {
+     "text": "the way we live?",
+     "s": 81.446,
+     "e": 82.373
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "What would you do?",
+   "start": 82.923,
+   "end": 84.202,
+   "words": [
+    {
+     "w": "What",
+     "s": 82.923,
+     "e": 83.293
+    },
+    {
+     "w": "would",
+     "s": 83.293,
+     "e": 83.596
+    },
+    {
+     "w": "you",
+     "s": 83.596,
+     "e": 83.899
+    },
+    {
+     "w": "do",
+     "s": 83.899,
+     "e": 84.202
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHAT WOULD YOU DO?}",
+     "s": 82.923,
+     "e": 84.202
+    }
+   ]
+  }
+ ]
+}
