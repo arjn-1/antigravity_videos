@@ -1,0 +1,939 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 53.313,
+ "frames": 1600,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 5.844
+  },
+  "S2": {
+   "start": 5.844,
+   "end": 16.73
+  },
+  "S3": {
+   "start": 16.73,
+   "end": 24.556
+  },
+  "S4": {
+   "start": 24.556,
+   "end": 35.137
+  },
+  "S5": {
+   "start": 35.137,
+   "end": 44.202
+  },
+  "S6": {
+   "start": 44.202,
+   "end": 53.313
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if every school in the world suddenly closed, and AI became everyone's teacher?",
+   "start": 0.35,
+   "end": 5.394,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.601
+    },
+    {
+     "w": "if",
+     "s": 0.601,
+     "e": 0.761
+    },
+    {
+     "w": "every",
+     "s": 0.761,
+     "e": 1.104
+    },
+    {
+     "w": "school",
+     "s": 1.104,
+     "e": 1.401
+    },
+    {
+     "w": "in",
+     "s": 1.401,
+     "e": 1.561
+    },
+    {
+     "w": "the",
+     "s": 1.561,
+     "e": 1.721
+    },
+    {
+     "w": "world",
+     "s": 1.721,
+     "e": 2.063
+    },
+    {
+     "w": "suddenly",
+     "s": 2.063,
+     "e": 2.497
+    },
+    {
+     "w": "closed",
+     "s": 2.497,
+     "e": 2.84
+    },
+    {
+     "w": "and",
+     "s": 3.23,
+     "e": 3.497
+    },
+    {
+     "w": "AI",
+     "s": 3.497,
+     "e": 3.823
+    },
+    {
+     "w": "became",
+     "s": 3.823,
+     "e": 4.268
+    },
+    {
+     "w": "everyone's",
+     "s": 4.268,
+     "e": 4.95
+    },
+    {
+     "w": "teacher",
+     "s": 4.95,
+     "e": 5.394
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if every school",
+     "s": 0.35,
+     "e": 1.401
+    },
+    {
+     "text": "in the world",
+     "s": 1.401,
+     "e": 2.063
+    },
+    {
+     "text": "{SUDDENLY CLOSED,}",
+     "s": 2.063,
+     "e": 2.84
+    },
+    {
+     "text": "and AI became",
+     "s": 3.23,
+     "e": 4.268
+    },
+    {
+     "text": "{EVERYONE'S TEACHER?}",
+     "s": 4.268,
+     "e": 5.394
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Every student gets a personal AI tutor, learning at their own speed.",
+   "start": 5.844,
+   "end": 10.095,
+   "words": [
+    {
+     "w": "Every",
+     "s": 5.844,
+     "e": 6.205
+    },
+    {
+     "w": "student",
+     "s": 6.205,
+     "e": 6.662
+    },
+    {
+     "w": "gets",
+     "s": 6.662,
+     "e": 6.974
+    },
+    {
+     "w": "a",
+     "s": 6.974,
+     "e": 7.094
+    },
+    {
+     "w": "personal",
+     "s": 7.094,
+     "e": 7.599
+    },
+    {
+     "w": "AI",
+     "s": 7.599,
+     "e": 7.864
+    },
+    {
+     "w": "tutor",
+     "s": 7.864,
+     "e": 8.224
+    },
+    {
+     "w": "learning",
+     "s": 8.634,
+     "e": 9.086
+    },
+    {
+     "w": "at",
+     "s": 9.086,
+     "e": 9.272
+    },
+    {
+     "w": "their",
+     "s": 9.272,
+     "e": 9.511
+    },
+    {
+     "w": "own",
+     "s": 9.511,
+     "e": 9.75
+    },
+    {
+     "w": "speed",
+     "s": 9.75,
+     "e": 10.095
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every student gets",
+     "s": 5.844,
+     "e": 6.974
+    },
+    {
+     "text": "a {PERSONAL AI TUTOR,}",
+     "s": 6.974,
+     "e": 8.224
+    },
+    {
+     "text": "learning at",
+     "s": 8.634,
+     "e": 9.272
+    },
+    {
+     "text": "their own speed.",
+     "s": 9.272,
+     "e": 10.095
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Difficult subjects become interactive, lessons never get boring, and help is available anytime.",
+   "start": 10.295,
+   "end": 16.28,
+   "words": [
+    {
+     "w": "Difficult",
+     "s": 10.295,
+     "e": 10.795
+    },
+    {
+     "w": "subjects",
+     "s": 10.795,
+     "e": 11.295
+    },
+    {
+     "w": "become",
+     "s": 11.295,
+     "e": 11.652
+    },
+    {
+     "w": "interactive",
+     "s": 11.652,
+     "e": 12.295
+    },
+    {
+     "w": "lessons",
+     "s": 12.825,
+     "e": 13.241
+    },
+    {
+     "w": "never",
+     "s": 13.241,
+     "e": 13.608
+    },
+    {
+     "w": "get",
+     "s": 13.608,
+     "e": 13.828
+    },
+    {
+     "w": "boring",
+     "s": 13.828,
+     "e": 14.195
+    },
+    {
+     "w": "and",
+     "s": 14.455,
+     "e": 14.693
+    },
+    {
+     "w": "help",
+     "s": 14.693,
+     "e": 15.037
+    },
+    {
+     "w": "is",
+     "s": 15.037,
+     "e": 15.222
+    },
+    {
+     "w": "available",
+     "s": 15.222,
+     "e": 15.778
+    },
+    {
+     "w": "anytime",
+     "s": 15.778,
+     "e": 16.28
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Difficult subjects",
+     "s": 10.295,
+     "e": 11.295
+    },
+    {
+     "text": "become {INTERACTIVE,}",
+     "s": 11.295,
+     "e": 12.295
+    },
+    {
+     "text": "lessons never",
+     "s": 12.825,
+     "e": 13.608
+    },
+    {
+     "text": "get boring,",
+     "s": 13.608,
+     "e": 14.195
+    },
+    {
+     "text": "and help is",
+     "s": 14.455,
+     "e": 15.222
+    },
+    {
+     "text": "{AVAILABLE ANYTIME.}",
+     "s": 15.222,
+     "e": 16.28
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Education could become more flexible and personalised.",
+   "start": 16.73,
+   "end": 19.928,
+   "words": [
+    {
+     "w": "Education",
+     "s": 16.73,
+     "e": 17.349
+    },
+    {
+     "w": "could",
+     "s": 17.349,
+     "e": 17.59
+    },
+    {
+     "w": "become",
+     "s": 17.59,
+     "e": 17.993
+    },
+    {
+     "w": "more",
+     "s": 17.993,
+     "e": 18.289
+    },
+    {
+     "w": "flexible",
+     "s": 18.289,
+     "e": 18.907
+    },
+    {
+     "w": "and",
+     "s": 18.907,
+     "e": 19.149
+    },
+    {
+     "w": "personalised",
+     "s": 19.149,
+     "e": 19.928
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Education could become",
+     "s": 16.73,
+     "e": 17.993
+    },
+    {
+     "text": "more {FLEXIBLE}",
+     "s": 17.993,
+     "e": 18.907
+    },
+    {
+     "text": "and {PERSONALISED.}",
+     "s": 18.907,
+     "e": 19.928
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But here's the catch: learning isn't just about memorising facts.",
+   "start": 20.128,
+   "end": 24.106,
+   "words": [
+    {
+     "w": "But",
+     "s": 20.128,
+     "e": 20.403
+    },
+    {
+     "w": "here's",
+     "s": 20.403,
+     "e": 20.728
+    },
+    {
+     "w": "the",
+     "s": 20.728,
+     "e": 20.903
+    },
+    {
+     "w": "catch",
+     "s": 20.903,
+     "e": 21.178
+    },
+    {
+     "w": "learning",
+     "s": 21.568,
+     "e": 22.009
+    },
+    {
+     "w": "isn't",
+     "s": 22.009,
+     "e": 22.397
+    },
+    {
+     "w": "just",
+     "s": 22.397,
+     "e": 22.734
+    },
+    {
+     "w": "about",
+     "s": 22.734,
+     "e": 23.07
+    },
+    {
+     "w": "memorising",
+     "s": 23.07,
+     "e": 23.718
+    },
+    {
+     "w": "facts",
+     "s": 23.718,
+     "e": 24.106
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But {HERE'S THE CATCH:}",
+     "s": 20.128,
+     "e": 21.178
+    },
+    {
+     "text": "learning isn't just",
+     "s": 21.568,
+     "e": 22.734
+    },
+    {
+     "text": "about {MEMORISING FACTS.}",
+     "s": 22.734,
+     "e": 24.106
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Without schools, children could miss daily friendships, teamwork and face-to-face guidance.",
+   "start": 24.556,
+   "end": 29.968,
+   "words": [
+    {
+     "w": "Without",
+     "s": 24.556,
+     "e": 24.976
+    },
+    {
+     "w": "schools",
+     "s": 24.976,
+     "e": 25.396
+    },
+    {
+     "w": "children",
+     "s": 25.726,
+     "e": 26.175
+    },
+    {
+     "w": "could",
+     "s": 26.175,
+     "e": 26.388
+    },
+    {
+     "w": "miss",
+     "s": 26.388,
+     "e": 26.648
+    },
+    {
+     "w": "daily",
+     "s": 26.648,
+     "e": 26.955
+    },
+    {
+     "w": "friendships",
+     "s": 26.955,
+     "e": 27.546
+    },
+    {
+     "w": "teamwork",
+     "s": 27.876,
+     "e": 28.47
+    },
+    {
+     "w": "and",
+     "s": 28.47,
+     "e": 28.724
+    },
+    {
+     "w": "face-to-face",
+     "s": 28.724,
+     "e": 29.487
+    },
+    {
+     "w": "guidance",
+     "s": 29.487,
+     "e": 29.968
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without schools,",
+     "s": 24.556,
+     "e": 25.396
+    },
+    {
+     "text": "children could miss",
+     "s": 25.726,
+     "e": 26.648
+    },
+    {
+     "text": "daily {FRIENDSHIPS,}",
+     "s": 26.648,
+     "e": 27.546
+    },
+    {
+     "text": "teamwork",
+     "s": 27.876,
+     "e": 28.47
+    },
+    {
+     "text": "and {FACE-TO-FACE} guidance.",
+     "s": 28.47,
+     "e": 29.968
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "AI can explain a lesson, but replacing human connection is much harder.",
+   "start": 30.168,
+   "end": 34.687,
+   "words": [
+    {
+     "w": "AI",
+     "s": 30.168,
+     "e": 30.455
+    },
+    {
+     "w": "can",
+     "s": 30.455,
+     "e": 30.69
+    },
+    {
+     "w": "explain",
+     "s": 30.69,
+     "e": 31.186
+    },
+    {
+     "w": "a",
+     "s": 31.186,
+     "e": 31.316
+    },
+    {
+     "w": "lesson",
+     "s": 31.316,
+     "e": 31.708
+    },
+    {
+     "w": "but",
+     "s": 32.218,
+     "e": 32.477
+    },
+    {
+     "w": "replacing",
+     "s": 32.477,
+     "e": 32.97
+    },
+    {
+     "w": "human",
+     "s": 32.97,
+     "e": 33.37
+    },
+    {
+     "w": "connection",
+     "s": 33.37,
+     "e": 33.864
+    },
+    {
+     "w": "is",
+     "s": 33.864,
+     "e": 34.029
+    },
+    {
+     "w": "much",
+     "s": 34.029,
+     "e": 34.287
+    },
+    {
+     "w": "harder",
+     "s": 34.287,
+     "e": 34.687
+    }
+   ],
+   "chunks": [
+    {
+     "text": "AI can explain",
+     "s": 30.168,
+     "e": 31.186
+    },
+    {
+     "text": "a lesson,",
+     "s": 31.186,
+     "e": 31.708
+    },
+    {
+     "text": "but replacing",
+     "s": 32.218,
+     "e": 32.97
+    },
+    {
+     "text": "{HUMAN CONNECTION}",
+     "s": 32.97,
+     "e": 33.864
+    },
+    {
+     "text": "is much harder.",
+     "s": 33.864,
+     "e": 34.687
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "AI can make mistakes, and not everyone has reliable internet or devices.",
+   "start": 35.137,
+   "end": 39.887,
+   "words": [
+    {
+     "w": "AI",
+     "s": 35.137,
+     "e": 35.403
+    },
+    {
+     "w": "can",
+     "s": 35.403,
+     "e": 35.621
+    },
+    {
+     "w": "make",
+     "s": 35.621,
+     "e": 35.887
+    },
+    {
+     "w": "mistakes",
+     "s": 35.887,
+     "e": 36.347
+    },
+    {
+     "w": "and",
+     "s": 36.447,
+     "e": 36.71
+    },
+    {
+     "w": "not",
+     "s": 36.71,
+     "e": 37.03
+    },
+    {
+     "w": "everyone",
+     "s": 37.03,
+     "e": 37.584
+    },
+    {
+     "w": "has",
+     "s": 37.584,
+     "e": 37.846
+    },
+    {
+     "w": "reliable",
+     "s": 37.846,
+     "e": 38.459
+    },
+    {
+     "w": "internet",
+     "s": 38.459,
+     "e": 39.129
+    },
+    {
+     "w": "or",
+     "s": 39.129,
+     "e": 39.333
+    },
+    {
+     "w": "devices",
+     "s": 39.333,
+     "e": 39.887
+    }
+   ],
+   "chunks": [
+    {
+     "text": "AI can make {MISTAKES,}",
+     "s": 35.137,
+     "e": 36.347
+    },
+    {
+     "text": "and not everyone",
+     "s": 36.447,
+     "e": 37.584
+    },
+    {
+     "text": "has reliable internet",
+     "s": 37.584,
+     "e": 39.129
+    },
+    {
+     "text": "or devices.",
+     "s": 39.129,
+     "e": 39.887
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Without human guidance, education could become more unequal.",
+   "start": 40.087,
+   "end": 43.752,
+   "words": [
+    {
+     "w": "Without",
+     "s": 40.087,
+     "e": 40.457
+    },
+    {
+     "w": "human",
+     "s": 40.457,
+     "e": 40.877
+    },
+    {
+     "w": "guidance",
+     "s": 40.877,
+     "e": 41.297
+    },
+    {
+     "w": "education",
+     "s": 41.647,
+     "e": 42.26
+    },
+    {
+     "w": "could",
+     "s": 42.26,
+     "e": 42.5
+    },
+    {
+     "w": "become",
+     "s": 42.5,
+     "e": 42.9
+    },
+    {
+     "w": "more",
+     "s": 42.9,
+     "e": 43.193
+    },
+    {
+     "w": "unequal",
+     "s": 43.193,
+     "e": 43.752
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without {HUMAN GUIDANCE,}",
+     "s": 40.087,
+     "e": 41.297
+    },
+    {
+     "text": "education could become",
+     "s": 41.647,
+     "e": 42.9
+    },
+    {
+     "text": "{MORE UNEQUAL.}",
+     "s": 42.9,
+     "e": 43.752
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Maybe the future isn't AI replacing teachers, but AI and humans teaching together.",
+   "start": 44.202,
+   "end": 49.46,
+   "words": [
+    {
+     "w": "Maybe",
+     "s": 44.202,
+     "e": 44.542
+    },
+    {
+     "w": "the",
+     "s": 44.542,
+     "e": 44.725
+    },
+    {
+     "w": "future",
+     "s": 44.725,
+     "e": 45.169
+    },
+    {
+     "w": "isn't",
+     "s": 45.169,
+     "e": 45.561
+    },
+    {
+     "w": "AI",
+     "s": 45.561,
+     "e": 45.849
+    },
+    {
+     "w": "replacing",
+     "s": 45.849,
+     "e": 46.398
+    },
+    {
+     "w": "teachers",
+     "s": 46.398,
+     "e": 46.842
+    },
+    {
+     "w": "but",
+     "s": 47.262,
+     "e": 47.55
+    },
+    {
+     "w": "AI",
+     "s": 47.55,
+     "e": 47.838
+    },
+    {
+     "w": "and",
+     "s": 47.838,
+     "e": 48.073
+    },
+    {
+     "w": "humans",
+     "s": 48.073,
+     "e": 48.57
+    },
+    {
+     "w": "teaching",
+     "s": 48.57,
+     "e": 48.963
+    },
+    {
+     "w": "together",
+     "s": 48.963,
+     "e": 49.46
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Maybe the future",
+     "s": 44.202,
+     "e": 45.169
+    },
+    {
+     "text": "isn't AI replacing teachers,",
+     "s": 45.169,
+     "e": 46.842
+    },
+    {
+     "text": "but AI and humans",
+     "s": 47.262,
+     "e": 48.57
+    },
+    {
+     "text": "{TEACHING TOGETHER.}",
+     "s": 48.57,
+     "e": 49.46
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Which would you choose?",
+   "start": 49.66,
+   "end": 50.913,
+   "words": [
+    {
+     "w": "Which",
+     "s": 49.66,
+     "e": 50.005
+    },
+    {
+     "w": "would",
+     "s": 50.005,
+     "e": 50.287
+    },
+    {
+     "w": "you",
+     "s": 50.287,
+     "e": 50.569
+    },
+    {
+     "w": "choose",
+     "s": 50.569,
+     "e": 50.913
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHICH WOULD YOU CHOOSE?}",
+     "s": 49.66,
+     "e": 50.913
+    }
+   ]
+  }
+ ]
+}
