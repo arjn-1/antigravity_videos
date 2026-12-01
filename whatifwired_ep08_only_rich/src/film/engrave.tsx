@@ -68,7 +68,7 @@ export const EngraveFrame: React.FC<{ f: number; children: React.ReactNode; zoom
   );
 };
 
-// A fictional engraved banknote (no real currency): "WHATIF RESERVE NOTE". Origin = centre, ~760x380.
+// A fictional engraved banknote (no real currency): "FICTIONAL RESERVE NOTE". Origin = centre, ~760x380.
 export const Banknote: React.FC<{ value?: string; fade?: number; serial?: string }> = ({ value = "100", fade = 0, serial = "WW 000427 A" }) => {
   const g = EG.gold;
   const oval = memo("oval", () => rosette(0, 0, 120, 22, 12, 10, 300));
@@ -86,7 +86,7 @@ export const Banknote: React.FC<{ value?: string; fade?: number; serial?: string
       <circle r={92} fill="url(#eh1)" stroke={g} strokeWidth={3} />
       <path d="M-60,-40 Q-20,-70 20,-46 Q40,-10 10,10 Q-30,20 -50,0 Z M20,30 Q50,20 66,46 Q40,70 16,60 Z" fill="url(#eh3)" stroke={g} strokeWidth={2.4} />
       <ellipse rx={92} ry={30} fill="none" stroke={g} strokeWidth={1.5} /><ellipse rx={30} ry={92} fill="none" stroke={g} strokeWidth={1.5} />
-      <text x={0} y={-140} textAnchor="middle" fontFamily="Gloock" fontSize={34} letterSpacing={8} fill={g}>WHATIF RESERVE NOTE</text>
+      <text x={0} y={-140} textAnchor="middle" fontFamily="Gloock" fontSize={29} letterSpacing={5} fill={g}>FICTIONAL RESERVE NOTE</text>
       <text x={-300} y={-90} textAnchor="middle" fontFamily="Gloock" fontSize={56} fill={EG.goldL}>{value}</text>
       <text x={300} y={130} textAnchor="middle" fontFamily="Gloock" fontSize={56} fill={EG.goldL}>{value}</text>
       <text x={200} y={-110} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={20} fill={g}>{serial}</text>

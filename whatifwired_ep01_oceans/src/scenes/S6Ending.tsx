@@ -4,12 +4,13 @@ import { Book, Card, PU, PaperText, clamp, springish } from "../popup/kit";
 import { Cloud, GlobeLand, GlobeSeabed, Stars } from "../popup/shapes";
 import { wcue } from "../timing";
 
-const NAME = [..."WhatIfWired"];
+const NAME = [..."FictionalEngineer"];
+const SPLIT = 9; // "Fictional" | "Engineer"
 // approximate Lilita One advance widths (em) to lay letters out one by one
-const ADV: Record<string, number> = { W: 0.95, h: 0.57, a: 0.53, t: 0.4, I: 0.3, f: 0.38, i: 0.29, r: 0.42, e: 0.53, d: 0.57 };
-const SIZE = 150, GAP = 6;
+const ADV: Record<string, number> = { F: 0.472, i: 0.273, c: 0.424, t: 0.368, o: 0.513, n: 0.551, a: 0.517, l: 0.272, E: 0.493, g: 0.516, e: 0.486, r: 0.396 }; // Lilita One advances (em), measured from the font
+const SIZE = 112, GAP = 6;
 const TOTAL = NAME.reduce((s, c) => s + ADV[c] * SIZE + GAP, 0) + 14;
-const XS = NAME.map((_, i) => 540 - TOTAL / 2 + NAME.slice(0, i).reduce((s, c) => s + ADV[c] * SIZE + GAP, 0) + (i >= 6 ? 14 : 0) + (ADV[NAME[i]] * SIZE) / 2);
+const XS = NAME.map((_, i) => 540 - TOTAL / 2 + NAME.slice(0, i).reduce((s, c) => s + ADV[c] * SIZE + GAP, 0) + (i >= SPLIT ? 14 : 0) + (ADV[NAME[i]] * SIZE) / 2);
 
 export const S6Ending: React.FC<{ dur: number }> = ({ dur }) => {
   const f = useCurrentFrame();
@@ -55,7 +56,7 @@ export const S6Ending: React.FC<{ dur: number }> = ({ dur }) => {
                   const x = XS[i];
                   return (
                     <g key={i} transform={`translate(${x} 240) scale(1 ${Math.max(0, Math.min(1.1, k))}) translate(${-x} -240)`} opacity={k > 0.05 ? 1 : 0}>
-                      <PaperText x={x} y={220} size={SIZE} fill={i < 6 ? PU.yellow : PU.cyan}>{ch}</PaperText>
+                      <PaperText x={x} y={220} size={SIZE} fill={i < SPLIT ? PU.yellow : PU.cyan}>{ch}</PaperText>
                     </g>
                   );
                 })}
