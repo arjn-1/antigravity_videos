@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 06: What If the World's Average IQ Suddenly Fell Below 60?
+# FictionalEngineer — Ep. 06: What If the World's Average IQ Suddenly Fell Below 60?
 
 A 53.0-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`). It is built on the same pop-up book engine as Episodes 01–05. Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -29,7 +29,7 @@ The production brief is in `BRIEF.md`. The story is a fictional global scenario,
 | 3 The technology problem | 17.2–27.3 s | A lab whose screens turn to errors → a rocket countdown freezes → a satellite drifts → a futuristic city dims → mid-video hook "AND OUR TECHNOLOGY COULD STALL!" and a shutdown |
 | 4 Society adapts | 27.3–37.6 s | A classroom where dense textbooks fold away for picture cards, diagrams and hands-on learning → a hospital with simple visual instructions → "SOCIETY MUST ADAPT!" → clear communication, practical training, supportive systems → a globe linked by glowing lines |
 | 5 The realisation | 37.6–47.0 s | A city with fewer automated systems → a team working from simple picture instructions; a community garden, a workshop, a support centre → a complex machine vs a simple tool used together → knowledge passed hand to hand → "KNOWLEDGE KEEPS CIVILISATION ALIVE!" as the Earth glows again |
-| 6 Ending | 47.0–53.0 s | Communities rebuilding a city on the globe under a glowing brain → "COULD CIVILISATION SURVIVE?" → zoom out into space, the book closes → the WhatIfWired card and tagline |
+| 6 Ending | 47.0–53.0 s | Communities rebuilding a city on the globe under a glowing brain → "COULD CIVILISATION SURVIVE?" → zoom out into space, the book closes → the FictionalEngineer card and tagline |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 12–13 dB above each of the other layers.

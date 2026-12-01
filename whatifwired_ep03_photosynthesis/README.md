@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 03: What If Humans Could Photosynthesize Like Plants?
+# FictionalEngineer — Ep. 03: What If Humans Could Photosynthesize Like Plants?
 
 A 51.0-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`). It is built on the same pop-up book engine as Episodes 01–02, with one paper character who stays the same in every scene: the person who turns leafy green. Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -26,7 +26,7 @@ The production brief is in `BRIEF.md`.
 | 3 The world changes | 17.0–25.7 s | A paper city soaking up sun (rooftop sunbather, park, an empty CAFE and MARKET) → the impact: "BUT THERE'S A HUGE PROBLEM!" → a bar chart: the energy NEEDED towers over what SKIN could make |
 | 4 Science twist | 25.7–37.4 s | "WHY?" → a broad-leafed plant and its light-catching structures → the person's energy meter rises a little and stops; a leafy plant beside them shows the surface-area gap; brain and muscles burn energy; the meter drains, they tire and look at food → "NOT ENOUGH ENERGY!" |
 | 5 Reality check | 37.4–45.2 s | Clouds cover the sun, the meter empties, "z z" → a dash to the table to eat → split screen: plant on sunlight alone vs. person eating in the sun → "SUNLIGHT ALONE WOULDN'T BE ENOUGH!" |
-| 6 Ending | 45.2–51.0 s | Lunch under a tree while the little potted plant winks → "WOULD YOU STILL EAT FOOD?" → zoom out to the paper Earth, the book closes → the WhatIfWired card and tagline |
+| 6 Ending | 45.2–51.0 s | Lunch under a tree while the little potted plant winks → "WOULD YOU STILL EAT FOOD?" → zoom out to the paper Earth, the book closes → the FictionalEngineer card and tagline |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 12–13 dB above each of the other layers.

@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 05: What If the Entire World Became One Giant Country?
+# FictionalEngineer — Ep. 05: What If the Entire World Became One Giant Country?
 
 A 54.3-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`). It is built on the same pop-up book engine as Episodes 01–04. Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -29,7 +29,7 @@ The production brief is in `BRIEF.md`. The story stays hypothetical throughout a
 | 3 The big change | 16.5–25.7 s | Fictional flags fold into one global flag; small government buildings fold away and a global HQ rises → leaders at one table, a hypothetical currency → mid-video hook "BUT WHO WOULD RULE THE WORLD?" |
 | 4 The problems | 25.7–37.8 s | A huge assembly, raised hands, speech bubbles in many languages → regions with different needs → a giant paper scale that won't balance → "ONE GOVERNMENT. BILLIONS OF OPINIONS." → one towering government casting a shadow, then accountability |
 | 5 The twist | 37.8–47.5 s | The globe splits into autonomous regions linked to a central council → cooperation on climate, science, health and space → "UNITY DOESN'T MEAN UNIFORMITY!" → the globe glows |
-| 6 Ending | 47.5–54.3 s | People from every region standing together under the glowing globe → "WOULD ONE WORLD BE BETTER?" → zoom out to the planet in space, the book closes → the WhatIfWired card and tagline |
+| 6 Ending | 47.5–54.3 s | People from every region standing together under the glowing globe → "WOULD ONE WORLD BE BETTER?" → zoom out to the planet in space, the book closes → the FictionalEngineer card and tagline |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 15 dB above each of the other layers.
