@@ -42,7 +42,7 @@ export const BlueprintFrame: React.FC<{ f: number; children: React.ReactNode; zo
           <text x={835} y={1684} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={30} fill={BP.line}>{title}</text>
           <text x={730} y={1740} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={22} fill={BP.line}>{sheet}</text>
           <text x={925} y={1740} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={22} fill={BP.line}>SCALE 1:{100 + (Math.floor(f / 30) % 3) * 50}</text>
-          <text x={730} y={1810} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={22} fill={BP.line}>WHATIFWIRED</text>
+          <text x={730} y={1810} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={16} fill={BP.line}>FICTIONALENGINEER</text>
           <text x={925} y={1810} textAnchor="middle" fontFamily="JetBrains Mono" fontSize={22} fill={BP.line}>REV {String.fromCharCode(65 + (Math.floor(f / 45) % 4))}</text>
         </g>
       </g>

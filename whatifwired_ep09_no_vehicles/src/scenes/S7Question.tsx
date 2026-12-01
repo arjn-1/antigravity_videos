@@ -65,7 +65,7 @@ const Network: React.FC<{ f: number; k: number; local: number }> = ({ f, k, loca
   );
 };
 
-// the WhatIfWired end card as a vintage film title card, "Wired" in hologram cyan (same as Ep08)
+// the FictionalEngineer end card as a vintage film title card, "Engineer" in hologram cyan
 const EndCard: React.FC<{ f: number; L0: number }> = ({ f, L0 }) => {
   const a = outCubic(ramp(f, L0, L0 + 10));
   const tag = springish(f - (L0 + 16), 120, 16);
@@ -74,13 +74,12 @@ const EndCard: React.FC<{ f: number; L0: number }> = ({ f, L0 }) => {
       <rect x={90} y={560} width={900} height={620} fill="#1c1712" stroke={NR.cream} strokeWidth={6} />
       <rect x={112} y={582} width={856} height={576} fill="none" stroke={NR.cream} strokeWidth={2} />
       {[0, 1, 2, 3].map((i) => <circle key={i} cx={i % 2 ? 950 : 130} cy={i < 2 ? 600 : 1140} r={10} fill={NR.cream} />)}
-      <text x={540} y={680} textAnchor="middle" fontFamily="Anton" fontSize={34} letterSpacing={10} fill={NR.light}>A WHAT-IF STORY BY</text>
-      <text x={540} y={880} textAnchor="middle" fontFamily="Archivo Black" fontSize={116} letterSpacing={1}>
-        <tspan fill={NR.cream}>WhatIf</tspan><tspan fill={HC.cy}>Wired</tspan>
-      </text>
-      <rect x={250} y={930} width={580 * Math.min(1, tag)} height={6} fill={NR.cream} opacity={0.7} />
-      <text x={540} y={1010} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={27} letterSpacing={2} fill={NR.cream} opacity={Math.min(1, tag)}>QUESTION REALITY. EXPLORE POSSIBILITIES.</text>
-      <text x={540} y={1110} textAnchor="middle" fontFamily="Anton" fontSize={40} letterSpacing={14} fill={NR.light} opacity={Math.min(1, tag)}>THE END?</text>
+      <text x={540} y={655} textAnchor="middle" fontFamily="Anton" fontSize={34} letterSpacing={10} fill={NR.light}>A WHAT-IF STORY BY</text>
+      <text x={540} y={800} textAnchor="middle" fontFamily="Archivo Black" fontSize={130} letterSpacing={1} fill={NR.cream}>Fictional</text>
+        <text x={540} y={935} textAnchor="middle" fontFamily="Archivo Black" fontSize={130} letterSpacing={1} fill={HC.cy}>Engineer</text>
+      <rect x={250} y={972} width={580 * Math.min(1, tag)} height={6} fill={NR.cream} opacity={0.7} />
+      <text x={540} y={1040} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={27} letterSpacing={2} fill={NR.cream} opacity={Math.min(1, tag)}>QUESTION REALITY. EXPLORE POSSIBILITIES.</text>
+      <text x={540} y={1125} textAnchor="middle" fontFamily="Anton" fontSize={40} letterSpacing={14} fill={NR.light} opacity={Math.min(1, tag)}>THE END?</text>
     </g>
   );
 };

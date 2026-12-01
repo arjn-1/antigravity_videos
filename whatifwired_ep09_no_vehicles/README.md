@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 09: What If Every Car, Train and Plane Disappeared?
+# FictionalEngineer — Ep. 09: What If Every Car, Train and Plane Disappeared?
 
 An 87.6-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS). Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -39,7 +39,7 @@ The film uses four styles from `deenukhan/animation-styles`, each re-implemented
 | 4 Hospitals in trouble | 0:36–0:49 | An empty ambulance bay: "EVEN HOSPITALS ARE AFFECTED!" → supply gauges turn red → a doctor at an almost empty cabinet → a stretcher carried on foot → a long walk from a village to the hospital → a worldwide emergency alert |
 | 5 An unexpected benefit | 0:49–1:02 | Grey smog floods with colour: "BUT THERE'S A SURPRISE…" → fewer engines, cleaner air, birds return → the noise meter drops → trees, children playing in the road, you cycling, a crossing full of walkers |
 | 6 How would humanity survive? | 1:02–1:15 | Blueprint "PLAN B": "HUMANITY MUST ADAPT!" → walking routes, a bicycle and a handcart drafted with dimensions → a new local network linking farm, market, homes and clinic → stickers: neighbours passing crates, carts and cyclists, "SHARE LOCALLY!" |
-| 7 The final twist | 1:15–1:28 | You alone on a huge empty highway: "COULD THE WORLD SURVIVE?" → a hologram map of how connected cities are, which reshapes into local loops on "redesign" → a slow pull-back: "WHAT WOULD YOU DO?" → the WhatIfWired title card |
+| 7 The final twist | 1:15–1:28 | You alone on a huge empty highway: "COULD THE WORLD SURVIVE?" → a hologram map of how connected cities are, which reshapes into local loops on "redesign" → a slow pull-back: "WHAT WOULD YOU DO?" → the FictionalEngineer title card |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 11–12 dB above each of the other layers. The effects are mixed to stay clearly audible.

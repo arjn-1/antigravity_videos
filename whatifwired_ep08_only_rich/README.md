@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 08: What If Everyone Lost Their Money… Except You?
+# FictionalEngineer — Ep. 08: What If Everyone Lost Their Money… Except You?
 
 A 2-minute (121.2 s) vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS). Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -14,7 +14,7 @@ The film blends four styles from `deenukhan/animation-styles`. Each is re-implem
 | **71 Newsreel** (dominant): `film/news.tsx` | the world: crowds, streets, shops, factories, headlines, the rooftop ending | sepia palette; a handheld punch-in camera on twos; flicker, vignette, grain, scratches and flecks; slanted headline banners that slam in; spinning newspapers; cream diagonal wipes |
 | **84 Hologram HUD**: `film/hud.tsx` | your bank balance and every digital money screen | cyan glow (blur-merge), dot grid, scanlines, corner brackets and a tick strip; mono readouts, panels, gauges, graphs; jitter, flicker and glitch slices; orange/red alarm states |
 | **51 Sticker Explainer**: `film/sticker.tsx` | the fun explanations: wealth fantasies, supply chains, rebuilding | die-cut stickers with a thick white border (a morphology-dilate filter) and shadows; slap-in overshoot animation on twos; word stickers and burst badges |
-| **29 Engraving**: `film/engrave.tsx` | money close-ups | gold-on-black line engraving; tone carried by line weight; rope borders and guilloche rosettes; a fictional "WhatIf Reserve Note" and coins |
+| **29 Engraving**: `film/engrave.tsx` | money close-ups | gold-on-black line engraving; tone carried by line weight; rope borders and guilloche rosettes; a fictional "Fictional Reserve Note" and coins |
 
 **The hero (`film/hero.tsx`)** is a young adult in an orange hoodie with spiky dark hair. He is the same design in every scene, with ten expressions from sleepy and ecstatic to worried, shocked and determined. He is the only thing in full colour inside the sepia newsreel world: everyone else lost their money, and only YOU stand out.
 
@@ -40,7 +40,7 @@ The film blends four styles from `deenukhan/animation-styles`. Each is re-implem
 | 5 Can you buy the world? | 1:03–1:19 | The mansion and a hologram: "MORE THAN ENTIRE COMPANIES" → dream buys (a company, a stadium, an island): "RICH ON PAPER." → money needs trust, businesses and goods → "MARKETS: FROZEN", "TRANSACTION DECLINED" → "BUT CAN YOU ACTUALLY BUY ANYTHING?" |
 | 6 The world needs you | 1:19–1:34 | A crowd asks for help → your money pays workers, restarts factories, delivers food and rebuilds businesses → "YOUR MONEY COULD REBUILD EVERYTHING." → you on the front page |
 | 7 The final twist | 1:34–1:49 | The world recovers → special bulletin: "GLOBAL CURRENCY SYSTEM UNDER REVIEW" → experts debate a *possible* reset → the engraved note is redesigned → your number stays the same while "WHAT IT CAN BUY" flickers to "?" → "WHAT IF MONEY ITSELF CHANGED?" |
-| 8 The final question | 1:49–2:01 | On a rooftop over the recovering city, with your balance hologram, the camera pulls back → freeze-frame: "WOULD YOU WANT TO BE THE ONLY RICH PERSON ON EARTH?" → "WHAT WOULD YOU DO?" → a newsreel title card: WhatIfWired, "Question reality. Explore possibilities." |
+| 8 The final question | 1:49–2:01 | On a rooftop over the recovering city, with your balance hologram, the camera pulls back → freeze-frame: "WOULD YOU WANT TO BE THE ONLY RICH PERSON ON EARTH?" → "WHAT WOULD YOU DO?" → a newsreel title card: FictionalEngineer, "Question reality. Explore possibilities." |
 
 ## Economic accuracy notes
 - The scenario is a fictional worldwide collapse in other people's balances. The film doesn't call it deflation or inflation.

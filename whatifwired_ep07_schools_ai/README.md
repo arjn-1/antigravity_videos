@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 07: What If Schools Disappeared and AI Taught Everyone?
+# FictionalEngineer — Ep. 07: What If Schools Disappeared and AI Taught Everyone?
 
 A 53.3-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Crayon Book** style (Style 10 from `deenukhan/animation-styles`). Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -36,7 +36,7 @@ The drawing engine in `src/crayon/` adapts the Style 10 reference implementation
 | 3 Education changes forever | 16.7–24.6 s | A crayon world map where schools rub out and glowing screens pop up → students learning in a bedroom, a garden and a library → a big AI brain linking to them → mid-video hook "BUT CAN AI REALLY REPLACE SCHOOL?" |
 | 4 What students could lose | 24.6–35.1 s | An empty playground, a swing and a lone football → empty desks and a child alone with a tablet → faded memories of friends, teamwork and a teacher's help → "NO CLASSROOMS. NO REAL-LIFE SCHOOL COMMUNITY?" → the robot tries to read a sad child's face, and a big question mark appears |
 | 5 The biggest danger | 35.1–44.2 s | The robot teaches "2 + 2 = 5" with an error face and a giant red "?" → "AI IS POWERFUL. BUT NOT PERFECT." → a student with no Wi-Fi looking at a glowing classroom out of reach → a split page and a tilted seesaw → a library, a helper and a shared tablet level it again |
-| 6 The future of learning | 44.2–53.3 s | The classroom returns: kids paint, build a robot, experiment, with AI helpers → a human teacher and the robot side by side, high-fiving → "AI TEACHERS OR HUMAN TEACHERS?" → a crayon Earth circled by books, computers and children → the notebook cover slams shut → the WhatIfWired card |
+| 6 The future of learning | 44.2–53.3 s | The classroom returns: kids paint, build a robot, experiment, with AI helpers → a human teacher and the robot side by side, high-fiving → "AI TEACHERS OR HUMAN TEACHERS?" → a crayon Earth circled by books, computers and children → the notebook cover slams shut → the FictionalEngineer card |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 16–17 dB above each of the other layers.

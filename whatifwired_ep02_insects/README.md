@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 02: What If All Insects Disappeared From Earth?
+# FictionalEngineer — Ep. 02: What If All Insects Disappeared From Earth?
 
 A 53.8-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`). It is built on the same pop-up book engine as Episode 01: cardstock layers stand up in CSS 3D, with cream die-cut edges, fold lines, drop shadows and paper grain. Everything is drawn in code. No stock footage or image/video AI was used.
 
@@ -25,7 +25,7 @@ The production brief is in `BRIEF.md`.
 | 3 Mid hook | 19.2–21.8 s | A bird and a frog search an empty forest → the food-chain pyramid: its insect layer peels away and every layer above falls → "AND THE FOOD CHAIN STARTS COLLAPSING!" |
 | 4 Nature falls apart | 21.8–36.7 s | Bird, frog, bat, hedgehog and lizard searching (question marks) → a thinning flock, a row of frogs and a crashing graph → dead leaves pile up, the nutrient-cycle ring slows and greys → zoom-out over a sick forest |
 | 5 Big twist | 36.7–47.3 s | A dinner table emptying while the price tag climbs → "HUMANITY WOULD FEEL IT TOO." → the farmer by damaged crops, where only wind-pollinated grain survives → the paper Earth getting damaged |
-| 6 Ending | 47.3–53.8 s | One flower alone, with a butterfly's outline that fades → "A WORLD WITHOUT INSECTS." → zoom out to Earth, the book closes → the WhatIfWired card and tagline |
+| 6 Ending | 47.3–53.8 s | One flower alone, with a butterfly's outline that fades → "A WORLD WITHOUT INSECTS." → zoom out to Earth, the book closes → the FictionalEngineer card and tagline |
 
 ## Audio
 Everything is synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. There are three layers. During narration, the music sits about 10 dB below the voice and the sound effects about 9 dB below.
