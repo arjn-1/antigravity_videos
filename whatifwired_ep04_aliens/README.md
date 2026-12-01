@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 04: What If Aliens Invaded Earth?
+# FictionalEngineer — Ep. 04: What If Aliens Invaded Earth?
 
 A 51.6-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`). It is built on the same pop-up book engine as Episodes 01–03. Everything is drawn in code, with no stock footage or image/video AI.
 
@@ -31,7 +31,7 @@ None of these copy an existing film or game design. The nations and flags in Sce
 | 3 First contact | 16.7–23.5 s | A blue beam descends and the three-eyed envoy appears inside it, watched from a distance → "BUT WHAT DO THEY REALLY WANT?" → the lab: monitors, a communication wave from the dish to the ship; the screens turn red for "conquer"; a beam lifts a piece of our planet for "take something" |
 | 4 Biggest test | 23.5–35.0 s | A divided globe with fictional flags and forces → borders and flags fold away; leaders gather at one table → "HUMANITY MUST UNITE!" → satellites, radar and a blueprint of the unknown technology → tiny Earth tech next to the enormous ship, which raises a hexagonal shield; question marks |
 | 5 Terrifying possibility | 35.0–44.5 s | The fleet circling Earth freezes; the mothership's iris opens and a signal travels down → "WE MAY NOT UNDERSTAND THEIR INTENTIONS." → one person alone under the sky → the fleet reflected in their eye (red on "war") → darkness with only the ship's lights |
-| 6 Ending | 44.5–51.6 s | Earth surrounded, with a tiny person on top → "WOULD HUMANITY SURVIVE?" → zoom out to the whole solar system, the book closes → the WhatIfWired card and tagline |
+| 6 Ending | 44.5–51.6 s | Earth surrounded, with a tiny person on top → "WOULD HUMANITY SURVIVE?" → zoom out to the whole solar system, the book closes → the FictionalEngineer card and tagline |
 
 ## Audio
 Three separate layers, all synthesised by `scripts/generate_audio_mix.py`, so there are no samples and nothing to license. While the narrator speaks, the voice is about 10–11 dB above each of the other layers.
