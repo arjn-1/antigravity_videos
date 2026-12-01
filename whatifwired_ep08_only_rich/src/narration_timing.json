@@ -1,0 +1,2327 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 121.238,
+ "frames": 3638,
+ "scenes": {
+  "S1": {
+   "start": 0.35,
+   "end": 14.862
+  },
+  "S2": {
+   "start": 14.862,
+   "end": 31.13
+  },
+  "S3": {
+   "start": 31.13,
+   "end": 45.041
+  },
+  "S4": {
+   "start": 45.041,
+   "end": 63.345
+  },
+  "S5": {
+   "start": 63.345,
+   "end": 78.641
+  },
+  "S6": {
+   "start": 78.641,
+   "end": 121.238
+  },
+  "S7": {
+   "start": 93.94,
+   "end": 109.304
+  },
+  "S8": {
+   "start": 109.304,
+   "end": 117.838
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if you woke up tomorrow and discovered that almost everyone on Earth had lost their money...",
+   "start": 0.35,
+   "end": 5.611,
+   "words": [
+    {
+     "w": "What",
+     "s": 0.35,
+     "e": 0.632
+    },
+    {
+     "w": "if",
+     "s": 0.632,
+     "e": 0.812
+    },
+    {
+     "w": "you",
+     "s": 0.812,
+     "e": 1.043
+    },
+    {
+     "w": "woke",
+     "s": 1.043,
+     "e": 1.325
+    },
+    {
+     "w": "up",
+     "s": 1.325,
+     "e": 1.556
+    },
+    {
+     "w": "tomorrow",
+     "s": 1.556,
+     "e": 1.992
+    },
+    {
+     "w": "and",
+     "s": 1.992,
+     "e": 2.223
+    },
+    {
+     "w": "discovered",
+     "s": 2.223,
+     "e": 2.814
+    },
+    {
+     "w": "that",
+     "s": 2.814,
+     "e": 3.044
+    },
+    {
+     "w": "almost",
+     "s": 3.044,
+     "e": 3.481
+    },
+    {
+     "w": "everyone",
+     "s": 3.481,
+     "e": 3.968
+    },
+    {
+     "w": "on",
+     "s": 3.968,
+     "e": 4.199
+    },
+    {
+     "w": "Earth",
+     "s": 4.199,
+     "e": 4.482
+    },
+    {
+     "w": "had",
+     "s": 4.482,
+     "e": 4.713
+    },
+    {
+     "w": "lost",
+     "s": 4.713,
+     "e": 5.046
+    },
+    {
+     "w": "their",
+     "s": 5.046,
+     "e": 5.277
+    },
+    {
+     "w": "money",
+     "s": 5.277,
+     "e": 5.611
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you woke up tomorrow",
+     "s": 0.35,
+     "e": 1.992
+    },
+    {
+     "text": "and discovered that",
+     "s": 1.992,
+     "e": 3.044
+    },
+    {
+     "text": "almost everyone on Earth",
+     "s": 3.044,
+     "e": 4.482
+    },
+    {
+     "text": "had {LOST THEIR MONEY...}",
+     "s": 4.482,
+     "e": 5.611
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "everyone except you?",
+   "start": 5.961,
+   "end": 7.28,
+   "words": [
+    {
+     "w": "everyone",
+     "s": 5.961,
+     "e": 6.518
+    },
+    {
+     "w": "except",
+     "s": 6.518,
+     "e": 7.016
+    },
+    {
+     "w": "you",
+     "s": 7.016,
+     "e": 7.28
+    }
+   ],
+   "chunks": [
+    {
+     "text": "everyone {EXCEPT YOU?}",
+     "s": 5.961,
+     "e": 7.28
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Your bank balance is untouched.",
+   "start": 7.93,
+   "end": 9.752,
+   "words": [
+    {
+     "w": "Your",
+     "s": 7.93,
+     "e": 8.182
+    },
+    {
+     "w": "bank",
+     "s": 8.182,
+     "e": 8.546
+    },
+    {
+     "w": "balance",
+     "s": 8.546,
+     "e": 9.023
+    },
+    {
+     "w": "is",
+     "s": 9.023,
+     "e": 9.219
+    },
+    {
+     "w": "untouched",
+     "s": 9.219,
+     "e": 9.752
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your bank balance",
+     "s": 7.93,
+     "e": 9.023
+    },
+    {
+     "text": "is {UNTOUCHED.}",
+     "s": 9.023,
+     "e": 9.752
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Suddenly, you're one of the richest people alive.",
+   "start": 10.052,
+   "end": 12.694,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 10.052,
+     "e": 10.602
+    },
+    {
+     "w": "you're",
+     "s": 10.832,
+     "e": 11.044
+    },
+    {
+     "w": "one",
+     "s": 11.044,
+     "e": 11.303
+    },
+    {
+     "w": "of",
+     "s": 11.303,
+     "e": 11.468
+    },
+    {
+     "w": "the",
+     "s": 11.468,
+     "e": 11.633
+    },
+    {
+     "w": "richest",
+     "s": 11.633,
+     "e": 12.034
+    },
+    {
+     "w": "people",
+     "s": 12.034,
+     "e": 12.388
+    },
+    {
+     "w": "alive",
+     "s": 12.388,
+     "e": 12.694
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, you're one",
+     "s": 10.052,
+     "e": 11.303
+    },
+    {
+     "text": "of the {RICHEST PEOPLE} alive.",
+     "s": 11.303,
+     "e": 12.694
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "Sounds amazing, right?",
+   "start": 12.994,
+   "end": 14.262,
+   "words": [
+    {
+     "w": "Sounds",
+     "s": 12.994,
+     "e": 13.436
+    },
+    {
+     "w": "amazing",
+     "s": 13.436,
+     "e": 13.938
+    },
+    {
+     "w": "right",
+     "s": 13.938,
+     "e": 14.262
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sounds {AMAZING,} right?",
+     "s": 12.994,
+     "e": 14.262
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Your savings, investments and bank balance are still there.",
+   "start": 14.862,
+   "end": 18.154,
+   "words": [
+    {
+     "w": "Your",
+     "s": 14.862,
+     "e": 15.121
+    },
+    {
+     "w": "savings",
+     "s": 15.121,
+     "e": 15.612
+    },
+    {
+     "w": "investments",
+     "s": 15.902,
+     "e": 16.542
+    },
+    {
+     "w": "and",
+     "s": 16.542,
+     "e": 16.755
+    },
+    {
+     "w": "bank",
+     "s": 16.755,
+     "e": 17.064
+    },
+    {
+     "w": "balance",
+     "s": 17.064,
+     "e": 17.467
+    },
+    {
+     "w": "are",
+     "s": 17.467,
+     "e": 17.633
+    },
+    {
+     "w": "still",
+     "s": 17.633,
+     "e": 17.941
+    },
+    {
+     "w": "there",
+     "s": 17.941,
+     "e": 18.154
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your savings, investments",
+     "s": 14.862,
+     "e": 16.542
+    },
+    {
+     "text": "and bank balance",
+     "s": 16.542,
+     "e": 17.467
+    },
+    {
+     "text": "are {STILL THERE.}",
+     "s": 17.467,
+     "e": 18.154
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Other people's money has practically disappeared.",
+   "start": 18.404,
+   "end": 21.26,
+   "words": [
+    {
+     "w": "Other",
+     "s": 18.404,
+     "e": 18.775
+    },
+    {
+     "w": "people's",
+     "s": 18.775,
+     "e": 19.261
+    },
+    {
+     "w": "money",
+     "s": 19.261,
+     "e": 19.632
+    },
+    {
+     "w": "has",
+     "s": 19.632,
+     "e": 19.889
+    },
+    {
+     "w": "practically",
+     "s": 19.889,
+     "e": 20.603
+    },
+    {
+     "w": "disappeared",
+     "s": 20.603,
+     "e": 21.26
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Other people's money",
+     "s": 18.404,
+     "e": 19.632
+    },
+    {
+     "text": "has practically {DISAPPEARED.}",
+     "s": 19.632,
+     "e": 21.26
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "You look at your account again... and again.",
+   "start": 21.61,
+   "end": 23.886,
+   "words": [
+    {
+     "w": "You",
+     "s": 21.61,
+     "e": 21.807
+    },
+    {
+     "w": "look",
+     "s": 21.807,
+     "e": 22.048
+    },
+    {
+     "w": "at",
+     "s": 22.048,
+     "e": 22.201
+    },
+    {
+     "w": "your",
+     "s": 22.201,
+     "e": 22.398
+    },
+    {
+     "w": "account",
+     "s": 22.398,
+     "e": 22.726
+    },
+    {
+     "w": "again",
+     "s": 22.726,
+     "e": 23.01
+    },
+    {
+     "w": "and",
+     "s": 23.27,
+     "e": 23.522
+    },
+    {
+     "w": "again",
+     "s": 23.522,
+     "e": 23.886
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You look at your account",
+     "s": 21.61,
+     "e": 22.726
+    },
+    {
+     "text": "again... and again.",
+     "s": 22.726,
+     "e": 23.886
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "It's real!",
+   "start": 24.186,
+   "end": 24.982,
+   "words": [
+    {
+     "w": "It's",
+     "s": 24.186,
+     "e": 24.512
+    },
+    {
+     "w": "real",
+     "s": 24.512,
+     "e": 24.982
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{IT'S REAL!}",
+     "s": 24.186,
+     "e": 24.982
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "You could buy luxury cars, dream houses and almost anything you've ever wanted.",
+   "start": 25.332,
+   "end": 30.28,
+   "words": [
+    {
+     "w": "You",
+     "s": 25.332,
+     "e": 25.565
+    },
+    {
+     "w": "could",
+     "s": 25.565,
+     "e": 25.798
+    },
+    {
+     "w": "buy",
+     "s": 25.798,
+     "e": 26.032
+    },
+    {
+     "w": "luxury",
+     "s": 26.032,
+     "e": 26.524
+    },
+    {
+     "w": "cars",
+     "s": 26.524,
+     "e": 26.862
+    },
+    {
+     "w": "dream",
+     "s": 27.132,
+     "e": 27.497
+    },
+    {
+     "w": "houses",
+     "s": 27.497,
+     "e": 27.919
+    },
+    {
+     "w": "and",
+     "s": 27.919,
+     "e": 28.172
+    },
+    {
+     "w": "almost",
+     "s": 28.172,
+     "e": 28.65
+    },
+    {
+     "w": "anything",
+     "s": 28.65,
+     "e": 29.184
+    },
+    {
+     "w": "you've",
+     "s": 29.184,
+     "e": 29.437
+    },
+    {
+     "w": "ever",
+     "s": 29.437,
+     "e": 29.802
+    },
+    {
+     "w": "wanted",
+     "s": 29.802,
+     "e": 30.28
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could buy {LUXURY CARS,}",
+     "s": 25.332,
+     "e": 26.862
+    },
+    {
+     "text": "{DREAM HOUSES}",
+     "s": 27.132,
+     "e": 27.919
+    },
+    {
+     "text": "and almost anything",
+     "s": 27.919,
+     "e": 29.184
+    },
+    {
+     "text": "you've ever wanted.",
+     "s": 29.184,
+     "e": 30.28
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "But then you step outside.",
+   "start": 31.13,
+   "end": 32.608,
+   "words": [
+    {
+     "w": "But",
+     "s": 31.13,
+     "e": 31.396
+    },
+    {
+     "w": "then",
+     "s": 31.396,
+     "e": 31.663
+    },
+    {
+     "w": "you",
+     "s": 31.663,
+     "e": 31.881
+    },
+    {
+     "w": "step",
+     "s": 31.881,
+     "e": 32.196
+    },
+    {
+     "w": "outside",
+     "s": 32.196,
+     "e": 32.608
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But then",
+     "s": 31.13,
+     "e": 31.663
+    },
+    {
+     "text": "you {STEP OUTSIDE.}",
+     "s": 31.663,
+     "e": 32.608
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "The car showroom is closed.",
+   "start": 33.058,
+   "end": 34.681,
+   "words": [
+    {
+     "w": "The",
+     "s": 33.058,
+     "e": 33.257
+    },
+    {
+     "w": "car",
+     "s": 33.257,
+     "e": 33.571
+    },
+    {
+     "w": "showroom",
+     "s": 33.571,
+     "e": 34.055
+    },
+    {
+     "w": "is",
+     "s": 34.055,
+     "e": 34.254
+    },
+    {
+     "w": "closed",
+     "s": 34.254,
+     "e": 34.681
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The car showroom",
+     "s": 33.058,
+     "e": 34.055
+    },
+    {
+     "text": "is {CLOSED.}",
+     "s": 34.055,
+     "e": 34.681
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Restaurants are struggling.",
+   "start": 34.881,
+   "end": 36.369,
+   "words": [
+    {
+     "w": "Restaurants",
+     "s": 34.881,
+     "e": 35.557
+    },
+    {
+     "w": "are",
+     "s": 35.557,
+     "e": 35.747
+    },
+    {
+     "w": "struggling",
+     "s": 35.747,
+     "e": 36.369
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Restaurants",
+     "s": 34.881,
+     "e": 35.557
+    },
+    {
+     "text": "are {STRUGGLING.}",
+     "s": 35.557,
+     "e": 36.369
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Shops have empty shelves.",
+   "start": 36.569,
+   "end": 38.028,
+   "words": [
+    {
+     "w": "Shops",
+     "s": 36.569,
+     "e": 36.933
+    },
+    {
+     "w": "have",
+     "s": 36.933,
+     "e": 37.186
+    },
+    {
+     "w": "empty",
+     "s": 37.186,
+     "e": 37.607
+    },
+    {
+     "w": "shelves",
+     "s": 37.607,
+     "e": 38.028
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Shops have",
+     "s": 36.569,
+     "e": 37.186
+    },
+    {
+     "text": "{EMPTY SHELVES.}",
+     "s": 37.186,
+     "e": 38.028
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Why?",
+   "start": 38.428,
+   "end": 38.995,
+   "words": [
+    {
+     "w": "Why",
+     "s": 38.428,
+     "e": 38.995
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHY?}",
+     "s": 38.428,
+     "e": 38.995
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Because the people who make, transport and sell these products have also lost their money.",
+   "start": 39.395,
+   "end": 44.391,
+   "words": [
+    {
+     "w": "Because",
+     "s": 39.395,
+     "e": 39.721
+    },
+    {
+     "w": "the",
+     "s": 39.721,
+     "e": 39.874
+    },
+    {
+     "w": "people",
+     "s": 39.874,
+     "e": 40.2
+    },
+    {
+     "w": "who",
+     "s": 40.2,
+     "e": 40.396
+    },
+    {
+     "w": "make",
+     "s": 40.396,
+     "e": 40.635
+    },
+    {
+     "w": "transport",
+     "s": 41.065,
+     "e": 41.686
+    },
+    {
+     "w": "and",
+     "s": 41.686,
+     "e": 41.909
+    },
+    {
+     "w": "sell",
+     "s": 41.909,
+     "e": 42.182
+    },
+    {
+     "w": "these",
+     "s": 42.182,
+     "e": 42.405
+    },
+    {
+     "w": "products",
+     "s": 42.405,
+     "e": 42.976
+    },
+    {
+     "w": "have",
+     "s": 42.976,
+     "e": 43.2
+    },
+    {
+     "w": "also",
+     "s": 43.2,
+     "e": 43.522
+    },
+    {
+     "w": "lost",
+     "s": 43.522,
+     "e": 43.845
+    },
+    {
+     "w": "their",
+     "s": 43.845,
+     "e": 44.068
+    },
+    {
+     "w": "money",
+     "s": 44.068,
+     "e": 44.391
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Because the people",
+     "s": 39.395,
+     "e": 40.2
+    },
+    {
+     "text": "who make, transport",
+     "s": 40.2,
+     "e": 41.686
+    },
+    {
+     "text": "and sell these products",
+     "s": 41.686,
+     "e": 42.976
+    },
+    {
+     "text": "have {ALSO LOST} their money.",
+     "s": 42.976,
+     "e": 44.391
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Factories stop producing.",
+   "start": 45.041,
+   "end": 46.556,
+   "words": [
+    {
+     "w": "Factories",
+     "s": 45.041,
+     "e": 45.62
+    },
+    {
+     "w": "stop",
+     "s": 45.62,
+     "e": 45.978
+    },
+    {
+     "w": "producing",
+     "s": 45.978,
+     "e": 46.556
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FACTORIES} stop producing.",
+     "s": 45.041,
+     "e": 46.556
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Drivers cannot afford fuel.",
+   "start": 46.756,
+   "end": 48.517,
+   "words": [
+    {
+     "w": "Drivers",
+     "s": 46.756,
+     "e": 47.279
+    },
+    {
+     "w": "cannot",
+     "s": 47.279,
+     "e": 47.691
+    },
+    {
+     "w": "afford",
+     "s": 47.691,
+     "e": 48.104
+    },
+    {
+     "w": "fuel",
+     "s": 48.104,
+     "e": 48.517
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{DRIVERS} cannot afford fuel.",
+     "s": 46.756,
+     "e": 48.517
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Workers cannot pay rent.",
+   "start": 48.717,
+   "end": 50.265,
+   "words": [
+    {
+     "w": "Workers",
+     "s": 48.717,
+     "e": 49.242
+    },
+    {
+     "w": "cannot",
+     "s": 49.242,
+     "e": 49.657
+    },
+    {
+     "w": "pay",
+     "s": 49.657,
+     "e": 49.906
+    },
+    {
+     "w": "rent",
+     "s": 49.906,
+     "e": 50.265
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WORKERS} cannot pay rent.",
+     "s": 48.717,
+     "e": 50.265
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Farmers struggle to buy supplies.",
+   "start": 50.465,
+   "end": 52.461,
+   "words": [
+    {
+     "w": "Farmers",
+     "s": 50.465,
+     "e": 50.999
+    },
+    {
+     "w": "struggle",
+     "s": 50.999,
+     "e": 51.533
+    },
+    {
+     "w": "to",
+     "s": 51.533,
+     "e": 51.73
+    },
+    {
+     "w": "buy",
+     "s": 51.73,
+     "e": 51.983
+    },
+    {
+     "w": "supplies",
+     "s": 51.983,
+     "e": 52.461
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FARMERS} struggle",
+     "s": 50.465,
+     "e": 51.533
+    },
+    {
+     "text": "to buy supplies.",
+     "s": 51.533,
+     "e": 52.461
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "And suddenly, your biggest problem isn't how much money you have.",
+   "start": 52.911,
+   "end": 56.689,
+   "words": [
+    {
+     "w": "And",
+     "s": 52.911,
+     "e": 53.127
+    },
+    {
+     "w": "suddenly",
+     "s": 53.127,
+     "e": 53.581
+    },
+    {
+     "w": "your",
+     "s": 53.961,
+     "e": 54.182
+    },
+    {
+     "w": "biggest",
+     "s": 54.182,
+     "e": 54.6
+    },
+    {
+     "w": "problem",
+     "s": 54.6,
+     "e": 55.067
+    },
+    {
+     "w": "isn't",
+     "s": 55.067,
+     "e": 55.436
+    },
+    {
+     "w": "how",
+     "s": 55.436,
+     "e": 55.657
+    },
+    {
+     "w": "much",
+     "s": 55.657,
+     "e": 55.927
+    },
+    {
+     "w": "money",
+     "s": 55.927,
+     "e": 56.247
+    },
+    {
+     "w": "you",
+     "s": 56.247,
+     "e": 56.468
+    },
+    {
+     "w": "have",
+     "s": 56.468,
+     "e": 56.689
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And suddenly,",
+     "s": 52.911,
+     "e": 53.581
+    },
+    {
+     "text": "your {BIGGEST PROBLEM}",
+     "s": 53.961,
+     "e": 55.067
+    },
+    {
+     "text": "isn't how much",
+     "s": 55.067,
+     "e": 55.927
+    },
+    {
+     "text": "money you have.",
+     "s": 55.927,
+     "e": 56.689
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "It's that the economy around you is breaking down.",
+   "start": 56.939,
+   "end": 59.723,
+   "words": [
+    {
+     "w": "It's",
+     "s": 56.939,
+     "e": 57.182
+    },
+    {
+     "w": "that",
+     "s": 57.182,
+     "e": 57.425
+    },
+    {
+     "w": "the",
+     "s": 57.425,
+     "e": 57.615
+    },
+    {
+     "w": "economy",
+     "s": 57.615,
+     "e": 58.128
+    },
+    {
+     "w": "around",
+     "s": 58.128,
+     "e": 58.533
+    },
+    {
+     "w": "you",
+     "s": 58.533,
+     "e": 58.777
+    },
+    {
+     "w": "is",
+     "s": 58.777,
+     "e": 58.966
+    },
+    {
+     "w": "breaking",
+     "s": 58.966,
+     "e": 59.425
+    },
+    {
+     "w": "down",
+     "s": 59.425,
+     "e": 59.723
+    }
+   ],
+   "chunks": [
+    {
+     "text": "It's that the economy",
+     "s": 56.939,
+     "e": 58.128
+    },
+    {
+     "text": "around you",
+     "s": 58.128,
+     "e": 58.777
+    },
+    {
+     "text": "is {BREAKING DOWN.}",
+     "s": 58.777,
+     "e": 59.723
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "And the next problem is even worse...",
+   "start": 60.373,
+   "end": 62.445,
+   "words": [
+    {
+     "w": "And",
+     "s": 60.373,
+     "e": 60.597
+    },
+    {
+     "w": "the",
+     "s": 60.597,
+     "e": 60.772
+    },
+    {
+     "w": "next",
+     "s": 60.772,
+     "e": 61.147
+    },
+    {
+     "w": "problem",
+     "s": 61.147,
+     "e": 61.621
+    },
+    {
+     "w": "is",
+     "s": 61.621,
+     "e": 61.796
+    },
+    {
+     "w": "even",
+     "s": 61.796,
+     "e": 62.12
+    },
+    {
+     "w": "worse",
+     "s": 62.12,
+     "e": 62.445
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And the next problem",
+     "s": 60.373,
+     "e": 61.621
+    },
+    {
+     "text": "is {EVEN WORSE...}",
+     "s": 61.621,
+     "e": 62.445
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "You might have more money than entire companies.",
+   "start": 63.345,
+   "end": 65.994,
+   "words": [
+    {
+     "w": "You",
+     "s": 63.345,
+     "e": 63.583
+    },
+    {
+     "w": "might",
+     "s": 63.583,
+     "e": 63.875
+    },
+    {
+     "w": "have",
+     "s": 63.875,
+     "e": 64.113
+    },
+    {
+     "w": "more",
+     "s": 64.113,
+     "e": 64.405
+    },
+    {
+     "w": "money",
+     "s": 64.405,
+     "e": 64.749
+    },
+    {
+     "w": "than",
+     "s": 64.749,
+     "e": 64.987
+    },
+    {
+     "w": "entire",
+     "s": 64.987,
+     "e": 65.438
+    },
+    {
+     "w": "companies",
+     "s": 65.438,
+     "e": 65.994
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You might have",
+     "s": 63.345,
+     "e": 64.113
+    },
+    {
+     "text": "more money than",
+     "s": 64.113,
+     "e": 64.987
+    },
+    {
+     "text": "{ENTIRE COMPANIES.}",
+     "s": 64.987,
+     "e": 65.994
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "But money only works when people trust it, businesses operate and goods are available.",
+   "start": 66.294,
+   "end": 71.559,
+   "words": [
+    {
+     "w": "But",
+     "s": 66.294,
+     "e": 66.529
+    },
+    {
+     "w": "money",
+     "s": 66.529,
+     "e": 66.807
+    },
+    {
+     "w": "only",
+     "s": 66.807,
+     "e": 67.086
+    },
+    {
+     "w": "works",
+     "s": 67.086,
+     "e": 67.407
+    },
+    {
+     "w": "when",
+     "s": 67.407,
+     "e": 67.642
+    },
+    {
+     "w": "people",
+     "s": 67.642,
+     "e": 67.963
+    },
+    {
+     "w": "trust",
+     "s": 67.963,
+     "e": 68.284
+    },
+    {
+     "w": "it",
+     "s": 68.284,
+     "e": 68.434
+    },
+    {
+     "w": "businesses",
+     "s": 68.924,
+     "e": 69.539
+    },
+    {
+     "w": "operate",
+     "s": 69.539,
+     "e": 70.095
+    },
+    {
+     "w": "and",
+     "s": 70.095,
+     "e": 70.359
+    },
+    {
+     "w": "goods",
+     "s": 70.359,
+     "e": 70.739
+    },
+    {
+     "w": "are",
+     "s": 70.739,
+     "e": 70.944
+    },
+    {
+     "w": "available",
+     "s": 70.944,
+     "e": 71.559
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But money only works",
+     "s": 66.294,
+     "e": 67.407
+    },
+    {
+     "text": "when {PEOPLE TRUST IT,}",
+     "s": 67.407,
+     "e": 68.434
+    },
+    {
+     "text": "businesses operate",
+     "s": 68.924,
+     "e": 70.095
+    },
+    {
+     "text": "and goods are available.",
+     "s": 70.095,
+     "e": 71.559
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "If the financial system freezes, your massive bank balance might not help as much as you imagined.",
+   "start": 71.859,
+   "end": 77.891,
+   "words": [
+    {
+     "w": "If",
+     "s": 71.859,
+     "e": 72.047
+    },
+    {
+     "w": "the",
+     "s": 72.047,
+     "e": 72.234
+    },
+    {
+     "w": "financial",
+     "s": 72.234,
+     "e": 72.797
+    },
+    {
+     "w": "system",
+     "s": 72.797,
+     "e": 73.253
+    },
+    {
+     "w": "freezes",
+     "s": 73.253,
+     "e": 73.709
+    },
+    {
+     "w": "your",
+     "s": 74.169,
+     "e": 74.405
+    },
+    {
+     "w": "massive",
+     "s": 74.405,
+     "e": 74.798
+    },
+    {
+     "w": "bank",
+     "s": 74.798,
+     "e": 75.139
+    },
+    {
+     "w": "balance",
+     "s": 75.139,
+     "e": 75.584
+    },
+    {
+     "w": "might",
+     "s": 75.584,
+     "e": 75.873
+    },
+    {
+     "w": "not",
+     "s": 75.873,
+     "e": 76.161
+    },
+    {
+     "w": "help",
+     "s": 76.161,
+     "e": 76.502
+    },
+    {
+     "w": "as",
+     "s": 76.502,
+     "e": 76.685
+    },
+    {
+     "w": "much",
+     "s": 76.685,
+     "e": 76.973
+    },
+    {
+     "w": "as",
+     "s": 76.973,
+     "e": 77.157
+    },
+    {
+     "w": "you",
+     "s": 77.157,
+     "e": 77.393
+    },
+    {
+     "w": "imagined",
+     "s": 77.393,
+     "e": 77.891
+    }
+   ],
+   "chunks": [
+    {
+     "text": "If the financial system",
+     "s": 71.859,
+     "e": 73.253
+    },
+    {
+     "text": "{FREEZES,}",
+     "s": 73.253,
+     "e": 73.709
+    },
+    {
+     "text": "your massive bank balance",
+     "s": 74.169,
+     "e": 75.584
+    },
+    {
+     "text": "might not help",
+     "s": 75.584,
+     "e": 76.502
+    },
+    {
+     "text": "as much as you imagined.",
+     "s": 76.502,
+     "e": 77.891
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Now imagine something different.",
+   "start": 78.641,
+   "end": 80.496,
+   "words": [
+    {
+     "w": "Now",
+     "s": 78.641,
+     "e": 78.894
+    },
+    {
+     "w": "imagine",
+     "s": 78.894,
+     "e": 79.372
+    },
+    {
+     "w": "something",
+     "s": 79.372,
+     "e": 79.906
+    },
+    {
+     "w": "different",
+     "s": 79.906,
+     "e": 80.496
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Now imagine",
+     "s": 78.641,
+     "e": 79.372
+    },
+    {
+     "text": "something {DIFFERENT.}",
+     "s": 79.372,
+     "e": 80.496
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Your money could help pay workers, restart factories, deliver food and rebuild businesses.",
+   "start": 80.846,
+   "end": 86.581,
+   "words": [
+    {
+     "w": "Your",
+     "s": 80.846,
+     "e": 81.061
+    },
+    {
+     "w": "money",
+     "s": 81.061,
+     "e": 81.371
+    },
+    {
+     "w": "could",
+     "s": 81.371,
+     "e": 81.586
+    },
+    {
+     "w": "help",
+     "s": 81.586,
+     "e": 81.897
+    },
+    {
+     "w": "pay",
+     "s": 81.897,
+     "e": 82.112
+    },
+    {
+     "w": "workers",
+     "s": 82.112,
+     "e": 82.566
+    },
+    {
+     "w": "restart",
+     "s": 82.886,
+     "e": 83.451
+    },
+    {
+     "w": "factories",
+     "s": 83.451,
+     "e": 84.076
+    },
+    {
+     "w": "deliver",
+     "s": 84.376,
+     "e": 84.92
+    },
+    {
+     "w": "food",
+     "s": 84.92,
+     "e": 85.235
+    },
+    {
+     "w": "and",
+     "s": 85.235,
+     "e": 85.493
+    },
+    {
+     "w": "rebuild",
+     "s": 85.493,
+     "e": 85.98
+    },
+    {
+     "w": "businesses",
+     "s": 85.98,
+     "e": 86.581
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your money could help",
+     "s": 80.846,
+     "e": 81.897
+    },
+    {
+     "text": "{PAY WORKERS,}",
+     "s": 81.897,
+     "e": 82.566
+    },
+    {
+     "text": "{RESTART FACTORIES,}",
+     "s": 82.886,
+     "e": 84.076
+    },
+    {
+     "text": "{DELIVER FOOD}",
+     "s": 84.376,
+     "e": 85.235
+    },
+    {
+     "text": "and {REBUILD BUSINESSES.}",
+     "s": 85.235,
+     "e": 86.581
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "You wouldn't just be the richest person alive.",
+   "start": 86.881,
+   "end": 89.274,
+   "words": [
+    {
+     "w": "You",
+     "s": 86.881,
+     "e": 87.097
+    },
+    {
+     "w": "wouldn't",
+     "s": 87.097,
+     "e": 87.504
+    },
+    {
+     "w": "just",
+     "s": 87.504,
+     "e": 87.815
+    },
+    {
+     "w": "be",
+     "s": 87.815,
+     "e": 87.982
+    },
+    {
+     "w": "the",
+     "s": 87.982,
+     "e": 88.15
+    },
+    {
+     "w": "richest",
+     "s": 88.15,
+     "e": 88.556
+    },
+    {
+     "w": "person",
+     "s": 88.556,
+     "e": 88.963
+    },
+    {
+     "w": "alive",
+     "s": 88.963,
+     "e": 89.274
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You wouldn't just be",
+     "s": 86.881,
+     "e": 87.982
+    },
+    {
+     "text": "the richest person alive.",
+     "s": 87.982,
+     "e": 89.274
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "You could become one of the most important people on the planet.",
+   "start": 89.474,
+   "end": 93.09,
+   "words": [
+    {
+     "w": "You",
+     "s": 89.474,
+     "e": 89.703
+    },
+    {
+     "w": "could",
+     "s": 89.703,
+     "e": 89.932
+    },
+    {
+     "w": "become",
+     "s": 89.932,
+     "e": 90.314
+    },
+    {
+     "w": "one",
+     "s": 90.314,
+     "e": 90.595
+    },
+    {
+     "w": "of",
+     "s": 90.595,
+     "e": 90.773
+    },
+    {
+     "w": "the",
+     "s": 90.773,
+     "e": 90.951
+    },
+    {
+     "w": "most",
+     "s": 90.951,
+     "e": 91.282
+    },
+    {
+     "w": "important",
+     "s": 91.282,
+     "e": 91.868
+    },
+    {
+     "w": "people",
+     "s": 91.868,
+     "e": 92.25
+    },
+    {
+     "w": "on",
+     "s": 92.25,
+     "e": 92.479
+    },
+    {
+     "w": "the",
+     "s": 92.479,
+     "e": 92.657
+    },
+    {
+     "w": "planet",
+     "s": 92.657,
+     "e": 93.09
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could become one",
+     "s": 89.474,
+     "e": 90.595
+    },
+    {
+     "text": "of the {MOST IMPORTANT PEOPLE}",
+     "s": 90.595,
+     "e": 92.25
+    },
+    {
+     "text": "on the planet.",
+     "s": 92.25,
+     "e": 93.09
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "But there's one final twist.",
+   "start": 93.94,
+   "end": 95.668,
+   "words": [
+    {
+     "w": "But",
+     "s": 93.94,
+     "e": 94.242
+    },
+    {
+     "w": "there's",
+     "s": 94.242,
+     "e": 94.544
+    },
+    {
+     "w": "one",
+     "s": 94.544,
+     "e": 94.845
+    },
+    {
+     "w": "final",
+     "s": 94.845,
+     "e": 95.257
+    },
+    {
+     "w": "twist",
+     "s": 95.257,
+     "e": 95.668
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there's one",
+     "s": 93.94,
+     "e": 94.845
+    },
+    {
+     "text": "{FINAL TWIST.}",
+     "s": 94.845,
+     "e": 95.668
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "Governments and financial institutions might have to redesign the monetary system.",
+   "start": 96.318,
+   "end": 101.381,
+   "words": [
+    {
+     "w": "Governments",
+     "s": 96.318,
+     "e": 97.073
+    },
+    {
+     "w": "and",
+     "s": 97.073,
+     "e": 97.325
+    },
+    {
+     "w": "financial",
+     "s": 97.325,
+     "e": 97.912
+    },
+    {
+     "w": "institutions",
+     "s": 97.912,
+     "e": 98.724
+    },
+    {
+     "w": "might",
+     "s": 98.724,
+     "e": 99.031
+    },
+    {
+     "w": "have",
+     "s": 99.031,
+     "e": 99.283
+    },
+    {
+     "w": "to",
+     "s": 99.283,
+     "e": 99.479
+    },
+    {
+     "w": "redesign",
+     "s": 99.479,
+     "e": 100.066
+    },
+    {
+     "w": "the",
+     "s": 100.066,
+     "e": 100.262
+    },
+    {
+     "w": "monetary",
+     "s": 100.262,
+     "e": 100.906
+    },
+    {
+     "w": "system",
+     "s": 100.906,
+     "e": 101.381
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Governments and",
+     "s": 96.318,
+     "e": 97.325
+    },
+    {
+     "text": "financial institutions",
+     "s": 97.325,
+     "e": 98.724
+    },
+    {
+     "text": "might have to {REDESIGN}",
+     "s": 98.724,
+     "e": 100.066
+    },
+    {
+     "text": "the monetary system.",
+     "s": 100.066,
+     "e": 101.381
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "Your money could remain untouched as a number...",
+   "start": 101.681,
+   "end": 104.186,
+   "words": [
+    {
+     "w": "Your",
+     "s": 101.681,
+     "e": 101.921
+    },
+    {
+     "w": "money",
+     "s": 101.921,
+     "e": 102.267
+    },
+    {
+     "w": "could",
+     "s": 102.267,
+     "e": 102.507
+    },
+    {
+     "w": "remain",
+     "s": 102.507,
+     "e": 102.907
+    },
+    {
+     "w": "untouched",
+     "s": 102.907,
+     "e": 103.413
+    },
+    {
+     "w": "as",
+     "s": 103.413,
+     "e": 103.6
+    },
+    {
+     "w": "a",
+     "s": 103.6,
+     "e": 103.733
+    },
+    {
+     "w": "number",
+     "s": 103.733,
+     "e": 104.186
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your money could remain",
+     "s": 101.681,
+     "e": 102.907
+    },
+    {
+     "text": "{UNTOUCHED} as a number...",
+     "s": 102.907,
+     "e": 104.186
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "but what it can actually buy would depend on how the new economy works.",
+   "start": 104.536,
+   "end": 108.554,
+   "words": [
+    {
+     "w": "but",
+     "s": 104.536,
+     "e": 104.809
+    },
+    {
+     "w": "what",
+     "s": 104.809,
+     "e": 105.081
+    },
+    {
+     "w": "it",
+     "s": 105.081,
+     "e": 105.255
+    },
+    {
+     "w": "can",
+     "s": 105.255,
+     "e": 105.478
+    },
+    {
+     "w": "actually",
+     "s": 105.478,
+     "e": 105.999
+    },
+    {
+     "w": "buy",
+     "s": 105.999,
+     "e": 106.222
+    },
+    {
+     "w": "would",
+     "s": 106.222,
+     "e": 106.446
+    },
+    {
+     "w": "depend",
+     "s": 106.446,
+     "e": 106.867
+    },
+    {
+     "w": "on",
+     "s": 106.867,
+     "e": 107.09
+    },
+    {
+     "w": "how",
+     "s": 107.09,
+     "e": 107.314
+    },
+    {
+     "w": "the",
+     "s": 107.314,
+     "e": 107.487
+    },
+    {
+     "w": "new",
+     "s": 107.487,
+     "e": 107.711
+    },
+    {
+     "w": "economy",
+     "s": 107.711,
+     "e": 108.182
+    },
+    {
+     "w": "works",
+     "s": 108.182,
+     "e": 108.554
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but what it can",
+     "s": 104.536,
+     "e": 105.478
+    },
+    {
+     "text": "{ACTUALLY BUY}",
+     "s": 105.478,
+     "e": 106.222
+    },
+    {
+     "text": "would depend on how",
+     "s": 106.222,
+     "e": 107.314
+    },
+    {
+     "text": "the new economy works.",
+     "s": 107.314,
+     "e": 108.554
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "text": "So, would you want to be the only rich person on Earth...",
+   "start": 109.304,
+   "end": 112.422,
+   "words": [
+    {
+     "w": "So",
+     "s": 109.304,
+     "e": 109.534
+    },
+    {
+     "w": "would",
+     "s": 109.534,
+     "e": 109.764
+    },
+    {
+     "w": "you",
+     "s": 109.764,
+     "e": 109.994
+    },
+    {
+     "w": "want",
+     "s": 109.994,
+     "e": 110.326
+    },
+    {
+     "w": "to",
+     "s": 110.326,
+     "e": 110.505
+    },
+    {
+     "w": "be",
+     "s": 110.505,
+     "e": 110.684
+    },
+    {
+     "w": "the",
+     "s": 110.684,
+     "e": 110.863
+    },
+    {
+     "w": "only",
+     "s": 110.863,
+     "e": 111.195
+    },
+    {
+     "w": "rich",
+     "s": 111.195,
+     "e": 111.476
+    },
+    {
+     "w": "person",
+     "s": 111.476,
+     "e": 111.911
+    },
+    {
+     "w": "on",
+     "s": 111.911,
+     "e": 112.141
+    },
+    {
+     "w": "Earth",
+     "s": 112.141,
+     "e": 112.422
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you want",
+     "s": 109.304,
+     "e": 110.326
+    },
+    {
+     "text": "to be the {ONLY RICH PERSON}",
+     "s": 110.326,
+     "e": 111.911
+    },
+    {
+     "text": "on Earth...",
+     "s": 111.911,
+     "e": 112.422
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "text": "knowing the entire world depends on the money you still have?",
+   "start": 112.722,
+   "end": 116.155,
+   "words": [
+    {
+     "w": "knowing",
+     "s": 112.722,
+     "e": 113.063
+    },
+    {
+     "w": "the",
+     "s": 113.063,
+     "e": 113.246
+    },
+    {
+     "w": "entire",
+     "s": 113.246,
+     "e": 113.692
+    },
+    {
+     "w": "world",
+     "s": 113.692,
+     "e": 114.085
+    },
+    {
+     "w": "depends",
+     "s": 114.085,
+     "e": 114.583
+    },
+    {
+     "w": "on",
+     "s": 114.583,
+     "e": 114.819
+    },
+    {
+     "w": "the",
+     "s": 114.819,
+     "e": 115.002
+    },
+    {
+     "w": "money",
+     "s": 115.002,
+     "e": 115.343
+    },
+    {
+     "w": "you",
+     "s": 115.343,
+     "e": 115.579
+    },
+    {
+     "w": "still",
+     "s": 115.579,
+     "e": 115.92
+    },
+    {
+     "w": "have",
+     "s": 115.92,
+     "e": 116.155
+    }
+   ],
+   "chunks": [
+    {
+     "text": "knowing the entire world",
+     "s": 112.722,
+     "e": 114.085
+    },
+    {
+     "text": "depends on the money",
+     "s": 114.085,
+     "e": 115.343
+    },
+    {
+     "text": "you {STILL HAVE?}",
+     "s": 115.343,
+     "e": 116.155
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "text": "What would you do?",
+   "start": 116.705,
+   "end": 117.838,
+   "words": [
+    {
+     "w": "What",
+     "s": 116.705,
+     "e": 117.033
+    },
+    {
+     "w": "would",
+     "s": 117.033,
+     "e": 117.302
+    },
+    {
+     "w": "you",
+     "s": 117.302,
+     "e": 117.57
+    },
+    {
+     "w": "do",
+     "s": 117.57,
+     "e": 117.838
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHAT WOULD YOU DO?}",
+     "s": 116.705,
+     "e": 117.838
+    }
+   ]
+  }
+ ]
+}
