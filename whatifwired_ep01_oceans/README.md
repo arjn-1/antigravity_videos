@@ -1,4 +1,4 @@
-# WhatIfWired — Ep. 01: What If All the Oceans Suddenly Disappeared?
+# FictionalEngineer — Ep. 01: What If All the Oceans Suddenly Disappeared?
 
 A 52.2-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, loudness ≈ −14 LUFS) in the **Paper Pop-up** style (Style 25 from `deenukhan/animation-styles`): every scene is a pop-up book page, with cardstock layers standing up in CSS 3D, cream die-cut edges, fold lines, drop shadows and paper grain. Everything is drawn in code. No stock footage or image/video AI was used.
 
@@ -23,7 +23,7 @@ A 52.2-second vertical YouTube Short (1080 × 1920, 30 fps, H.264 + AAC 48 kHz, 
 | 3 Mid hook | 16.4–19.4 s | Pull-back to the dry Earth, "BUT THAT'S NOT THE WORST PART!" with an impact |
 | 4 Planet changes | 19.4–34.0 s | The water-cycle ring tears apart, clouds shrink, a rain cloud squeezes out three drops, the lake shrinks, trees and fields dry, the thermometer climbs |
 | 5 Twist | 34.0–45.9 s | Earth in space with O₂ bubbles from the old ocean basins, which burst → a lone paper figure on cracked ground as the sun rises, "A WORLD WITHOUT OCEANS." |
-| 6 Ending | 45.9–52.2 s | The pop-up book folds shut → the glowing "WhatIfWired" card and tagline |
+| 6 Ending | 45.9–52.2 s | The pop-up book folds shut → the glowing "FictionalEngineer" card and tagline |
 
 ## Re-render with Remotion
 ```bash
