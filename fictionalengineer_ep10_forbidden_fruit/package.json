@@ -1,0 +1,21 @@
+{
+  "name": "fictionalengineer-ep10-forbidden-fruit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FictionalEngineer Ep.10 — What If Adam and Eve Never Ate the Forbidden Fruit? Watercolour (11), Stained glass (35), Claymation (62) and Ukiyo-e (33) YouTube Short in Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ForbiddenFruit out/fictionalengineer_ep10_forbidden_fruit.mp4",
+    "audio": "python3 scripts/generate_audio_mix.py ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

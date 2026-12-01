@@ -1,0 +1,1773 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 115.305,
+ "frames": 3460,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 12.472
+  },
+  "S2": {
+   "start": 12.472,
+   "end": 25.468
+  },
+  "S3": {
+   "start": 25.468,
+   "end": 41.702
+  },
+  "S4": {
+   "start": 41.702,
+   "end": 61.176
+  },
+  "S5": {
+   "start": 61.176,
+   "end": 79.62
+  },
+  "S6": {
+   "start": 79.62,
+   "end": 99.148
+  },
+  "S7": {
+   "start": 99.148,
+   "end": 115.305
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "One forbidden fruit changed the story of humanity.",
+   "start": 1.2,
+   "end": 5.029,
+   "words": [
+    {
+     "w": "One",
+     "s": 1.2,
+     "e": 1.576
+    },
+    {
+     "w": "forbidden",
+     "s": 1.576,
+     "e": 2.294
+    },
+    {
+     "w": "fruit",
+     "s": 2.294,
+     "e": 2.738
+    },
+    {
+     "w": "changed",
+     "s": 2.738,
+     "e": 3.251
+    },
+    {
+     "w": "the",
+     "s": 3.251,
+     "e": 3.491
+    },
+    {
+     "w": "story",
+     "s": 3.491,
+     "e": 4.003
+    },
+    {
+     "w": "of",
+     "s": 4.003,
+     "e": 4.243
+    },
+    {
+     "w": "humanity",
+     "s": 4.243,
+     "e": 5.029
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One {FORBIDDEN FRUIT}",
+     "s": 1.2,
+     "e": 2.738
+    },
+    {
+     "text": "changed the story",
+     "s": 2.738,
+     "e": 4.003
+    },
+    {
+     "text": "of {HUMANITY.}",
+     "s": 4.003,
+     "e": 5.029
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "But what if Adam and Eve had never eaten it?",
+   "start": 5.729,
+   "end": 8.425,
+   "words": [
+    {
+     "w": "But",
+     "s": 5.729,
+     "e": 6.02
+    },
+    {
+     "w": "what",
+     "s": 6.02,
+     "e": 6.31
+    },
+    {
+     "w": "if",
+     "s": 6.31,
+     "e": 6.495
+    },
+    {
+     "w": "Adam",
+     "s": 6.495,
+     "e": 6.839
+    },
+    {
+     "w": "and",
+     "s": 6.839,
+     "e": 7.077
+    },
+    {
+     "w": "Eve",
+     "s": 7.077,
+     "e": 7.315
+    },
+    {
+     "w": "had",
+     "s": 7.315,
+     "e": 7.552
+    },
+    {
+     "w": "never",
+     "s": 7.552,
+     "e": 7.949
+    },
+    {
+     "w": "eaten",
+     "s": 7.949,
+     "e": 8.24
+    },
+    {
+     "w": "it",
+     "s": 8.24,
+     "e": 8.425
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But what if",
+     "s": 5.729,
+     "e": 6.495
+    },
+    {
+     "text": "Adam and Eve",
+     "s": 6.495,
+     "e": 7.315
+    },
+    {
+     "text": "had {NEVER EATEN IT?}",
+     "s": 7.315,
+     "e": 8.425
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "What if they simply walked away?",
+   "start": 9.075,
+   "end": 11.222,
+   "words": [
+    {
+     "w": "What",
+     "s": 9.075,
+     "e": 9.433
+    },
+    {
+     "w": "if",
+     "s": 9.433,
+     "e": 9.66
+    },
+    {
+     "w": "they",
+     "s": 9.66,
+     "e": 9.888
+    },
+    {
+     "w": "simply",
+     "s": 9.888,
+     "e": 10.441
+    },
+    {
+     "w": "walked",
+     "s": 10.441,
+     "e": 10.864
+    },
+    {
+     "w": "away",
+     "s": 10.864,
+     "e": 11.222
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if they simply",
+     "s": 9.075,
+     "e": 10.441
+    },
+    {
+     "text": "{WALKED AWAY?}",
+     "s": 10.441,
+     "e": 11.222
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Imagine this.",
+   "start": 12.472,
+   "end": 13.66,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 12.472,
+     "e": 13.249
+    },
+    {
+     "w": "this",
+     "s": 13.249,
+     "e": 13.66
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{IMAGINE THIS.}",
+     "s": 12.472,
+     "e": 13.66
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Adam and Eve remain in Eden.",
+   "start": 14.16,
+   "end": 16.27,
+   "words": [
+    {
+     "w": "Adam",
+     "s": 14.16,
+     "e": 14.576
+    },
+    {
+     "w": "and",
+     "s": 14.576,
+     "e": 14.863
+    },
+    {
+     "w": "Eve",
+     "s": 14.863,
+     "e": 15.151
+    },
+    {
+     "w": "remain",
+     "s": 15.151,
+     "e": 15.631
+    },
+    {
+     "w": "in",
+     "s": 15.631,
+     "e": 15.854
+    },
+    {
+     "w": "Eden",
+     "s": 15.854,
+     "e": 16.27
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Adam and Eve",
+     "s": 14.16,
+     "e": 15.151
+    },
+    {
+     "text": "{REMAIN IN EDEN.}",
+     "s": 15.151,
+     "e": 16.27
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "No expulsion from paradise.",
+   "start": 16.72,
+   "end": 18.787,
+   "words": [
+    {
+     "w": "No",
+     "s": 16.72,
+     "e": 17.011
+    },
+    {
+     "w": "expulsion",
+     "s": 17.011,
+     "e": 17.753
+    },
+    {
+     "w": "from",
+     "s": 17.753,
+     "e": 18.109
+    },
+    {
+     "w": "paradise",
+     "s": 18.109,
+     "e": 18.787
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No expulsion",
+     "s": 16.72,
+     "e": 17.753
+    },
+    {
+     "text": "from {PARADISE.}",
+     "s": 17.753,
+     "e": 18.787
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "They continue living in a world filled with beauty, abundance and peace.",
+   "start": 19.337,
+   "end": 24.118,
+   "words": [
+    {
+     "w": "They",
+     "s": 19.337,
+     "e": 19.521
+    },
+    {
+     "w": "continue",
+     "s": 19.521,
+     "e": 20.072
+    },
+    {
+     "w": "living",
+     "s": 20.072,
+     "e": 20.466
+    },
+    {
+     "w": "in",
+     "s": 20.466,
+     "e": 20.65
+    },
+    {
+     "w": "a",
+     "s": 20.65,
+     "e": 20.781
+    },
+    {
+     "w": "world",
+     "s": 20.781,
+     "e": 21.175
+    },
+    {
+     "w": "filled",
+     "s": 21.175,
+     "e": 21.517
+    },
+    {
+     "w": "with",
+     "s": 21.517,
+     "e": 21.753
+    },
+    {
+     "w": "beauty",
+     "s": 21.753,
+     "e": 22.147
+    },
+    {
+     "w": "abundance",
+     "s": 22.647,
+     "e": 23.4
+    },
+    {
+     "w": "and",
+     "s": 23.4,
+     "e": 23.723
+    },
+    {
+     "w": "peace",
+     "s": 23.723,
+     "e": 24.118
+    }
+   ],
+   "chunks": [
+    {
+     "text": "They continue living",
+     "s": 19.337,
+     "e": 20.466
+    },
+    {
+     "text": "in a world filled",
+     "s": 20.466,
+     "e": 21.517
+    },
+    {
+     "text": "with {BEAUTY,}",
+     "s": 21.517,
+     "e": 22.147
+    },
+    {
+     "text": "{ABUNDANCE}",
+     "s": 22.647,
+     "e": 23.4
+    },
+    {
+     "text": "and {PEACE.}",
+     "s": 23.4,
+     "e": 24.118
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "In the Genesis story, eating the fruit is followed by awareness of their nakedness, fear and hiding.",
+   "start": 25.468,
+   "end": 32.068,
+   "words": [
+    {
+     "w": "In",
+     "s": 25.468,
+     "e": 25.646
+    },
+    {
+     "w": "the",
+     "s": 25.646,
+     "e": 25.824
+    },
+    {
+     "w": "Genesis",
+     "s": 25.824,
+     "e": 26.307
+    },
+    {
+     "w": "story",
+     "s": 26.307,
+     "e": 26.688
+    },
+    {
+     "w": "eating",
+     "s": 27.168,
+     "e": 27.531
+    },
+    {
+     "w": "the",
+     "s": 27.531,
+     "e": 27.727
+    },
+    {
+     "w": "fruit",
+     "s": 27.727,
+     "e": 28.091
+    },
+    {
+     "w": "is",
+     "s": 28.091,
+     "e": 28.287
+    },
+    {
+     "w": "followed",
+     "s": 28.287,
+     "e": 28.706
+    },
+    {
+     "w": "by",
+     "s": 28.706,
+     "e": 28.902
+    },
+    {
+     "w": "awareness",
+     "s": 28.902,
+     "e": 29.433
+    },
+    {
+     "w": "of",
+     "s": 29.433,
+     "e": 29.629
+    },
+    {
+     "w": "their",
+     "s": 29.629,
+     "e": 29.881
+    },
+    {
+     "w": "nakedness",
+     "s": 29.881,
+     "e": 30.468
+    },
+    {
+     "w": "fear",
+     "s": 30.878,
+     "e": 31.252
+    },
+    {
+     "w": "and",
+     "s": 31.252,
+     "e": 31.558
+    },
+    {
+     "w": "hiding",
+     "s": 31.558,
+     "e": 32.068
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In the {GENESIS} story,",
+     "s": 25.468,
+     "e": 26.688
+    },
+    {
+     "text": "eating the fruit",
+     "s": 27.168,
+     "e": 28.091
+    },
+    {
+     "text": "is followed by",
+     "s": 28.091,
+     "e": 28.902
+    },
+    {
+     "text": "awareness of their nakedness,",
+     "s": 28.902,
+     "e": 30.468
+    },
+    {
+     "text": "{FEAR AND HIDING.}",
+     "s": 30.878,
+     "e": 32.068
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "In this alternate version, that moment never happens.",
+   "start": 32.668,
+   "end": 36.501,
+   "words": [
+    {
+     "w": "In",
+     "s": 32.668,
+     "e": 32.873
+    },
+    {
+     "w": "this",
+     "s": 32.873,
+     "e": 33.136
+    },
+    {
+     "w": "alternate",
+     "s": 33.136,
+     "e": 33.751
+    },
+    {
+     "w": "version",
+     "s": 33.751,
+     "e": 34.248
+    },
+    {
+     "w": "that",
+     "s": 34.688,
+     "e": 34.97
+    },
+    {
+     "w": "moment",
+     "s": 34.97,
+     "e": 35.501
+    },
+    {
+     "w": "never",
+     "s": 35.501,
+     "e": 35.97
+    },
+    {
+     "w": "happens",
+     "s": 35.97,
+     "e": 36.501
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In this alternate version,",
+     "s": 32.668,
+     "e": 34.248
+    },
+    {
+     "text": "that moment",
+     "s": 34.688,
+     "e": 35.501
+    },
+    {
+     "text": "{NEVER HAPPENS.}",
+     "s": 35.501,
+     "e": 36.501
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Their life in the garden continues, unchanged.",
+   "start": 37.001,
+   "end": 40.352,
+   "words": [
+    {
+     "w": "Their",
+     "s": 37.001,
+     "e": 37.318
+    },
+    {
+     "w": "life",
+     "s": 37.318,
+     "e": 37.706
+    },
+    {
+     "w": "in",
+     "s": 37.706,
+     "e": 37.953
+    },
+    {
+     "w": "the",
+     "s": 37.953,
+     "e": 38.2
+    },
+    {
+     "w": "garden",
+     "s": 38.2,
+     "e": 38.8
+    },
+    {
+     "w": "continues",
+     "s": 38.8,
+     "e": 39.611
+    },
+    {
+     "w": "unchanged",
+     "s": 39.611,
+     "e": 40.352
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Their life in the garden",
+     "s": 37.001,
+     "e": 38.8
+    },
+    {
+     "text": "continues,",
+     "s": 38.8,
+     "e": 39.611
+    },
+    {
+     "text": "{UNCHANGED.}",
+     "s": 39.611,
+     "e": 40.352
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "But here's a fascinating question.",
+   "start": 41.702,
+   "end": 43.973,
+   "words": [
+    {
+     "w": "But",
+     "s": 41.702,
+     "e": 42.044
+    },
+    {
+     "w": "here's",
+     "s": 42.044,
+     "e": 42.449
+    },
+    {
+     "w": "a",
+     "s": 42.449,
+     "e": 42.604
+    },
+    {
+     "w": "fascinating",
+     "s": 42.604,
+     "e": 43.382
+    },
+    {
+     "w": "question",
+     "s": 43.382,
+     "e": 43.973
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's a",
+     "s": 41.702,
+     "e": 42.604
+    },
+    {
+     "text": "{FASCINATING QUESTION.}",
+     "s": 42.604,
+     "e": 43.973
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Would humanity ever build cities, invent technology, or explore the world beyond Eden?",
+   "start": 44.523,
+   "end": 51.029,
+   "words": [
+    {
+     "w": "Would",
+     "s": 44.523,
+     "e": 44.795
+    },
+    {
+     "w": "humanity",
+     "s": 44.795,
+     "e": 45.488
+    },
+    {
+     "w": "ever",
+     "s": 45.488,
+     "e": 45.879
+    },
+    {
+     "w": "build",
+     "s": 45.879,
+     "e": 46.271
+    },
+    {
+     "w": "cities",
+     "s": 46.271,
+     "e": 46.723
+    },
+    {
+     "w": "invent",
+     "s": 47.163,
+     "e": 47.712
+    },
+    {
+     "w": "technology",
+     "s": 47.712,
+     "e": 48.453
+    },
+    {
+     "w": "or",
+     "s": 48.813,
+     "e": 49.012
+    },
+    {
+     "w": "explore",
+     "s": 49.012,
+     "e": 49.552
+    },
+    {
+     "w": "the",
+     "s": 49.552,
+     "e": 49.751
+    },
+    {
+     "w": "world",
+     "s": 49.751,
+     "e": 50.177
+    },
+    {
+     "w": "beyond",
+     "s": 50.177,
+     "e": 50.659
+    },
+    {
+     "w": "Eden",
+     "s": 50.659,
+     "e": 51.029
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would humanity ever",
+     "s": 44.523,
+     "e": 45.879
+    },
+    {
+     "text": "{BUILD CITIES,}",
+     "s": 45.879,
+     "e": 46.723
+    },
+    {
+     "text": "{INVENT TECHNOLOGY,}",
+     "s": 47.163,
+     "e": 48.453
+    },
+    {
+     "text": "or explore the world",
+     "s": 48.813,
+     "e": 50.177
+    },
+    {
+     "text": "{BEYOND EDEN?}",
+     "s": 50.177,
+     "e": 51.029
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Perhaps life would remain simple.",
+   "start": 51.679,
+   "end": 53.893,
+   "words": [
+    {
+     "w": "Perhaps",
+     "s": 51.679,
+     "e": 52.271
+    },
+    {
+     "w": "life",
+     "s": 52.271,
+     "e": 52.614
+    },
+    {
+     "w": "would",
+     "s": 52.614,
+     "e": 52.895
+    },
+    {
+     "w": "remain",
+     "s": 52.895,
+     "e": 53.363
+    },
+    {
+     "w": "simple",
+     "s": 53.363,
+     "e": 53.893
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Perhaps life would",
+     "s": 51.679,
+     "e": 52.895
+    },
+    {
+     "text": "{REMAIN SIMPLE.}",
+     "s": 52.895,
+     "e": 53.893
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Or perhaps humans would still discover and create, just without the same beginning.",
+   "start": 54.393,
+   "end": 59.826,
+   "words": [
+    {
+     "w": "Or",
+     "s": 54.393,
+     "e": 54.583
+    },
+    {
+     "w": "perhaps",
+     "s": 54.583,
+     "e": 55.099
+    },
+    {
+     "w": "humans",
+     "s": 55.099,
+     "e": 55.615
+    },
+    {
+     "w": "would",
+     "s": 55.615,
+     "e": 55.859
+    },
+    {
+     "w": "still",
+     "s": 55.859,
+     "e": 56.212
+    },
+    {
+     "w": "discover",
+     "s": 56.212,
+     "e": 56.782
+    },
+    {
+     "w": "and",
+     "s": 56.782,
+     "e": 57.026
+    },
+    {
+     "w": "create",
+     "s": 57.026,
+     "e": 57.433
+    },
+    {
+     "w": "just",
+     "s": 58.043,
+     "e": 58.4
+    },
+    {
+     "w": "without",
+     "s": 58.4,
+     "e": 58.811
+    },
+    {
+     "w": "the",
+     "s": 58.811,
+     "e": 59.003
+    },
+    {
+     "w": "same",
+     "s": 59.003,
+     "e": 59.305
+    },
+    {
+     "w": "beginning",
+     "s": 59.305,
+     "e": 59.826
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Or perhaps humans",
+     "s": 54.393,
+     "e": 55.615
+    },
+    {
+     "text": "would still {DISCOVER}",
+     "s": 55.615,
+     "e": 56.782
+    },
+    {
+     "text": "and {CREATE,}",
+     "s": 56.782,
+     "e": 57.433
+    },
+    {
+     "text": "just without",
+     "s": 58.043,
+     "e": 58.811
+    },
+    {
+     "text": "the {SAME BEGINNING.}",
+     "s": 58.811,
+     "e": 59.826
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "And what about suffering and death?",
+   "start": 61.176,
+   "end": 63.295,
+   "words": [
+    {
+     "w": "And",
+     "s": 61.176,
+     "e": 61.441
+    },
+    {
+     "w": "what",
+     "s": 61.441,
+     "e": 61.765
+    },
+    {
+     "w": "about",
+     "s": 61.765,
+     "e": 62.147
+    },
+    {
+     "w": "suffering",
+     "s": 62.147,
+     "e": 62.707
+    },
+    {
+     "w": "and",
+     "s": 62.707,
+     "e": 62.971
+    },
+    {
+     "w": "death",
+     "s": 62.971,
+     "e": 63.295
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And what about",
+     "s": 61.176,
+     "e": 62.147
+    },
+    {
+     "text": "{SUFFERING AND DEATH?}",
+     "s": 62.147,
+     "e": 63.295
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "The story connects the disobedience with hardship, and expulsion from Eden.",
+   "start": 63.995,
+   "end": 68.894,
+   "words": [
+    {
+     "w": "The",
+     "s": 63.995,
+     "e": 64.174
+    },
+    {
+     "w": "story",
+     "s": 64.174,
+     "e": 64.556
+    },
+    {
+     "w": "connects",
+     "s": 64.556,
+     "e": 65.041
+    },
+    {
+     "w": "the",
+     "s": 65.041,
+     "e": 65.22
+    },
+    {
+     "w": "disobedience",
+     "s": 65.22,
+     "e": 65.96
+    },
+    {
+     "w": "with",
+     "s": 65.96,
+     "e": 66.189
+    },
+    {
+     "w": "hardship",
+     "s": 66.189,
+     "e": 66.725
+    },
+    {
+     "w": "and",
+     "s": 67.255,
+     "e": 67.518
+    },
+    {
+     "w": "expulsion",
+     "s": 67.518,
+     "e": 68.191
+    },
+    {
+     "w": "from",
+     "s": 68.191,
+     "e": 68.513
+    },
+    {
+     "w": "Eden",
+     "s": 68.513,
+     "e": 68.894
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The story connects",
+     "s": 63.995,
+     "e": 65.041
+    },
+    {
+     "text": "the {DISOBEDIENCE}",
+     "s": 65.041,
+     "e": 65.96
+    },
+    {
+     "text": "with {HARDSHIP,}",
+     "s": 65.96,
+     "e": 66.725
+    },
+    {
+     "text": "and expulsion from Eden.",
+     "s": 67.255,
+     "e": 68.894
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Without that event, could humans have remained in paradise forever?",
+   "start": 69.444,
+   "end": 73.875,
+   "words": [
+    {
+     "w": "Without",
+     "s": 69.444,
+     "e": 69.847
+    },
+    {
+     "w": "that",
+     "s": 69.847,
+     "e": 70.09
+    },
+    {
+     "w": "event",
+     "s": 70.09,
+     "e": 70.494
+    },
+    {
+     "w": "could",
+     "s": 70.954,
+     "e": 71.214
+    },
+    {
+     "w": "humans",
+     "s": 71.214,
+     "e": 71.764
+    },
+    {
+     "w": "have",
+     "s": 71.764,
+     "e": 72.024
+    },
+    {
+     "w": "remained",
+     "s": 72.024,
+     "e": 72.516
+    },
+    {
+     "w": "in",
+     "s": 72.516,
+     "e": 72.718
+    },
+    {
+     "w": "paradise",
+     "s": 72.718,
+     "e": 73.325
+    },
+    {
+     "w": "forever",
+     "s": 73.325,
+     "e": 73.875
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Without that event,",
+     "s": 69.444,
+     "e": 70.494
+    },
+    {
+     "text": "could humans have",
+     "s": 70.954,
+     "e": 72.024
+    },
+    {
+     "text": "remained in paradise",
+     "s": 72.024,
+     "e": 73.325
+    },
+    {
+     "text": "{FOREVER?}",
+     "s": 73.325,
+     "e": 73.875
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "The story leaves us imagining the possibilities.",
+   "start": 74.475,
+   "end": 78.27,
+   "words": [
+    {
+     "w": "The",
+     "s": 74.475,
+     "e": 74.738
+    },
+    {
+     "w": "story",
+     "s": 74.738,
+     "e": 75.302
+    },
+    {
+     "w": "leaves",
+     "s": 75.302,
+     "e": 75.79
+    },
+    {
+     "w": "us",
+     "s": 75.79,
+     "e": 76.128
+    },
+    {
+     "w": "imagining",
+     "s": 76.128,
+     "e": 76.918
+    },
+    {
+     "w": "the",
+     "s": 76.918,
+     "e": 77.181
+    },
+    {
+     "w": "possibilities",
+     "s": 77.181,
+     "e": 78.27
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The story leaves us",
+     "s": 74.475,
+     "e": 76.128
+    },
+    {
+     "text": "imagining the",
+     "s": 76.128,
+     "e": 77.181
+    },
+    {
+     "text": "{POSSIBILITIES.}",
+     "s": 77.181,
+     "e": 78.27
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "But perhaps the biggest twist is this.",
+   "start": 79.62,
+   "end": 82.281,
+   "words": [
+    {
+     "w": "But",
+     "s": 79.62,
+     "e": 79.965
+    },
+    {
+     "w": "perhaps",
+     "s": 79.965,
+     "e": 80.559
+    },
+    {
+     "w": "the",
+     "s": 80.559,
+     "e": 80.779
+    },
+    {
+     "w": "biggest",
+     "s": 80.779,
+     "e": 81.311
+    },
+    {
+     "w": "twist",
+     "s": 81.311,
+     "e": 81.78
+    },
+    {
+     "w": "is",
+     "s": 81.78,
+     "e": 81.999
+    },
+    {
+     "w": "this",
+     "s": 81.999,
+     "e": 82.281
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But perhaps the",
+     "s": 79.62,
+     "e": 80.779
+    },
+    {
+     "text": "{BIGGEST TWIST}",
+     "s": 80.779,
+     "e": 81.78
+    },
+    {
+     "text": "is this.",
+     "s": 81.78,
+     "e": 82.281
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Avoiding the fruit wouldn't necessarily mean humanity would never learn.",
+   "start": 83.031,
+   "end": 87.942,
+   "words": [
+    {
+     "w": "Avoiding",
+     "s": 83.031,
+     "e": 83.58
+    },
+    {
+     "w": "the",
+     "s": 83.58,
+     "e": 83.807
+    },
+    {
+     "w": "fruit",
+     "s": 83.807,
+     "e": 84.227
+    },
+    {
+     "w": "wouldn't",
+     "s": 84.227,
+     "e": 84.776
+    },
+    {
+     "w": "necessarily",
+     "s": 84.776,
+     "e": 85.648
+    },
+    {
+     "w": "mean",
+     "s": 85.648,
+     "e": 86.004
+    },
+    {
+     "w": "humanity",
+     "s": 86.004,
+     "e": 86.747
+    },
+    {
+     "w": "would",
+     "s": 86.747,
+     "e": 87.037
+    },
+    {
+     "w": "never",
+     "s": 87.037,
+     "e": 87.522
+    },
+    {
+     "w": "learn",
+     "s": 87.522,
+     "e": 87.942
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Avoiding the fruit",
+     "s": 83.031,
+     "e": 84.227
+    },
+    {
+     "text": "wouldn't necessarily mean",
+     "s": 84.227,
+     "e": 86.004
+    },
+    {
+     "text": "humanity would",
+     "s": 86.004,
+     "e": 87.037
+    },
+    {
+     "text": "{NEVER LEARN.}",
+     "s": 87.037,
+     "e": 87.942
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "They might still discover, explore and grow.",
+   "start": 88.492,
+   "end": 91.499,
+   "words": [
+    {
+     "w": "They",
+     "s": 88.492,
+     "e": 88.738
+    },
+    {
+     "w": "might",
+     "s": 88.738,
+     "e": 89.125
+    },
+    {
+     "w": "still",
+     "s": 89.125,
+     "e": 89.583
+    },
+    {
+     "w": "discover",
+     "s": 89.583,
+     "e": 90.322
+    },
+    {
+     "w": "explore",
+     "s": 90.412,
+     "e": 90.942
+    },
+    {
+     "w": "and",
+     "s": 90.942,
+     "e": 91.193
+    },
+    {
+     "w": "grow",
+     "s": 91.193,
+     "e": 91.499
+    }
+   ],
+   "chunks": [
+    {
+     "text": "They might still",
+     "s": 88.492,
+     "e": 89.583
+    },
+    {
+     "text": "{DISCOVER, EXPLORE}",
+     "s": 89.583,
+     "e": 90.942
+    },
+    {
+     "text": "and {GROW.}",
+     "s": 90.942,
+     "e": 91.499
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "The difference is that human history could begin without the same act of disobedience.",
+   "start": 92.049,
+   "end": 97.798,
+   "words": [
+    {
+     "w": "The",
+     "s": 92.049,
+     "e": 92.268
+    },
+    {
+     "w": "difference",
+     "s": 92.268,
+     "e": 92.924
+    },
+    {
+     "w": "is",
+     "s": 92.924,
+     "e": 93.143
+    },
+    {
+     "w": "that",
+     "s": 93.143,
+     "e": 93.424
+    },
+    {
+     "w": "human",
+     "s": 93.424,
+     "e": 93.955
+    },
+    {
+     "w": "history",
+     "s": 93.955,
+     "e": 94.549
+    },
+    {
+     "w": "could",
+     "s": 94.549,
+     "e": 94.83
+    },
+    {
+     "w": "begin",
+     "s": 94.83,
+     "e": 95.298
+    },
+    {
+     "w": "without",
+     "s": 95.298,
+     "e": 95.767
+    },
+    {
+     "w": "the",
+     "s": 95.767,
+     "e": 95.986
+    },
+    {
+     "w": "same",
+     "s": 95.986,
+     "e": 96.329
+    },
+    {
+     "w": "act",
+     "s": 96.329,
+     "e": 96.673
+    },
+    {
+     "w": "of",
+     "s": 96.673,
+     "e": 96.892
+    },
+    {
+     "w": "disobedience",
+     "s": 96.892,
+     "e": 97.798
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The difference is that",
+     "s": 92.049,
+     "e": 93.424
+    },
+    {
+     "text": "{HUMAN HISTORY}",
+     "s": 93.424,
+     "e": 94.549
+    },
+    {
+     "text": "could begin without",
+     "s": 94.549,
+     "e": 95.767
+    },
+    {
+     "text": "the same act",
+     "s": 95.767,
+     "e": 96.673
+    },
+    {
+     "text": "of {DISOBEDIENCE.}",
+     "s": 96.673,
+     "e": 97.798
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "So, would a world without the forbidden fruit have been perfect paradise...",
+   "start": 99.148,
+   "end": 104.109,
+   "words": [
+    {
+     "w": "So",
+     "s": 99.148,
+     "e": 99.598
+    },
+    {
+     "w": "would",
+     "s": 99.758,
+     "e": 100.032
+    },
+    {
+     "w": "a",
+     "s": 100.032,
+     "e": 100.184
+    },
+    {
+     "w": "world",
+     "s": 100.184,
+     "e": 100.64
+    },
+    {
+     "w": "without",
+     "s": 100.64,
+     "e": 101.097
+    },
+    {
+     "w": "the",
+     "s": 101.097,
+     "e": 101.31
+    },
+    {
+     "w": "forbidden",
+     "s": 101.31,
+     "e": 101.949
+    },
+    {
+     "w": "fruit",
+     "s": 101.949,
+     "e": 102.344
+    },
+    {
+     "w": "have",
+     "s": 102.344,
+     "e": 102.618
+    },
+    {
+     "w": "been",
+     "s": 102.618,
+     "e": 102.892
+    },
+    {
+     "w": "perfect",
+     "s": 102.892,
+     "e": 103.47
+    },
+    {
+     "w": "paradise",
+     "s": 103.47,
+     "e": 104.109
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would a world",
+     "s": 99.148,
+     "e": 100.64
+    },
+    {
+     "text": "without the forbidden fruit",
+     "s": 100.64,
+     "e": 102.344
+    },
+    {
+     "text": "have been",
+     "s": 102.344,
+     "e": 102.892
+    },
+    {
+     "text": "{PERFECT PARADISE...}",
+     "s": 102.892,
+     "e": 104.109
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "or would humanity have missed the journey that made us who we are?",
+   "start": 104.709,
+   "end": 108.63,
+   "words": [
+    {
+     "w": "or",
+     "s": 104.709,
+     "e": 104.913
+    },
+    {
+     "w": "would",
+     "s": 104.913,
+     "e": 105.174
+    },
+    {
+     "w": "humanity",
+     "s": 105.174,
+     "e": 105.842
+    },
+    {
+     "w": "have",
+     "s": 105.842,
+     "e": 106.103
+    },
+    {
+     "w": "missed",
+     "s": 106.103,
+     "e": 106.481
+    },
+    {
+     "w": "the",
+     "s": 106.481,
+     "e": 106.684
+    },
+    {
+     "w": "journey",
+     "s": 106.684,
+     "e": 107.12
+    },
+    {
+     "w": "that",
+     "s": 107.12,
+     "e": 107.381
+    },
+    {
+     "w": "made",
+     "s": 107.381,
+     "e": 107.7
+    },
+    {
+     "w": "us",
+     "s": 107.7,
+     "e": 107.962
+    },
+    {
+     "w": "who",
+     "s": 107.962,
+     "e": 108.223
+    },
+    {
+     "w": "we",
+     "s": 108.223,
+     "e": 108.426
+    },
+    {
+     "w": "are",
+     "s": 108.426,
+     "e": 108.63
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or would humanity",
+     "s": 104.709,
+     "e": 105.842
+    },
+    {
+     "text": "have missed {THE JOURNEY}",
+     "s": 105.842,
+     "e": 107.12
+    },
+    {
+     "text": "that made us",
+     "s": 107.12,
+     "e": 107.962
+    },
+    {
+     "text": "{WHO WE ARE?}",
+     "s": 107.962,
+     "e": 108.63
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "text": "What do you think?",
+   "start": 109.38,
+   "end": 110.705,
+   "words": [
+    {
+     "w": "What",
+     "s": 109.38,
+     "e": 109.727
+    },
+    {
+     "w": "do",
+     "s": 109.727,
+     "e": 110.011
+    },
+    {
+     "w": "you",
+     "s": 110.011,
+     "e": 110.295
+    },
+    {
+     "w": "think",
+     "s": 110.295,
+     "e": 110.705
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHAT DO YOU THINK?}",
+     "s": 109.38,
+     "e": 110.705
+    }
+   ]
+  }
+ ]
+}
