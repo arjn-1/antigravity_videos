@@ -1,0 +1,1838 @@
+{
+ "voice": "am_liam",
+ "fps": 30,
+ "total": 90.353,
+ "frames": 2711,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 12.818
+  },
+  "S2": {
+   "start": 12.818,
+   "end": 29.55
+  },
+  "S3": {
+   "start": 29.55,
+   "end": 44.714
+  },
+  "S4": {
+   "start": 44.714,
+   "end": 57.28
+  },
+  "S5": {
+   "start": 57.28,
+   "end": 71.224
+  },
+  "S6": {
+   "start": 71.224,
+   "end": 81.943
+  },
+  "S7": {
+   "start": 81.943,
+   "end": 90.353
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "am_liam",
+   "text": "Imagine a world where money was never invented.",
+   "start": 1.2,
+   "end": 3.971,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 1.2,
+     "e": 1.644
+    },
+    {
+     "w": "a",
+     "s": 1.644,
+     "e": 1.775
+    },
+    {
+     "w": "world",
+     "s": 1.775,
+     "e": 2.167
+    },
+    {
+     "w": "where",
+     "s": 2.167,
+     "e": 2.455
+    },
+    {
+     "w": "money",
+     "s": 2.455,
+     "e": 2.794
+    },
+    {
+     "w": "was",
+     "s": 2.794,
+     "e": 3.03
+    },
+    {
+     "w": "never",
+     "s": 3.03,
+     "e": 3.422
+    },
+    {
+     "w": "invented",
+     "s": 3.422,
+     "e": 3.971
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine a world",
+     "s": 1.2,
+     "e": 2.167
+    },
+    {
+     "text": "where money was",
+     "s": 2.167,
+     "e": 3.03
+    },
+    {
+     "text": "{NEVER INVENTED.}",
+     "s": 3.03,
+     "e": 3.971
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_liam",
+   "text": "No cash, no banks, no credit cards... not even a price tag.",
+   "start": 4.271,
+   "end": 7.474,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.271,
+     "e": 4.479
+    },
+    {
+     "w": "cash",
+     "s": 4.479,
+     "e": 4.735
+    },
+    {
+     "w": "no",
+     "s": 4.735,
+     "e": 4.944
+    },
+    {
+     "w": "banks",
+     "s": 4.944,
+     "e": 5.292
+    },
+    {
+     "w": "no",
+     "s": 5.292,
+     "e": 5.501
+    },
+    {
+     "w": "credit",
+     "s": 5.501,
+     "e": 5.895
+    },
+    {
+     "w": "cards",
+     "s": 5.895,
+     "e": 6.244
+    },
+    {
+     "w": "not",
+     "s": 6.244,
+     "e": 6.499
+    },
+    {
+     "w": "even",
+     "s": 6.499,
+     "e": 6.801
+    },
+    {
+     "w": "a",
+     "s": 6.801,
+     "e": 6.917
+    },
+    {
+     "w": "price",
+     "s": 6.917,
+     "e": 7.218
+    },
+    {
+     "w": "tag",
+     "s": 7.218,
+     "e": 7.474
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{NO CASH,}",
+     "s": 4.271,
+     "e": 4.735
+    },
+    {
+     "text": "{NO BANKS,}",
+     "s": 4.735,
+     "e": 5.292
+    },
+    {
+     "text": "no credit cards...",
+     "s": 5.292,
+     "e": 6.244
+    },
+    {
+     "text": "not even a {PRICE TAG.}",
+     "s": 6.244,
+     "e": 7.474
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_liam",
+   "text": "So... how would you get anything?",
+   "start": 7.774,
+   "end": 9.523,
+   "words": [
+    {
+     "w": "So",
+     "s": 7.774,
+     "e": 8.02
+    },
+    {
+     "w": "how",
+     "s": 8.02,
+     "e": 8.266
+    },
+    {
+     "w": "would",
+     "s": 8.266,
+     "e": 8.512
+    },
+    {
+     "w": "you",
+     "s": 8.512,
+     "e": 8.758
+    },
+    {
+     "w": "get",
+     "s": 8.758,
+     "e": 9.004
+    },
+    {
+     "w": "anything",
+     "s": 9.004,
+     "e": 9.523
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So...",
+     "s": 7.774,
+     "e": 8.02
+    },
+    {
+     "text": "how would you",
+     "s": 8.02,
+     "e": 8.758
+    },
+    {
+     "text": "get {ANYTHING?}",
+     "s": 8.758,
+     "e": 9.523
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_echo",
+   "text": "Wait! You mean I can't even buy breakfast?",
+   "start": 9.823,
+   "end": 12.218,
+   "words": [
+    {
+     "w": "Wait",
+     "s": 9.823,
+     "e": 10.083
+    },
+    {
+     "w": "You",
+     "s": 10.173,
+     "e": 10.395
+    },
+    {
+     "w": "mean",
+     "s": 10.395,
+     "e": 10.666
+    },
+    {
+     "w": "I",
+     "s": 10.666,
+     "e": 10.838
+    },
+    {
+     "w": "can't",
+     "s": 10.838,
+     "e": 11.158
+    },
+    {
+     "w": "even",
+     "s": 11.158,
+     "e": 11.479
+    },
+    {
+     "w": "buy",
+     "s": 11.479,
+     "e": 11.7
+    },
+    {
+     "w": "breakfast",
+     "s": 11.7,
+     "e": 12.218
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WAIT!}",
+     "s": 9.823,
+     "e": 10.083
+    },
+    {
+     "text": "You mean I can't even",
+     "s": 10.173,
+     "e": 11.479
+    },
+    {
+     "text": "buy {BREAKFAST?}",
+     "s": 11.479,
+     "e": 12.218
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_liam",
+   "text": "People might rely on barter.",
+   "start": 12.818,
+   "end": 14.704,
+   "words": [
+    {
+     "w": "People",
+     "s": 12.818,
+     "e": 13.253
+    },
+    {
+     "w": "might",
+     "s": 13.253,
+     "e": 13.572
+    },
+    {
+     "w": "rely",
+     "s": 13.572,
+     "e": 13.95
+    },
+    {
+     "w": "on",
+     "s": 13.95,
+     "e": 14.211
+    },
+    {
+     "w": "barter",
+     "s": 14.211,
+     "e": 14.704
+    }
+   ],
+   "chunks": [
+    {
+     "text": "People might rely",
+     "s": 12.818,
+     "e": 13.95
+    },
+    {
+     "text": "on {BARTER.}",
+     "s": 13.95,
+     "e": 14.704
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_liam",
+   "text": "Want bread? Exchange some vegetables. Need shoes? Offer something the shoemaker actually wants!",
+   "start": 14.954,
+   "end": 19.805,
+   "words": [
+    {
+     "w": "Want",
+     "s": 14.954,
+     "e": 15.271
+    },
+    {
+     "w": "bread",
+     "s": 15.271,
+     "e": 15.587
+    },
+    {
+     "w": "Exchange",
+     "s": 15.587,
+     "e": 16.05
+    },
+    {
+     "w": "some",
+     "s": 16.05,
+     "e": 16.318
+    },
+    {
+     "w": "vegetables",
+     "s": 16.318,
+     "e": 16.878
+    },
+    {
+     "w": "Need",
+     "s": 16.878,
+     "e": 17.146
+    },
+    {
+     "w": "shoes",
+     "s": 17.146,
+     "e": 17.414
+    },
+    {
+     "w": "Offer",
+     "s": 17.774,
+     "e": 18.049
+    },
+    {
+     "w": "something",
+     "s": 18.049,
+     "e": 18.451
+    },
+    {
+     "w": "the",
+     "s": 18.451,
+     "e": 18.599
+    },
+    {
+     "w": "shoemaker",
+     "s": 18.599,
+     "e": 19.043
+    },
+    {
+     "w": "actually",
+     "s": 19.043,
+     "e": 19.488
+    },
+    {
+     "w": "wants",
+     "s": 19.488,
+     "e": 19.805
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Want {BREAD?}",
+     "s": 14.954,
+     "e": 15.587
+    },
+    {
+     "text": "Exchange some vegetables.",
+     "s": 15.587,
+     "e": 16.878
+    },
+    {
+     "text": "Need {SHOES?}",
+     "s": 16.878,
+     "e": 17.414
+    },
+    {
+     "text": "Offer something",
+     "s": 17.774,
+     "e": 18.451
+    },
+    {
+     "text": "the shoemaker",
+     "s": 18.451,
+     "e": 19.043
+    },
+    {
+     "text": "{ACTUALLY WANTS!}",
+     "s": 19.043,
+     "e": 19.805
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_adam",
+   "text": "I'll give you ten potatoes for those shoes!",
+   "start": 20.105,
+   "end": 22.226,
+   "words": [
+    {
+     "w": "I'll",
+     "s": 20.105,
+     "e": 20.322
+    },
+    {
+     "w": "give",
+     "s": 20.322,
+     "e": 20.587
+    },
+    {
+     "w": "you",
+     "s": 20.587,
+     "e": 20.804
+    },
+    {
+     "w": "ten",
+     "s": 20.804,
+     "e": 21.069
+    },
+    {
+     "w": "potatoes",
+     "s": 21.069,
+     "e": 21.527
+    },
+    {
+     "w": "for",
+     "s": 21.527,
+     "e": 21.744
+    },
+    {
+     "w": "those",
+     "s": 21.744,
+     "e": 21.961
+    },
+    {
+     "w": "shoes",
+     "s": 21.961,
+     "e": 22.226
+    }
+   ],
+   "chunks": [
+    {
+     "text": "I'll give you",
+     "s": 20.105,
+     "e": 20.804
+    },
+    {
+     "text": "{TEN POTATOES}",
+     "s": 20.804,
+     "e": 21.527
+    },
+    {
+     "text": "for those shoes!",
+     "s": 21.527,
+     "e": 22.226
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bm_lewis",
+   "text": "I already have potatoes! Got anything else?",
+   "start": 22.426,
+   "end": 25.184,
+   "words": [
+    {
+     "w": "I",
+     "s": 22.426,
+     "e": 22.61
+    },
+    {
+     "w": "already",
+     "s": 22.61,
+     "e": 23.11
+    },
+    {
+     "w": "have",
+     "s": 23.11,
+     "e": 23.347
+    },
+    {
+     "w": "potatoes",
+     "s": 23.347,
+     "e": 23.846
+    },
+    {
+     "w": "Got",
+     "s": 24.196,
+     "e": 24.424
+    },
+    {
+     "w": "anything",
+     "s": 24.424,
+     "e": 24.905
+    },
+    {
+     "w": "else",
+     "s": 24.905,
+     "e": 25.184
+    }
+   ],
+   "chunks": [
+    {
+     "text": "I {ALREADY HAVE}",
+     "s": 22.426,
+     "e": 23.347
+    },
+    {
+     "text": "potatoes!",
+     "s": 23.347,
+     "e": 23.846
+    },
+    {
+     "text": "Got anything else?",
+     "s": 24.196,
+     "e": 25.184
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_liam",
+   "text": "And that's the problem... finding someone who wants exactly what you have!",
+   "start": 25.534,
+   "end": 28.95,
+   "words": [
+    {
+     "w": "And",
+     "s": 25.534,
+     "e": 25.723
+    },
+    {
+     "w": "that's",
+     "s": 25.723,
+     "e": 25.997
+    },
+    {
+     "w": "the",
+     "s": 25.997,
+     "e": 26.144
+    },
+    {
+     "w": "problem",
+     "s": 26.144,
+     "e": 26.544
+    },
+    {
+     "w": "finding",
+     "s": 26.674,
+     "e": 27.026
+    },
+    {
+     "w": "someone",
+     "s": 27.026,
+     "e": 27.419
+    },
+    {
+     "w": "who",
+     "s": 27.419,
+     "e": 27.605
+    },
+    {
+     "w": "wants",
+     "s": 27.605,
+     "e": 27.915
+    },
+    {
+     "w": "exactly",
+     "s": 27.915,
+     "e": 28.35
+    },
+    {
+     "w": "what",
+     "s": 28.35,
+     "e": 28.577
+    },
+    {
+     "w": "you",
+     "s": 28.577,
+     "e": 28.764
+    },
+    {
+     "w": "have",
+     "s": 28.764,
+     "e": 28.95
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And that's",
+     "s": 25.534,
+     "e": 25.997
+    },
+    {
+     "text": "the {PROBLEM...}",
+     "s": 25.997,
+     "e": 26.544
+    },
+    {
+     "text": "finding someone",
+     "s": 26.674,
+     "e": 27.419
+    },
+    {
+     "text": "who wants {EXACTLY}",
+     "s": 27.419,
+     "e": 28.35
+    },
+    {
+     "text": "what you have!",
+     "s": 28.35,
+     "e": 28.95
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_liam",
+   "text": "But what about hospitals, schools, factories, and giant construction projects?",
+   "start": 29.55,
+   "end": 33.587,
+   "words": [
+    {
+     "w": "But",
+     "s": 29.55,
+     "e": 29.811
+    },
+    {
+     "w": "what",
+     "s": 29.811,
+     "e": 30.072
+    },
+    {
+     "w": "about",
+     "s": 30.072,
+     "e": 30.381
+    },
+    {
+     "w": "hospitals",
+     "s": 30.381,
+     "e": 30.975
+    },
+    {
+     "w": "schools",
+     "s": 30.975,
+     "e": 31.331
+    },
+    {
+     "w": "factories",
+     "s": 31.331,
+     "e": 31.83
+    },
+    {
+     "w": "and",
+     "s": 31.83,
+     "e": 32.044
+    },
+    {
+     "w": "giant",
+     "s": 32.044,
+     "e": 32.4
+    },
+    {
+     "w": "construction",
+     "s": 32.4,
+     "e": 33.041
+    },
+    {
+     "w": "projects",
+     "s": 33.041,
+     "e": 33.587
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But what about",
+     "s": 29.55,
+     "e": 30.381
+    },
+    {
+     "text": "{HOSPITALS,} {SCHOOLS,}",
+     "s": 30.381,
+     "e": 31.331
+    },
+    {
+     "text": "{FACTORIES,}",
+     "s": 31.331,
+     "e": 31.83
+    },
+    {
+     "text": "and giant",
+     "s": 31.83,
+     "e": 32.4
+    },
+    {
+     "text": "construction projects?",
+     "s": 32.4,
+     "e": 33.587
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_liam",
+   "text": "Bartering alone might not be enough. Communities would need systems to organise work and distribute resources.",
+   "start": 33.887,
+   "end": 39.838,
+   "words": [
+    {
+     "w": "Bartering",
+     "s": 33.887,
+     "e": 34.374
+    },
+    {
+     "w": "alone",
+     "s": 34.374,
+     "e": 34.675
+    },
+    {
+     "w": "might",
+     "s": 34.675,
+     "e": 34.929
+    },
+    {
+     "w": "not",
+     "s": 34.929,
+     "e": 35.184
+    },
+    {
+     "w": "be",
+     "s": 35.184,
+     "e": 35.346
+    },
+    {
+     "w": "enough",
+     "s": 35.346,
+     "e": 35.647
+    },
+    {
+     "w": "Communities",
+     "s": 36.067,
+     "e": 36.656
+    },
+    {
+     "w": "would",
+     "s": 36.656,
+     "e": 36.869
+    },
+    {
+     "w": "need",
+     "s": 36.869,
+     "e": 37.128
+    },
+    {
+     "w": "systems",
+     "s": 37.128,
+     "e": 37.576
+    },
+    {
+     "w": "to",
+     "s": 37.576,
+     "e": 37.74
+    },
+    {
+     "w": "organise",
+     "s": 37.74,
+     "e": 38.235
+    },
+    {
+     "w": "work",
+     "s": 38.235,
+     "e": 38.542
+    },
+    {
+     "w": "and",
+     "s": 38.542,
+     "e": 38.754
+    },
+    {
+     "w": "distribute",
+     "s": 38.754,
+     "e": 39.343
+    },
+    {
+     "w": "resources",
+     "s": 39.343,
+     "e": 39.838
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Bartering alone",
+     "s": 33.887,
+     "e": 34.675
+    },
+    {
+     "text": "might not be {ENOUGH.}",
+     "s": 34.675,
+     "e": 35.647
+    },
+    {
+     "text": "Communities would need",
+     "s": 36.067,
+     "e": 37.128
+    },
+    {
+     "text": "{SYSTEMS}",
+     "s": 37.128,
+     "e": 37.576
+    },
+    {
+     "text": "to organise work",
+     "s": 37.576,
+     "e": 38.542
+    },
+    {
+     "text": "and distribute resources.",
+     "s": 38.542,
+     "e": 39.838
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_daniel",
+   "text": "We need a hundred workers!",
+   "start": 40.138,
+   "end": 41.861,
+   "words": [
+    {
+     "w": "We",
+     "s": 40.138,
+     "e": 40.335
+    },
+    {
+     "w": "need",
+     "s": 40.335,
+     "e": 40.646
+    },
+    {
+     "w": "a",
+     "s": 40.646,
+     "e": 40.787
+    },
+    {
+     "w": "hundred",
+     "s": 40.787,
+     "e": 41.324
+    },
+    {
+     "w": "workers",
+     "s": 41.324,
+     "e": 41.861
+    }
+   ],
+   "chunks": [
+    {
+     "text": "We need a",
+     "s": 40.138,
+     "e": 40.787
+    },
+    {
+     "text": "{HUNDRED WORKERS!}",
+     "s": 40.787,
+     "e": 41.861
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_onyx",
+   "text": "Okay... but what do we get in return?",
+   "start": 42.061,
+   "end": 44.114,
+   "words": [
+    {
+     "w": "Okay",
+     "s": 42.061,
+     "e": 42.378
+    },
+    {
+     "w": "but",
+     "s": 42.378,
+     "e": 42.647
+    },
+    {
+     "w": "what",
+     "s": 42.647,
+     "e": 42.916
+    },
+    {
+     "w": "do",
+     "s": 42.916,
+     "e": 43.136
+    },
+    {
+     "w": "we",
+     "s": 43.136,
+     "e": 43.307
+    },
+    {
+     "w": "get",
+     "s": 43.307,
+     "e": 43.527
+    },
+    {
+     "w": "in",
+     "s": 43.527,
+     "e": 43.698
+    },
+    {
+     "w": "return",
+     "s": 43.698,
+     "e": 44.114
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Okay...",
+     "s": 42.061,
+     "e": 42.378
+    },
+    {
+     "text": "but what do we get",
+     "s": 42.378,
+     "e": 43.527
+    },
+    {
+     "text": "{IN RETURN?}",
+     "s": 43.527,
+     "e": 44.114
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_liam",
+   "text": "Maybe society becomes more cooperative.",
+   "start": 44.714,
+   "end": 47.166,
+   "words": [
+    {
+     "w": "Maybe",
+     "s": 44.714,
+     "e": 45.089
+    },
+    {
+     "w": "society",
+     "s": 45.089,
+     "e": 45.637
+    },
+    {
+     "w": "becomes",
+     "s": 45.637,
+     "e": 46.127
+    },
+    {
+     "w": "more",
+     "s": 46.127,
+     "e": 46.445
+    },
+    {
+     "w": "cooperative",
+     "s": 46.445,
+     "e": 47.166
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Maybe society becomes",
+     "s": 44.714,
+     "e": 46.127
+    },
+    {
+     "text": "more {COOPERATIVE.}",
+     "s": 46.127,
+     "e": 47.166
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_liam",
+   "text": "People could share resources, help neighbours, and contribute skills instead of chasing salaries.",
+   "start": 47.416,
+   "end": 52.292,
+   "words": [
+    {
+     "w": "People",
+     "s": 47.416,
+     "e": 47.804
+    },
+    {
+     "w": "could",
+     "s": 47.804,
+     "e": 48.037
+    },
+    {
+     "w": "share",
+     "s": 48.037,
+     "e": 48.322
+    },
+    {
+     "w": "resources",
+     "s": 48.322,
+     "e": 48.866
+    },
+    {
+     "w": "help",
+     "s": 49.096,
+     "e": 49.399
+    },
+    {
+     "w": "neighbours",
+     "s": 49.399,
+     "e": 49.796
+    },
+    {
+     "w": "and",
+     "s": 49.796,
+     "e": 50.006
+    },
+    {
+     "w": "contribute",
+     "s": 50.006,
+     "e": 50.589
+    },
+    {
+     "w": "skills",
+     "s": 50.589,
+     "e": 50.939
+    },
+    {
+     "w": "instead",
+     "s": 50.939,
+     "e": 51.335
+    },
+    {
+     "w": "of",
+     "s": 51.335,
+     "e": 51.499
+    },
+    {
+     "w": "chasing",
+     "s": 51.499,
+     "e": 51.849
+    },
+    {
+     "w": "salaries",
+     "s": 51.849,
+     "e": 52.292
+    }
+   ],
+   "chunks": [
+    {
+     "text": "People could",
+     "s": 47.416,
+     "e": 48.037
+    },
+    {
+     "text": "{SHARE} resources,",
+     "s": 48.037,
+     "e": 48.866
+    },
+    {
+     "text": "help neighbours,",
+     "s": 49.096,
+     "e": 49.796
+    },
+    {
+     "text": "and contribute {SKILLS}",
+     "s": 49.796,
+     "e": 50.939
+    },
+    {
+     "text": "instead of",
+     "s": 50.939,
+     "e": 51.499
+    },
+    {
+     "text": "chasing salaries.",
+     "s": 51.499,
+     "e": 52.292
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "af_heart",
+   "text": "Need some food? Take what you need!",
+   "start": 52.592,
+   "end": 54.508,
+   "words": [
+    {
+     "w": "Need",
+     "s": 52.592,
+     "e": 52.862
+    },
+    {
+     "w": "some",
+     "s": 52.862,
+     "e": 53.132
+    },
+    {
+     "w": "food",
+     "s": 53.132,
+     "e": 53.402
+    },
+    {
+     "w": "Take",
+     "s": 53.622,
+     "e": 53.854
+    },
+    {
+     "w": "what",
+     "s": 53.854,
+     "e": 54.086
+    },
+    {
+     "w": "you",
+     "s": 54.086,
+     "e": 54.276
+    },
+    {
+     "w": "need",
+     "s": 54.276,
+     "e": 54.508
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need some food?",
+     "s": 52.592,
+     "e": 53.402
+    },
+    {
+     "text": "{TAKE WHAT YOU NEED!}",
+     "s": 53.622,
+     "e": 54.508
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_liam",
+   "text": "Sounds like paradise, right?",
+   "start": 54.858,
+   "end": 56.58,
+   "words": [
+    {
+     "w": "Sounds",
+     "s": 54.858,
+     "e": 55.303
+    },
+    {
+     "w": "like",
+     "s": 55.303,
+     "e": 55.63
+    },
+    {
+     "w": "paradise",
+     "s": 55.63,
+     "e": 56.253
+    },
+    {
+     "w": "right",
+     "s": 56.253,
+     "e": 56.58
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sounds like",
+     "s": 54.858,
+     "e": 55.63
+    },
+    {
+     "text": "{PARADISE,} right?",
+     "s": 55.63,
+     "e": 56.58
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_liam",
+   "text": "But here's the twist.",
+   "start": 57.28,
+   "end": 58.752,
+   "words": [
+    {
+     "w": "But",
+     "s": 57.28,
+     "e": 57.632
+    },
+    {
+     "w": "here's",
+     "s": 57.632,
+     "e": 58.048
+    },
+    {
+     "w": "the",
+     "s": 58.048,
+     "e": 58.272
+    },
+    {
+     "w": "twist",
+     "s": 58.272,
+     "e": 58.752
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's",
+     "s": 57.28,
+     "e": 58.048
+    },
+    {
+     "text": "{THE TWIST.}",
+     "s": 58.048,
+     "e": 58.752
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_liam",
+   "text": "No money doesn't mean no inequality.",
+   "start": 59.052,
+   "end": 61.318,
+   "words": [
+    {
+     "w": "No",
+     "s": 59.052,
+     "e": 59.289
+    },
+    {
+     "w": "money",
+     "s": 59.289,
+     "e": 59.632
+    },
+    {
+     "w": "doesn't",
+     "s": 59.632,
+     "e": 60.08
+    },
+    {
+     "w": "mean",
+     "s": 60.08,
+     "e": 60.369
+    },
+    {
+     "w": "no",
+     "s": 60.369,
+     "e": 60.607
+    },
+    {
+     "w": "inequality",
+     "s": 60.607,
+     "e": 61.318
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{NO MONEY}",
+     "s": 59.052,
+     "e": 59.632
+    },
+    {
+     "text": "doesn't mean",
+     "s": 59.632,
+     "e": 60.369
+    },
+    {
+     "text": "{NO INEQUALITY.}",
+     "s": 60.369,
+     "e": 61.318
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_liam",
+   "text": "Scarce resources could still create conflict. Powerful people might control food, land, or medicine instead.",
+   "start": 61.668,
+   "end": 67.887,
+   "words": [
+    {
+     "w": "Scarce",
+     "s": 61.668,
+     "e": 62.039
+    },
+    {
+     "w": "resources",
+     "s": 62.039,
+     "e": 62.557
+    },
+    {
+     "w": "could",
+     "s": 62.557,
+     "e": 62.779
+    },
+    {
+     "w": "still",
+     "s": 62.779,
+     "e": 63.1
+    },
+    {
+     "w": "create",
+     "s": 63.1,
+     "e": 63.47
+    },
+    {
+     "w": "conflict",
+     "s": 63.47,
+     "e": 64.038
+    },
+    {
+     "w": "Powerful",
+     "s": 64.508,
+     "e": 64.998
+    },
+    {
+     "w": "people",
+     "s": 64.998,
+     "e": 65.385
+    },
+    {
+     "w": "might",
+     "s": 65.385,
+     "e": 65.669
+    },
+    {
+     "w": "control",
+     "s": 65.669,
+     "e": 66.159
+    },
+    {
+     "w": "food",
+     "s": 66.159,
+     "e": 66.443
+    },
+    {
+     "w": "land",
+     "s": 66.443,
+     "e": 66.778
+    },
+    {
+     "w": "or",
+     "s": 66.778,
+     "e": 66.959
+    },
+    {
+     "w": "medicine",
+     "s": 66.959,
+     "e": 67.449
+    },
+    {
+     "w": "instead",
+     "s": 67.449,
+     "e": 67.887
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Scarce resources",
+     "s": 61.668,
+     "e": 62.557
+    },
+    {
+     "text": "could still create",
+     "s": 62.557,
+     "e": 63.47
+    },
+    {
+     "text": "{CONFLICT.}",
+     "s": 63.47,
+     "e": 64.038
+    },
+    {
+     "text": "Powerful people",
+     "s": 64.508,
+     "e": 65.385
+    },
+    {
+     "text": "might control",
+     "s": 65.385,
+     "e": 66.159
+    },
+    {
+     "text": "{FOOD, LAND,}",
+     "s": 66.159,
+     "e": 66.778
+    },
+    {
+     "text": "or {MEDICINE} instead.",
+     "s": 66.778,
+     "e": 67.887
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bf_isabella",
+   "text": "Who decided you get to control all the food?",
+   "start": 68.187,
+   "end": 70.624,
+   "words": [
+    {
+     "w": "Who",
+     "s": 68.187,
+     "e": 68.409
+    },
+    {
+     "w": "decided",
+     "s": 68.409,
+     "e": 68.876
+    },
+    {
+     "w": "you",
+     "s": 68.876,
+     "e": 69.098
+    },
+    {
+     "w": "get",
+     "s": 69.098,
+     "e": 69.32
+    },
+    {
+     "w": "to",
+     "s": 69.32,
+     "e": 69.492
+    },
+    {
+     "w": "control",
+     "s": 69.492,
+     "e": 69.96
+    },
+    {
+     "w": "all",
+     "s": 69.96,
+     "e": 70.181
+    },
+    {
+     "w": "the",
+     "s": 70.181,
+     "e": 70.353
+    },
+    {
+     "w": "food",
+     "s": 70.353,
+     "e": 70.624
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Who decided {YOU}",
+     "s": 68.187,
+     "e": 69.098
+    },
+    {
+     "text": "get to control",
+     "s": 69.098,
+     "e": 69.96
+    },
+    {
+     "text": "{ALL THE FOOD?}",
+     "s": 69.96,
+     "e": 70.624
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_liam",
+   "text": "Human creativity wouldn't disappear.",
+   "start": 71.224,
+   "end": 73.432,
+   "words": [
+    {
+     "w": "Human",
+     "s": 71.224,
+     "e": 71.682
+    },
+    {
+     "w": "creativity",
+     "s": 71.682,
+     "e": 72.409
+    },
+    {
+     "w": "wouldn't",
+     "s": 72.409,
+     "e": 72.867
+    },
+    {
+     "w": "disappear",
+     "s": 72.867,
+     "e": 73.432
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Human {CREATIVITY}",
+     "s": 71.224,
+     "e": 72.409
+    },
+    {
+     "text": "wouldn't disappear.",
+     "s": 72.409,
+     "e": 73.432
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_liam",
+   "text": "Science and technology could still advance, but societies would need completely different ways to organise research, production, and cooperation.",
+   "start": 73.682,
+   "end": 81.343,
+   "words": [
+    {
+     "w": "Science",
+     "s": 73.682,
+     "e": 74.054
+    },
+    {
+     "w": "and",
+     "s": 74.054,
+     "e": 74.277
+    },
+    {
+     "w": "technology",
+     "s": 74.277,
+     "e": 74.846
+    },
+    {
+     "w": "could",
+     "s": 74.846,
+     "e": 75.069
+    },
+    {
+     "w": "still",
+     "s": 75.069,
+     "e": 75.391
+    },
+    {
+     "w": "advance",
+     "s": 75.391,
+     "e": 75.812
+    },
+    {
+     "w": "but",
+     "s": 76.232,
+     "e": 76.496
+    },
+    {
+     "w": "societies",
+     "s": 76.496,
+     "e": 77.0
+    },
+    {
+     "w": "would",
+     "s": 77.0,
+     "e": 77.216
+    },
+    {
+     "w": "need",
+     "s": 77.216,
+     "e": 77.48
+    },
+    {
+     "w": "completely",
+     "s": 77.48,
+     "e": 78.032
+    },
+    {
+     "w": "different",
+     "s": 78.032,
+     "e": 78.536
+    },
+    {
+     "w": "ways",
+     "s": 78.536,
+     "e": 78.799
+    },
+    {
+     "w": "to",
+     "s": 78.799,
+     "e": 78.967
+    },
+    {
+     "w": "organise",
+     "s": 78.967,
+     "e": 79.471
+    },
+    {
+     "w": "research",
+     "s": 79.471,
+     "e": 79.927
+    },
+    {
+     "w": "production",
+     "s": 79.927,
+     "e": 80.479
+    },
+    {
+     "w": "and",
+     "s": 80.479,
+     "e": 80.695
+    },
+    {
+     "w": "cooperation",
+     "s": 80.695,
+     "e": 81.343
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Science and technology",
+     "s": 73.682,
+     "e": 74.846
+    },
+    {
+     "text": "could still {ADVANCE,}",
+     "s": 74.846,
+     "e": 75.812
+    },
+    {
+     "text": "but societies would need",
+     "s": 76.232,
+     "e": 77.48
+    },
+    {
+     "text": "{COMPLETELY DIFFERENT}",
+     "s": 77.48,
+     "e": 78.536
+    },
+    {
+     "text": "ways to organise",
+     "s": 78.536,
+     "e": 79.471
+    },
+    {
+     "text": "research, production,",
+     "s": 79.471,
+     "e": 80.479
+    },
+    {
+     "text": "and {COOPERATION.}",
+     "s": 80.479,
+     "e": 81.343
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_liam",
+   "text": "So tell me...",
+   "start": 81.943,
+   "end": 83.072,
+   "words": [
+    {
+     "w": "So",
+     "s": 81.943,
+     "e": 82.293
+    },
+    {
+     "w": "tell",
+     "s": 82.293,
+     "e": 82.722
+    },
+    {
+     "w": "me",
+     "s": 82.722,
+     "e": 83.072
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So tell me...",
+     "s": 81.943,
+     "e": 83.072
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_liam",
+   "text": "would a world without money be paradise, or chaos?",
+   "start": 83.322,
+   "end": 86.153,
+   "words": [
+    {
+     "w": "would",
+     "s": 83.322,
+     "e": 83.56
+    },
+    {
+     "w": "a",
+     "s": 83.56,
+     "e": 83.693
+    },
+    {
+     "w": "world",
+     "s": 83.693,
+     "e": 84.09
+    },
+    {
+     "w": "without",
+     "s": 84.09,
+     "e": 84.486
+    },
+    {
+     "w": "money",
+     "s": 84.486,
+     "e": 84.83
+    },
+    {
+     "w": "be",
+     "s": 84.83,
+     "e": 85.016
+    },
+    {
+     "w": "paradise",
+     "s": 85.016,
+     "e": 85.571
+    },
+    {
+     "w": "or",
+     "s": 85.571,
+     "e": 85.756
+    },
+    {
+     "w": "chaos",
+     "s": 85.756,
+     "e": 86.153
+    }
+   ],
+   "chunks": [
+    {
+     "text": "would a world",
+     "s": 83.322,
+     "e": 84.09
+    },
+    {
+     "text": "without money be",
+     "s": 84.09,
+     "e": 85.016
+    },
+    {
+     "text": "{PARADISE,}",
+     "s": 85.016,
+     "e": 85.571
+    },
+    {
+     "text": "or {CHAOS?}",
+     "s": 85.571,
+     "e": 86.153
+    }
+   ]
+  }
+ ]
+}
