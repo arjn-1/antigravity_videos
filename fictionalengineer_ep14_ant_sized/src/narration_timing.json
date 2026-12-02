@@ -1,0 +1,1814 @@
+{
+ "voice": "af_bella",
+ "fps": 30,
+ "total": 89.46,
+ "frames": 2684,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 12.43
+  },
+  "S2": {
+   "start": 12.43,
+   "end": 27.565
+  },
+  "S3": {
+   "start": 27.565,
+   "end": 39.984
+  },
+  "S4": {
+   "start": 39.984,
+   "end": 50.604
+  },
+  "S5": {
+   "start": 50.604,
+   "end": 63.851
+  },
+  "S6": {
+   "start": 63.851,
+   "end": 77.514
+  },
+  "S7": {
+   "start": 75.914,
+   "end": 89.46
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "af_bella",
+   "text": "What if you suddenly became the size of an ant...",
+   "start": 1.2,
+   "end": 3.703,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.465
+    },
+    {
+     "w": "if",
+     "s": 1.465,
+     "e": 1.633
+    },
+    {
+     "w": "you",
+     "s": 1.633,
+     "e": 1.85
+    },
+    {
+     "w": "suddenly",
+     "s": 1.85,
+     "e": 2.307
+    },
+    {
+     "w": "became",
+     "s": 2.307,
+     "e": 2.668
+    },
+    {
+     "w": "the",
+     "s": 2.668,
+     "e": 2.837
+    },
+    {
+     "w": "size",
+     "s": 2.837,
+     "e": 3.101
+    },
+    {
+     "w": "of",
+     "s": 3.101,
+     "e": 3.27
+    },
+    {
+     "w": "an",
+     "s": 3.27,
+     "e": 3.438
+    },
+    {
+     "w": "ant",
+     "s": 3.438,
+     "e": 3.703
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you suddenly",
+     "s": 1.2,
+     "e": 2.307
+    },
+    {
+     "text": "became the size",
+     "s": 2.307,
+     "e": 3.101
+    },
+    {
+     "text": "of an {ANT...}",
+     "s": 3.101,
+     "e": 3.703
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "af_bella",
+   "text": "but kept all your human strength?",
+   "start": 4.003,
+   "end": 5.557,
+   "words": [
+    {
+     "w": "but",
+     "s": 4.003,
+     "e": 4.228
+    },
+    {
+     "w": "kept",
+     "s": 4.228,
+     "e": 4.494
+    },
+    {
+     "w": "all",
+     "s": 4.494,
+     "e": 4.678
+    },
+    {
+     "w": "your",
+     "s": 4.678,
+     "e": 4.862
+    },
+    {
+     "w": "human",
+     "s": 4.862,
+     "e": 5.209
+    },
+    {
+     "w": "strength",
+     "s": 5.209,
+     "e": 5.557
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but kept {ALL}",
+     "s": 4.003,
+     "e": 4.678
+    },
+    {
+     "text": "your human {STRENGTH?}",
+     "s": 4.678,
+     "e": 5.557
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_eric",
+   "text": "Wait! Why is my bed a mountain?",
+   "start": 5.907,
+   "end": 7.603,
+   "words": [
+    {
+     "w": "Wait",
+     "s": 5.907,
+     "e": 6.185
+    },
+    {
+     "w": "Why",
+     "s": 6.185,
+     "e": 6.413
+    },
+    {
+     "w": "is",
+     "s": 6.413,
+     "e": 6.59
+    },
+    {
+     "w": "my",
+     "s": 6.59,
+     "e": 6.767
+    },
+    {
+     "w": "bed",
+     "s": 6.767,
+     "e": 7.046
+    },
+    {
+     "w": "a",
+     "s": 7.046,
+     "e": 7.172
+    },
+    {
+     "w": "mountain",
+     "s": 7.172,
+     "e": 7.603
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WAIT!}",
+     "s": 5.907,
+     "e": 6.185
+    },
+    {
+     "text": "Why is my bed",
+     "s": 6.185,
+     "e": 7.046
+    },
+    {
+     "text": "a {MOUNTAIN?}",
+     "s": 7.046,
+     "e": 7.603
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "af_bella",
+   "text": "Congratulations! You're tiny... but still incredibly powerful!",
+   "start": 7.903,
+   "end": 11.83,
+   "words": [
+    {
+     "w": "Congratulations",
+     "s": 7.903,
+     "e": 8.923
+    },
+    {
+     "w": "You're",
+     "s": 9.333,
+     "e": 9.57
+    },
+    {
+     "w": "tiny",
+     "s": 9.57,
+     "e": 9.913
+    },
+    {
+     "w": "but",
+     "s": 10.103,
+     "e": 10.382
+    },
+    {
+     "w": "still",
+     "s": 10.382,
+     "e": 10.713
+    },
+    {
+     "w": "incredibly",
+     "s": 10.713,
+     "e": 11.348
+    },
+    {
+     "w": "powerful",
+     "s": 11.348,
+     "e": 11.83
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{CONGRATULATIONS!}",
+     "s": 7.903,
+     "e": 8.923
+    },
+    {
+     "text": "You're {TINY...}",
+     "s": 9.333,
+     "e": 9.913
+    },
+    {
+     "text": "but still",
+     "s": 10.103,
+     "e": 10.713
+    },
+    {
+     "text": "incredibly {POWERFUL!}",
+     "s": 10.713,
+     "e": 11.83
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "af_bella",
+   "text": "Here's the crazy part. In this thought experiment, your body is tiny, but your muscles still produce normal human force.",
+   "start": 12.43,
+   "end": 19.705,
+   "words": [
+    {
+     "w": "Here's",
+     "s": 12.43,
+     "e": 12.731
+    },
+    {
+     "w": "the",
+     "s": 12.731,
+     "e": 12.893
+    },
+    {
+     "w": "crazy",
+     "s": 12.893,
+     "e": 13.24
+    },
+    {
+     "w": "part",
+     "s": 13.24,
+     "e": 13.54
+    },
+    {
+     "w": "In",
+     "s": 14.06,
+     "e": 14.213
+    },
+    {
+     "w": "this",
+     "s": 14.213,
+     "e": 14.41
+    },
+    {
+     "w": "thought",
+     "s": 14.41,
+     "e": 14.65
+    },
+    {
+     "w": "experiment",
+     "s": 14.65,
+     "e": 15.24
+    },
+    {
+     "w": "your",
+     "s": 15.44,
+     "e": 15.67
+    },
+    {
+     "w": "body",
+     "s": 15.67,
+     "e": 16.001
+    },
+    {
+     "w": "is",
+     "s": 16.001,
+     "e": 16.179
+    },
+    {
+     "w": "tiny",
+     "s": 16.179,
+     "e": 16.51
+    },
+    {
+     "w": "but",
+     "s": 16.9,
+     "e": 17.171
+    },
+    {
+     "w": "your",
+     "s": 17.171,
+     "e": 17.393
+    },
+    {
+     "w": "muscles",
+     "s": 17.393,
+     "e": 17.811
+    },
+    {
+     "w": "still",
+     "s": 17.811,
+     "e": 18.131
+    },
+    {
+     "w": "produce",
+     "s": 18.131,
+     "e": 18.549
+    },
+    {
+     "w": "normal",
+     "s": 18.549,
+     "e": 18.967
+    },
+    {
+     "w": "human",
+     "s": 18.967,
+     "e": 19.386
+    },
+    {
+     "w": "force",
+     "s": 19.386,
+     "e": 19.705
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Here's the",
+     "s": 12.43,
+     "e": 12.893
+    },
+    {
+     "text": "{CRAZY PART.}",
+     "s": 12.893,
+     "e": 13.54
+    },
+    {
+     "text": "In this",
+     "s": 14.06,
+     "e": 14.41
+    },
+    {
+     "text": "thought experiment,",
+     "s": 14.41,
+     "e": 15.24
+    },
+    {
+     "text": "your body is tiny,",
+     "s": 15.44,
+     "e": 16.51
+    },
+    {
+     "text": "but your muscles still",
+     "s": 16.9,
+     "e": 18.131
+    },
+    {
+     "text": "produce {NORMAL HUMAN FORCE.}",
+     "s": 18.131,
+     "e": 19.705
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "af_bella",
+   "text": "A tiny person with the strength to move objects many times their own size!",
+   "start": 20.005,
+   "end": 24.44,
+   "words": [
+    {
+     "w": "A",
+     "s": 20.005,
+     "e": 20.144
+    },
+    {
+     "w": "tiny",
+     "s": 20.144,
+     "e": 20.504
+    },
+    {
+     "w": "person",
+     "s": 20.504,
+     "e": 20.975
+    },
+    {
+     "w": "with",
+     "s": 20.975,
+     "e": 21.225
+    },
+    {
+     "w": "the",
+     "s": 21.225,
+     "e": 21.419
+    },
+    {
+     "w": "strength",
+     "s": 21.419,
+     "e": 21.89
+    },
+    {
+     "w": "to",
+     "s": 21.89,
+     "e": 22.084
+    },
+    {
+     "w": "move",
+     "s": 22.084,
+     "e": 22.389
+    },
+    {
+     "w": "objects",
+     "s": 22.389,
+     "e": 22.915
+    },
+    {
+     "w": "many",
+     "s": 22.915,
+     "e": 23.276
+    },
+    {
+     "w": "times",
+     "s": 23.276,
+     "e": 23.636
+    },
+    {
+     "w": "their",
+     "s": 23.636,
+     "e": 23.885
+    },
+    {
+     "w": "own",
+     "s": 23.885,
+     "e": 24.135
+    },
+    {
+     "w": "size",
+     "s": 24.135,
+     "e": 24.44
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A tiny person",
+     "s": 20.005,
+     "e": 20.975
+    },
+    {
+     "text": "with the {STRENGTH}",
+     "s": 20.975,
+     "e": 21.89
+    },
+    {
+     "text": "to move objects",
+     "s": 21.89,
+     "e": 22.915
+    },
+    {
+     "text": "{MANY TIMES}",
+     "s": 22.915,
+     "e": 23.636
+    },
+    {
+     "text": "their own size!",
+     "s": 23.636,
+     "e": 24.44
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_eric",
+   "text": "Finally! I can lift something bigger than me!",
+   "start": 24.74,
+   "end": 26.965,
+   "words": [
+    {
+     "w": "Finally",
+     "s": 24.74,
+     "e": 25.126
+    },
+    {
+     "w": "I",
+     "s": 25.126,
+     "e": 25.285
+    },
+    {
+     "w": "can",
+     "s": 25.285,
+     "e": 25.489
+    },
+    {
+     "w": "lift",
+     "s": 25.489,
+     "e": 25.784
+    },
+    {
+     "w": "something",
+     "s": 25.784,
+     "e": 26.215
+    },
+    {
+     "w": "bigger",
+     "s": 26.215,
+     "e": 26.556
+    },
+    {
+     "w": "than",
+     "s": 26.556,
+     "e": 26.76
+    },
+    {
+     "w": "me",
+     "s": 26.76,
+     "e": 26.965
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FINALLY!}",
+     "s": 24.74,
+     "e": 25.126
+    },
+    {
+     "text": "I can lift something",
+     "s": 25.126,
+     "e": 26.215
+    },
+    {
+     "text": "{BIGGER THAN ME!}",
+     "s": 26.215,
+     "e": 26.965
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "af_bella",
+   "text": "Your house becomes a gigantic wilderness.",
+   "start": 27.565,
+   "end": 29.806,
+   "words": [
+    {
+     "w": "Your",
+     "s": 27.565,
+     "e": 27.799
+    },
+    {
+     "w": "house",
+     "s": 27.799,
+     "e": 28.086
+    },
+    {
+     "w": "becomes",
+     "s": 28.086,
+     "e": 28.529
+    },
+    {
+     "w": "a",
+     "s": 28.529,
+     "e": 28.659
+    },
+    {
+     "w": "gigantic",
+     "s": 28.659,
+     "e": 29.207
+    },
+    {
+     "w": "wilderness",
+     "s": 29.207,
+     "e": 29.806
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your house becomes a",
+     "s": 27.565,
+     "e": 28.659
+    },
+    {
+     "text": "{GIGANTIC WILDERNESS.}",
+     "s": 28.659,
+     "e": 29.806
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "af_bella",
+   "text": "Carpet fibres look like trees, biscuits become mountains... and your pet cat?",
+   "start": 30.056,
+   "end": 34.683,
+   "words": [
+    {
+     "w": "Carpet",
+     "s": 30.056,
+     "e": 30.48
+    },
+    {
+     "w": "fibres",
+     "s": 30.48,
+     "e": 30.904
+    },
+    {
+     "w": "look",
+     "s": 30.904,
+     "e": 31.178
+    },
+    {
+     "w": "like",
+     "s": 31.178,
+     "e": 31.452
+    },
+    {
+     "w": "trees",
+     "s": 31.452,
+     "e": 31.776
+    },
+    {
+     "w": "biscuits",
+     "s": 32.026,
+     "e": 32.525
+    },
+    {
+     "w": "become",
+     "s": 32.525,
+     "e": 32.918
+    },
+    {
+     "w": "mountains",
+     "s": 32.918,
+     "e": 33.416
+    },
+    {
+     "w": "and",
+     "s": 33.816,
+     "e": 34.011
+    },
+    {
+     "w": "your",
+     "s": 34.011,
+     "e": 34.206
+    },
+    {
+     "w": "pet",
+     "s": 34.206,
+     "e": 34.445
+    },
+    {
+     "w": "cat",
+     "s": 34.445,
+     "e": 34.683
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Carpet fibres",
+     "s": 30.056,
+     "e": 30.904
+    },
+    {
+     "text": "look like {TREES,}",
+     "s": 30.904,
+     "e": 31.776
+    },
+    {
+     "text": "biscuits become",
+     "s": 32.026,
+     "e": 32.918
+    },
+    {
+     "text": "{MOUNTAINS...}",
+     "s": 32.918,
+     "e": 33.416
+    },
+    {
+     "text": "and your pet {CAT?}",
+     "s": 33.816,
+     "e": 34.683
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "af_bella",
+   "text": "That's no longer a pet. That's a monster!",
+   "start": 35.383,
+   "end": 37.779,
+   "words": [
+    {
+     "w": "That's",
+     "s": 35.383,
+     "e": 35.66
+    },
+    {
+     "w": "no",
+     "s": 35.66,
+     "e": 35.851
+    },
+    {
+     "w": "longer",
+     "s": 35.851,
+     "e": 36.213
+    },
+    {
+     "w": "a",
+     "s": 36.213,
+     "e": 36.319
+    },
+    {
+     "w": "pet",
+     "s": 36.319,
+     "e": 36.553
+    },
+    {
+     "w": "That's",
+     "s": 36.863,
+     "e": 37.185
+    },
+    {
+     "w": "a",
+     "s": 37.185,
+     "e": 37.309
+    },
+    {
+     "w": "monster",
+     "s": 37.309,
+     "e": 37.779
+    }
+   ],
+   "chunks": [
+    {
+     "text": "That's no longer a pet.",
+     "s": 35.383,
+     "e": 36.553
+    },
+    {
+     "text": "That's a {MONSTER!}",
+     "s": 36.863,
+     "e": 37.779
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_eric",
+   "text": "Who let the tiger in?!",
+   "start": 38.079,
+   "end": 39.384,
+   "words": [
+    {
+     "w": "Who",
+     "s": 38.079,
+     "e": 38.319
+    },
+    {
+     "w": "let",
+     "s": 38.319,
+     "e": 38.612
+    },
+    {
+     "w": "the",
+     "s": 38.612,
+     "e": 38.798
+    },
+    {
+     "w": "tiger",
+     "s": 38.798,
+     "e": 39.197
+    },
+    {
+     "w": "in",
+     "s": 39.197,
+     "e": 39.384
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Who let the",
+     "s": 38.079,
+     "e": 38.798
+    },
+    {
+     "text": "{TIGER IN?!}",
+     "s": 38.798,
+     "e": 39.384
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "af_bella",
+   "text": "And then you meet ants!",
+   "start": 39.984,
+   "end": 41.134,
+   "words": [
+    {
+     "w": "And",
+     "s": 39.984,
+     "e": 40.179
+    },
+    {
+     "w": "then",
+     "s": 40.179,
+     "e": 40.418
+    },
+    {
+     "w": "you",
+     "s": 40.418,
+     "e": 40.613
+    },
+    {
+     "w": "meet",
+     "s": 40.613,
+     "e": 40.852
+    },
+    {
+     "w": "ants",
+     "s": 40.852,
+     "e": 41.134
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And then",
+     "s": 39.984,
+     "e": 40.418
+    },
+    {
+     "text": "you meet {ANTS!}",
+     "s": 40.418,
+     "e": 41.134
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "af_bella",
+   "text": "They're already incredibly strong for their size. You might be powerful, but suddenly you're living in their world.",
+   "start": 41.384,
+   "end": 47.598,
+   "words": [
+    {
+     "w": "They're",
+     "s": 41.384,
+     "e": 41.615
+    },
+    {
+     "w": "already",
+     "s": 41.615,
+     "e": 42.103
+    },
+    {
+     "w": "incredibly",
+     "s": 42.103,
+     "e": 42.745
+    },
+    {
+     "w": "strong",
+     "s": 42.745,
+     "e": 43.13
+    },
+    {
+     "w": "for",
+     "s": 43.13,
+     "e": 43.361
+    },
+    {
+     "w": "their",
+     "s": 43.361,
+     "e": 43.592
+    },
+    {
+     "w": "size",
+     "s": 43.592,
+     "e": 43.874
+    },
+    {
+     "w": "You",
+     "s": 44.374,
+     "e": 44.583
+    },
+    {
+     "w": "might",
+     "s": 44.583,
+     "e": 44.839
+    },
+    {
+     "w": "be",
+     "s": 44.839,
+     "e": 45.002
+    },
+    {
+     "w": "powerful",
+     "s": 45.002,
+     "e": 45.444
+    },
+    {
+     "w": "but",
+     "s": 45.794,
+     "e": 46.027
+    },
+    {
+     "w": "suddenly",
+     "s": 46.027,
+     "e": 46.431
+    },
+    {
+     "w": "you're",
+     "s": 46.431,
+     "e": 46.622
+    },
+    {
+     "w": "living",
+     "s": 46.622,
+     "e": 46.94
+    },
+    {
+     "w": "in",
+     "s": 46.94,
+     "e": 47.089
+    },
+    {
+     "w": "their",
+     "s": 47.089,
+     "e": 47.28
+    },
+    {
+     "w": "world",
+     "s": 47.28,
+     "e": 47.598
+    }
+   ],
+   "chunks": [
+    {
+     "text": "They're already",
+     "s": 41.384,
+     "e": 42.103
+    },
+    {
+     "text": "incredibly {STRONG}",
+     "s": 42.103,
+     "e": 43.13
+    },
+    {
+     "text": "for their size.",
+     "s": 43.13,
+     "e": 43.874
+    },
+    {
+     "text": "You might be powerful,",
+     "s": 44.374,
+     "e": 45.444
+    },
+    {
+     "text": "but suddenly you're living",
+     "s": 45.794,
+     "e": 46.94
+    },
+    {
+     "text": "in {THEIR WORLD.}",
+     "s": 46.94,
+     "e": 47.598
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_eric",
+   "text": "Okay... I think I'm in the wrong neighbourhood.",
+   "start": 47.898,
+   "end": 50.004,
+   "words": [
+    {
+     "w": "Okay",
+     "s": 47.898,
+     "e": 48.202
+    },
+    {
+     "w": "I",
+     "s": 48.202,
+     "e": 48.366
+    },
+    {
+     "w": "think",
+     "s": 48.366,
+     "e": 48.67
+    },
+    {
+     "w": "I'm",
+     "s": 48.67,
+     "e": 48.881
+    },
+    {
+     "w": "in",
+     "s": 48.881,
+     "e": 49.045
+    },
+    {
+     "w": "the",
+     "s": 49.045,
+     "e": 49.208
+    },
+    {
+     "w": "wrong",
+     "s": 49.208,
+     "e": 49.466
+    },
+    {
+     "w": "neighbourhood",
+     "s": 49.466,
+     "e": 50.004
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Okay...",
+     "s": 47.898,
+     "e": 48.202
+    },
+    {
+     "text": "I think I'm in the",
+     "s": 48.202,
+     "e": 49.208
+    },
+    {
+     "text": "{WRONG NEIGHBOURHOOD.}",
+     "s": 49.208,
+     "e": 50.004
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "af_bella",
+   "text": "But your biggest enemy might not be strength.",
+   "start": 50.604,
+   "end": 52.679,
+   "words": [
+    {
+     "w": "But",
+     "s": 50.604,
+     "e": 50.837
+    },
+    {
+     "w": "your",
+     "s": 50.837,
+     "e": 51.028
+    },
+    {
+     "w": "biggest",
+     "s": 51.028,
+     "e": 51.388
+    },
+    {
+     "w": "enemy",
+     "s": 51.388,
+     "e": 51.705
+    },
+    {
+     "w": "might",
+     "s": 51.705,
+     "e": 51.938
+    },
+    {
+     "w": "not",
+     "s": 51.938,
+     "e": 52.171
+    },
+    {
+     "w": "be",
+     "s": 52.171,
+     "e": 52.319
+    },
+    {
+     "w": "strength",
+     "s": 52.319,
+     "e": 52.679
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But your biggest enemy",
+     "s": 50.604,
+     "e": 51.705
+    },
+    {
+     "text": "might not be {STRENGTH.}",
+     "s": 51.705,
+     "e": 52.679
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "af_bella",
+   "text": "Water droplets can trap you, surface tension becomes important, and even a small raindrop could become a serious danger.",
+   "start": 52.979,
+   "end": 60.542,
+   "words": [
+    {
+     "w": "Water",
+     "s": 52.979,
+     "e": 53.389
+    },
+    {
+     "w": "droplets",
+     "s": 53.389,
+     "e": 53.963
+    },
+    {
+     "w": "can",
+     "s": 53.963,
+     "e": 54.209
+    },
+    {
+     "w": "trap",
+     "s": 54.209,
+     "e": 54.564
+    },
+    {
+     "w": "you",
+     "s": 54.564,
+     "e": 54.809
+    },
+    {
+     "w": "surface",
+     "s": 55.159,
+     "e": 55.605
+    },
+    {
+     "w": "tension",
+     "s": 55.605,
+     "e": 56.051
+    },
+    {
+     "w": "becomes",
+     "s": 56.051,
+     "e": 56.496
+    },
+    {
+     "w": "important",
+     "s": 56.496,
+     "e": 57.099
+    },
+    {
+     "w": "and",
+     "s": 57.559,
+     "e": 57.776
+    },
+    {
+     "w": "even",
+     "s": 57.776,
+     "e": 58.089
+    },
+    {
+     "w": "a",
+     "s": 58.089,
+     "e": 58.209
+    },
+    {
+     "w": "small",
+     "s": 58.209,
+     "e": 58.522
+    },
+    {
+     "w": "raindrop",
+     "s": 58.522,
+     "e": 59.027
+    },
+    {
+     "w": "could",
+     "s": 59.027,
+     "e": 59.243
+    },
+    {
+     "w": "become",
+     "s": 59.243,
+     "e": 59.604
+    },
+    {
+     "w": "a",
+     "s": 59.604,
+     "e": 59.724
+    },
+    {
+     "w": "serious",
+     "s": 59.724,
+     "e": 60.133
+    },
+    {
+     "w": "danger",
+     "s": 60.133,
+     "e": 60.542
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Water droplets",
+     "s": 52.979,
+     "e": 53.963
+    },
+    {
+     "text": "can {TRAP YOU,}",
+     "s": 53.963,
+     "e": 54.809
+    },
+    {
+     "text": "{SURFACE TENSION}",
+     "s": 55.159,
+     "e": 56.051
+    },
+    {
+     "text": "becomes important,",
+     "s": 56.051,
+     "e": 57.099
+    },
+    {
+     "text": "and even a small raindrop",
+     "s": 57.559,
+     "e": 59.027
+    },
+    {
+     "text": "could become a",
+     "s": 59.027,
+     "e": 59.724
+    },
+    {
+     "text": "{SERIOUS DANGER.}",
+     "s": 59.724,
+     "e": 60.542
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_eric",
+   "text": "It's just a drop of water! Why is it so huge?!",
+   "start": 60.842,
+   "end": 63.251,
+   "words": [
+    {
+     "w": "It's",
+     "s": 60.842,
+     "e": 61.045
+    },
+    {
+     "w": "just",
+     "s": 61.045,
+     "e": 61.337
+    },
+    {
+     "w": "a",
+     "s": 61.337,
+     "e": 61.45
+    },
+    {
+     "w": "drop",
+     "s": 61.45,
+     "e": 61.743
+    },
+    {
+     "w": "of",
+     "s": 61.743,
+     "e": 61.9
+    },
+    {
+     "w": "water",
+     "s": 61.9,
+     "e": 62.238
+    },
+    {
+     "w": "Why",
+     "s": 62.238,
+     "e": 62.44
+    },
+    {
+     "w": "is",
+     "s": 62.44,
+     "e": 62.598
+    },
+    {
+     "w": "it",
+     "s": 62.598,
+     "e": 62.756
+    },
+    {
+     "w": "so",
+     "s": 62.756,
+     "e": 62.958
+    },
+    {
+     "w": "huge",
+     "s": 62.958,
+     "e": 63.251
+    }
+   ],
+   "chunks": [
+    {
+     "text": "It's just a",
+     "s": 60.842,
+     "e": 61.45
+    },
+    {
+     "text": "{DROP OF WATER!}",
+     "s": 61.45,
+     "e": 62.238
+    },
+    {
+     "text": "Why is it",
+     "s": 62.238,
+     "e": 62.756
+    },
+    {
+     "text": "{SO HUGE?!}",
+     "s": 62.756,
+     "e": 63.251
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "af_bella",
+   "text": "At this size, physics changes everything.",
+   "start": 63.851,
+   "end": 66.328,
+   "words": [
+    {
+     "w": "At",
+     "s": 63.851,
+     "e": 64.045
+    },
+    {
+     "w": "this",
+     "s": 64.045,
+     "e": 64.295
+    },
+    {
+     "w": "size",
+     "s": 64.295,
+     "e": 64.601
+    },
+    {
+     "w": "physics",
+     "s": 64.931,
+     "e": 65.348
+    },
+    {
+     "w": "changes",
+     "s": 65.348,
+     "e": 65.764
+    },
+    {
+     "w": "everything",
+     "s": 65.764,
+     "e": 66.328
+    }
+   ],
+   "chunks": [
+    {
+     "text": "At this size,",
+     "s": 63.851,
+     "e": 64.601
+    },
+    {
+     "text": "{PHYSICS}",
+     "s": 64.931,
+     "e": 65.348
+    },
+    {
+     "text": "changes everything.",
+     "s": 65.348,
+     "e": 66.328
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "af_bella",
+   "text": "You'd weigh far less, and falling might be less dangerous. But you'd also lose heat faster, and face challenges your normal body was never designed for.",
+   "start": 66.578,
+   "end": 75.514,
+   "words": [
+    {
+     "w": "You'd",
+     "s": 66.578,
+     "e": 66.817
+    },
+    {
+     "w": "weigh",
+     "s": 66.817,
+     "e": 67.055
+    },
+    {
+     "w": "far",
+     "s": 67.055,
+     "e": 67.347
+    },
+    {
+     "w": "less",
+     "s": 67.347,
+     "e": 67.638
+    },
+    {
+     "w": "and",
+     "s": 67.958,
+     "e": 68.175
+    },
+    {
+     "w": "falling",
+     "s": 68.175,
+     "e": 68.536
+    },
+    {
+     "w": "might",
+     "s": 68.536,
+     "e": 68.8
+    },
+    {
+     "w": "be",
+     "s": 68.8,
+     "e": 68.969
+    },
+    {
+     "w": "less",
+     "s": 68.969,
+     "e": 69.233
+    },
+    {
+     "w": "dangerous",
+     "s": 69.233,
+     "e": 69.738
+    },
+    {
+     "w": "But",
+     "s": 70.298,
+     "e": 70.547
+    },
+    {
+     "w": "you'd",
+     "s": 70.547,
+     "e": 70.751
+    },
+    {
+     "w": "also",
+     "s": 70.751,
+     "e": 71.045
+    },
+    {
+     "w": "lose",
+     "s": 71.045,
+     "e": 71.294
+    },
+    {
+     "w": "heat",
+     "s": 71.294,
+     "e": 71.543
+    },
+    {
+     "w": "faster",
+     "s": 71.543,
+     "e": 71.928
+    },
+    {
+     "w": "and",
+     "s": 72.258,
+     "e": 72.484
+    },
+    {
+     "w": "face",
+     "s": 72.484,
+     "e": 72.759
+    },
+    {
+     "w": "challenges",
+     "s": 72.759,
+     "e": 73.285
+    },
+    {
+     "w": "your",
+     "s": 73.285,
+     "e": 73.511
+    },
+    {
+     "w": "normal",
+     "s": 73.511,
+     "e": 73.937
+    },
+    {
+     "w": "body",
+     "s": 73.937,
+     "e": 74.262
+    },
+    {
+     "w": "was",
+     "s": 74.262,
+     "e": 74.488
+    },
+    {
+     "w": "never",
+     "s": 74.488,
+     "e": 74.863
+    },
+    {
+     "w": "designed",
+     "s": 74.863,
+     "e": 75.289
+    },
+    {
+     "w": "for",
+     "s": 75.289,
+     "e": 75.514
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You'd weigh",
+     "s": 66.578,
+     "e": 67.055
+    },
+    {
+     "text": "{FAR LESS,}",
+     "s": 67.055,
+     "e": 67.638
+    },
+    {
+     "text": "and falling might be",
+     "s": 67.958,
+     "e": 68.969
+    },
+    {
+     "text": "{LESS DANGEROUS.}",
+     "s": 68.969,
+     "e": 69.738
+    },
+    {
+     "text": "But you'd also",
+     "s": 70.298,
+     "e": 71.045
+    },
+    {
+     "text": "lose {HEAT FASTER,}",
+     "s": 71.045,
+     "e": 71.928
+    },
+    {
+     "text": "and face challenges",
+     "s": 72.258,
+     "e": 73.285
+    },
+    {
+     "text": "your normal body",
+     "s": 73.285,
+     "e": 74.262
+    },
+    {
+     "text": "was never designed for.",
+     "s": 74.262,
+     "e": 75.514
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_eric",
+   "text": "Nope! I'm out!",
+   "start": 77.514,
+   "end": 78.453,
+   "words": [
+    {
+     "w": "Nope",
+     "s": 77.514,
+     "e": 77.87
+    },
+    {
+     "w": "I'm",
+     "s": 77.87,
+     "e": 78.162
+    },
+    {
+     "w": "out",
+     "s": 78.162,
+     "e": 78.453
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{NOPE!}",
+     "s": 77.514,
+     "e": 77.87
+    },
+    {
+     "text": "{I'M OUT!}",
+     "s": 77.87,
+     "e": 78.453
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "af_bella",
+   "text": "So... would you enjoy being ant-sized with human strength, or would you run back to normal size? Tell us!",
+   "start": 78.853,
+   "end": 85.26,
+   "words": [
+    {
+     "w": "So",
+     "s": 78.853,
+     "e": 79.233
+    },
+    {
+     "w": "would",
+     "s": 79.323,
+     "e": 79.531
+    },
+    {
+     "w": "you",
+     "s": 79.531,
+     "e": 79.738
+    },
+    {
+     "w": "enjoy",
+     "s": 79.738,
+     "e": 80.039
+    },
+    {
+     "w": "being",
+     "s": 80.039,
+     "e": 80.339
+    },
+    {
+     "w": "ant-sized",
+     "s": 80.339,
+     "e": 80.87
+    },
+    {
+     "w": "with",
+     "s": 80.87,
+     "e": 81.078
+    },
+    {
+     "w": "human",
+     "s": 81.078,
+     "e": 81.47
+    },
+    {
+     "w": "strength",
+     "s": 81.47,
+     "e": 81.863
+    },
+    {
+     "w": "or",
+     "s": 82.343,
+     "e": 82.506
+    },
+    {
+     "w": "would",
+     "s": 82.506,
+     "e": 82.715
+    },
+    {
+     "w": "you",
+     "s": 82.715,
+     "e": 82.925
+    },
+    {
+     "w": "run",
+     "s": 82.925,
+     "e": 83.181
+    },
+    {
+     "w": "back",
+     "s": 83.181,
+     "e": 83.438
+    },
+    {
+     "w": "to",
+     "s": 83.438,
+     "e": 83.601
+    },
+    {
+     "w": "normal",
+     "s": 83.601,
+     "e": 83.997
+    },
+    {
+     "w": "size",
+     "s": 83.997,
+     "e": 84.253
+    },
+    {
+     "w": "Tell",
+     "s": 84.733,
+     "e": 85.023
+    },
+    {
+     "w": "us",
+     "s": 85.023,
+     "e": 85.26
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So...",
+     "s": 78.853,
+     "e": 79.233
+    },
+    {
+     "text": "would you enjoy being",
+     "s": 79.323,
+     "e": 80.339
+    },
+    {
+     "text": "{ANT-SIZED}",
+     "s": 80.339,
+     "e": 80.87
+    },
+    {
+     "text": "with human strength,",
+     "s": 80.87,
+     "e": 81.863
+    },
+    {
+     "text": "or would you run back",
+     "s": 82.343,
+     "e": 83.438
+    },
+    {
+     "text": "to {NORMAL SIZE?}",
+     "s": 83.438,
+     "e": 84.253
+    },
+    {
+     "text": "{TELL US!}",
+     "s": 84.733,
+     "e": 85.26
+    }
+   ]
+  }
+ ]
+}

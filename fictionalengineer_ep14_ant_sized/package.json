@@ -1,0 +1,21 @@
+{
+  "name": "fictionalengineer-ep14-ant-sized",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FictionalEngineer Ep.14 — What If You Shrank to the Size of an Ant… but Kept Your Human Strength? Claymation (62), Hologram HUD (84), Sticker Explainer (51) and Blueprint (06) YouTube Short in Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts AntSized out/fictionalengineer_ep14_ant_sized.mp4",
+    "audio": "python3 scripts/generate_audio_mix.py ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}
