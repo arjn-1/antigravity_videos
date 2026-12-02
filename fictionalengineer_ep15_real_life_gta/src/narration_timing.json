@@ -1,0 +1,3294 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 185.353,
+ "frames": 5561,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 15.0
+  },
+  "S2": {
+   "start": 15.0,
+   "end": 35.0
+  },
+  "S3": {
+   "start": 35.0,
+   "end": 55.0
+  },
+  "S4": {
+   "start": 55.0,
+   "end": 78.0
+  },
+  "S5": {
+   "start": 78.0,
+   "end": 100.0
+  },
+  "S6": {
+   "start": 100.0,
+   "end": 120.0
+  },
+  "S7": {
+   "start": 120.0,
+   "end": 140.0
+  },
+  "S8": {
+   "start": 140.0,
+   "end": 161.469
+  },
+  "S9": {
+   "start": 161.469,
+   "end": 177.188
+  },
+  "S10": {
+   "start": 177.188,
+   "end": 185.353
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "am_onyx",
+   "text": "Imagine waking up tomorrow... and discovering your entire world has turned into GTA!",
+   "start": 1.2,
+   "end": 6.127,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 1.2,
+     "e": 1.643
+    },
+    {
+     "w": "waking",
+     "s": 1.643,
+     "e": 2.033
+    },
+    {
+     "w": "up",
+     "s": 2.033,
+     "e": 2.267
+    },
+    {
+     "w": "tomorrow",
+     "s": 2.267,
+     "e": 2.71
+    },
+    {
+     "w": "and",
+     "s": 2.95,
+     "e": 3.168
+    },
+    {
+     "w": "discovering",
+     "s": 3.168,
+     "e": 3.774
+    },
+    {
+     "w": "your",
+     "s": 3.774,
+     "e": 3.993
+    },
+    {
+     "w": "entire",
+     "s": 3.993,
+     "e": 4.405
+    },
+    {
+     "w": "world",
+     "s": 4.405,
+     "e": 4.769
+    },
+    {
+     "w": "has",
+     "s": 4.769,
+     "e": 4.987
+    },
+    {
+     "w": "turned",
+     "s": 4.987,
+     "e": 5.351
+    },
+    {
+     "w": "into",
+     "s": 5.351,
+     "e": 5.666
+    },
+    {
+     "w": "GTA",
+     "s": 5.666,
+     "e": 6.127
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine waking up",
+     "s": 1.2,
+     "e": 2.267
+    },
+    {
+     "text": "{TOMORROW...}",
+     "s": 2.267,
+     "e": 2.71
+    },
+    {
+     "text": "and discovering",
+     "s": 2.95,
+     "e": 3.774
+    },
+    {
+     "text": "your entire world",
+     "s": 3.774,
+     "e": 4.769
+    },
+    {
+     "text": "has turned into {GTA!}",
+     "s": 4.769,
+     "e": 6.127
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_onyx",
+   "text": "A minimap appears, your health bar is visible, and suddenly... your life has missions!",
+   "start": 6.887,
+   "end": 11.528,
+   "words": [
+    {
+     "w": "A",
+     "s": 6.887,
+     "e": 7.051
+    },
+    {
+     "w": "minimap",
+     "s": 7.051,
+     "e": 7.737
+    },
+    {
+     "w": "appears",
+     "s": 7.737,
+     "e": 8.227
+    },
+    {
+     "w": "your",
+     "s": 8.357,
+     "e": 8.485
+    },
+    {
+     "w": "health",
+     "s": 8.485,
+     "e": 8.67
+    },
+    {
+     "w": "bar",
+     "s": 8.67,
+     "e": 8.827
+    },
+    {
+     "w": "is",
+     "s": 8.827,
+     "e": 8.927
+    },
+    {
+     "w": "visible",
+     "s": 8.927,
+     "e": 9.197
+    },
+    {
+     "w": "and",
+     "s": 9.457,
+     "e": 9.679
+    },
+    {
+     "w": "suddenly",
+     "s": 9.679,
+     "e": 10.147
+    },
+    {
+     "w": "your",
+     "s": 10.237,
+     "e": 10.49
+    },
+    {
+     "w": "life",
+     "s": 10.49,
+     "e": 10.799
+    },
+    {
+     "w": "has",
+     "s": 10.799,
+     "e": 11.051
+    },
+    {
+     "w": "missions",
+     "s": 11.051,
+     "e": 11.528
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A {MINIMAP} appears,",
+     "s": 6.887,
+     "e": 8.227
+    },
+    {
+     "text": "your {HEALTH BAR}",
+     "s": 8.357,
+     "e": 8.827
+    },
+    {
+     "text": "is visible,",
+     "s": 8.827,
+     "e": 9.197
+    },
+    {
+     "text": "and suddenly...",
+     "s": 9.457,
+     "e": 10.147
+    },
+    {
+     "text": "your life has {MISSIONS!}",
+     "s": 10.237,
+     "e": 11.528
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_puck",
+   "text": "Hold on... am I in a game?!",
+   "start": 12.397,
+   "end": 13.697,
+   "words": [
+    {
+     "w": "Hold",
+     "s": 12.397,
+     "e": 12.684
+    },
+    {
+     "w": "on",
+     "s": 12.684,
+     "e": 12.882
+    },
+    {
+     "w": "am",
+     "s": 12.882,
+     "e": 13.036
+    },
+    {
+     "w": "I",
+     "s": 13.036,
+     "e": 13.19
+    },
+    {
+     "w": "in",
+     "s": 13.19,
+     "e": 13.344
+    },
+    {
+     "w": "a",
+     "s": 13.344,
+     "e": 13.454
+    },
+    {
+     "w": "game",
+     "s": 13.454,
+     "e": 13.697
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Hold on...",
+     "s": 12.397,
+     "e": 12.882
+    },
+    {
+     "text": "am I in a {GAME?!}",
+     "s": 12.882,
+     "e": 13.697
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_onyx",
+   "text": "You step outside, and boom! Missions everywhere.",
+   "start": 15.35,
+   "end": 18.064,
+   "words": [
+    {
+     "w": "You",
+     "s": 15.35,
+     "e": 15.602
+    },
+    {
+     "w": "step",
+     "s": 15.602,
+     "e": 15.966
+    },
+    {
+     "w": "outside",
+     "s": 15.966,
+     "e": 16.441
+    },
+    {
+     "w": "and",
+     "s": 16.441,
+     "e": 16.693
+    },
+    {
+     "w": "boom",
+     "s": 16.693,
+     "e": 17.001
+    },
+    {
+     "w": "Missions",
+     "s": 17.001,
+     "e": 17.476
+    },
+    {
+     "w": "everywhere",
+     "s": 17.476,
+     "e": 18.064
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You step outside,",
+     "s": 15.35,
+     "e": 16.441
+    },
+    {
+     "text": "and {BOOM!}",
+     "s": 16.441,
+     "e": 17.001
+    },
+    {
+     "text": "Missions {EVERYWHERE.}",
+     "s": 17.001,
+     "e": 18.064
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_onyx",
+   "text": "Get breakfast. Find your keys. Deliver a package. Even buying coffee feels like completing a side quest!",
+   "start": 19.651,
+   "end": 25.348,
+   "words": [
+    {
+     "w": "Get",
+     "s": 19.651,
+     "e": 19.846
+    },
+    {
+     "w": "breakfast",
+     "s": 19.846,
+     "e": 20.301
+    },
+    {
+     "w": "Find",
+     "s": 20.451,
+     "e": 20.75
+    },
+    {
+     "w": "your",
+     "s": 20.75,
+     "e": 20.958
+    },
+    {
+     "w": "keys",
+     "s": 20.958,
+     "e": 21.211
+    },
+    {
+     "w": "Deliver",
+     "s": 21.301,
+     "e": 21.734
+    },
+    {
+     "w": "a",
+     "s": 21.734,
+     "e": 21.849
+    },
+    {
+     "w": "package",
+     "s": 21.849,
+     "e": 22.191
+    },
+    {
+     "w": "Even",
+     "s": 22.541,
+     "e": 22.853
+    },
+    {
+     "w": "buying",
+     "s": 22.853,
+     "e": 23.165
+    },
+    {
+     "w": "coffee",
+     "s": 23.165,
+     "e": 23.477
+    },
+    {
+     "w": "feels",
+     "s": 23.477,
+     "e": 23.788
+    },
+    {
+     "w": "like",
+     "s": 23.788,
+     "e": 24.052
+    },
+    {
+     "w": "completing",
+     "s": 24.052,
+     "e": 24.604
+    },
+    {
+     "w": "a",
+     "s": 24.604,
+     "e": 24.724
+    },
+    {
+     "w": "side",
+     "s": 24.724,
+     "e": 24.988
+    },
+    {
+     "w": "quest",
+     "s": 24.988,
+     "e": 25.348
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Get {BREAKFAST.}",
+     "s": 19.651,
+     "e": 20.301
+    },
+    {
+     "text": "Find your {KEYS.}",
+     "s": 20.451,
+     "e": 21.211
+    },
+    {
+     "text": "Deliver a {PACKAGE.}",
+     "s": 21.301,
+     "e": 22.191
+    },
+    {
+     "text": "Even buying coffee",
+     "s": 22.541,
+     "e": 23.477
+    },
+    {
+     "text": "feels like completing",
+     "s": 23.477,
+     "e": 24.604
+    },
+    {
+     "text": "a {SIDE QUEST!}",
+     "s": 24.604,
+     "e": 25.348
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bf_alice",
+   "text": "Oh, thank you, dear!",
+   "start": 27.199,
+   "end": 28.653,
+   "words": [
+    {
+     "w": "Oh",
+     "s": 27.199,
+     "e": 27.454
+    },
+    {
+     "w": "thank",
+     "s": 27.454,
+     "e": 27.926
+    },
+    {
+     "w": "you",
+     "s": 27.926,
+     "e": 28.253
+    },
+    {
+     "w": "dear",
+     "s": 28.253,
+     "e": 28.653
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Oh, thank you,",
+     "s": 27.199,
+     "e": 28.253
+    },
+    {
+     "text": "{DEAR!}",
+     "s": 28.253,
+     "e": 28.653
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_puck",
+   "text": "Finally! My life has objectives!",
+   "start": 30.24,
+   "end": 31.826,
+   "words": [
+    {
+     "w": "Finally",
+     "s": 30.24,
+     "e": 30.642
+    },
+    {
+     "w": "My",
+     "s": 30.642,
+     "e": 30.808
+    },
+    {
+     "w": "life",
+     "s": 30.808,
+     "e": 31.068
+    },
+    {
+     "w": "has",
+     "s": 31.068,
+     "e": 31.282
+    },
+    {
+     "w": "objectives",
+     "s": 31.282,
+     "e": 31.826
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FINALLY!}",
+     "s": 30.24,
+     "e": 30.642
+    },
+    {
+     "text": "My life has",
+     "s": 30.642,
+     "e": 31.282
+    },
+    {
+     "text": "{OBJECTIVES!}",
+     "s": 31.282,
+     "e": 31.826
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_onyx",
+   "text": "Then you notice something weird. Everyone behaves like an NPC!",
+   "start": 35.35,
+   "end": 39.145,
+   "words": [
+    {
+     "w": "Then",
+     "s": 35.35,
+     "e": 35.586
+    },
+    {
+     "w": "you",
+     "s": 35.586,
+     "e": 35.78
+    },
+    {
+     "w": "notice",
+     "s": 35.78,
+     "e": 36.102
+    },
+    {
+     "w": "something",
+     "s": 36.102,
+     "e": 36.511
+    },
+    {
+     "w": "weird",
+     "s": 36.511,
+     "e": 36.79
+    },
+    {
+     "w": "Everyone",
+     "s": 37.0,
+     "e": 37.543
+    },
+    {
+     "w": "behaves",
+     "s": 37.543,
+     "e": 38.029
+    },
+    {
+     "w": "like",
+     "s": 38.029,
+     "e": 38.344
+    },
+    {
+     "w": "an",
+     "s": 38.344,
+     "e": 38.544
+    },
+    {
+     "w": "NPC",
+     "s": 38.544,
+     "e": 39.145
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Then you notice",
+     "s": 35.35,
+     "e": 36.102
+    },
+    {
+     "text": "something {WEIRD.}",
+     "s": 36.102,
+     "e": 36.79
+    },
+    {
+     "text": "Everyone behaves",
+     "s": 37.0,
+     "e": 38.029
+    },
+    {
+     "text": "like an {NPC!}",
+     "s": 38.029,
+     "e": 39.145
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_puck",
+   "text": "Hey! Are you real?",
+   "start": 39.799,
+   "end": 40.637,
+   "words": [
+    {
+     "w": "Hey",
+     "s": 39.799,
+     "e": 39.997
+    },
+    {
+     "w": "Are",
+     "s": 39.997,
+     "e": 40.152
+    },
+    {
+     "w": "you",
+     "s": 40.152,
+     "e": 40.35
+    },
+    {
+     "w": "real",
+     "s": 40.35,
+     "e": 40.637
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{HEY!}",
+     "s": 39.799,
+     "e": 39.997
+    },
+    {
+     "text": "Are you {REAL?}",
+     "s": 39.997,
+     "e": 40.637
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "Nice weather today.",
+   "start": 41.291,
+   "end": 42.83,
+   "words": [
+    {
+     "w": "Nice",
+     "s": 41.291,
+     "e": 41.725
+    },
+    {
+     "w": "weather",
+     "s": 41.725,
+     "e": 42.317
+    },
+    {
+     "w": "today",
+     "s": 42.317,
+     "e": 42.83
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Nice weather {TODAY.}",
+     "s": 41.291,
+     "e": 42.83
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_onyx",
+   "text": "Some repeat the same sentence, some walk in circles, and some seem to have absolutely no idea what's happening.",
+   "start": 43.765,
+   "end": 49.946,
+   "words": [
+    {
+     "w": "Some",
+     "s": 43.765,
+     "e": 44.041
+    },
+    {
+     "w": "repeat",
+     "s": 44.041,
+     "e": 44.417
+    },
+    {
+     "w": "the",
+     "s": 44.417,
+     "e": 44.593
+    },
+    {
+     "w": "same",
+     "s": 44.593,
+     "e": 44.868
+    },
+    {
+     "w": "sentence",
+     "s": 44.868,
+     "e": 45.345
+    },
+    {
+     "w": "some",
+     "s": 45.535,
+     "e": 45.798
+    },
+    {
+     "w": "walk",
+     "s": 45.798,
+     "e": 46.062
+    },
+    {
+     "w": "in",
+     "s": 46.062,
+     "e": 46.23
+    },
+    {
+     "w": "circles",
+     "s": 46.23,
+     "e": 46.685
+    },
+    {
+     "w": "and",
+     "s": 46.915,
+     "e": 47.131
+    },
+    {
+     "w": "some",
+     "s": 47.131,
+     "e": 47.396
+    },
+    {
+     "w": "seem",
+     "s": 47.396,
+     "e": 47.661
+    },
+    {
+     "w": "to",
+     "s": 47.661,
+     "e": 47.829
+    },
+    {
+     "w": "have",
+     "s": 47.829,
+     "e": 48.046
+    },
+    {
+     "w": "absolutely",
+     "s": 48.046,
+     "e": 48.647
+    },
+    {
+     "w": "no",
+     "s": 48.647,
+     "e": 48.863
+    },
+    {
+     "w": "idea",
+     "s": 48.863,
+     "e": 49.176
+    },
+    {
+     "w": "what's",
+     "s": 49.176,
+     "e": 49.489
+    },
+    {
+     "w": "happening",
+     "s": 49.489,
+     "e": 49.946
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Some repeat",
+     "s": 43.765,
+     "e": 44.417
+    },
+    {
+     "text": "the {SAME SENTENCE,}",
+     "s": 44.417,
+     "e": 45.345
+    },
+    {
+     "text": "some walk in {CIRCLES,}",
+     "s": 45.535,
+     "e": 46.685
+    },
+    {
+     "text": "and some seem to have",
+     "s": 46.915,
+     "e": 48.046
+    },
+    {
+     "text": "absolutely {NO IDEA}",
+     "s": 48.046,
+     "e": 49.176
+    },
+    {
+     "text": "what's happening.",
+     "s": 49.176,
+     "e": 49.946
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "Nice weather today.",
+   "start": 50.6,
+   "end": 52.14,
+   "words": [
+    {
+     "w": "Nice",
+     "s": 50.6,
+     "e": 51.034
+    },
+    {
+     "w": "weather",
+     "s": 51.034,
+     "e": 51.626
+    },
+    {
+     "w": "today",
+     "s": 51.626,
+     "e": 52.14
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Nice weather {TODAY.}",
+     "s": 50.6,
+     "e": 52.14
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_puck",
+   "text": "Yeah... you said that.",
+   "start": 52.887,
+   "end": 53.878,
+   "words": [
+    {
+     "w": "Yeah",
+     "s": 52.887,
+     "e": 53.16
+    },
+    {
+     "w": "you",
+     "s": 53.16,
+     "e": 53.383
+    },
+    {
+     "w": "said",
+     "s": 53.383,
+     "e": 53.655
+    },
+    {
+     "w": "that",
+     "s": 53.655,
+     "e": 53.878
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Yeah...",
+     "s": 52.887,
+     "e": 53.16
+    },
+    {
+     "text": "you {SAID THAT.}",
+     "s": 53.16,
+     "e": 53.878
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_onyx",
+   "text": "And then... you discover the wanted system.",
+   "start": 55.35,
+   "end": 57.737,
+   "words": [
+    {
+     "w": "And",
+     "s": 55.35,
+     "e": 55.586
+    },
+    {
+     "w": "then",
+     "s": 55.586,
+     "e": 55.875
+    },
+    {
+     "w": "you",
+     "s": 55.875,
+     "e": 56.111
+    },
+    {
+     "w": "discover",
+     "s": 56.111,
+     "e": 56.661
+    },
+    {
+     "w": "the",
+     "s": 56.661,
+     "e": 56.845
+    },
+    {
+     "w": "wanted",
+     "s": 56.845,
+     "e": 57.291
+    },
+    {
+     "w": "system",
+     "s": 57.291,
+     "e": 57.737
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And then...",
+     "s": 55.35,
+     "e": 55.875
+    },
+    {
+     "text": "you discover the",
+     "s": 55.875,
+     "e": 56.845
+    },
+    {
+     "text": "{WANTED SYSTEM.}",
+     "s": 56.845,
+     "e": 57.737
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_onyx",
+   "text": "One tiny misunderstanding, and suddenly there's a wanted star above your head!",
+   "start": 58.106,
+   "end": 62.521,
+   "words": [
+    {
+     "w": "One",
+     "s": 58.106,
+     "e": 58.376
+    },
+    {
+     "w": "tiny",
+     "s": 58.376,
+     "e": 58.696
+    },
+    {
+     "w": "misunderstanding",
+     "s": 58.696,
+     "e": 59.656
+    },
+    {
+     "w": "and",
+     "s": 59.836,
+     "e": 60.062
+    },
+    {
+     "w": "suddenly",
+     "s": 60.062,
+     "e": 60.538
+    },
+    {
+     "w": "there's",
+     "s": 60.538,
+     "e": 60.815
+    },
+    {
+     "w": "a",
+     "s": 60.815,
+     "e": 60.94
+    },
+    {
+     "w": "wanted",
+     "s": 60.94,
+     "e": 61.367
+    },
+    {
+     "w": "star",
+     "s": 61.367,
+     "e": 61.693
+    },
+    {
+     "w": "above",
+     "s": 61.693,
+     "e": 62.019
+    },
+    {
+     "w": "your",
+     "s": 62.019,
+     "e": 62.245
+    },
+    {
+     "w": "head",
+     "s": 62.245,
+     "e": 62.521
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One tiny",
+     "s": 58.106,
+     "e": 58.696
+    },
+    {
+     "text": "{MISUNDERSTANDING,}",
+     "s": 58.696,
+     "e": 59.656
+    },
+    {
+     "text": "and suddenly there's a",
+     "s": 59.836,
+     "e": 60.94
+    },
+    {
+     "text": "{WANTED STAR}",
+     "s": 60.94,
+     "e": 61.693
+    },
+    {
+     "text": "above your head!",
+     "s": 61.693,
+     "e": 62.521
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_puck",
+   "text": "Wait! I didn't even do anything!",
+   "start": 62.89,
+   "end": 64.337,
+   "words": [
+    {
+     "w": "Wait",
+     "s": 62.89,
+     "e": 63.1
+    },
+    {
+     "w": "I",
+     "s": 63.1,
+     "e": 63.233
+    },
+    {
+     "w": "didn't",
+     "s": 63.233,
+     "e": 63.556
+    },
+    {
+     "w": "even",
+     "s": 63.556,
+     "e": 63.804
+    },
+    {
+     "w": "do",
+     "s": 63.804,
+     "e": 63.975
+    },
+    {
+     "w": "anything",
+     "s": 63.975,
+     "e": 64.337
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WAIT!}",
+     "s": 62.89,
+     "e": 63.1
+    },
+    {
+     "text": "I didn't even",
+     "s": 63.1,
+     "e": 63.804
+    },
+    {
+     "text": "{DO ANYTHING!}",
+     "s": 63.804,
+     "e": 64.337
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "bf_emma",
+   "text": "Breaking news. Glowing stars are appearing above citizens all across the city.",
+   "start": 64.767,
+   "end": 68.973,
+   "words": [
+    {
+     "w": "Breaking",
+     "s": 64.767,
+     "e": 65.271
+    },
+    {
+     "w": "news",
+     "s": 65.271,
+     "e": 65.597
+    },
+    {
+     "w": "Glowing",
+     "s": 65.957,
+     "e": 66.3
+    },
+    {
+     "w": "stars",
+     "s": 66.3,
+     "e": 66.642
+    },
+    {
+     "w": "are",
+     "s": 66.642,
+     "e": 66.802
+    },
+    {
+     "w": "appearing",
+     "s": 66.802,
+     "e": 67.191
+    },
+    {
+     "w": "above",
+     "s": 67.191,
+     "e": 67.488
+    },
+    {
+     "w": "citizens",
+     "s": 67.488,
+     "e": 67.967
+    },
+    {
+     "w": "all",
+     "s": 67.967,
+     "e": 68.173
+    },
+    {
+     "w": "across",
+     "s": 68.173,
+     "e": 68.516
+    },
+    {
+     "w": "the",
+     "s": 68.516,
+     "e": 68.676
+    },
+    {
+     "w": "city",
+     "s": 68.676,
+     "e": 68.973
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{BREAKING NEWS.}",
+     "s": 64.767,
+     "e": 65.597
+    },
+    {
+     "text": "Glowing stars are appearing",
+     "s": 65.957,
+     "e": 67.191
+    },
+    {
+     "text": "above citizens",
+     "s": 67.191,
+     "e": 67.967
+    },
+    {
+     "text": "all across the {CITY.}",
+     "s": 67.967,
+     "e": 68.973
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_onyx",
+   "text": "Police sirens start, helicopters appear, and your peaceful morning becomes a full-blown action sequence!",
+   "start": 69.341,
+   "end": 75.045,
+   "words": [
+    {
+     "w": "Police",
+     "s": 69.341,
+     "e": 69.686
+    },
+    {
+     "w": "sirens",
+     "s": 69.686,
+     "e": 70.077
+    },
+    {
+     "w": "start",
+     "s": 70.077,
+     "e": 70.421
+    },
+    {
+     "w": "helicopters",
+     "s": 70.581,
+     "e": 71.396
+    },
+    {
+     "w": "appear",
+     "s": 71.396,
+     "e": 71.761
+    },
+    {
+     "w": "and",
+     "s": 72.001,
+     "e": 72.214
+    },
+    {
+     "w": "your",
+     "s": 72.214,
+     "e": 72.426
+    },
+    {
+     "w": "peaceful",
+     "s": 72.426,
+     "e": 72.827
+    },
+    {
+     "w": "morning",
+     "s": 72.827,
+     "e": 73.228
+    },
+    {
+     "w": "becomes",
+     "s": 73.228,
+     "e": 73.629
+    },
+    {
+     "w": "a",
+     "s": 73.629,
+     "e": 73.747
+    },
+    {
+     "w": "full-blown",
+     "s": 73.747,
+     "e": 74.243
+    },
+    {
+     "w": "action",
+     "s": 74.243,
+     "e": 74.597
+    },
+    {
+     "w": "sequence",
+     "s": 74.597,
+     "e": 75.045
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Police {SIRENS} start,",
+     "s": 69.341,
+     "e": 70.421
+    },
+    {
+     "text": "{HELICOPTERS} appear,",
+     "s": 70.581,
+     "e": 71.761
+    },
+    {
+     "text": "and your peaceful morning",
+     "s": 72.001,
+     "e": 73.228
+    },
+    {
+     "text": "becomes a full-blown",
+     "s": 73.228,
+     "e": 74.243
+    },
+    {
+     "text": "{ACTION SEQUENCE!}",
+     "s": 74.243,
+     "e": 75.045
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_puck",
+   "text": "Okay, okay! I'll pay for the apples!",
+   "start": 75.475,
+   "end": 77.262,
+   "words": [
+    {
+     "w": "Okay",
+     "s": 75.475,
+     "e": 75.785
+    },
+    {
+     "w": "okay",
+     "s": 75.785,
+     "e": 76.095
+    },
+    {
+     "w": "I'll",
+     "s": 76.095,
+     "e": 76.309
+    },
+    {
+     "w": "pay",
+     "s": 76.309,
+     "e": 76.524
+    },
+    {
+     "w": "for",
+     "s": 76.524,
+     "e": 76.738
+    },
+    {
+     "w": "the",
+     "s": 76.738,
+     "e": 76.905
+    },
+    {
+     "w": "apples",
+     "s": 76.905,
+     "e": 77.262
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Okay, okay!",
+     "s": 75.475,
+     "e": 76.095
+    },
+    {
+     "text": "I'll pay for the {APPLES!}",
+     "s": 76.095,
+     "e": 77.262
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_onyx",
+   "text": "Even vehicles have interaction prompts!",
+   "start": 78.35,
+   "end": 80.642,
+   "words": [
+    {
+     "w": "Even",
+     "s": 78.35,
+     "e": 78.693
+    },
+    {
+     "w": "vehicles",
+     "s": 78.693,
+     "e": 79.193
+    },
+    {
+     "w": "have",
+     "s": 79.193,
+     "e": 79.43
+    },
+    {
+     "w": "interaction",
+     "s": 79.43,
+     "e": 80.142
+    },
+    {
+     "w": "prompts",
+     "s": 80.142,
+     "e": 80.642
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {VEHICLES}",
+     "s": 78.35,
+     "e": 79.193
+    },
+    {
+     "text": "have interaction {PROMPTS!}",
+     "s": 79.193,
+     "e": 80.642
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_adam",
+   "text": "Sure, borrow my car. Just bring it back in one piece!",
+   "start": 81.488,
+   "end": 84.388,
+   "words": [
+    {
+     "w": "Sure",
+     "s": 81.488,
+     "e": 81.8
+    },
+    {
+     "w": "borrow",
+     "s": 81.8,
+     "e": 82.168
+    },
+    {
+     "w": "my",
+     "s": 82.168,
+     "e": 82.367
+    },
+    {
+     "w": "car",
+     "s": 82.367,
+     "e": 82.678
+    },
+    {
+     "w": "Just",
+     "s": 82.948,
+     "e": 83.205
+    },
+    {
+     "w": "bring",
+     "s": 83.205,
+     "e": 83.461
+    },
+    {
+     "w": "it",
+     "s": 83.461,
+     "e": 83.599
+    },
+    {
+     "w": "back",
+     "s": 83.599,
+     "e": 83.816
+    },
+    {
+     "w": "in",
+     "s": 83.816,
+     "e": 83.954
+    },
+    {
+     "w": "one",
+     "s": 83.954,
+     "e": 84.171
+    },
+    {
+     "w": "piece",
+     "s": 84.171,
+     "e": 84.388
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sure, borrow my car.",
+     "s": 81.488,
+     "e": 82.678
+    },
+    {
+     "text": "Just bring it back",
+     "s": 82.948,
+     "e": 83.816
+    },
+    {
+     "text": "in {ONE PIECE!}",
+     "s": 83.816,
+     "e": 84.388
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_puck",
+   "text": "Okay... now this is interesting!",
+   "start": 85.234,
+   "end": 86.647,
+   "words": [
+    {
+     "w": "Okay",
+     "s": 85.234,
+     "e": 85.535
+    },
+    {
+     "w": "now",
+     "s": 85.535,
+     "e": 85.744
+    },
+    {
+     "w": "this",
+     "s": 85.744,
+     "e": 85.952
+    },
+    {
+     "w": "is",
+     "s": 85.952,
+     "e": 86.114
+    },
+    {
+     "w": "interesting",
+     "s": 86.114,
+     "e": 86.647
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Okay...",
+     "s": 85.234,
+     "e": 85.535
+    },
+    {
+     "text": "now this is",
+     "s": 85.535,
+     "e": 86.114
+    },
+    {
+     "text": "{INTERESTING!}",
+     "s": 86.114,
+     "e": 86.647
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_onyx",
+   "text": "Suddenly, your city feels like a giant driving simulator. Every road looks like a mission route, and every destination has a marker.",
+   "start": 87.634,
+   "end": 95.109,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 87.634,
+     "e": 88.107
+    },
+    {
+     "w": "your",
+     "s": 88.107,
+     "e": 88.331
+    },
+    {
+     "w": "city",
+     "s": 88.331,
+     "e": 88.654
+    },
+    {
+     "w": "feels",
+     "s": 88.654,
+     "e": 88.978
+    },
+    {
+     "w": "like",
+     "s": 88.978,
+     "e": 89.251
+    },
+    {
+     "w": "a",
+     "s": 89.251,
+     "e": 89.376
+    },
+    {
+     "w": "giant",
+     "s": 89.376,
+     "e": 89.749
+    },
+    {
+     "w": "driving",
+     "s": 89.749,
+     "e": 90.172
+    },
+    {
+     "w": "simulator",
+     "s": 90.172,
+     "e": 90.844
+    },
+    {
+     "w": "Every",
+     "s": 91.274,
+     "e": 91.585
+    },
+    {
+     "w": "road",
+     "s": 91.585,
+     "e": 91.813
+    },
+    {
+     "w": "looks",
+     "s": 91.813,
+     "e": 92.083
+    },
+    {
+     "w": "like",
+     "s": 92.083,
+     "e": 92.311
+    },
+    {
+     "w": "a",
+     "s": 92.311,
+     "e": 92.415
+    },
+    {
+     "w": "mission",
+     "s": 92.415,
+     "e": 92.726
+    },
+    {
+     "w": "route",
+     "s": 92.726,
+     "e": 92.954
+    },
+    {
+     "w": "and",
+     "s": 93.214,
+     "e": 93.422
+    },
+    {
+     "w": "every",
+     "s": 93.422,
+     "e": 93.769
+    },
+    {
+     "w": "destination",
+     "s": 93.769,
+     "e": 94.393
+    },
+    {
+     "w": "has",
+     "s": 94.393,
+     "e": 94.601
+    },
+    {
+     "w": "a",
+     "s": 94.601,
+     "e": 94.716
+    },
+    {
+     "w": "marker",
+     "s": 94.716,
+     "e": 95.109
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, your city",
+     "s": 87.634,
+     "e": 88.654
+    },
+    {
+     "text": "feels like a giant",
+     "s": 88.654,
+     "e": 89.749
+    },
+    {
+     "text": "{DRIVING SIMULATOR.}",
+     "s": 89.749,
+     "e": 90.844
+    },
+    {
+     "text": "Every road looks like",
+     "s": 91.274,
+     "e": 92.311
+    },
+    {
+     "text": "a {MISSION ROUTE,}",
+     "s": 92.311,
+     "e": 92.954
+    },
+    {
+     "text": "and every destination",
+     "s": 93.214,
+     "e": 94.393
+    },
+    {
+     "text": "has a {MARKER.}",
+     "s": 94.393,
+     "e": 95.109
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_onyx",
+   "text": "And yes... you still stop at red lights.",
+   "start": 96.096,
+   "end": 98.308,
+   "words": [
+    {
+     "w": "And",
+     "s": 96.096,
+     "e": 96.328
+    },
+    {
+     "w": "yes",
+     "s": 96.328,
+     "e": 96.611
+    },
+    {
+     "w": "you",
+     "s": 96.611,
+     "e": 96.842
+    },
+    {
+     "w": "still",
+     "s": 96.842,
+     "e": 97.177
+    },
+    {
+     "w": "stop",
+     "s": 97.177,
+     "e": 97.511
+    },
+    {
+     "w": "at",
+     "s": 97.511,
+     "e": 97.691
+    },
+    {
+     "w": "red",
+     "s": 97.691,
+     "e": 97.974
+    },
+    {
+     "w": "lights",
+     "s": 97.974,
+     "e": 98.308
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And yes...",
+     "s": 96.096,
+     "e": 96.611
+    },
+    {
+     "text": "you still stop at",
+     "s": 96.611,
+     "e": 97.691
+    },
+    {
+     "text": "{RED LIGHTS.}",
+     "s": 97.691,
+     "e": 98.308
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_onyx",
+   "text": "But the funniest part? Random events!",
+   "start": 100.35,
+   "end": 102.63,
+   "words": [
+    {
+     "w": "But",
+     "s": 100.35,
+     "e": 100.649
+    },
+    {
+     "w": "the",
+     "s": 100.649,
+     "e": 100.839
+    },
+    {
+     "w": "funniest",
+     "s": 100.839,
+     "e": 101.354
+    },
+    {
+     "w": "part",
+     "s": 101.354,
+     "e": 101.707
+    },
+    {
+     "w": "Random",
+     "s": 101.707,
+     "e": 102.168
+    },
+    {
+     "w": "events",
+     "s": 102.168,
+     "e": 102.63
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But the funniest part?",
+     "s": 100.35,
+     "e": 101.707
+    },
+    {
+     "text": "{RANDOM EVENTS!}",
+     "s": 101.707,
+     "e": 102.63
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_onyx",
+   "text": "A dog starts following you, a stranger offers a ridiculous challenge, and suddenly there's a side quest in the middle of the street!",
+   "start": 104.125,
+   "end": 110.896,
+   "words": [
+    {
+     "w": "A",
+     "s": 104.125,
+     "e": 104.255
+    },
+    {
+     "w": "dog",
+     "s": 104.255,
+     "e": 104.54
+    },
+    {
+     "w": "starts",
+     "s": 104.54,
+     "e": 104.981
+    },
+    {
+     "w": "following",
+     "s": 104.981,
+     "e": 105.422
+    },
+    {
+     "w": "you",
+     "s": 105.422,
+     "e": 105.655
+    },
+    {
+     "w": "a",
+     "s": 105.795,
+     "e": 105.916
+    },
+    {
+     "w": "stranger",
+     "s": 105.916,
+     "e": 106.421
+    },
+    {
+     "w": "offers",
+     "s": 106.421,
+     "e": 106.783
+    },
+    {
+     "w": "a",
+     "s": 106.783,
+     "e": 106.903
+    },
+    {
+     "w": "ridiculous",
+     "s": 106.903,
+     "e": 107.506
+    },
+    {
+     "w": "challenge",
+     "s": 107.506,
+     "e": 107.915
+    },
+    {
+     "w": "and",
+     "s": 108.275,
+     "e": 108.459
+    },
+    {
+     "w": "suddenly",
+     "s": 108.459,
+     "e": 108.848
+    },
+    {
+     "w": "there's",
+     "s": 108.848,
+     "e": 109.074
+    },
+    {
+     "w": "a",
+     "s": 109.074,
+     "e": 109.176
+    },
+    {
+     "w": "side",
+     "s": 109.176,
+     "e": 109.401
+    },
+    {
+     "w": "quest",
+     "s": 109.401,
+     "e": 109.708
+    },
+    {
+     "w": "in",
+     "s": 109.708,
+     "e": 109.852
+    },
+    {
+     "w": "the",
+     "s": 109.852,
+     "e": 109.995
+    },
+    {
+     "w": "middle",
+     "s": 109.995,
+     "e": 110.302
+    },
+    {
+     "w": "of",
+     "s": 110.302,
+     "e": 110.445
+    },
+    {
+     "w": "the",
+     "s": 110.445,
+     "e": 110.589
+    },
+    {
+     "w": "street",
+     "s": 110.589,
+     "e": 110.896
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A {DOG} starts following you,",
+     "s": 104.125,
+     "e": 105.655
+    },
+    {
+     "text": "a stranger offers a",
+     "s": 105.795,
+     "e": 106.903
+    },
+    {
+     "text": "{RIDICULOUS CHALLENGE,}",
+     "s": 106.903,
+     "e": 107.915
+    },
+    {
+     "text": "and suddenly there's a",
+     "s": 108.275,
+     "e": 109.176
+    },
+    {
+     "text": "{SIDE QUEST}",
+     "s": 109.176,
+     "e": 109.708
+    },
+    {
+     "text": "in the middle of the street!",
+     "s": 109.708,
+     "e": 110.896
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_echo",
+   "text": "Dance off! Right now!",
+   "start": 112.391,
+   "end": 113.917,
+   "words": [
+    {
+     "w": "Dance",
+     "s": 112.391,
+     "e": 112.864
+    },
+    {
+     "w": "off",
+     "s": 112.864,
+     "e": 113.191
+    },
+    {
+     "w": "Right",
+     "s": 113.191,
+     "e": 113.59
+    },
+    {
+     "w": "now",
+     "s": 113.59,
+     "e": 113.917
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{DANCE OFF!}",
+     "s": 112.391,
+     "e": 113.191
+    },
+    {
+     "text": "Right {NOW!}",
+     "s": 113.191,
+     "e": 113.917
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_puck",
+   "text": "Can I please have one normal day?",
+   "start": 115.413,
+   "end": 117.01,
+   "words": [
+    {
+     "w": "Can",
+     "s": 115.413,
+     "e": 115.604
+    },
+    {
+     "w": "I",
+     "s": 115.604,
+     "e": 115.753
+    },
+    {
+     "w": "please",
+     "s": 115.753,
+     "e": 116.03
+    },
+    {
+     "w": "have",
+     "s": 116.03,
+     "e": 116.222
+    },
+    {
+     "w": "one",
+     "s": 116.222,
+     "e": 116.456
+    },
+    {
+     "w": "normal",
+     "s": 116.456,
+     "e": 116.818
+    },
+    {
+     "w": "day",
+     "s": 116.818,
+     "e": 117.01
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Can I {PLEASE}",
+     "s": 115.413,
+     "e": 116.03
+    },
+    {
+     "text": "have one",
+     "s": 116.03,
+     "e": 116.456
+    },
+    {
+     "text": "{NORMAL DAY?}",
+     "s": 116.456,
+     "e": 117.01
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_onyx",
+   "text": "You even get mission rewards, virtual money, and progress levels.",
+   "start": 120.35,
+   "end": 124.037,
+   "words": [
+    {
+     "w": "You",
+     "s": 120.35,
+     "e": 120.566
+    },
+    {
+     "w": "even",
+     "s": 120.566,
+     "e": 120.879
+    },
+    {
+     "w": "get",
+     "s": 120.879,
+     "e": 121.095
+    },
+    {
+     "w": "mission",
+     "s": 121.095,
+     "e": 121.456
+    },
+    {
+     "w": "rewards",
+     "s": 121.456,
+     "e": 121.913
+    },
+    {
+     "w": "virtual",
+     "s": 121.913,
+     "e": 122.417
+    },
+    {
+     "w": "money",
+     "s": 122.417,
+     "e": 122.73
+    },
+    {
+     "w": "and",
+     "s": 122.9,
+     "e": 123.127
+    },
+    {
+     "w": "progress",
+     "s": 123.127,
+     "e": 123.608
+    },
+    {
+     "w": "levels",
+     "s": 123.608,
+     "e": 124.037
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You even get",
+     "s": 120.35,
+     "e": 121.095
+    },
+    {
+     "text": "{MISSION REWARDS,}",
+     "s": 121.095,
+     "e": 121.913
+    },
+    {
+     "text": "{VIRTUAL MONEY,}",
+     "s": 121.913,
+     "e": 122.73
+    },
+    {
+     "text": "and progress {LEVELS.}",
+     "s": 122.9,
+     "e": 124.037
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "af_sarah",
+   "text": "That'll be four fifty, please.",
+   "start": 125.124,
+   "end": 126.747,
+   "words": [
+    {
+     "w": "That'll",
+     "s": 125.124,
+     "e": 125.523
+    },
+    {
+     "w": "be",
+     "s": 125.523,
+     "e": 125.709
+    },
+    {
+     "w": "four",
+     "s": 125.709,
+     "e": 126.002
+    },
+    {
+     "w": "fifty",
+     "s": 126.002,
+     "e": 126.401
+    },
+    {
+     "w": "please",
+     "s": 126.401,
+     "e": 126.747
+    }
+   ],
+   "chunks": [
+    {
+     "text": "That'll be",
+     "s": 125.124,
+     "e": 125.709
+    },
+    {
+     "text": "{FOUR FIFTY,} please.",
+     "s": 125.709,
+     "e": 126.747
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "af_sarah",
+   "text": "Sorry. We only take real money.",
+   "start": 127.678,
+   "end": 129.456,
+   "words": [
+    {
+     "w": "Sorry",
+     "s": 127.678,
+     "e": 128.148
+    },
+    {
+     "w": "We",
+     "s": 128.258,
+     "e": 128.406
+    },
+    {
+     "w": "only",
+     "s": 128.406,
+     "e": 128.679
+    },
+    {
+     "w": "take",
+     "s": 128.679,
+     "e": 128.91
+    },
+    {
+     "w": "real",
+     "s": 128.91,
+     "e": 129.183
+    },
+    {
+     "w": "money",
+     "s": 129.183,
+     "e": 129.456
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Sorry.",
+     "s": 127.678,
+     "e": 128.148
+    },
+    {
+     "text": "We only take",
+     "s": 128.258,
+     "e": 128.91
+    },
+    {
+     "text": "{REAL MONEY.}",
+     "s": 128.91,
+     "e": 129.456
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_puck",
+   "text": "What do you mean I can't pay with XP?!",
+   "start": 130.388,
+   "end": 132.21,
+   "words": [
+    {
+     "w": "What",
+     "s": 130.388,
+     "e": 130.599
+    },
+    {
+     "w": "do",
+     "s": 130.599,
+     "e": 130.771
+    },
+    {
+     "w": "you",
+     "s": 130.771,
+     "e": 130.944
+    },
+    {
+     "w": "mean",
+     "s": 130.944,
+     "e": 131.155
+    },
+    {
+     "w": "I",
+     "s": 131.155,
+     "e": 131.289
+    },
+    {
+     "w": "can't",
+     "s": 131.289,
+     "e": 131.538
+    },
+    {
+     "w": "pay",
+     "s": 131.538,
+     "e": 131.711
+    },
+    {
+     "w": "with",
+     "s": 131.711,
+     "e": 131.884
+    },
+    {
+     "w": "XP",
+     "s": 131.884,
+     "e": 132.21
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What do you mean",
+     "s": 130.388,
+     "e": 131.155
+    },
+    {
+     "text": "I can't pay with {XP?!}",
+     "s": 131.155,
+     "e": 132.21
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "am_onyx",
+   "text": "Yep. There's a catch... your game money doesn't automatically pay your actual rent!",
+   "start": 133.452,
+   "end": 137.516,
+   "words": [
+    {
+     "w": "Yep",
+     "s": 133.452,
+     "e": 133.672
+    },
+    {
+     "w": "There's",
+     "s": 133.802,
+     "e": 134.064
+    },
+    {
+     "w": "a",
+     "s": 134.064,
+     "e": 134.183
+    },
+    {
+     "w": "catch",
+     "s": 134.183,
+     "e": 134.445
+    },
+    {
+     "w": "your",
+     "s": 134.445,
+     "e": 134.659
+    },
+    {
+     "w": "game",
+     "s": 134.659,
+     "e": 134.921
+    },
+    {
+     "w": "money",
+     "s": 134.921,
+     "e": 135.23
+    },
+    {
+     "w": "doesn't",
+     "s": 135.23,
+     "e": 135.635
+    },
+    {
+     "w": "automatically",
+     "s": 135.635,
+     "e": 136.325
+    },
+    {
+     "w": "pay",
+     "s": 136.325,
+     "e": 136.54
+    },
+    {
+     "w": "your",
+     "s": 136.54,
+     "e": 136.754
+    },
+    {
+     "w": "actual",
+     "s": 136.754,
+     "e": 137.206
+    },
+    {
+     "w": "rent",
+     "s": 137.206,
+     "e": 137.516
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Yep.",
+     "s": 133.452,
+     "e": 133.672
+    },
+    {
+     "text": "There's a {CATCH...}",
+     "s": 133.802,
+     "e": 134.445
+    },
+    {
+     "text": "your game money doesn't",
+     "s": 134.445,
+     "e": 135.635
+    },
+    {
+     "text": "automatically pay",
+     "s": 135.635,
+     "e": 136.54
+    },
+    {
+     "text": "your actual {RENT!}",
+     "s": 136.54,
+     "e": 137.516
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "am_onyx",
+   "text": "Then... reality hits.",
+   "start": 140.35,
+   "end": 141.954,
+   "words": [
+    {
+     "w": "Then",
+     "s": 140.35,
+     "e": 140.76
+    },
+    {
+     "w": "reality",
+     "s": 140.76,
+     "e": 141.469
+    },
+    {
+     "w": "hits",
+     "s": 141.469,
+     "e": 141.954
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Then...",
+     "s": 140.35,
+     "e": 140.76
+    },
+    {
+     "text": "{REALITY HITS.}",
+     "s": 140.76,
+     "e": 141.954
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "am_onyx",
+   "text": "Someone ignores a real emergency, because they think it's just another game event.",
+   "start": 142.554,
+   "end": 147.214,
+   "words": [
+    {
+     "w": "Someone",
+     "s": 142.554,
+     "e": 143.082
+    },
+    {
+     "w": "ignores",
+     "s": 143.082,
+     "e": 143.554
+    },
+    {
+     "w": "a",
+     "s": 143.554,
+     "e": 143.693
+    },
+    {
+     "w": "real",
+     "s": 143.693,
+     "e": 144.054
+    },
+    {
+     "w": "emergency",
+     "s": 144.054,
+     "e": 144.694
+    },
+    {
+     "w": "because",
+     "s": 144.924,
+     "e": 145.267
+    },
+    {
+     "w": "they",
+     "s": 145.267,
+     "e": 145.427
+    },
+    {
+     "w": "think",
+     "s": 145.427,
+     "e": 145.725
+    },
+    {
+     "w": "it's",
+     "s": 145.725,
+     "e": 145.931
+    },
+    {
+     "w": "just",
+     "s": 145.931,
+     "e": 146.229
+    },
+    {
+     "w": "another",
+     "s": 146.229,
+     "e": 146.618
+    },
+    {
+     "w": "game",
+     "s": 146.618,
+     "e": 146.87
+    },
+    {
+     "w": "event",
+     "s": 146.87,
+     "e": 147.214
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Someone ignores a",
+     "s": 142.554,
+     "e": 143.693
+    },
+    {
+     "text": "{REAL EMERGENCY,}",
+     "s": 143.693,
+     "e": 144.694
+    },
+    {
+     "text": "because they think it's",
+     "s": 144.924,
+     "e": 145.931
+    },
+    {
+     "text": "just another {GAME EVENT.}",
+     "s": 145.931,
+     "e": 147.214
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "am_onyx",
+   "text": "These aren't just game characters. They're real people.",
+   "start": 147.714,
+   "end": 150.521,
+   "words": [
+    {
+     "w": "These",
+     "s": 147.714,
+     "e": 147.928
+    },
+    {
+     "w": "aren't",
+     "s": 147.928,
+     "e": 148.237
+    },
+    {
+     "w": "just",
+     "s": 148.237,
+     "e": 148.546
+    },
+    {
+     "w": "game",
+     "s": 148.546,
+     "e": 148.807
+    },
+    {
+     "w": "characters",
+     "s": 148.807,
+     "e": 149.354
+    },
+    {
+     "w": "They're",
+     "s": 149.494,
+     "e": 149.744
+    },
+    {
+     "w": "real",
+     "s": 149.744,
+     "e": 150.105
+    },
+    {
+     "w": "people",
+     "s": 150.105,
+     "e": 150.521
+    }
+   ],
+   "chunks": [
+    {
+     "text": "These aren't just",
+     "s": 147.714,
+     "e": 148.546
+    },
+    {
+     "text": "game characters.",
+     "s": 148.546,
+     "e": 149.354
+    },
+    {
+     "text": "They're {REAL PEOPLE.}",
+     "s": 149.494,
+     "e": 150.521
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "am_onyx",
+   "text": "Emergencies aren't missions, injuries aren't health bar damage, and your actions still have real consequences.",
+   "start": 150.971,
+   "end": 156.938,
+   "words": [
+    {
+     "w": "Emergencies",
+     "s": 150.971,
+     "e": 151.612
+    },
+    {
+     "w": "aren't",
+     "s": 151.612,
+     "e": 151.945
+    },
+    {
+     "w": "missions",
+     "s": 151.945,
+     "e": 152.381
+    },
+    {
+     "w": "injuries",
+     "s": 152.521,
+     "e": 152.965
+    },
+    {
+     "w": "aren't",
+     "s": 152.965,
+     "e": 153.269
+    },
+    {
+     "w": "health",
+     "s": 153.269,
+     "e": 153.573
+    },
+    {
+     "w": "bar",
+     "s": 153.573,
+     "e": 153.831
+    },
+    {
+     "w": "damage",
+     "s": 153.831,
+     "e": 154.181
+    },
+    {
+     "w": "and",
+     "s": 154.421,
+     "e": 154.646
+    },
+    {
+     "w": "your",
+     "s": 154.646,
+     "e": 154.87
+    },
+    {
+     "w": "actions",
+     "s": 154.87,
+     "e": 155.293
+    },
+    {
+     "w": "still",
+     "s": 155.293,
+     "e": 155.617
+    },
+    {
+     "w": "have",
+     "s": 155.617,
+     "e": 155.842
+    },
+    {
+     "w": "real",
+     "s": 155.842,
+     "e": 156.166
+    },
+    {
+     "w": "consequences",
+     "s": 156.166,
+     "e": 156.938
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Emergencies aren't {MISSIONS,}",
+     "s": 150.971,
+     "e": 152.381
+    },
+    {
+     "text": "injuries aren't",
+     "s": 152.521,
+     "e": 153.269
+    },
+    {
+     "text": "health bar damage,",
+     "s": 153.269,
+     "e": 154.181
+    },
+    {
+     "text": "and your actions still have",
+     "s": 154.421,
+     "e": 155.842
+    },
+    {
+     "text": "{REAL CONSEQUENCES.}",
+     "s": 155.842,
+     "e": 156.938
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "bm_lewis",
+   "text": "Thank you, son.",
+   "start": 157.338,
+   "end": 158.422,
+   "words": [
+    {
+     "w": "Thank",
+     "s": 157.338,
+     "e": 157.765
+    },
+    {
+     "w": "you",
+     "s": 157.765,
+     "e": 158.061
+    },
+    {
+     "w": "son",
+     "s": 158.061,
+     "e": 158.422
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Thank you, {SON.}",
+     "s": 157.338,
+     "e": 158.422
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "am_puck",
+   "text": "Okay... maybe this isn't just a game.",
+   "start": 158.922,
+   "end": 160.669,
+   "words": [
+    {
+     "w": "Okay",
+     "s": 158.922,
+     "e": 159.21
+    },
+    {
+     "w": "maybe",
+     "s": 159.21,
+     "e": 159.497
+    },
+    {
+     "w": "this",
+     "s": 159.497,
+     "e": 159.696
+    },
+    {
+     "w": "isn't",
+     "s": 159.696,
+     "e": 160.028
+    },
+    {
+     "w": "just",
+     "s": 160.028,
+     "e": 160.315
+    },
+    {
+     "w": "a",
+     "s": 160.315,
+     "e": 160.426
+    },
+    {
+     "w": "game",
+     "s": 160.426,
+     "e": 160.669
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Okay...",
+     "s": 158.922,
+     "e": 159.21
+    },
+    {
+     "text": "maybe this isn't",
+     "s": 159.21,
+     "e": 160.028
+    },
+    {
+     "text": "just a {GAME.}",
+     "s": 160.028,
+     "e": 160.669
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "am_onyx",
+   "text": "Imagine having an endless open world to explore. Every day brings a new adventure.",
+   "start": 161.819,
+   "end": 166.748,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 161.819,
+     "e": 162.249
+    },
+    {
+     "w": "having",
+     "s": 162.249,
+     "e": 162.628
+    },
+    {
+     "w": "an",
+     "s": 162.628,
+     "e": 162.805
+    },
+    {
+     "w": "endless",
+     "s": 162.805,
+     "e": 163.234
+    },
+    {
+     "w": "open",
+     "s": 163.234,
+     "e": 163.563
+    },
+    {
+     "w": "world",
+     "s": 163.563,
+     "e": 163.942
+    },
+    {
+     "w": "to",
+     "s": 163.942,
+     "e": 164.119
+    },
+    {
+     "w": "explore",
+     "s": 164.119,
+     "e": 164.599
+    },
+    {
+     "w": "Every",
+     "s": 164.949,
+     "e": 165.314
+    },
+    {
+     "w": "day",
+     "s": 165.314,
+     "e": 165.533
+    },
+    {
+     "w": "brings",
+     "s": 165.533,
+     "e": 165.897
+    },
+    {
+     "w": "a",
+     "s": 165.897,
+     "e": 166.019
+    },
+    {
+     "w": "new",
+     "s": 166.019,
+     "e": 166.238
+    },
+    {
+     "w": "adventure",
+     "s": 166.238,
+     "e": 166.748
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine having an",
+     "s": 161.819,
+     "e": 162.805
+    },
+    {
+     "text": "{ENDLESS OPEN WORLD}",
+     "s": 162.805,
+     "e": 163.942
+    },
+    {
+     "text": "to explore.",
+     "s": 163.942,
+     "e": 164.599
+    },
+    {
+     "text": "Every day brings a",
+     "s": 164.949,
+     "e": 166.019
+    },
+    {
+     "text": "{NEW ADVENTURE.}",
+     "s": 166.019,
+     "e": 166.748
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "am_onyx",
+   "text": "But would you really want your entire life to work like a video game?",
+   "start": 167.148,
+   "end": 170.596,
+   "words": [
+    {
+     "w": "But",
+     "s": 167.148,
+     "e": 167.391
+    },
+    {
+     "w": "would",
+     "s": 167.391,
+     "e": 167.59
+    },
+    {
+     "w": "you",
+     "s": 167.59,
+     "e": 167.789
+    },
+    {
+     "w": "really",
+     "s": 167.789,
+     "e": 168.121
+    },
+    {
+     "w": "want",
+     "s": 168.121,
+     "e": 168.408
+    },
+    {
+     "w": "your",
+     "s": 168.408,
+     "e": 168.607
+    },
+    {
+     "w": "entire",
+     "s": 168.607,
+     "e": 168.983
+    },
+    {
+     "w": "life",
+     "s": 168.983,
+     "e": 169.226
+    },
+    {
+     "w": "to",
+     "s": 169.226,
+     "e": 169.38
+    },
+    {
+     "w": "work",
+     "s": 169.38,
+     "e": 169.668
+    },
+    {
+     "w": "like",
+     "s": 169.668,
+     "e": 169.911
+    },
+    {
+     "w": "a",
+     "s": 169.911,
+     "e": 170.021
+    },
+    {
+     "w": "video",
+     "s": 170.021,
+     "e": 170.353
+    },
+    {
+     "w": "game",
+     "s": 170.353,
+     "e": 170.596
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you really want",
+     "s": 167.148,
+     "e": 168.408
+    },
+    {
+     "text": "your entire life",
+     "s": 168.408,
+     "e": 169.226
+    },
+    {
+     "text": "to work like a",
+     "s": 169.226,
+     "e": 170.021
+    },
+    {
+     "text": "{VIDEO GAME?}",
+     "s": 170.021,
+     "e": 170.596
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "am_onyx",
+   "text": "Having a GTA style world sounds amazing... until you realise you still have to live in it!",
+   "start": 171.096,
+   "end": 176.488,
+   "words": [
+    {
+     "w": "Having",
+     "s": 171.096,
+     "e": 171.52
+    },
+    {
+     "w": "a",
+     "s": 171.52,
+     "e": 171.662
+    },
+    {
+     "w": "GTA",
+     "s": 171.662,
+     "e": 172.199
+    },
+    {
+     "w": "style",
+     "s": 172.199,
+     "e": 172.567
+    },
+    {
+     "w": "world",
+     "s": 172.567,
+     "e": 172.991
+    },
+    {
+     "w": "sounds",
+     "s": 172.991,
+     "e": 173.415
+    },
+    {
+     "w": "amazing",
+     "s": 173.415,
+     "e": 173.896
+    },
+    {
+     "w": "until",
+     "s": 174.216,
+     "e": 174.573
+    },
+    {
+     "w": "you",
+     "s": 174.573,
+     "e": 174.763
+    },
+    {
+     "w": "realise",
+     "s": 174.763,
+     "e": 175.162
+    },
+    {
+     "w": "you",
+     "s": 175.162,
+     "e": 175.352
+    },
+    {
+     "w": "still",
+     "s": 175.352,
+     "e": 175.625
+    },
+    {
+     "w": "have",
+     "s": 175.625,
+     "e": 175.815
+    },
+    {
+     "w": "to",
+     "s": 175.815,
+     "e": 175.962
+    },
+    {
+     "w": "live",
+     "s": 175.962,
+     "e": 176.193
+    },
+    {
+     "w": "in",
+     "s": 176.193,
+     "e": 176.34
+    },
+    {
+     "w": "it",
+     "s": 176.34,
+     "e": 176.488
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Having a GTA style world",
+     "s": 171.096,
+     "e": 172.991
+    },
+    {
+     "text": "sounds {AMAZING...}",
+     "s": 172.991,
+     "e": 173.896
+    },
+    {
+     "text": "until you realise",
+     "s": 174.216,
+     "e": 175.162
+    },
+    {
+     "text": "you still have to",
+     "s": 175.162,
+     "e": 175.962
+    },
+    {
+     "text": "{LIVE IN IT!}",
+     "s": 175.962,
+     "e": 176.488
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "voice": "am_onyx",
+   "text": "So... would you press start?",
+   "start": 177.538,
+   "end": 179.251,
+   "words": [
+    {
+     "w": "So",
+     "s": 177.538,
+     "e": 177.818
+    },
+    {
+     "w": "would",
+     "s": 177.818,
+     "e": 178.098
+    },
+    {
+     "w": "you",
+     "s": 178.098,
+     "e": 178.379
+    },
+    {
+     "w": "press",
+     "s": 178.379,
+     "e": 178.784
+    },
+    {
+     "w": "start",
+     "s": 178.784,
+     "e": 179.251
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So...",
+     "s": 177.538,
+     "e": 177.818
+    },
+    {
+     "text": "would you press {START?}",
+     "s": 177.818,
+     "e": 179.251
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "voice": "am_onyx",
+   "text": "Tell us in the comments!",
+   "start": 179.651,
+   "end": 181.153,
+   "words": [
+    {
+     "w": "Tell",
+     "s": 179.651,
+     "e": 179.951
+    },
+    {
+     "w": "us",
+     "s": 179.951,
+     "e": 180.197
+    },
+    {
+     "w": "in",
+     "s": 180.197,
+     "e": 180.388
+    },
+    {
+     "w": "the",
+     "s": 180.388,
+     "e": 180.579
+    },
+    {
+     "w": "comments",
+     "s": 180.579,
+     "e": 181.153
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Tell us in the {COMMENTS!}",
+     "s": 179.651,
+     "e": 181.153
+    }
+   ]
+  }
+ ]
+}
