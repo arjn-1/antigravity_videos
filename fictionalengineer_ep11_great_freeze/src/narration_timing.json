@@ -1,0 +1,894 @@
+{
+ "voice": "am_michael",
+ "fps": 30,
+ "total": 60.014,
+ "frames": 1801,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 6.706
+  },
+  "S2": {
+   "start": 6.706,
+   "end": 17.582
+  },
+  "S3": {
+   "start": 17.582,
+   "end": 27.928
+  },
+  "S4": {
+   "start": 27.928,
+   "end": 37.081
+  },
+  "S5": {
+   "start": 37.081,
+   "end": 48.534
+  },
+  "S6": {
+   "start": 48.534,
+   "end": 60.014
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "text": "What if you woke up tomorrow...",
+   "start": 1.2,
+   "end": 3.004,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.51
+    },
+    {
+     "w": "if",
+     "s": 1.51,
+     "e": 1.707
+    },
+    {
+     "w": "you",
+     "s": 1.707,
+     "e": 1.961
+    },
+    {
+     "w": "woke",
+     "s": 1.961,
+     "e": 2.271
+    },
+    {
+     "w": "up",
+     "s": 2.271,
+     "e": 2.525
+    },
+    {
+     "w": "tomorrow",
+     "s": 2.525,
+     "e": 3.004
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you",
+     "s": 1.2,
+     "e": 1.961
+    },
+    {
+     "text": "{WOKE UP TOMORROW...}",
+     "s": 1.961,
+     "e": 3.004
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "text": "and the entire world was freezing?",
+   "start": 3.554,
+   "end": 5.706,
+   "words": [
+    {
+     "w": "and",
+     "s": 3.554,
+     "e": 3.816
+    },
+    {
+     "w": "the",
+     "s": 3.816,
+     "e": 4.019
+    },
+    {
+     "w": "entire",
+     "s": 4.019,
+     "e": 4.514
+    },
+    {
+     "w": "world",
+     "s": 4.514,
+     "e": 4.95
+    },
+    {
+     "w": "was",
+     "s": 4.95,
+     "e": 5.212
+    },
+    {
+     "w": "freezing",
+     "s": 5.212,
+     "e": 5.706
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and the entire world",
+     "s": 3.554,
+     "e": 4.95
+    },
+    {
+     "text": "was {FREEZING?}",
+     "s": 4.95,
+     "e": 5.706
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Cities would turn into giant ice sculptures.",
+   "start": 6.706,
+   "end": 9.391,
+   "words": [
+    {
+     "w": "Cities",
+     "s": 6.706,
+     "e": 7.121
+    },
+    {
+     "w": "would",
+     "s": 7.121,
+     "e": 7.37
+    },
+    {
+     "w": "turn",
+     "s": 7.37,
+     "e": 7.73
+    },
+    {
+     "w": "into",
+     "s": 7.73,
+     "e": 8.09
+    },
+    {
+     "w": "giant",
+     "s": 8.09,
+     "e": 8.505
+    },
+    {
+     "w": "ice",
+     "s": 8.505,
+     "e": 8.754
+    },
+    {
+     "w": "sculptures",
+     "s": 8.754,
+     "e": 9.391
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Cities would turn into",
+     "s": 6.706,
+     "e": 8.09
+    },
+    {
+     "text": "{GIANT ICE SCULPTURES.}",
+     "s": 8.09,
+     "e": 9.391
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "text": "Roads would become dangerous, pipes would burst, and staying warm would become a matter of survival.",
+   "start": 9.941,
+   "end": 16.582,
+   "words": [
+    {
+     "w": "Roads",
+     "s": 9.941,
+     "e": 10.331
+    },
+    {
+     "w": "would",
+     "s": 10.331,
+     "e": 10.601
+    },
+    {
+     "w": "become",
+     "s": 10.601,
+     "e": 11.051
+    },
+    {
+     "w": "dangerous",
+     "s": 11.051,
+     "e": 11.681
+    },
+    {
+     "w": "pipes",
+     "s": 12.101,
+     "e": 12.452
+    },
+    {
+     "w": "would",
+     "s": 12.452,
+     "e": 12.696
+    },
+    {
+     "w": "burst",
+     "s": 12.696,
+     "e": 13.101
+    },
+    {
+     "w": "and",
+     "s": 13.521,
+     "e": 13.774
+    },
+    {
+     "w": "staying",
+     "s": 13.774,
+     "e": 14.195
+    },
+    {
+     "w": "warm",
+     "s": 14.195,
+     "e": 14.56
+    },
+    {
+     "w": "would",
+     "s": 14.56,
+     "e": 14.813
+    },
+    {
+     "w": "become",
+     "s": 14.813,
+     "e": 15.234
+    },
+    {
+     "w": "a",
+     "s": 15.234,
+     "e": 15.374
+    },
+    {
+     "w": "matter",
+     "s": 15.374,
+     "e": 15.795
+    },
+    {
+     "w": "of",
+     "s": 15.795,
+     "e": 15.992
+    },
+    {
+     "w": "survival",
+     "s": 15.992,
+     "e": 16.582
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Roads would become",
+     "s": 9.941,
+     "e": 11.051
+    },
+    {
+     "text": "{DANGEROUS,}",
+     "s": 11.051,
+     "e": 11.681
+    },
+    {
+     "text": "pipes would {BURST,}",
+     "s": 12.101,
+     "e": 13.101
+    },
+    {
+     "text": "and staying warm",
+     "s": 13.521,
+     "e": 14.56
+    },
+    {
+     "text": "would become a matter",
+     "s": 14.56,
+     "e": 15.795
+    },
+    {
+     "text": "of {SURVIVAL.}",
+     "s": 15.795,
+     "e": 16.582
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Animals would struggle to find food and shelter.",
+   "start": 17.582,
+   "end": 20.595,
+   "words": [
+    {
+     "w": "Animals",
+     "s": 17.582,
+     "e": 18.132
+    },
+    {
+     "w": "would",
+     "s": 18.132,
+     "e": 18.393
+    },
+    {
+     "w": "struggle",
+     "s": 18.393,
+     "e": 18.944
+    },
+    {
+     "w": "to",
+     "s": 18.944,
+     "e": 19.146
+    },
+    {
+     "w": "find",
+     "s": 19.146,
+     "e": 19.523
+    },
+    {
+     "w": "food",
+     "s": 19.523,
+     "e": 19.842
+    },
+    {
+     "w": "and",
+     "s": 19.842,
+     "e": 20.103
+    },
+    {
+     "w": "shelter",
+     "s": 20.103,
+     "e": 20.595
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Animals would struggle",
+     "s": 17.582,
+     "e": 18.944
+    },
+    {
+     "text": "to find {FOOD AND SHELTER.}",
+     "s": 18.944,
+     "e": 20.595
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "text": "Crops could be destroyed, and entire ecosystems would face a devastating crisis.",
+   "start": 21.145,
+   "end": 26.928,
+   "words": [
+    {
+     "w": "Crops",
+     "s": 21.145,
+     "e": 21.565
+    },
+    {
+     "w": "could",
+     "s": 21.565,
+     "e": 21.817
+    },
+    {
+     "w": "be",
+     "s": 21.817,
+     "e": 22.013
+    },
+    {
+     "w": "destroyed",
+     "s": 22.013,
+     "e": 22.545
+    },
+    {
+     "w": "and",
+     "s": 23.145,
+     "e": 23.424
+    },
+    {
+     "w": "entire",
+     "s": 23.424,
+     "e": 23.951
+    },
+    {
+     "w": "ecosystems",
+     "s": 23.951,
+     "e": 24.789
+    },
+    {
+     "w": "would",
+     "s": 24.789,
+     "e": 25.068
+    },
+    {
+     "w": "face",
+     "s": 25.068,
+     "e": 25.409
+    },
+    {
+     "w": "a",
+     "s": 25.409,
+     "e": 25.564
+    },
+    {
+     "w": "devastating",
+     "s": 25.564,
+     "e": 26.401
+    },
+    {
+     "w": "crisis",
+     "s": 26.401,
+     "e": 26.928
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{CROPS} could be destroyed,",
+     "s": 21.145,
+     "e": 22.545
+    },
+    {
+     "text": "and entire ecosystems",
+     "s": 23.145,
+     "e": 24.789
+    },
+    {
+     "text": "would face a",
+     "s": 24.789,
+     "e": 25.564
+    },
+    {
+     "text": "{DEVASTATING CRISIS.}",
+     "s": 25.564,
+     "e": 26.928
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Food supplies would collapse in many regions.",
+   "start": 27.928,
+   "end": 30.804,
+   "words": [
+    {
+     "w": "Food",
+     "s": 27.928,
+     "e": 28.276
+    },
+    {
+     "w": "supplies",
+     "s": 28.276,
+     "e": 28.813
+    },
+    {
+     "w": "would",
+     "s": 28.813,
+     "e": 29.098
+    },
+    {
+     "w": "collapse",
+     "s": 29.098,
+     "e": 29.635
+    },
+    {
+     "w": "in",
+     "s": 29.635,
+     "e": 29.856
+    },
+    {
+     "w": "many",
+     "s": 29.856,
+     "e": 30.267
+    },
+    {
+     "w": "regions",
+     "s": 30.267,
+     "e": 30.804
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Food supplies",
+     "s": 27.928,
+     "e": 28.813
+    },
+    {
+     "text": "would {COLLAPSE}",
+     "s": 28.813,
+     "e": 29.635
+    },
+    {
+     "text": "in many regions.",
+     "s": 29.635,
+     "e": 30.804
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "text": "Fishing, farming, and transportation could become nearly impossible.",
+   "start": 31.354,
+   "end": 36.081,
+   "words": [
+    {
+     "w": "Fishing",
+     "s": 31.354,
+     "e": 31.924
+    },
+    {
+     "w": "farming",
+     "s": 32.164,
+     "e": 32.714
+    },
+    {
+     "w": "and",
+     "s": 32.714,
+     "e": 33.006
+    },
+    {
+     "w": "transportation",
+     "s": 33.006,
+     "e": 34.074
+    },
+    {
+     "w": "could",
+     "s": 34.074,
+     "e": 34.365
+    },
+    {
+     "w": "become",
+     "s": 34.365,
+     "e": 34.851
+    },
+    {
+     "w": "nearly",
+     "s": 34.851,
+     "e": 35.337
+    },
+    {
+     "w": "impossible",
+     "s": 35.337,
+     "e": 36.081
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FISHING, FARMING,}",
+     "s": 31.354,
+     "e": 32.714
+    },
+    {
+     "text": "and {TRANSPORTATION}",
+     "s": 32.714,
+     "e": 34.074
+    },
+    {
+     "text": "could become",
+     "s": 34.074,
+     "e": 34.851
+    },
+    {
+     "text": "{NEARLY IMPOSSIBLE.}",
+     "s": 34.851,
+     "e": 36.081
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "Humanity's survival would depend on heat, energy, protected shelters, and the ability to grow food indoors.",
+   "start": 37.081,
+   "end": 44.896,
+   "words": [
+    {
+     "w": "Humanity's",
+     "s": 37.081,
+     "e": 37.788
+    },
+    {
+     "w": "survival",
+     "s": 37.788,
+     "e": 38.381
+    },
+    {
+     "w": "would",
+     "s": 38.381,
+     "e": 38.636
+    },
+    {
+     "w": "depend",
+     "s": 38.636,
+     "e": 39.116
+    },
+    {
+     "w": "on",
+     "s": 39.116,
+     "e": 39.371
+    },
+    {
+     "w": "heat",
+     "s": 39.371,
+     "e": 39.681
+    },
+    {
+     "w": "energy",
+     "s": 40.171,
+     "e": 40.771
+    },
+    {
+     "w": "protected",
+     "s": 40.871,
+     "e": 41.518
+    },
+    {
+     "w": "shelters",
+     "s": 41.518,
+     "e": 42.051
+    },
+    {
+     "w": "and",
+     "s": 42.521,
+     "e": 42.779
+    },
+    {
+     "w": "the",
+     "s": 42.779,
+     "e": 42.979
+    },
+    {
+     "w": "ability",
+     "s": 42.979,
+     "e": 43.523
+    },
+    {
+     "w": "to",
+     "s": 43.523,
+     "e": 43.723
+    },
+    {
+     "w": "grow",
+     "s": 43.723,
+     "e": 44.038
+    },
+    {
+     "w": "food",
+     "s": 44.038,
+     "e": 44.352
+    },
+    {
+     "w": "indoors",
+     "s": 44.352,
+     "e": 44.896
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humanity's survival",
+     "s": 37.081,
+     "e": 38.381
+    },
+    {
+     "text": "would depend on {HEAT,}",
+     "s": 38.381,
+     "e": 39.681
+    },
+    {
+     "text": "{ENERGY,}",
+     "s": 40.171,
+     "e": 40.771
+    },
+    {
+     "text": "protected {SHELTERS,}",
+     "s": 40.871,
+     "e": 42.051
+    },
+    {
+     "text": "and the ability",
+     "s": 42.521,
+     "e": 43.523
+    },
+    {
+     "text": "to grow food {INDOORS.}",
+     "s": 43.523,
+     "e": 44.896
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "text": "But how long could we survive?",
+   "start": 45.496,
+   "end": 47.534,
+   "words": [
+    {
+     "w": "But",
+     "s": 45.496,
+     "e": 45.846
+    },
+    {
+     "w": "how",
+     "s": 45.846,
+     "e": 46.133
+    },
+    {
+     "w": "long",
+     "s": 46.133,
+     "e": 46.483
+    },
+    {
+     "w": "could",
+     "s": 46.483,
+     "e": 46.769
+    },
+    {
+     "w": "we",
+     "s": 46.769,
+     "e": 46.992
+    },
+    {
+     "w": "survive",
+     "s": 46.992,
+     "e": 47.534
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But how long",
+     "s": 45.496,
+     "e": 46.483
+    },
+    {
+     "text": "could we {SURVIVE?}",
+     "s": 46.483,
+     "e": 47.534
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "Would we rebuild civilization...",
+   "start": 48.534,
+   "end": 50.616,
+   "words": [
+    {
+     "w": "Would",
+     "s": 48.534,
+     "e": 48.836
+    },
+    {
+     "w": "we",
+     "s": 48.836,
+     "e": 49.071
+    },
+    {
+     "w": "rebuild",
+     "s": 49.071,
+     "e": 49.642
+    },
+    {
+     "w": "civilization",
+     "s": 49.642,
+     "e": 50.616
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would we {REBUILD}",
+     "s": 48.534,
+     "e": 49.642
+    },
+    {
+     "text": "{CIVILIZATION...}",
+     "s": 49.642,
+     "e": 50.616
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "or would Earth become a frozen world forever?",
+   "start": 51.116,
+   "end": 53.933,
+   "words": [
+    {
+     "w": "or",
+     "s": 51.116,
+     "e": 51.317
+    },
+    {
+     "w": "would",
+     "s": 51.317,
+     "e": 51.576
+    },
+    {
+     "w": "Earth",
+     "s": 51.576,
+     "e": 51.892
+    },
+    {
+     "w": "become",
+     "s": 51.892,
+     "e": 52.323
+    },
+    {
+     "w": "a",
+     "s": 52.323,
+     "e": 52.467
+    },
+    {
+     "w": "frozen",
+     "s": 52.467,
+     "e": 52.955
+    },
+    {
+     "w": "world",
+     "s": 52.955,
+     "e": 53.386
+    },
+    {
+     "w": "forever",
+     "s": 53.386,
+     "e": 53.933
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or would Earth become",
+     "s": 51.116,
+     "e": 52.323
+    },
+    {
+     "text": "a {FROZEN WORLD FOREVER?}",
+     "s": 52.323,
+     "e": 53.933
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "text": "What do you think?",
+   "start": 54.583,
+   "end": 55.814,
+   "words": [
+    {
+     "w": "What",
+     "s": 54.583,
+     "e": 54.905
+    },
+    {
+     "w": "do",
+     "s": 54.905,
+     "e": 55.169
+    },
+    {
+     "w": "you",
+     "s": 55.169,
+     "e": 55.433
+    },
+    {
+     "w": "think",
+     "s": 55.433,
+     "e": 55.814
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHAT DO YOU THINK?}",
+     "s": 54.583,
+     "e": 55.814
+    }
+   ]
+  }
+ ]
+}
