@@ -1,0 +1,21 @@
+{
+  "name": "fictionalengineer-ep12-gravity-x3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FictionalEngineer Ep.12 — What If Earth's Gravity Suddenly Became 3 Times Stronger? Crayon Book (10), Hologram HUD (84), Newsreel (71) and Blueprint (06) YouTube Short in Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts GravityX3 out/fictionalengineer_ep12_gravity_x3.mp4",
+    "audio": "python3 scripts/generate_audio_mix.py ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,1282 @@
+{
+ "voice": "am_fenrir",
+ "fps": 30,
+ "total": 62.71,
+ "frames": 1882,
+ "scenes": {
+  "S1": {
+   "start": 1.2,
+   "end": 10.003
+  },
+  "S2": {
+   "start": 10.003,
+   "end": 21.128
+  },
+  "S3": {
+   "start": 21.128,
+   "end": 32.467
+  },
+  "S4": {
+   "start": 32.467,
+   "end": 46.167
+  },
+  "S5": {
+   "start": 46.167,
+   "end": 54.473
+  },
+  "S6": {
+   "start": 54.473,
+   "end": 62.71
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "am_fenrir",
+   "text": "Imagine waking up tomorrow...",
+   "start": 1.2,
+   "end": 2.648,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 1.2,
+     "e": 1.625
+    },
+    {
+     "w": "waking",
+     "s": 1.625,
+     "e": 1.999
+    },
+    {
+     "w": "up",
+     "s": 1.999,
+     "e": 2.224
+    },
+    {
+     "w": "tomorrow",
+     "s": 2.224,
+     "e": 2.648
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine waking up",
+     "s": 1.2,
+     "e": 2.224
+    },
+    {
+     "text": "{TOMORROW...}",
+     "s": 2.224,
+     "e": 2.648
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_fenrir",
+   "text": "and suddenly weighing three times more!",
+   "start": 2.898,
+   "end": 4.749,
+   "words": [
+    {
+     "w": "and",
+     "s": 2.898,
+     "e": 3.118
+    },
+    {
+     "w": "suddenly",
+     "s": 3.118,
+     "e": 3.58
+    },
+    {
+     "w": "weighing",
+     "s": 3.58,
+     "e": 3.897
+    },
+    {
+     "w": "three",
+     "s": 3.897,
+     "e": 4.164
+    },
+    {
+     "w": "times",
+     "s": 4.164,
+     "e": 4.481
+    },
+    {
+     "w": "more",
+     "s": 4.481,
+     "e": 4.749
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and suddenly weighing",
+     "s": 2.898,
+     "e": 3.897
+    },
+    {
+     "text": "{THREE TIMES MORE!}",
+     "s": 3.897,
+     "e": 4.749
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_puck",
+   "text": "What?! Why am I so heavy?",
+   "start": 5.099,
+   "end": 6.323,
+   "words": [
+    {
+     "w": "What",
+     "s": 5.099,
+     "e": 5.339
+    },
+    {
+     "w": "Why",
+     "s": 5.339,
+     "e": 5.536
+    },
+    {
+     "w": "am",
+     "s": 5.536,
+     "e": 5.689
+    },
+    {
+     "w": "I",
+     "s": 5.689,
+     "e": 5.842
+    },
+    {
+     "w": "so",
+     "s": 5.842,
+     "e": 6.039
+    },
+    {
+     "w": "heavy",
+     "s": 6.039,
+     "e": 6.323
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WHAT?!}",
+     "s": 5.099,
+     "e": 5.339
+    },
+    {
+     "text": "Why am I so {HEAVY?}",
+     "s": 5.339,
+     "e": 6.323
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_fenrir",
+   "text": "No, you didn't gain weight. Earth's gravity just tripled!",
+   "start": 6.673,
+   "end": 9.403,
+   "words": [
+    {
+     "w": "No",
+     "s": 6.673,
+     "e": 6.855
+    },
+    {
+     "w": "you",
+     "s": 6.855,
+     "e": 7.036
+    },
+    {
+     "w": "didn't",
+     "s": 7.036,
+     "e": 7.379
+    },
+    {
+     "w": "gain",
+     "s": 7.379,
+     "e": 7.601
+    },
+    {
+     "w": "weight",
+     "s": 7.601,
+     "e": 7.823
+    },
+    {
+     "w": "Earth's",
+     "s": 7.983,
+     "e": 8.272
+    },
+    {
+     "w": "gravity",
+     "s": 8.272,
+     "e": 8.693
+    },
+    {
+     "w": "just",
+     "s": 8.693,
+     "e": 8.981
+    },
+    {
+     "w": "tripled",
+     "s": 8.981,
+     "e": 9.403
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No, you didn't",
+     "s": 6.673,
+     "e": 7.379
+    },
+    {
+     "text": "gain weight.",
+     "s": 7.379,
+     "e": 7.823
+    },
+    {
+     "text": "Earth's gravity",
+     "s": 7.983,
+     "e": 8.693
+    },
+    {
+     "text": "just {TRIPLED!}",
+     "s": 8.693,
+     "e": 9.403
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_fenrir",
+   "text": "That seventy kilo person? Same mass... but their weight would feel like two hundred and ten kilos!",
+   "start": 10.003,
+   "end": 15.544,
+   "words": [
+    {
+     "w": "That",
+     "s": 10.003,
+     "e": 10.24
+    },
+    {
+     "w": "seventy",
+     "s": 10.24,
+     "e": 10.741
+    },
+    {
+     "w": "kilo",
+     "s": 10.741,
+     "e": 11.084
+    },
+    {
+     "w": "person",
+     "s": 11.084,
+     "e": 11.533
+    },
+    {
+     "w": "Same",
+     "s": 11.693,
+     "e": 11.981
+    },
+    {
+     "w": "mass",
+     "s": 11.981,
+     "e": 12.269
+    },
+    {
+     "w": "but",
+     "s": 12.269,
+     "e": 12.557
+    },
+    {
+     "w": "their",
+     "s": 12.557,
+     "e": 12.793
+    },
+    {
+     "w": "weight",
+     "s": 12.793,
+     "e": 13.081
+    },
+    {
+     "w": "would",
+     "s": 13.081,
+     "e": 13.317
+    },
+    {
+     "w": "feel",
+     "s": 13.317,
+     "e": 13.606
+    },
+    {
+     "w": "like",
+     "s": 13.606,
+     "e": 13.894
+    },
+    {
+     "w": "two",
+     "s": 13.894,
+     "e": 14.13
+    },
+    {
+     "w": "hundred",
+     "s": 14.13,
+     "e": 14.627
+    },
+    {
+     "w": "and",
+     "s": 14.627,
+     "e": 14.863
+    },
+    {
+     "w": "ten",
+     "s": 14.863,
+     "e": 15.151
+    },
+    {
+     "w": "kilos",
+     "s": 15.151,
+     "e": 15.544
+    }
+   ],
+   "chunks": [
+    {
+     "text": "That {SEVENTY KILO}",
+     "s": 10.003,
+     "e": 11.084
+    },
+    {
+     "text": "person?",
+     "s": 11.084,
+     "e": 11.533
+    },
+    {
+     "text": "Same {MASS...}",
+     "s": 11.693,
+     "e": 12.269
+    },
+    {
+     "text": "but their weight",
+     "s": 12.269,
+     "e": 13.081
+    },
+    {
+     "text": "would feel like",
+     "s": 13.081,
+     "e": 13.894
+    },
+    {
+     "text": "{TWO HUNDRED AND TEN KILOS!}",
+     "s": 13.894,
+     "e": 15.544
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_fenrir",
+   "text": "Walking, running, even standing could become exhausting.",
+   "start": 15.844,
+   "end": 18.738,
+   "words": [
+    {
+     "w": "Walking",
+     "s": 15.844,
+     "e": 16.284
+    },
+    {
+     "w": "running",
+     "s": 16.284,
+     "e": 16.724
+    },
+    {
+     "w": "even",
+     "s": 16.884,
+     "e": 17.197
+    },
+    {
+     "w": "standing",
+     "s": 17.197,
+     "e": 17.655
+    },
+    {
+     "w": "could",
+     "s": 17.655,
+     "e": 17.871
+    },
+    {
+     "w": "become",
+     "s": 17.871,
+     "e": 18.232
+    },
+    {
+     "w": "exhausting",
+     "s": 18.232,
+     "e": 18.738
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Walking, running,",
+     "s": 15.844,
+     "e": 16.724
+    },
+    {
+     "text": "even {STANDING}",
+     "s": 16.884,
+     "e": 17.655
+    },
+    {
+     "text": "could become",
+     "s": 17.655,
+     "e": 18.232
+    },
+    {
+     "text": "{EXHAUSTING.}",
+     "s": 18.232,
+     "e": 18.738
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_puck",
+   "text": "Someone... please... help me stand!",
+   "start": 19.038,
+   "end": 20.528,
+   "words": [
+    {
+     "w": "Someone",
+     "s": 19.038,
+     "e": 19.448
+    },
+    {
+     "w": "please",
+     "s": 19.448,
+     "e": 19.729
+    },
+    {
+     "w": "help",
+     "s": 19.729,
+     "e": 20.009
+    },
+    {
+     "w": "me",
+     "s": 20.009,
+     "e": 20.204
+    },
+    {
+     "w": "stand",
+     "s": 20.204,
+     "e": 20.528
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Someone...",
+     "s": 19.038,
+     "e": 19.448
+    },
+    {
+     "text": "please...",
+     "s": 19.448,
+     "e": 19.729
+    },
+    {
+     "text": "{HELP ME STAND!}",
+     "s": 19.729,
+     "e": 20.528
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bf_emma",
+   "text": "Breaking news! Scientists confirm Earth's gravity has tripled!",
+   "start": 21.128,
+   "end": 24.548,
+   "words": [
+    {
+     "w": "Breaking",
+     "s": 21.128,
+     "e": 21.607
+    },
+    {
+     "w": "news",
+     "s": 21.607,
+     "e": 21.918
+    },
+    {
+     "w": "Scientists",
+     "s": 22.008,
+     "e": 22.58
+    },
+    {
+     "w": "confirm",
+     "s": 22.58,
+     "e": 23.053
+    },
+    {
+     "w": "Earth's",
+     "s": 23.053,
+     "e": 23.377
+    },
+    {
+     "w": "gravity",
+     "s": 23.377,
+     "e": 23.85
+    },
+    {
+     "w": "has",
+     "s": 23.85,
+     "e": 24.074
+    },
+    {
+     "w": "tripled",
+     "s": 24.074,
+     "e": 24.548
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{BREAKING NEWS!}",
+     "s": 21.128,
+     "e": 21.918
+    },
+    {
+     "text": "Scientists confirm",
+     "s": 22.008,
+     "e": 23.053
+    },
+    {
+     "text": "Earth's gravity",
+     "s": 23.053,
+     "e": 23.85
+    },
+    {
+     "text": "has {TRIPLED!}",
+     "s": 23.85,
+     "e": 24.548
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_fenrir",
+   "text": "Cars would struggle.",
+   "start": 24.898,
+   "end": 25.911,
+   "words": [
+    {
+     "w": "Cars",
+     "s": 24.898,
+     "e": 25.219
+    },
+    {
+     "w": "would",
+     "s": 25.219,
+     "e": 25.441
+    },
+    {
+     "w": "struggle",
+     "s": 25.441,
+     "e": 25.911
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Cars would {STRUGGLE.}",
+     "s": 24.898,
+     "e": 25.911
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_fenrir",
+   "text": "Aircraft could lose the ability to fly safely.",
+   "start": 26.161,
+   "end": 28.609,
+   "words": [
+    {
+     "w": "Aircraft",
+     "s": 26.161,
+     "e": 26.675
+    },
+    {
+     "w": "could",
+     "s": 26.675,
+     "e": 26.895
+    },
+    {
+     "w": "lose",
+     "s": 26.895,
+     "e": 27.164
+    },
+    {
+     "w": "the",
+     "s": 27.164,
+     "e": 27.336
+    },
+    {
+     "w": "ability",
+     "s": 27.336,
+     "e": 27.801
+    },
+    {
+     "w": "to",
+     "s": 27.801,
+     "e": 27.972
+    },
+    {
+     "w": "fly",
+     "s": 27.972,
+     "e": 28.242
+    },
+    {
+     "w": "safely",
+     "s": 28.242,
+     "e": 28.609
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Aircraft could lose",
+     "s": 26.161,
+     "e": 27.164
+    },
+    {
+     "text": "the ability",
+     "s": 27.164,
+     "e": 27.801
+    },
+    {
+     "text": "to {FLY SAFELY.}",
+     "s": 27.801,
+     "e": 28.609
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_fenrir",
+   "text": "And birds? Staying in the air would become a serious challenge!",
+   "start": 28.859,
+   "end": 31.867,
+   "words": [
+    {
+     "w": "And",
+     "s": 28.859,
+     "e": 29.075
+    },
+    {
+     "w": "birds",
+     "s": 29.075,
+     "e": 29.436
+    },
+    {
+     "w": "Staying",
+     "s": 29.436,
+     "e": 29.797
+    },
+    {
+     "w": "in",
+     "s": 29.797,
+     "e": 29.966
+    },
+    {
+     "w": "the",
+     "s": 29.966,
+     "e": 30.134
+    },
+    {
+     "w": "air",
+     "s": 30.134,
+     "e": 30.351
+    },
+    {
+     "w": "would",
+     "s": 30.351,
+     "e": 30.567
+    },
+    {
+     "w": "become",
+     "s": 30.567,
+     "e": 30.928
+    },
+    {
+     "w": "a",
+     "s": 30.928,
+     "e": 31.049
+    },
+    {
+     "w": "serious",
+     "s": 31.049,
+     "e": 31.458
+    },
+    {
+     "w": "challenge",
+     "s": 31.458,
+     "e": 31.867
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And {BIRDS?}",
+     "s": 28.859,
+     "e": 29.436
+    },
+    {
+     "text": "Staying in the air",
+     "s": 29.436,
+     "e": 30.351
+    },
+    {
+     "text": "would become a",
+     "s": 30.351,
+     "e": 31.049
+    },
+    {
+     "text": "{SERIOUS CHALLENGE!}",
+     "s": 31.049,
+     "e": 31.867
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_fenrir",
+   "text": "Buildings and bridges would face enormous extra stress.",
+   "start": 32.467,
+   "end": 35.433,
+   "words": [
+    {
+     "w": "Buildings",
+     "s": 32.467,
+     "e": 32.953
+    },
+    {
+     "w": "and",
+     "s": 32.953,
+     "e": 33.183
+    },
+    {
+     "w": "bridges",
+     "s": 33.183,
+     "e": 33.618
+    },
+    {
+     "w": "would",
+     "s": 33.618,
+     "e": 33.848
+    },
+    {
+     "w": "face",
+     "s": 33.848,
+     "e": 34.129
+    },
+    {
+     "w": "enormous",
+     "s": 34.129,
+     "e": 34.615
+    },
+    {
+     "w": "extra",
+     "s": 34.615,
+     "e": 35.049
+    },
+    {
+     "w": "stress",
+     "s": 35.049,
+     "e": 35.433
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Buildings and bridges",
+     "s": 32.467,
+     "e": 33.618
+    },
+    {
+     "text": "would face",
+     "s": 33.618,
+     "e": 34.129
+    },
+    {
+     "text": "{ENORMOUS}",
+     "s": 34.129,
+     "e": 34.615
+    },
+    {
+     "text": "extra {STRESS.}",
+     "s": 34.615,
+     "e": 35.433
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_fenrir",
+   "text": "Some structures could fail, especially if they weren't designed for these forces.",
+   "start": 35.683,
+   "end": 39.796,
+   "words": [
+    {
+     "w": "Some",
+     "s": 35.683,
+     "e": 35.98
+    },
+    {
+     "w": "structures",
+     "s": 35.98,
+     "e": 36.602
+    },
+    {
+     "w": "could",
+     "s": 36.602,
+     "e": 36.845
+    },
+    {
+     "w": "fail",
+     "s": 36.845,
+     "e": 37.143
+    },
+    {
+     "w": "especially",
+     "s": 37.303,
+     "e": 37.816
+    },
+    {
+     "w": "if",
+     "s": 37.816,
+     "e": 37.987
+    },
+    {
+     "w": "they",
+     "s": 37.987,
+     "e": 38.158
+    },
+    {
+     "w": "weren't",
+     "s": 38.158,
+     "e": 38.525
+    },
+    {
+     "w": "designed",
+     "s": 38.525,
+     "e": 38.94
+    },
+    {
+     "w": "for",
+     "s": 38.94,
+     "e": 39.16
+    },
+    {
+     "w": "these",
+     "s": 39.16,
+     "e": 39.38
+    },
+    {
+     "w": "forces",
+     "s": 39.38,
+     "e": 39.796
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Some structures",
+     "s": 35.683,
+     "e": 36.602
+    },
+    {
+     "text": "could {FAIL,}",
+     "s": 36.602,
+     "e": 37.143
+    },
+    {
+     "text": "especially if",
+     "s": 37.303,
+     "e": 37.987
+    },
+    {
+     "text": "they weren't designed",
+     "s": 37.987,
+     "e": 38.94
+    },
+    {
+     "text": "for these {FORCES.}",
+     "s": 38.94,
+     "e": 39.796
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "bm_george",
+   "text": "This isn't just a human problem. Everything has to handle three times the weight!",
+   "start": 40.146,
+   "end": 45.567,
+   "words": [
+    {
+     "w": "This",
+     "s": 40.146,
+     "e": 40.396
+    },
+    {
+     "w": "isn't",
+     "s": 40.396,
+     "e": 40.813
+    },
+    {
+     "w": "just",
+     "s": 40.813,
+     "e": 41.175
+    },
+    {
+     "w": "a",
+     "s": 41.175,
+     "e": 41.314
+    },
+    {
+     "w": "human",
+     "s": 41.314,
+     "e": 41.787
+    },
+    {
+     "w": "problem",
+     "s": 41.787,
+     "e": 42.316
+    },
+    {
+     "w": "Everything",
+     "s": 42.736,
+     "e": 43.4
+    },
+    {
+     "w": "has",
+     "s": 43.4,
+     "e": 43.66
+    },
+    {
+     "w": "to",
+     "s": 43.66,
+     "e": 43.862
+    },
+    {
+     "w": "handle",
+     "s": 43.862,
+     "e": 44.354
+    },
+    {
+     "w": "three",
+     "s": 44.354,
+     "e": 44.671
+    },
+    {
+     "w": "times",
+     "s": 44.671,
+     "e": 45.047
+    },
+    {
+     "w": "the",
+     "s": 45.047,
+     "e": 45.249
+    },
+    {
+     "w": "weight",
+     "s": 45.249,
+     "e": 45.567
+    }
+   ],
+   "chunks": [
+    {
+     "text": "This isn't just",
+     "s": 40.146,
+     "e": 41.175
+    },
+    {
+     "text": "a human problem.",
+     "s": 41.175,
+     "e": 42.316
+    },
+    {
+     "text": "Everything has to handle",
+     "s": 42.736,
+     "e": 44.354
+    },
+    {
+     "text": "{THREE TIMES THE WEIGHT!}",
+     "s": 44.354,
+     "e": 45.567
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_fenrir",
+   "text": "Survival would depend on strength, technology, food, and specially designed infrastructure.",
+   "start": 46.167,
+   "end": 51.353,
+   "words": [
+    {
+     "w": "Survival",
+     "s": 46.167,
+     "e": 46.659
+    },
+    {
+     "w": "would",
+     "s": 46.659,
+     "e": 46.87
+    },
+    {
+     "w": "depend",
+     "s": 46.87,
+     "e": 47.268
+    },
+    {
+     "w": "on",
+     "s": 47.268,
+     "e": 47.479
+    },
+    {
+     "w": "strength",
+     "s": 47.479,
+     "e": 47.877
+    },
+    {
+     "w": "technology",
+     "s": 48.097,
+     "e": 48.847
+    },
+    {
+     "w": "food",
+     "s": 48.937,
+     "e": 49.236
+    },
+    {
+     "w": "and",
+     "s": 49.236,
+     "e": 49.48
+    },
+    {
+     "w": "specially",
+     "s": 49.48,
+     "e": 49.996
+    },
+    {
+     "w": "designed",
+     "s": 49.996,
+     "e": 50.458
+    },
+    {
+     "w": "infrastructure",
+     "s": 50.458,
+     "e": 51.353
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Survival would depend on",
+     "s": 46.167,
+     "e": 47.479
+    },
+    {
+     "text": "{STRENGTH,}",
+     "s": 47.479,
+     "e": 47.877
+    },
+    {
+     "text": "{TECHNOLOGY,}",
+     "s": 48.097,
+     "e": 48.847
+    },
+    {
+     "text": "{FOOD,}",
+     "s": 48.937,
+     "e": 49.236
+    },
+    {
+     "text": "and specially designed",
+     "s": 49.236,
+     "e": 50.458
+    },
+    {
+     "text": "{INFRASTRUCTURE.}",
+     "s": 50.458,
+     "e": 51.353
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_fenrir",
+   "text": "But everyday life would never feel the same.",
+   "start": 51.703,
+   "end": 53.873,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.703,
+     "e": 51.957
+    },
+    {
+     "w": "everyday",
+     "s": 51.957,
+     "e": 52.396
+    },
+    {
+     "w": "life",
+     "s": 52.396,
+     "e": 52.65
+    },
+    {
+     "w": "would",
+     "s": 52.65,
+     "e": 52.857
+    },
+    {
+     "w": "never",
+     "s": 52.857,
+     "e": 53.204
+    },
+    {
+     "w": "feel",
+     "s": 53.204,
+     "e": 53.457
+    },
+    {
+     "w": "the",
+     "s": 53.457,
+     "e": 53.619
+    },
+    {
+     "w": "same",
+     "s": 53.619,
+     "e": 53.873
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But everyday life",
+     "s": 51.703,
+     "e": 52.65
+    },
+    {
+     "text": "would {NEVER}",
+     "s": 52.65,
+     "e": 53.204
+    },
+    {
+     "text": "feel the same.",
+     "s": 53.204,
+     "e": 53.873
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_fenrir",
+   "text": "One question...",
+   "start": 54.473,
+   "end": 55.436,
+   "words": [
+    {
+     "w": "One",
+     "s": 54.473,
+     "e": 54.826
+    },
+    {
+     "w": "question",
+     "s": 54.826,
+     "e": 55.436
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{ONE QUESTION...}",
+     "s": 54.473,
+     "e": 55.436
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_fenrir",
+   "text": "could you survive on Earth with three times the gravity?",
+   "start": 55.736,
+   "end": 58.51,
+   "words": [
+    {
+     "w": "could",
+     "s": 55.736,
+     "e": 55.955
+    },
+    {
+     "w": "you",
+     "s": 55.955,
+     "e": 56.174
+    },
+    {
+     "w": "survive",
+     "s": 56.174,
+     "e": 56.588
+    },
+    {
+     "w": "on",
+     "s": 56.588,
+     "e": 56.807
+    },
+    {
+     "w": "Earth",
+     "s": 56.807,
+     "e": 57.074
+    },
+    {
+     "w": "with",
+     "s": 57.074,
+     "e": 57.293
+    },
+    {
+     "w": "three",
+     "s": 57.293,
+     "e": 57.561
+    },
+    {
+     "w": "times",
+     "s": 57.561,
+     "e": 57.877
+    },
+    {
+     "w": "the",
+     "s": 57.877,
+     "e": 58.048
+    },
+    {
+     "w": "gravity",
+     "s": 58.048,
+     "e": 58.51
+    }
+   ],
+   "chunks": [
+    {
+     "text": "could {YOU} survive",
+     "s": 55.736,
+     "e": 56.588
+    },
+    {
+     "text": "on Earth with",
+     "s": 56.588,
+     "e": 57.293
+    },
+    {
+     "text": "{THREE TIMES THE GRAVITY?}",
+     "s": 57.293,
+     "e": 58.51
+    }
+   ]
+  }
+ ]
+}
