@@ -1,0 +1,1215 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 78.242,
+ "frames": 2348,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.873
+  },
+  "S2": {
+   "start": 9.873,
+   "end": 20.456
+  },
+  "S3": {
+   "start": 20.456,
+   "end": 31.278
+  },
+  "S4": {
+   "start": 31.278,
+   "end": 46.813
+  },
+  "S5": {
+   "start": 46.813,
+   "end": 67.23
+  },
+  "S6": {
+   "start": 67.23,
+   "end": 78.242
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "am_echo",
+   "text": "What if humans suddenly stopped needing sleep?",
+   "start": 1.2,
+   "end": 3.916,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.502
+    },
+    {
+     "w": "if",
+     "s": 1.502,
+     "e": 1.694
+    },
+    {
+     "w": "humans",
+     "s": 1.694,
+     "e": 2.215
+    },
+    {
+     "w": "suddenly",
+     "s": 2.215,
+     "e": 2.736
+    },
+    {
+     "w": "stopped",
+     "s": 2.736,
+     "e": 3.148
+    },
+    {
+     "w": "needing",
+     "s": 3.148,
+     "e": 3.559
+    },
+    {
+     "w": "sleep",
+     "s": 3.559,
+     "e": 3.916
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans suddenly stopped needing sleep?",
+     "s": 1.2,
+     "e": 3.916
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "am_echo",
+   "text": "Imagine gaining eight extra hours every single day... without ever feeling tired!",
+   "start": 4.511,
+   "end": 9.363,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.511,
+     "e": 4.965
+    },
+    {
+     "w": "gaining",
+     "s": 4.965,
+     "e": 5.365
+    },
+    {
+     "w": "eight",
+     "s": 5.365,
+     "e": 5.605
+    },
+    {
+     "w": "extra",
+     "s": 5.605,
+     "e": 6.059
+    },
+    {
+     "w": "hours",
+     "s": 6.059,
+     "e": 6.406
+    },
+    {
+     "w": "every",
+     "s": 6.406,
+     "e": 6.807
+    },
+    {
+     "w": "single",
+     "s": 6.807,
+     "e": 7.261
+    },
+    {
+     "w": "day",
+     "s": 7.261,
+     "e": 7.501
+    },
+    {
+     "w": "without",
+     "s": 7.801,
+     "e": 8.205
+    },
+    {
+     "w": "ever",
+     "s": 8.205,
+     "e": 8.555
+    },
+    {
+     "w": "feeling",
+     "s": 8.555,
+     "e": 8.959
+    },
+    {
+     "w": "tired",
+     "s": 8.959,
+     "e": 9.363
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine gaining eight extra hours every single day...",
+     "s": 4.511,
+     "e": 7.501
+    },
+    {
+     "text": "without ever feeling tired!",
+     "s": 7.801,
+     "e": 9.363
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_echo",
+   "text": "Suddenly, students could study longer, workers could finish more projects, and factories could operate around the clock.",
+   "start": 10.223,
+   "end": 16.377,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 10.223,
+     "e": 10.659
+    },
+    {
+     "w": "students",
+     "s": 10.659,
+     "e": 11.141
+    },
+    {
+     "w": "could",
+     "s": 11.141,
+     "e": 11.348
+    },
+    {
+     "w": "study",
+     "s": 11.348,
+     "e": 11.692
+    },
+    {
+     "w": "longer",
+     "s": 11.692,
+     "e": 12.083
+    },
+    {
+     "w": "workers",
+     "s": 12.343,
+     "e": 12.769
+    },
+    {
+     "w": "could",
+     "s": 12.769,
+     "e": 12.972
+    },
+    {
+     "w": "finish",
+     "s": 12.972,
+     "e": 13.309
+    },
+    {
+     "w": "more",
+     "s": 13.309,
+     "e": 13.556
+    },
+    {
+     "w": "projects",
+     "s": 13.556,
+     "e": 14.073
+    },
+    {
+     "w": "and",
+     "s": 14.223,
+     "e": 14.431
+    },
+    {
+     "w": "factories",
+     "s": 14.431,
+     "e": 14.918
+    },
+    {
+     "w": "could",
+     "s": 14.918,
+     "e": 15.126
+    },
+    {
+     "w": "operate",
+     "s": 15.126,
+     "e": 15.566
+    },
+    {
+     "w": "around",
+     "s": 15.566,
+     "e": 15.914
+    },
+    {
+     "w": "the",
+     "s": 15.914,
+     "e": 16.076
+    },
+    {
+     "w": "clock",
+     "s": 16.076,
+     "e": 16.377
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, students could study longer,",
+     "s": 10.223,
+     "e": 12.083
+    },
+    {
+     "text": "workers could finish more projects,",
+     "s": 12.343,
+     "e": 14.073
+    },
+    {
+     "text": "and factories could operate around the clock.",
+     "s": 14.223,
+     "e": 16.377
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "am_echo",
+   "text": "The entire world becomes a 24-hour machine!",
+   "start": 16.717,
+   "end": 19.946,
+   "words": [
+    {
+     "w": "The",
+     "s": 16.717,
+     "e": 16.917
+    },
+    {
+     "w": "entire",
+     "s": 16.917,
+     "e": 17.403
+    },
+    {
+     "w": "world",
+     "s": 17.403,
+     "e": 17.832
+    },
+    {
+     "w": "becomes",
+     "s": 17.832,
+     "e": 18.317
+    },
+    {
+     "w": "a",
+     "s": 18.317,
+     "e": 18.46
+    },
+    {
+     "w": "24-hour",
+     "s": 18.46,
+     "e": 19.517
+    },
+    {
+     "w": "machine",
+     "s": 19.517,
+     "e": 19.946
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The entire world becomes a 24-hour machine!",
+     "s": 16.717,
+     "e": 19.946
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_echo",
+   "text": "Nightlife would become normal life.",
+   "start": 20.806,
+   "end": 23.058,
+   "words": [
+    {
+     "w": "Nightlife",
+     "s": 20.806,
+     "e": 21.409
+    },
+    {
+     "w": "would",
+     "s": 21.409,
+     "e": 21.694
+    },
+    {
+     "w": "become",
+     "s": 21.694,
+     "e": 22.17
+    },
+    {
+     "w": "normal",
+     "s": 22.17,
+     "e": 22.709
+    },
+    {
+     "w": "life",
+     "s": 22.709,
+     "e": 23.058
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Nightlife would become normal life.",
+     "s": 20.806,
+     "e": 23.058
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_echo",
+   "text": "Shops, restaurants, entertainment and transport could operate at any hour.",
+   "start": 23.356,
+   "end": 27.57,
+   "words": [
+    {
+     "w": "Shops",
+     "s": 23.356,
+     "e": 23.755
+    },
+    {
+     "w": "restaurants",
+     "s": 23.755,
+     "e": 24.586
+    },
+    {
+     "w": "entertainment",
+     "s": 24.726,
+     "e": 25.448
+    },
+    {
+     "w": "and",
+     "s": 25.448,
+     "e": 25.658
+    },
+    {
+     "w": "transport",
+     "s": 25.658,
+     "e": 26.241
+    },
+    {
+     "w": "could",
+     "s": 26.241,
+     "e": 26.451
+    },
+    {
+     "w": "operate",
+     "s": 26.451,
+     "e": 26.894
+    },
+    {
+     "w": "at",
+     "s": 26.894,
+     "e": 27.057
+    },
+    {
+     "w": "any",
+     "s": 27.057,
+     "e": 27.313
+    },
+    {
+     "w": "hour",
+     "s": 27.313,
+     "e": 27.57
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Shops, restaurants, entertainment and transport could operate at any hour.",
+     "s": 23.356,
+     "e": 27.57
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "am_echo",
+   "text": "Midnight might become just another afternoon!",
+   "start": 27.867,
+   "end": 30.683,
+   "words": [
+    {
+     "w": "Midnight",
+     "s": 27.867,
+     "e": 28.413
+    },
+    {
+     "w": "might",
+     "s": 28.413,
+     "e": 28.729
+    },
+    {
+     "w": "become",
+     "s": 28.729,
+     "e": 29.16
+    },
+    {
+     "w": "just",
+     "s": 29.16,
+     "e": 29.533
+    },
+    {
+     "w": "another",
+     "s": 29.533,
+     "e": 30.022
+    },
+    {
+     "w": "afternoon",
+     "s": 30.022,
+     "e": 30.683
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Midnight might become just another afternoon!",
+     "s": 27.867,
+     "e": 30.683
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_echo",
+   "text": "But here's the catch.",
+   "start": 31.628,
+   "end": 33.048,
+   "words": [
+    {
+     "w": "But",
+     "s": 31.628,
+     "e": 32.0
+    },
+    {
+     "w": "here's",
+     "s": 32.0,
+     "e": 32.439
+    },
+    {
+     "w": "the",
+     "s": 32.439,
+     "e": 32.676
+    },
+    {
+     "w": "catch",
+     "s": 32.676,
+     "e": 33.048
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the catch.",
+     "s": 31.628,
+     "e": 33.048
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_echo",
+   "text": "If nobody needs sleep, the world might never slow down. Employers could expect longer working hours, cities could become noisier, and people might struggle to find time for themselves.",
+   "start": 33.473,
+   "end": 43.544,
+   "words": [
+    {
+     "w": "If",
+     "s": 33.473,
+     "e": 33.609
+    },
+    {
+     "w": "nobody",
+     "s": 33.609,
+     "e": 33.978
+    },
+    {
+     "w": "needs",
+     "s": 33.978,
+     "e": 34.23
+    },
+    {
+     "w": "sleep",
+     "s": 34.23,
+     "e": 34.483
+    },
+    {
+     "w": "the",
+     "s": 34.753,
+     "e": 34.913
+    },
+    {
+     "w": "world",
+     "s": 34.913,
+     "e": 35.256
+    },
+    {
+     "w": "might",
+     "s": 35.256,
+     "e": 35.507
+    },
+    {
+     "w": "never",
+     "s": 35.507,
+     "e": 35.85
+    },
+    {
+     "w": "slow",
+     "s": 35.85,
+     "e": 36.101
+    },
+    {
+     "w": "down",
+     "s": 36.101,
+     "e": 36.353
+    },
+    {
+     "w": "Employers",
+     "s": 36.733,
+     "e": 37.264
+    },
+    {
+     "w": "could",
+     "s": 37.264,
+     "e": 37.492
+    },
+    {
+     "w": "expect",
+     "s": 37.492,
+     "e": 37.973
+    },
+    {
+     "w": "longer",
+     "s": 37.973,
+     "e": 38.403
+    },
+    {
+     "w": "working",
+     "s": 38.403,
+     "e": 38.834
+    },
+    {
+     "w": "hours",
+     "s": 38.834,
+     "e": 39.163
+    },
+    {
+     "w": "cities",
+     "s": 39.343,
+     "e": 39.704
+    },
+    {
+     "w": "could",
+     "s": 39.704,
+     "e": 39.921
+    },
+    {
+     "w": "become",
+     "s": 39.921,
+     "e": 40.283
+    },
+    {
+     "w": "noisier",
+     "s": 40.283,
+     "e": 40.693
+    },
+    {
+     "w": "and",
+     "s": 40.933,
+     "e": 41.137
+    },
+    {
+     "w": "people",
+     "s": 41.137,
+     "e": 41.478
+    },
+    {
+     "w": "might",
+     "s": 41.478,
+     "e": 41.727
+    },
+    {
+     "w": "struggle",
+     "s": 41.727,
+     "e": 42.159
+    },
+    {
+     "w": "to",
+     "s": 42.159,
+     "e": 42.318
+    },
+    {
+     "w": "find",
+     "s": 42.318,
+     "e": 42.613
+    },
+    {
+     "w": "time",
+     "s": 42.613,
+     "e": 42.863
+    },
+    {
+     "w": "for",
+     "s": 42.863,
+     "e": 43.067
+    },
+    {
+     "w": "themselves",
+     "s": 43.067,
+     "e": 43.544
+    }
+   ],
+   "chunks": [
+    {
+     "text": "If nobody needs sleep,",
+     "s": 33.473,
+     "e": 34.483
+    },
+    {
+     "text": "the world might never slow down.",
+     "s": 34.753,
+     "e": 36.353
+    },
+    {
+     "text": "Employers could expect longer working hours,",
+     "s": 36.733,
+     "e": 39.163
+    },
+    {
+     "text": "cities could become noisier,",
+     "s": 39.343,
+     "e": 40.693
+    },
+    {
+     "text": "and people might struggle to find time for themselves.",
+     "s": 40.933,
+     "e": 43.544
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "am_adam",
+   "text": "Wait... does this mean weekends disappear too?",
+   "start": 43.926,
+   "end": 46.218,
+   "words": [
+    {
+     "w": "Wait",
+     "s": 43.926,
+     "e": 44.186
+    },
+    {
+     "w": "does",
+     "s": 44.286,
+     "e": 44.545
+    },
+    {
+     "w": "this",
+     "s": 44.545,
+     "e": 44.757
+    },
+    {
+     "w": "mean",
+     "s": 44.757,
+     "e": 45.017
+    },
+    {
+     "w": "weekends",
+     "s": 45.017,
+     "e": 45.511
+    },
+    {
+     "w": "disappear",
+     "s": 45.511,
+     "e": 46.006
+    },
+    {
+     "w": "too",
+     "s": 46.006,
+     "e": 46.218
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Wait... does this mean weekends disappear too?",
+     "s": 43.926,
+     "e": 46.218
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_echo",
+   "text": "Of course, this would require a massive biological change.",
+   "start": 47.163,
+   "end": 50.68,
+   "words": [
+    {
+     "w": "Of",
+     "s": 47.163,
+     "e": 47.373
+    },
+    {
+     "w": "course",
+     "s": 47.373,
+     "e": 47.764
+    },
+    {
+     "w": "this",
+     "s": 47.764,
+     "e": 48.035
+    },
+    {
+     "w": "would",
+     "s": 48.035,
+     "e": 48.305
+    },
+    {
+     "w": "require",
+     "s": 48.305,
+     "e": 48.876
+    },
+    {
+     "w": "a",
+     "s": 48.876,
+     "e": 49.027
+    },
+    {
+     "w": "massive",
+     "s": 49.027,
+     "e": 49.477
+    },
+    {
+     "w": "biological",
+     "s": 49.477,
+     "e": 50.289
+    },
+    {
+     "w": "change",
+     "s": 50.289,
+     "e": 50.68
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Of course, this would require a massive biological change.",
+     "s": 47.163,
+     "e": 50.68
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_echo",
+   "text": "Real humans need sleep. It supports memory, learning, brain function and physical health.",
+   "start": 51.02,
+   "end": 56.182,
+   "words": [
+    {
+     "w": "Real",
+     "s": 51.02,
+     "e": 51.336
+    },
+    {
+     "w": "humans",
+     "s": 51.336,
+     "e": 51.797
+    },
+    {
+     "w": "need",
+     "s": 51.797,
+     "e": 52.064
+    },
+    {
+     "w": "sleep",
+     "s": 52.064,
+     "e": 52.38
+    },
+    {
+     "w": "It",
+     "s": 52.68,
+     "e": 52.851
+    },
+    {
+     "w": "supports",
+     "s": 52.851,
+     "e": 53.315
+    },
+    {
+     "w": "memory",
+     "s": 53.315,
+     "e": 53.73
+    },
+    {
+     "w": "learning",
+     "s": 53.87,
+     "e": 54.36
+    },
+    {
+     "w": "brain",
+     "s": 54.45,
+     "e": 54.758
+    },
+    {
+     "w": "function",
+     "s": 54.758,
+     "e": 55.209
+    },
+    {
+     "w": "and",
+     "s": 55.209,
+     "e": 55.423
+    },
+    {
+     "w": "physical",
+     "s": 55.423,
+     "e": 55.874
+    },
+    {
+     "w": "health",
+     "s": 55.874,
+     "e": 56.182
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Real humans need sleep.",
+     "s": 51.02,
+     "e": 52.38
+    },
+    {
+     "text": "It supports memory,",
+     "s": 52.68,
+     "e": 53.73
+    },
+    {
+     "text": "learning, brain function and physical health.",
+     "s": 53.87,
+     "e": 56.182
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_echo",
+   "text": "In this imaginary world, our biology would need a completely different way to handle those essential processes.",
+   "start": 56.522,
+   "end": 62.902,
+   "words": [
+    {
+     "w": "In",
+     "s": 56.522,
+     "e": 56.692
+    },
+    {
+     "w": "this",
+     "s": 56.692,
+     "e": 56.911
+    },
+    {
+     "w": "imaginary",
+     "s": 56.911,
+     "e": 57.518
+    },
+    {
+     "w": "world",
+     "s": 57.518,
+     "e": 57.882
+    },
+    {
+     "w": "our",
+     "s": 58.152,
+     "e": 58.438
+    },
+    {
+     "w": "biology",
+     "s": 58.438,
+     "e": 58.931
+    },
+    {
+     "w": "would",
+     "s": 58.931,
+     "e": 59.165
+    },
+    {
+     "w": "need",
+     "s": 59.165,
+     "e": 59.45
+    },
+    {
+     "w": "a",
+     "s": 59.45,
+     "e": 59.58
+    },
+    {
+     "w": "completely",
+     "s": 59.58,
+     "e": 60.177
+    },
+    {
+     "w": "different",
+     "s": 60.177,
+     "e": 60.722
+    },
+    {
+     "w": "way",
+     "s": 60.722,
+     "e": 60.955
+    },
+    {
+     "w": "to",
+     "s": 60.955,
+     "e": 61.137
+    },
+    {
+     "w": "handle",
+     "s": 61.137,
+     "e": 61.578
+    },
+    {
+     "w": "those",
+     "s": 61.578,
+     "e": 61.812
+    },
+    {
+     "w": "essential",
+     "s": 61.812,
+     "e": 62.305
+    },
+    {
+     "w": "processes",
+     "s": 62.305,
+     "e": 62.902
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In this imaginary world,",
+     "s": 56.522,
+     "e": 57.882
+    },
+    {
+     "text": "our biology would need a completely different way",
+     "s": 58.152,
+     "e": 60.955
+    },
+    {
+     "text": "to handle those essential processes.",
+     "s": 60.955,
+     "e": 62.902
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "am_echo",
+   "text": "And more time doesn't automatically mean a better life.",
+   "start": 63.327,
+   "end": 66.635,
+   "words": [
+    {
+     "w": "And",
+     "s": 63.327,
+     "e": 63.577
+    },
+    {
+     "w": "more",
+     "s": 63.577,
+     "e": 63.883
+    },
+    {
+     "w": "time",
+     "s": 63.883,
+     "e": 64.189
+    },
+    {
+     "w": "doesn't",
+     "s": 64.189,
+     "e": 64.662
+    },
+    {
+     "w": "automatically",
+     "s": 64.662,
+     "e": 65.468
+    },
+    {
+     "w": "mean",
+     "s": 65.468,
+     "e": 65.774
+    },
+    {
+     "w": "a",
+     "s": 65.774,
+     "e": 65.913
+    },
+    {
+     "w": "better",
+     "s": 65.913,
+     "e": 66.329
+    },
+    {
+     "w": "life",
+     "s": 66.329,
+     "e": 66.635
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And more time doesn't automatically mean a better life.",
+     "s": 63.327,
+     "e": 66.635
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_echo",
+   "text": "You gain eight extra hours every day...",
+   "start": 67.58,
+   "end": 70.011,
+   "words": [
+    {
+     "w": "You",
+     "s": 67.58,
+     "e": 67.844
+    },
+    {
+     "w": "gain",
+     "s": 67.844,
+     "e": 68.166
+    },
+    {
+     "w": "eight",
+     "s": 68.166,
+     "e": 68.429
+    },
+    {
+     "w": "extra",
+     "s": 68.429,
+     "e": 68.927
+    },
+    {
+     "w": "hours",
+     "s": 68.927,
+     "e": 69.308
+    },
+    {
+     "w": "every",
+     "s": 69.308,
+     "e": 69.747
+    },
+    {
+     "w": "day",
+     "s": 69.747,
+     "e": 70.011
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You gain eight extra hours every day...",
+     "s": 67.58,
+     "e": 70.011
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "am_echo",
+   "text": "but would you really want to live in a world that never switches off?",
+   "start": 70.436,
+   "end": 74.042,
+   "words": [
+    {
+     "w": "but",
+     "s": 70.436,
+     "e": 70.697
+    },
+    {
+     "w": "would",
+     "s": 70.697,
+     "e": 70.91
+    },
+    {
+     "w": "you",
+     "s": 70.91,
+     "e": 71.124
+    },
+    {
+     "w": "really",
+     "s": 71.124,
+     "e": 71.48
+    },
+    {
+     "w": "want",
+     "s": 71.48,
+     "e": 71.788
+    },
+    {
+     "w": "to",
+     "s": 71.788,
+     "e": 71.954
+    },
+    {
+     "w": "live",
+     "s": 71.954,
+     "e": 72.215
+    },
+    {
+     "w": "in",
+     "s": 72.215,
+     "e": 72.381
+    },
+    {
+     "w": "a",
+     "s": 72.381,
+     "e": 72.5
+    },
+    {
+     "w": "world",
+     "s": 72.5,
+     "e": 72.855
+    },
+    {
+     "w": "that",
+     "s": 72.855,
+     "e": 73.069
+    },
+    {
+     "w": "never",
+     "s": 73.069,
+     "e": 73.425
+    },
+    {
+     "w": "switches",
+     "s": 73.425,
+     "e": 73.828
+    },
+    {
+     "w": "off",
+     "s": 73.828,
+     "e": 74.042
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but would you really want to live in",
+     "s": 70.436,
+     "e": 72.381
+    },
+    {
+     "text": "a world that never switches off?",
+     "s": 72.381,
+     "e": 74.042
+    }
+   ]
+  }
+ ]
+}
