@@ -1,0 +1,4510 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 367.452,
+ "frames": 11024,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 26.52
+  },
+  "S2": {
+   "start": 26.52,
+   "end": 67.611
+  },
+  "S3": {
+   "start": 67.611,
+   "end": 110.644
+  },
+  "S4": {
+   "start": 110.644,
+   "end": 144.644
+  },
+  "S5": {
+   "start": 144.644,
+   "end": 184.668
+  },
+  "S6": {
+   "start": 184.668,
+   "end": 215.898
+  },
+  "S7": {
+   "start": 215.898,
+   "end": 269.79
+  },
+  "S8": {
+   "start": 269.79,
+   "end": 305.545
+  },
+  "S9": {
+   "start": 305.545,
+   "end": 340.627
+  },
+  "S10": {
+   "start": 340.627,
+   "end": 367.452
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "bm_george",
+   "text": "Imagine opening a newspaper in 1895, and seeing a headline that could have changed the entire history of the world.",
+   "start": 1.2,
+   "end": 9.747,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 1.2,
+     "e": 1.724
+    },
+    {
+     "w": "opening",
+     "s": 1.724,
+     "e": 2.248
+    },
+    {
+     "w": "a",
+     "s": 2.248,
+     "e": 2.402
+    },
+    {
+     "w": "newspaper",
+     "s": 2.402,
+     "e": 3.112
+    },
+    {
+     "w": "in",
+     "s": 3.112,
+     "e": 3.327
+    },
+    {
+     "w": "1895",
+     "s": 3.327,
+     "e": 4.53
+    },
+    {
+     "w": "and",
+     "s": 5.0,
+     "e": 5.267
+    },
+    {
+     "w": "seeing",
+     "s": 5.267,
+     "e": 5.653
+    },
+    {
+     "w": "a",
+     "s": 5.653,
+     "e": 5.801
+    },
+    {
+     "w": "headline",
+     "s": 5.801,
+     "e": 6.365
+    },
+    {
+     "w": "that",
+     "s": 6.365,
+     "e": 6.632
+    },
+    {
+     "w": "could",
+     "s": 6.632,
+     "e": 6.899
+    },
+    {
+     "w": "have",
+     "s": 6.899,
+     "e": 7.166
+    },
+    {
+     "w": "changed",
+     "s": 7.166,
+     "e": 7.611
+    },
+    {
+     "w": "the",
+     "s": 7.611,
+     "e": 7.819
+    },
+    {
+     "w": "entire",
+     "s": 7.819,
+     "e": 8.323
+    },
+    {
+     "w": "history",
+     "s": 8.323,
+     "e": 8.887
+    },
+    {
+     "w": "of",
+     "s": 8.887,
+     "e": 9.094
+    },
+    {
+     "w": "the",
+     "s": 9.094,
+     "e": 9.302
+    },
+    {
+     "w": "world",
+     "s": 9.302,
+     "e": 9.747
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine opening a newspaper in 1895,",
+     "s": 1.2,
+     "e": 4.53
+    },
+    {
+     "text": "and seeing a headline that could have changed",
+     "s": 5.0,
+     "e": 7.611
+    },
+    {
+     "text": "the entire history of the world.",
+     "s": 7.611,
+     "e": 9.747
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "bm_george",
+   "text": "Britain has just granted India the right to govern itself.",
+   "start": 10.789,
+   "end": 14.651,
+   "words": [
+    {
+     "w": "Britain",
+     "s": 10.789,
+     "e": 11.286
+    },
+    {
+     "w": "has",
+     "s": 11.286,
+     "e": 11.55
+    },
+    {
+     "w": "just",
+     "s": 11.55,
+     "e": 11.93
+    },
+    {
+     "w": "granted",
+     "s": 11.93,
+     "e": 12.486
+    },
+    {
+     "w": "India",
+     "s": 12.486,
+     "e": 12.925
+    },
+    {
+     "w": "the",
+     "s": 12.925,
+     "e": 13.13
+    },
+    {
+     "w": "right",
+     "s": 13.13,
+     "e": 13.451
+    },
+    {
+     "w": "to",
+     "s": 13.451,
+     "e": 13.656
+    },
+    {
+     "w": "govern",
+     "s": 13.656,
+     "e": 14.154
+    },
+    {
+     "w": "itself",
+     "s": 14.154,
+     "e": 14.651
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Britain has just granted India the right to govern itself.",
+     "s": 10.789,
+     "e": 14.651
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "bm_george",
+   "text": "Not in 1947. Not after decades of struggle. But more than fifty years earlier.",
+   "start": 16.04,
+   "end": 22.011,
+   "words": [
+    {
+     "w": "Not",
+     "s": 16.04,
+     "e": 16.318
+    },
+    {
+     "w": "in",
+     "s": 16.318,
+     "e": 16.494
+    },
+    {
+     "w": "1947",
+     "s": 16.494,
+     "e": 17.68
+    },
+    {
+     "w": "Not",
+     "s": 18.03,
+     "e": 18.296
+    },
+    {
+     "w": "after",
+     "s": 18.296,
+     "e": 18.659
+    },
+    {
+     "w": "decades",
+     "s": 18.659,
+     "e": 19.071
+    },
+    {
+     "w": "of",
+     "s": 19.071,
+     "e": 19.24
+    },
+    {
+     "w": "struggle",
+     "s": 19.24,
+     "e": 19.7
+    },
+    {
+     "w": "But",
+     "s": 20.07,
+     "e": 20.351
+    },
+    {
+     "w": "more",
+     "s": 20.351,
+     "e": 20.632
+    },
+    {
+     "w": "than",
+     "s": 20.632,
+     "e": 20.862
+    },
+    {
+     "w": "fifty",
+     "s": 20.862,
+     "e": 21.245
+    },
+    {
+     "w": "years",
+     "s": 21.245,
+     "e": 21.577
+    },
+    {
+     "w": "earlier",
+     "s": 21.577,
+     "e": 22.011
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Not in 1947.",
+     "s": 16.04,
+     "e": 17.68
+    },
+    {
+     "text": "Not after decades of struggle.",
+     "s": 18.03,
+     "e": 19.7
+    },
+    {
+     "text": "But more than fifty years earlier.",
+     "s": 20.07,
+     "e": 22.011
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "bm_george",
+   "text": "What would happen next?",
+   "start": 23.4,
+   "end": 24.784,
+   "words": [
+    {
+     "w": "What",
+     "s": 23.4,
+     "e": 23.704
+    },
+    {
+     "w": "would",
+     "s": 23.704,
+     "e": 23.953
+    },
+    {
+     "w": "happen",
+     "s": 23.953,
+     "e": 24.369
+    },
+    {
+     "w": "next",
+     "s": 24.369,
+     "e": 24.784
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What would happen next?",
+     "s": 23.4,
+     "e": 24.784
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bm_george",
+   "text": "To understand this alternate future, we need to look at the real 1890s.",
+   "start": 26.87,
+   "end": 32.073,
+   "words": [
+    {
+     "w": "To",
+     "s": 26.87,
+     "e": 27.062
+    },
+    {
+     "w": "understand",
+     "s": 27.062,
+     "e": 27.802
+    },
+    {
+     "w": "this",
+     "s": 27.802,
+     "e": 28.049
+    },
+    {
+     "w": "alternate",
+     "s": 28.049,
+     "e": 28.624
+    },
+    {
+     "w": "future",
+     "s": 28.624,
+     "e": 29.09
+    },
+    {
+     "w": "we",
+     "s": 29.48,
+     "e": 29.673
+    },
+    {
+     "w": "need",
+     "s": 29.673,
+     "e": 29.977
+    },
+    {
+     "w": "to",
+     "s": 29.977,
+     "e": 30.17
+    },
+    {
+     "w": "look",
+     "s": 30.17,
+     "e": 30.473
+    },
+    {
+     "w": "at",
+     "s": 30.473,
+     "e": 30.666
+    },
+    {
+     "w": "the",
+     "s": 30.666,
+     "e": 30.859
+    },
+    {
+     "w": "real",
+     "s": 30.859,
+     "e": 31.218
+    },
+    {
+     "w": "1890s",
+     "s": 31.218,
+     "e": 32.073
+    }
+   ],
+   "chunks": [
+    {
+     "text": "To understand this alternate future,",
+     "s": 26.87,
+     "e": 29.09
+    },
+    {
+     "text": "we need to look at the real 1890s.",
+     "s": 29.48,
+     "e": 32.073
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bm_george",
+   "text": "The Indian National Congress had been founded in 1885. Its early leaders were demanding elected representation, greater political participation, and a stronger Indian voice in government.",
+   "start": 32.583,
+   "end": 46.441,
+   "words": [
+    {
+     "w": "The",
+     "s": 32.583,
+     "e": 32.8
+    },
+    {
+     "w": "Indian",
+     "s": 32.8,
+     "e": 33.327
+    },
+    {
+     "w": "National",
+     "s": 33.327,
+     "e": 33.916
+    },
+    {
+     "w": "Congress",
+     "s": 33.916,
+     "e": 34.505
+    },
+    {
+     "w": "had",
+     "s": 34.505,
+     "e": 34.785
+    },
+    {
+     "w": "been",
+     "s": 34.785,
+     "e": 35.064
+    },
+    {
+     "w": "founded",
+     "s": 35.064,
+     "e": 35.591
+    },
+    {
+     "w": "in",
+     "s": 35.591,
+     "e": 35.808
+    },
+    {
+     "w": "1885",
+     "s": 35.808,
+     "e": 36.893
+    },
+    {
+     "w": "Its",
+     "s": 37.513,
+     "e": 37.763
+    },
+    {
+     "w": "early",
+     "s": 37.763,
+     "e": 38.125
+    },
+    {
+     "w": "leaders",
+     "s": 38.125,
+     "e": 38.597
+    },
+    {
+     "w": "were",
+     "s": 38.597,
+     "e": 38.848
+    },
+    {
+     "w": "demanding",
+     "s": 38.848,
+     "e": 39.432
+    },
+    {
+     "w": "elected",
+     "s": 39.432,
+     "e": 39.96
+    },
+    {
+     "w": "representation",
+     "s": 39.96,
+     "e": 40.933
+    },
+    {
+     "w": "greater",
+     "s": 41.343,
+     "e": 41.8
+    },
+    {
+     "w": "political",
+     "s": 41.8,
+     "e": 42.419
+    },
+    {
+     "w": "participation",
+     "s": 42.419,
+     "e": 43.253
+    },
+    {
+     "w": "and",
+     "s": 43.663,
+     "e": 43.926
+    },
+    {
+     "w": "a",
+     "s": 43.926,
+     "e": 44.072
+    },
+    {
+     "w": "stronger",
+     "s": 44.072,
+     "e": 44.686
+    },
+    {
+     "w": "Indian",
+     "s": 44.686,
+     "e": 45.184
+    },
+    {
+     "w": "voice",
+     "s": 45.184,
+     "e": 45.505
+    },
+    {
+     "w": "in",
+     "s": 45.505,
+     "e": 45.71
+    },
+    {
+     "w": "government",
+     "s": 45.71,
+     "e": 46.441
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The Indian National Congress had been founded in 1885.",
+     "s": 32.583,
+     "e": 36.893
+    },
+    {
+     "text": "Its early leaders were demanding elected representation,",
+     "s": 37.513,
+     "e": 40.933
+    },
+    {
+     "text": "greater political participation,",
+     "s": 41.343,
+     "e": 43.253
+    },
+    {
+     "text": "and a stronger Indian voice in government.",
+     "s": 43.663,
+     "e": 46.441
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bm_george",
+   "text": "The reforms of 1892 offered limited concessions. But real executive power remained in British hands.",
+   "start": 46.951,
+   "end": 54.919,
+   "words": [
+    {
+     "w": "The",
+     "s": 46.951,
+     "e": 47.18
+    },
+    {
+     "w": "reforms",
+     "s": 47.18,
+     "e": 47.801
+    },
+    {
+     "w": "of",
+     "s": 47.801,
+     "e": 48.029
+    },
+    {
+     "w": "1892",
+     "s": 48.029,
+     "e": 49.238
+    },
+    {
+     "w": "offered",
+     "s": 49.238,
+     "e": 49.729
+    },
+    {
+     "w": "limited",
+     "s": 49.729,
+     "e": 50.349
+    },
+    {
+     "w": "concessions",
+     "s": 50.349,
+     "e": 51.101
+    },
+    {
+     "w": "But",
+     "s": 51.581,
+     "e": 51.892
+    },
+    {
+     "w": "real",
+     "s": 51.892,
+     "e": 52.26
+    },
+    {
+     "w": "executive",
+     "s": 52.26,
+     "e": 52.967
+    },
+    {
+     "w": "power",
+     "s": 52.967,
+     "e": 53.335
+    },
+    {
+     "w": "remained",
+     "s": 53.335,
+     "e": 53.815
+    },
+    {
+     "w": "in",
+     "s": 53.815,
+     "e": 54.013
+    },
+    {
+     "w": "British",
+     "s": 54.013,
+     "e": 54.494
+    },
+    {
+     "w": "hands",
+     "s": 54.494,
+     "e": 54.919
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The reforms of 1892 offered limited concessions.",
+     "s": 46.951,
+     "e": 51.101
+    },
+    {
+     "text": "But real executive power remained in British hands.",
+     "s": 51.581,
+     "e": 54.919
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "bm_george",
+   "text": "Now imagine Britain makes a much bigger decision in 1895. It agrees to an Indian elected government, with control over domestic affairs.",
+   "start": 55.854,
+   "end": 66.761,
+   "words": [
+    {
+     "w": "Now",
+     "s": 55.854,
+     "e": 56.143
+    },
+    {
+     "w": "imagine",
+     "s": 56.143,
+     "e": 56.688
+    },
+    {
+     "w": "Britain",
+     "s": 56.688,
+     "e": 57.234
+    },
+    {
+     "w": "makes",
+     "s": 57.234,
+     "e": 57.651
+    },
+    {
+     "w": "a",
+     "s": 57.651,
+     "e": 57.812
+    },
+    {
+     "w": "much",
+     "s": 57.812,
+     "e": 58.165
+    },
+    {
+     "w": "bigger",
+     "s": 58.165,
+     "e": 58.647
+    },
+    {
+     "w": "decision",
+     "s": 58.647,
+     "e": 59.257
+    },
+    {
+     "w": "in",
+     "s": 59.257,
+     "e": 59.481
+    },
+    {
+     "w": "1895",
+     "s": 59.481,
+     "e": 60.734
+    },
+    {
+     "w": "It",
+     "s": 61.284,
+     "e": 61.461
+    },
+    {
+     "w": "agrees",
+     "s": 61.461,
+     "e": 61.842
+    },
+    {
+     "w": "to",
+     "s": 61.842,
+     "e": 62.019
+    },
+    {
+     "w": "an",
+     "s": 62.019,
+     "e": 62.197
+    },
+    {
+     "w": "Indian",
+     "s": 62.197,
+     "e": 62.628
+    },
+    {
+     "w": "elected",
+     "s": 62.628,
+     "e": 63.11
+    },
+    {
+     "w": "government",
+     "s": 63.11,
+     "e": 63.744
+    },
+    {
+     "w": "with",
+     "s": 64.154,
+     "e": 64.458
+    },
+    {
+     "w": "control",
+     "s": 64.458,
+     "e": 65.102
+    },
+    {
+     "w": "over",
+     "s": 65.102,
+     "e": 65.542
+    },
+    {
+     "w": "domestic",
+     "s": 65.542,
+     "e": 66.253
+    },
+    {
+     "w": "affairs",
+     "s": 66.253,
+     "e": 66.761
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Now imagine Britain makes a much bigger decision in 1895.",
+     "s": 55.854,
+     "e": 60.734
+    },
+    {
+     "text": "It agrees to an Indian elected government,",
+     "s": 61.284,
+     "e": 63.744
+    },
+    {
+     "text": "with control over domestic affairs.",
+     "s": 64.154,
+     "e": 66.761
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "Suddenly, India has something it never had before: a government accountable to Indian representatives.",
+   "start": 67.961,
+   "end": 74.58,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 67.961,
+     "e": 68.511
+    },
+    {
+     "w": "India",
+     "s": 68.691,
+     "e": 69.085
+    },
+    {
+     "w": "has",
+     "s": 69.085,
+     "e": 69.322
+    },
+    {
+     "w": "something",
+     "s": 69.322,
+     "e": 69.821
+    },
+    {
+     "w": "it",
+     "s": 69.821,
+     "e": 70.005
+    },
+    {
+     "w": "never",
+     "s": 70.005,
+     "e": 70.4
+    },
+    {
+     "w": "had",
+     "s": 70.4,
+     "e": 70.636
+    },
+    {
+     "w": "before",
+     "s": 70.636,
+     "e": 71.031
+    },
+    {
+     "w": "a",
+     "s": 71.501,
+     "e": 71.638
+    },
+    {
+     "w": "government",
+     "s": 71.638,
+     "e": 72.326
+    },
+    {
+     "w": "accountable",
+     "s": 72.326,
+     "e": 72.958
+    },
+    {
+     "w": "to",
+     "s": 72.958,
+     "e": 73.151
+    },
+    {
+     "w": "Indian",
+     "s": 73.151,
+     "e": 73.618
+    },
+    {
+     "w": "representatives",
+     "s": 73.618,
+     "e": 74.58
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, India has something it never had before:",
+     "s": 67.961,
+     "e": 71.031
+    },
+    {
+     "text": "a government accountable to Indian representatives.",
+     "s": 71.501,
+     "e": 74.58
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "Indian leaders now have a direct say in taxation, education, infrastructure and domestic policy.",
+   "start": 75.09,
+   "end": 82.229,
+   "words": [
+    {
+     "w": "Indian",
+     "s": 75.09,
+     "e": 75.593
+    },
+    {
+     "w": "leaders",
+     "s": 75.593,
+     "e": 76.095
+    },
+    {
+     "w": "now",
+     "s": 76.095,
+     "e": 76.361
+    },
+    {
+     "w": "have",
+     "s": 76.361,
+     "e": 76.627
+    },
+    {
+     "w": "a",
+     "s": 76.627,
+     "e": 76.775
+    },
+    {
+     "w": "direct",
+     "s": 76.775,
+     "e": 77.277
+    },
+    {
+     "w": "say",
+     "s": 77.277,
+     "e": 77.543
+    },
+    {
+     "w": "in",
+     "s": 77.543,
+     "e": 77.75
+    },
+    {
+     "w": "taxation",
+     "s": 77.75,
+     "e": 78.37
+    },
+    {
+     "w": "education",
+     "s": 78.74,
+     "e": 79.52
+    },
+    {
+     "w": "infrastructure",
+     "s": 79.81,
+     "e": 80.808
+    },
+    {
+     "w": "and",
+     "s": 80.808,
+     "e": 81.08
+    },
+    {
+     "w": "domestic",
+     "s": 81.08,
+     "e": 81.715
+    },
+    {
+     "w": "policy",
+     "s": 81.715,
+     "e": 82.229
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Indian leaders now have a direct say in taxation,",
+     "s": 75.09,
+     "e": 78.37
+    },
+    {
+     "text": "education, infrastructure and domestic policy.",
+     "s": 78.74,
+     "e": 82.229
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_fable",
+   "text": "Honourable members, the motion before this House is simple. A school, in every district.",
+   "start": 82.824,
+   "end": 88.237,
+   "words": [
+    {
+     "w": "Honourable",
+     "s": 82.824,
+     "e": 83.355
+    },
+    {
+     "w": "members",
+     "s": 83.355,
+     "e": 83.835
+    },
+    {
+     "w": "the",
+     "s": 83.835,
+     "e": 84.012
+    },
+    {
+     "w": "motion",
+     "s": 84.012,
+     "e": 84.392
+    },
+    {
+     "w": "before",
+     "s": 84.392,
+     "e": 84.771
+    },
+    {
+     "w": "this",
+     "s": 84.771,
+     "e": 84.998
+    },
+    {
+     "w": "House",
+     "s": 84.998,
+     "e": 85.277
+    },
+    {
+     "w": "is",
+     "s": 85.277,
+     "e": 85.454
+    },
+    {
+     "w": "simple",
+     "s": 85.454,
+     "e": 85.884
+    },
+    {
+     "w": "A",
+     "s": 86.344,
+     "e": 86.491
+    },
+    {
+     "w": "school",
+     "s": 86.491,
+     "e": 86.874
+    },
+    {
+     "w": "in",
+     "s": 87.004,
+     "e": 87.204
+    },
+    {
+     "w": "every",
+     "s": 87.204,
+     "e": 87.635
+    },
+    {
+     "w": "district",
+     "s": 87.635,
+     "e": 88.237
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Honourable members, the motion before this House is simple.",
+     "s": 82.824,
+     "e": 85.884
+    },
+    {
+     "text": "A school, in every district.",
+     "s": 86.344,
+     "e": 88.237
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "For the first time, decisions affecting millions of people are being debated by a government with substantial Indian control.",
+   "start": 88.917,
+   "end": 97.286,
+   "words": [
+    {
+     "w": "For",
+     "s": 88.917,
+     "e": 89.133
+    },
+    {
+     "w": "the",
+     "s": 89.133,
+     "e": 89.302
+    },
+    {
+     "w": "first",
+     "s": 89.302,
+     "e": 89.662
+    },
+    {
+     "w": "time",
+     "s": 89.662,
+     "e": 89.927
+    },
+    {
+     "w": "decisions",
+     "s": 90.247,
+     "e": 90.892
+    },
+    {
+     "w": "affecting",
+     "s": 90.892,
+     "e": 91.476
+    },
+    {
+     "w": "millions",
+     "s": 91.476,
+     "e": 92.06
+    },
+    {
+     "w": "of",
+     "s": 92.06,
+     "e": 92.276
+    },
+    {
+     "w": "people",
+     "s": 92.276,
+     "e": 92.737
+    },
+    {
+     "w": "are",
+     "s": 92.737,
+     "e": 92.952
+    },
+    {
+     "w": "being",
+     "s": 92.952,
+     "e": 93.351
+    },
+    {
+     "w": "debated",
+     "s": 93.351,
+     "e": 93.935
+    },
+    {
+     "w": "by",
+     "s": 93.935,
+     "e": 94.151
+    },
+    {
+     "w": "a",
+     "s": 94.151,
+     "e": 94.304
+    },
+    {
+     "w": "government",
+     "s": 94.304,
+     "e": 95.073
+    },
+    {
+     "w": "with",
+     "s": 95.073,
+     "e": 95.349
+    },
+    {
+     "w": "substantial",
+     "s": 95.349,
+     "e": 96.179
+    },
+    {
+     "w": "Indian",
+     "s": 96.179,
+     "e": 96.702
+    },
+    {
+     "w": "control",
+     "s": 96.702,
+     "e": 97.286
+    }
+   ],
+   "chunks": [
+    {
+     "text": "For the first time,",
+     "s": 88.917,
+     "e": 89.927
+    },
+    {
+     "text": "decisions affecting millions of people are being debated",
+     "s": 90.247,
+     "e": 93.935
+    },
+    {
+     "text": "by a government with substantial Indian control.",
+     "s": 93.935,
+     "e": 97.286
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "bm_george",
+   "text": "But this is not complete independence. Britain still controls defence and foreign policy. And the new government faces an enormous challenge: governing a vast, diverse subcontinent.",
+   "start": 97.881,
+   "end": 109.794,
+   "words": [
+    {
+     "w": "But",
+     "s": 97.881,
+     "e": 98.148
+    },
+    {
+     "w": "this",
+     "s": 98.148,
+     "e": 98.367
+    },
+    {
+     "w": "is",
+     "s": 98.367,
+     "e": 98.537
+    },
+    {
+     "w": "not",
+     "s": 98.537,
+     "e": 98.804
+    },
+    {
+     "w": "complete",
+     "s": 98.804,
+     "e": 99.266
+    },
+    {
+     "w": "independence",
+     "s": 99.266,
+     "e": 99.971
+    },
+    {
+     "w": "Britain",
+     "s": 100.431,
+     "e": 100.902
+    },
+    {
+     "w": "still",
+     "s": 100.902,
+     "e": 101.262
+    },
+    {
+     "w": "controls",
+     "s": 101.262,
+     "e": 101.844
+    },
+    {
+     "w": "defence",
+     "s": 101.844,
+     "e": 102.315
+    },
+    {
+     "w": "and",
+     "s": 102.315,
+     "e": 102.564
+    },
+    {
+     "w": "foreign",
+     "s": 102.564,
+     "e": 102.98
+    },
+    {
+     "w": "policy",
+     "s": 102.98,
+     "e": 103.451
+    },
+    {
+     "w": "And",
+     "s": 103.911,
+     "e": 104.135
+    },
+    {
+     "w": "the",
+     "s": 104.135,
+     "e": 104.309
+    },
+    {
+     "w": "new",
+     "s": 104.309,
+     "e": 104.533
+    },
+    {
+     "w": "government",
+     "s": 104.533,
+     "e": 105.156
+    },
+    {
+     "w": "faces",
+     "s": 105.156,
+     "e": 105.53
+    },
+    {
+     "w": "an",
+     "s": 105.53,
+     "e": 105.704
+    },
+    {
+     "w": "enormous",
+     "s": 105.704,
+     "e": 106.177
+    },
+    {
+     "w": "challenge",
+     "s": 106.177,
+     "e": 106.601
+    },
+    {
+     "w": "governing",
+     "s": 107.051,
+     "e": 107.632
+    },
+    {
+     "w": "a",
+     "s": 107.632,
+     "e": 107.771
+    },
+    {
+     "w": "vast",
+     "s": 107.771,
+     "e": 108.131
+    },
+    {
+     "w": "diverse",
+     "s": 108.381,
+     "e": 108.881
+    },
+    {
+     "w": "subcontinent",
+     "s": 108.881,
+     "e": 109.794
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But this is not complete independence.",
+     "s": 97.881,
+     "e": 99.971
+    },
+    {
+     "text": "Britain still controls defence and foreign policy.",
+     "s": 100.431,
+     "e": 103.451
+    },
+    {
+     "text": "And the new government faces an enormous challenge:",
+     "s": 103.911,
+     "e": 106.601
+    },
+    {
+     "text": "governing a vast, diverse subcontinent.",
+     "s": 107.051,
+     "e": 109.794
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "bm_george",
+   "text": "One of the biggest changes could be economic policy.",
+   "start": 110.994,
+   "end": 114.542,
+   "words": [
+    {
+     "w": "One",
+     "s": 110.994,
+     "e": 111.333
+    },
+    {
+     "w": "of",
+     "s": 111.333,
+     "e": 111.549
+    },
+    {
+     "w": "the",
+     "s": 111.549,
+     "e": 111.765
+    },
+    {
+     "w": "biggest",
+     "s": 111.765,
+     "e": 112.289
+    },
+    {
+     "w": "changes",
+     "s": 112.289,
+     "e": 112.814
+    },
+    {
+     "w": "could",
+     "s": 112.814,
+     "e": 113.092
+    },
+    {
+     "w": "be",
+     "s": 113.092,
+     "e": 113.308
+    },
+    {
+     "w": "economic",
+     "s": 113.308,
+     "e": 114.017
+    },
+    {
+     "w": "policy",
+     "s": 114.017,
+     "e": 114.542
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One of the biggest changes could be economic policy.",
+     "s": 110.994,
+     "e": 114.542
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "bm_george",
+   "text": "An Indian government might prioritise local industries, education, irrigation and infrastructure. More investment could go towards Indian manufacturing and technical training. Cities might develop new industrial centres much earlier.",
+   "start": 114.967,
+   "end": 131.252,
+   "words": [
+    {
+     "w": "An",
+     "s": 114.967,
+     "e": 115.159
+    },
+    {
+     "w": "Indian",
+     "s": 115.159,
+     "e": 115.624
+    },
+    {
+     "w": "government",
+     "s": 115.624,
+     "e": 116.309
+    },
+    {
+     "w": "might",
+     "s": 116.309,
+     "e": 116.611
+    },
+    {
+     "w": "prioritise",
+     "s": 116.611,
+     "e": 117.296
+    },
+    {
+     "w": "local",
+     "s": 117.296,
+     "e": 117.707
+    },
+    {
+     "w": "industries",
+     "s": 117.707,
+     "e": 118.337
+    },
+    {
+     "w": "education",
+     "s": 118.677,
+     "e": 119.457
+    },
+    {
+     "w": "irrigation",
+     "s": 119.767,
+     "e": 120.453
+    },
+    {
+     "w": "and",
+     "s": 120.453,
+     "e": 120.722
+    },
+    {
+     "w": "infrastructure",
+     "s": 120.722,
+     "e": 121.707
+    },
+    {
+     "w": "More",
+     "s": 122.227,
+     "e": 122.53
+    },
+    {
+     "w": "investment",
+     "s": 122.53,
+     "e": 123.218
+    },
+    {
+     "w": "could",
+     "s": 123.218,
+     "e": 123.466
+    },
+    {
+     "w": "go",
+     "s": 123.466,
+     "e": 123.713
+    },
+    {
+     "w": "towards",
+     "s": 123.713,
+     "e": 124.237
+    },
+    {
+     "w": "Indian",
+     "s": 124.237,
+     "e": 124.705
+    },
+    {
+     "w": "manufacturing",
+     "s": 124.705,
+     "e": 125.613
+    },
+    {
+     "w": "and",
+     "s": 125.613,
+     "e": 125.861
+    },
+    {
+     "w": "technical",
+     "s": 125.861,
+     "e": 126.439
+    },
+    {
+     "w": "training",
+     "s": 126.439,
+     "e": 126.907
+    },
+    {
+     "w": "Cities",
+     "s": 127.447,
+     "e": 127.9
+    },
+    {
+     "w": "might",
+     "s": 127.9,
+     "e": 128.232
+    },
+    {
+     "w": "develop",
+     "s": 128.232,
+     "e": 128.806
+    },
+    {
+     "w": "new",
+     "s": 128.806,
+     "e": 129.078
+    },
+    {
+     "w": "industrial",
+     "s": 129.078,
+     "e": 129.833
+    },
+    {
+     "w": "centres",
+     "s": 129.833,
+     "e": 130.407
+    },
+    {
+     "w": "much",
+     "s": 130.407,
+     "e": 130.739
+    },
+    {
+     "w": "earlier",
+     "s": 130.739,
+     "e": 131.252
+    }
+   ],
+   "chunks": [
+    {
+     "text": "An Indian government might prioritise local industries,",
+     "s": 114.967,
+     "e": 118.337
+    },
+    {
+     "text": "education, irrigation and infrastructure.",
+     "s": 118.677,
+     "e": 121.707
+    },
+    {
+     "text": "More investment could go towards Indian manufacturing and technical training.",
+     "s": 122.227,
+     "e": 126.907
+    },
+    {
+     "text": "Cities might develop new industrial centres much earlier.",
+     "s": 127.447,
+     "e": 131.252
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "bm_george",
+   "text": "But faster development is not guaranteed. India would still face limited resources, deep poverty, unequal land ownership, and the enormous cost of building modern industries.",
+   "start": 131.932,
+   "end": 143.794,
+   "words": [
+    {
+     "w": "But",
+     "s": 131.932,
+     "e": 132.211
+    },
+    {
+     "w": "faster",
+     "s": 132.211,
+     "e": 132.641
+    },
+    {
+     "w": "development",
+     "s": 132.641,
+     "e": 133.324
+    },
+    {
+     "w": "is",
+     "s": 133.324,
+     "e": 133.502
+    },
+    {
+     "w": "not",
+     "s": 133.502,
+     "e": 133.78
+    },
+    {
+     "w": "guaranteed",
+     "s": 133.78,
+     "e": 134.362
+    },
+    {
+     "w": "India",
+     "s": 134.942,
+     "e": 135.36
+    },
+    {
+     "w": "would",
+     "s": 135.36,
+     "e": 135.61
+    },
+    {
+     "w": "still",
+     "s": 135.61,
+     "e": 135.972
+    },
+    {
+     "w": "face",
+     "s": 135.972,
+     "e": 136.279
+    },
+    {
+     "w": "limited",
+     "s": 136.279,
+     "e": 136.808
+    },
+    {
+     "w": "resources",
+     "s": 136.808,
+     "e": 137.392
+    },
+    {
+     "w": "deep",
+     "s": 137.782,
+     "e": 138.083
+    },
+    {
+     "w": "poverty",
+     "s": 138.083,
+     "e": 138.602
+    },
+    {
+     "w": "unequal",
+     "s": 138.932,
+     "e": 139.432
+    },
+    {
+     "w": "land",
+     "s": 139.432,
+     "e": 139.742
+    },
+    {
+     "w": "ownership",
+     "s": 139.742,
+     "e": 140.242
+    },
+    {
+     "w": "and",
+     "s": 140.722,
+     "e": 140.969
+    },
+    {
+     "w": "the",
+     "s": 140.969,
+     "e": 141.161
+    },
+    {
+     "w": "enormous",
+     "s": 141.161,
+     "e": 141.682
+    },
+    {
+     "w": "cost",
+     "s": 141.682,
+     "e": 142.039
+    },
+    {
+     "w": "of",
+     "s": 142.039,
+     "e": 142.23
+    },
+    {
+     "w": "building",
+     "s": 142.23,
+     "e": 142.697
+    },
+    {
+     "w": "modern",
+     "s": 142.697,
+     "e": 143.163
+    },
+    {
+     "w": "industries",
+     "s": 143.163,
+     "e": 143.794
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But faster development is not guaranteed.",
+     "s": 131.932,
+     "e": 134.362
+    },
+    {
+     "text": "India would still face limited resources,",
+     "s": 134.942,
+     "e": 137.392
+    },
+    {
+     "text": "deep poverty, unequal land ownership,",
+     "s": 137.782,
+     "e": 140.242
+    },
+    {
+     "text": "and the enormous cost of building modern industries.",
+     "s": 140.722,
+     "e": 143.794
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bm_george",
+   "text": "But political autonomy would matter most when ordinary people needed help.",
+   "start": 144.994,
+   "end": 149.935,
+   "words": [
+    {
+     "w": "But",
+     "s": 144.994,
+     "e": 145.319
+    },
+    {
+     "w": "political",
+     "s": 145.319,
+     "e": 146.0
+    },
+    {
+     "w": "autonomy",
+     "s": 146.0,
+     "e": 146.562
+    },
+    {
+     "w": "would",
+     "s": 146.562,
+     "e": 146.828
+    },
+    {
+     "w": "matter",
+     "s": 146.828,
+     "e": 147.272
+    },
+    {
+     "w": "most",
+     "s": 147.272,
+     "e": 147.657
+    },
+    {
+     "w": "when",
+     "s": 147.657,
+     "e": 147.982
+    },
+    {
+     "w": "ordinary",
+     "s": 147.982,
+     "e": 148.663
+    },
+    {
+     "w": "people",
+     "s": 148.663,
+     "e": 149.106
+    },
+    {
+     "w": "needed",
+     "s": 149.106,
+     "e": 149.55
+    },
+    {
+     "w": "help",
+     "s": 149.55,
+     "e": 149.935
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But political autonomy would matter most when ordinary",
+     "s": 144.994,
+     "e": 148.663
+    },
+    {
+     "text": "people needed help.",
+     "s": 148.663,
+     "e": 149.935
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bm_george",
+   "text": "The late nineteenth century saw devastating famines, and severe drought and famine conditions struck again around 1899.",
+   "start": 150.53,
+   "end": 159.636,
+   "words": [
+    {
+     "w": "The",
+     "s": 150.53,
+     "e": 150.734
+    },
+    {
+     "w": "late",
+     "s": 150.734,
+     "e": 151.055
+    },
+    {
+     "w": "nineteenth",
+     "s": 151.055,
+     "e": 151.668
+    },
+    {
+     "w": "century",
+     "s": 151.668,
+     "e": 152.223
+    },
+    {
+     "w": "saw",
+     "s": 152.223,
+     "e": 152.486
+    },
+    {
+     "w": "devastating",
+     "s": 152.486,
+     "e": 153.274
+    },
+    {
+     "w": "famines",
+     "s": 153.274,
+     "e": 153.77
+    },
+    {
+     "w": "and",
+     "s": 154.22,
+     "e": 154.514
+    },
+    {
+     "w": "severe",
+     "s": 154.514,
+     "e": 155.003
+    },
+    {
+     "w": "drought",
+     "s": 155.003,
+     "e": 155.427
+    },
+    {
+     "w": "and",
+     "s": 155.427,
+     "e": 155.721
+    },
+    {
+     "w": "famine",
+     "s": 155.721,
+     "e": 156.21
+    },
+    {
+     "w": "conditions",
+     "s": 156.21,
+     "e": 156.961
+    },
+    {
+     "w": "struck",
+     "s": 156.961,
+     "e": 157.45
+    },
+    {
+     "w": "again",
+     "s": 157.45,
+     "e": 157.874
+    },
+    {
+     "w": "around",
+     "s": 157.874,
+     "e": 158.364
+    },
+    {
+     "w": "1899",
+     "s": 158.364,
+     "e": 159.636
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The late nineteenth century saw devastating famines,",
+     "s": 150.53,
+     "e": 153.77
+    },
+    {
+     "text": "and severe drought and famine conditions struck again around 1899.",
+     "s": 154.22,
+     "e": 159.636
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bm_george",
+   "text": "An Indian government with control over budgets and relief policy might respond differently, prioritising food distribution, irrigation and rural support.",
+   "start": 160.316,
+   "end": 171.028,
+   "words": [
+    {
+     "w": "An",
+     "s": 160.316,
+     "e": 160.52
+    },
+    {
+     "w": "Indian",
+     "s": 160.52,
+     "e": 161.013
+    },
+    {
+     "w": "government",
+     "s": 161.013,
+     "e": 161.738
+    },
+    {
+     "w": "with",
+     "s": 161.738,
+     "e": 161.999
+    },
+    {
+     "w": "control",
+     "s": 161.999,
+     "e": 162.551
+    },
+    {
+     "w": "over",
+     "s": 162.551,
+     "e": 162.928
+    },
+    {
+     "w": "budgets",
+     "s": 162.928,
+     "e": 163.421
+    },
+    {
+     "w": "and",
+     "s": 163.421,
+     "e": 163.682
+    },
+    {
+     "w": "relief",
+     "s": 163.682,
+     "e": 164.117
+    },
+    {
+     "w": "policy",
+     "s": 164.117,
+     "e": 164.611
+    },
+    {
+     "w": "might",
+     "s": 164.611,
+     "e": 164.93
+    },
+    {
+     "w": "respond",
+     "s": 164.93,
+     "e": 165.481
+    },
+    {
+     "w": "differently",
+     "s": 165.481,
+     "e": 166.206
+    },
+    {
+     "w": "prioritising",
+     "s": 166.656,
+     "e": 167.477
+    },
+    {
+     "w": "food",
+     "s": 167.477,
+     "e": 167.789
+    },
+    {
+     "w": "distribution",
+     "s": 167.789,
+     "e": 168.666
+    },
+    {
+     "w": "irrigation",
+     "s": 169.016,
+     "e": 169.739
+    },
+    {
+     "w": "and",
+     "s": 169.739,
+     "e": 170.022
+    },
+    {
+     "w": "rural",
+     "s": 170.022,
+     "e": 170.494
+    },
+    {
+     "w": "support",
+     "s": 170.494,
+     "e": 171.028
+    }
+   ],
+   "chunks": [
+    {
+     "text": "An Indian government with control over budgets and",
+     "s": 160.316,
+     "e": 163.682
+    },
+    {
+     "text": "relief policy might respond differently,",
+     "s": 163.682,
+     "e": 166.206
+    },
+    {
+     "text": "prioritising food distribution,",
+     "s": 166.656,
+     "e": 168.666
+    },
+    {
+     "text": "irrigation and rural support.",
+     "s": 169.016,
+     "e": 171.028
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bm_george",
+   "text": "Yet autonomy would not magically bring rain, erase poverty, or guarantee competent leadership.",
+   "start": 171.878,
+   "end": 177.954,
+   "words": [
+    {
+     "w": "Yet",
+     "s": 171.878,
+     "e": 172.173
+    },
+    {
+     "w": "autonomy",
+     "s": 172.173,
+     "e": 172.683
+    },
+    {
+     "w": "would",
+     "s": 172.683,
+     "e": 172.925
+    },
+    {
+     "w": "not",
+     "s": 172.925,
+     "e": 173.22
+    },
+    {
+     "w": "magically",
+     "s": 173.22,
+     "e": 173.784
+    },
+    {
+     "w": "bring",
+     "s": 173.784,
+     "e": 174.133
+    },
+    {
+     "w": "rain",
+     "s": 174.133,
+     "e": 174.428
+    },
+    {
+     "w": "erase",
+     "s": 174.738,
+     "e": 175.128
+    },
+    {
+     "w": "poverty",
+     "s": 175.128,
+     "e": 175.698
+    },
+    {
+     "w": "or",
+     "s": 176.088,
+     "e": 176.264
+    },
+    {
+     "w": "guarantee",
+     "s": 176.264,
+     "e": 176.794
+    },
+    {
+     "w": "competent",
+     "s": 176.794,
+     "e": 177.374
+    },
+    {
+     "w": "leadership",
+     "s": 177.374,
+     "e": 177.954
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Yet autonomy would not magically bring rain,",
+     "s": 171.878,
+     "e": 174.428
+    },
+    {
+     "text": "erase poverty, or guarantee competent leadership.",
+     "s": 174.738,
+     "e": 177.954
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "bm_george",
+   "text": "The real question would be whether the new government could protect the most vulnerable.",
+   "start": 178.549,
+   "end": 183.733,
+   "words": [
+    {
+     "w": "The",
+     "s": 178.549,
+     "e": 178.746
+    },
+    {
+     "w": "real",
+     "s": 178.746,
+     "e": 179.112
+    },
+    {
+     "w": "question",
+     "s": 179.112,
+     "e": 179.648
+    },
+    {
+     "w": "would",
+     "s": 179.648,
+     "e": 179.901
+    },
+    {
+     "w": "be",
+     "s": 179.901,
+     "e": 180.098
+    },
+    {
+     "w": "whether",
+     "s": 180.098,
+     "e": 180.521
+    },
+    {
+     "w": "the",
+     "s": 180.521,
+     "e": 180.718
+    },
+    {
+     "w": "new",
+     "s": 180.718,
+     "e": 180.972
+    },
+    {
+     "w": "government",
+     "s": 180.972,
+     "e": 181.676
+    },
+    {
+     "w": "could",
+     "s": 181.676,
+     "e": 181.93
+    },
+    {
+     "w": "protect",
+     "s": 181.93,
+     "e": 182.465
+    },
+    {
+     "w": "the",
+     "s": 182.465,
+     "e": 182.662
+    },
+    {
+     "w": "most",
+     "s": 182.662,
+     "e": 183.028
+    },
+    {
+     "w": "vulnerable",
+     "s": 183.028,
+     "e": 183.733
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The real question would be whether the new",
+     "s": 178.549,
+     "e": 180.972
+    },
+    {
+     "text": "government could protect the most vulnerable.",
+     "s": 180.972,
+     "e": 183.733
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "bm_george",
+   "text": "Now comes a fascinating question. Would the Indian independence movement still happen?",
+   "start": 185.018,
+   "end": 190.495,
+   "words": [
+    {
+     "w": "Now",
+     "s": 185.018,
+     "e": 185.288
+    },
+    {
+     "w": "comes",
+     "s": 185.288,
+     "e": 185.678
+    },
+    {
+     "w": "a",
+     "s": 185.678,
+     "e": 185.828
+    },
+    {
+     "w": "fascinating",
+     "s": 185.828,
+     "e": 186.578
+    },
+    {
+     "w": "question",
+     "s": 186.578,
+     "e": 187.148
+    },
+    {
+     "w": "Would",
+     "s": 187.568,
+     "e": 187.809
+    },
+    {
+     "w": "the",
+     "s": 187.809,
+     "e": 187.997
+    },
+    {
+     "w": "Indian",
+     "s": 187.997,
+     "e": 188.454
+    },
+    {
+     "w": "independence",
+     "s": 188.454,
+     "e": 189.233
+    },
+    {
+     "w": "movement",
+     "s": 189.233,
+     "e": 189.743
+    },
+    {
+     "w": "still",
+     "s": 189.743,
+     "e": 190.092
+    },
+    {
+     "w": "happen",
+     "s": 190.092,
+     "e": 190.495
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Now comes a fascinating question.",
+     "s": 185.018,
+     "e": 187.148
+    },
+    {
+     "text": "Would the Indian independence movement still happen?",
+     "s": 187.568,
+     "e": 190.495
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "bm_george",
+   "text": "In this timeline, perhaps its character would change completely. Instead of fighting only against colonial rule, political leaders might now fight over how much power India should hold, how quickly Britain should withdraw, and whether the remaining imperial restrictions should end.",
+   "start": 191.005,
+   "end": 208.227,
+   "words": [
+    {
+     "w": "In",
+     "s": 191.005,
+     "e": 191.205
+    },
+    {
+     "w": "this",
+     "s": 191.205,
+     "e": 191.462
+    },
+    {
+     "w": "timeline",
+     "s": 191.462,
+     "e": 192.005
+    },
+    {
+     "w": "perhaps",
+     "s": 192.325,
+     "e": 192.788
+    },
+    {
+     "w": "its",
+     "s": 192.788,
+     "e": 193.007
+    },
+    {
+     "w": "character",
+     "s": 193.007,
+     "e": 193.518
+    },
+    {
+     "w": "would",
+     "s": 193.518,
+     "e": 193.738
+    },
+    {
+     "w": "change",
+     "s": 193.738,
+     "e": 194.054
+    },
+    {
+     "w": "completely",
+     "s": 194.054,
+     "e": 194.615
+    },
+    {
+     "w": "Instead",
+     "s": 195.165,
+     "e": 195.619
+    },
+    {
+     "w": "of",
+     "s": 195.619,
+     "e": 195.806
+    },
+    {
+     "w": "fighting",
+     "s": 195.806,
+     "e": 196.207
+    },
+    {
+     "w": "only",
+     "s": 196.207,
+     "e": 196.555
+    },
+    {
+     "w": "against",
+     "s": 196.555,
+     "e": 197.009
+    },
+    {
+     "w": "colonial",
+     "s": 197.009,
+     "e": 197.571
+    },
+    {
+     "w": "rule",
+     "s": 197.571,
+     "e": 197.865
+    },
+    {
+     "w": "political",
+     "s": 198.285,
+     "e": 198.904
+    },
+    {
+     "w": "leaders",
+     "s": 198.904,
+     "e": 199.362
+    },
+    {
+     "w": "might",
+     "s": 199.362,
+     "e": 199.658
+    },
+    {
+     "w": "now",
+     "s": 199.658,
+     "e": 199.9
+    },
+    {
+     "w": "fight",
+     "s": 199.9,
+     "e": 200.196
+    },
+    {
+     "w": "over",
+     "s": 200.196,
+     "e": 200.546
+    },
+    {
+     "w": "how",
+     "s": 200.546,
+     "e": 200.789
+    },
+    {
+     "w": "much",
+     "s": 200.789,
+     "e": 201.085
+    },
+    {
+     "w": "power",
+     "s": 201.085,
+     "e": 201.435
+    },
+    {
+     "w": "India",
+     "s": 201.435,
+     "e": 201.839
+    },
+    {
+     "w": "should",
+     "s": 201.839,
+     "e": 202.135
+    },
+    {
+     "w": "hold",
+     "s": 202.135,
+     "e": 202.485
+    },
+    {
+     "w": "how",
+     "s": 202.915,
+     "e": 203.144
+    },
+    {
+     "w": "quickly",
+     "s": 203.144,
+     "e": 203.578
+    },
+    {
+     "w": "Britain",
+     "s": 203.578,
+     "e": 204.011
+    },
+    {
+     "w": "should",
+     "s": 204.011,
+     "e": 204.291
+    },
+    {
+     "w": "withdraw",
+     "s": 204.291,
+     "e": 204.725
+    },
+    {
+     "w": "and",
+     "s": 205.155,
+     "e": 205.385
+    },
+    {
+     "w": "whether",
+     "s": 205.385,
+     "e": 205.769
+    },
+    {
+     "w": "the",
+     "s": 205.769,
+     "e": 205.948
+    },
+    {
+     "w": "remaining",
+     "s": 205.948,
+     "e": 206.435
+    },
+    {
+     "w": "imperial",
+     "s": 206.435,
+     "e": 206.972
+    },
+    {
+     "w": "restrictions",
+     "s": 206.972,
+     "e": 207.664
+    },
+    {
+     "w": "should",
+     "s": 207.664,
+     "e": 207.945
+    },
+    {
+     "w": "end",
+     "s": 207.945,
+     "e": 208.227
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In this timeline,",
+     "s": 191.005,
+     "e": 192.005
+    },
+    {
+     "text": "perhaps its character would change completely.",
+     "s": 192.325,
+     "e": 194.615
+    },
+    {
+     "text": "Instead of fighting only against colonial rule,",
+     "s": 195.165,
+     "e": 197.865
+    },
+    {
+     "text": "political leaders might now fight over how much",
+     "s": 198.285,
+     "e": 201.085
+    },
+    {
+     "text": "power India should hold,",
+     "s": 201.085,
+     "e": 202.485
+    },
+    {
+     "text": "how quickly Britain should withdraw,",
+     "s": 202.915,
+     "e": 204.725
+    },
+    {
+     "text": "and whether the remaining imperial restrictions should end.",
+     "s": 205.155,
+     "e": 208.227
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "bm_george",
+   "text": "Some leaders might accept gradual self-rule. Others could demand full independence, immediately.",
+   "start": 208.737,
+   "end": 215.048,
+   "words": [
+    {
+     "w": "Some",
+     "s": 208.737,
+     "e": 209.028
+    },
+    {
+     "w": "leaders",
+     "s": 209.028,
+     "e": 209.477
+    },
+    {
+     "w": "might",
+     "s": 209.477,
+     "e": 209.768
+    },
+    {
+     "w": "accept",
+     "s": 209.768,
+     "e": 210.217
+    },
+    {
+     "w": "gradual",
+     "s": 210.217,
+     "e": 210.772
+    },
+    {
+     "w": "self-rule",
+     "s": 210.772,
+     "e": 211.327
+    },
+    {
+     "w": "Others",
+     "s": 211.807,
+     "e": 212.214
+    },
+    {
+     "w": "could",
+     "s": 212.214,
+     "e": 212.459
+    },
+    {
+     "w": "demand",
+     "s": 212.459,
+     "e": 212.92
+    },
+    {
+     "w": "full",
+     "s": 212.92,
+     "e": 213.219
+    },
+    {
+     "w": "independence",
+     "s": 213.219,
+     "e": 214.007
+    },
+    {
+     "w": "immediately",
+     "s": 214.297,
+     "e": 215.048
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Some leaders might accept gradual self-rule.",
+     "s": 208.737,
+     "e": 211.327
+    },
+    {
+     "text": "Others could demand full independence, immediately.",
+     "s": 211.807,
+     "e": 215.048
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "bm_george",
+   "text": "Perhaps the biggest unanswered question is Partition.",
+   "start": 216.248,
+   "end": 219.972,
+   "words": [
+    {
+     "w": "Perhaps",
+     "s": 216.248,
+     "e": 216.874
+    },
+    {
+     "w": "the",
+     "s": 216.874,
+     "e": 217.105
+    },
+    {
+     "w": "biggest",
+     "s": 217.105,
+     "e": 217.665
+    },
+    {
+     "w": "unanswered",
+     "s": 217.665,
+     "e": 218.423
+    },
+    {
+     "w": "question",
+     "s": 218.423,
+     "e": 219.049
+    },
+    {
+     "w": "is",
+     "s": 219.049,
+     "e": 219.28
+    },
+    {
+     "w": "Partition",
+     "s": 219.28,
+     "e": 219.972
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Perhaps the biggest unanswered question is Partition.",
+     "s": 216.248,
+     "e": 219.972
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "bm_george",
+   "text": "In real history, Bengal was partitioned in 1905, and the reforms of 1909 introduced separate electorates for Muslims.",
+   "start": 220.737,
+   "end": 229.887,
+   "words": [
+    {
+     "w": "In",
+     "s": 220.737,
+     "e": 220.899
+    },
+    {
+     "w": "real",
+     "s": 220.899,
+     "e": 221.199
+    },
+    {
+     "w": "history",
+     "s": 221.199,
+     "e": 221.637
+    },
+    {
+     "w": "Bengal",
+     "s": 221.987,
+     "e": 222.46
+    },
+    {
+     "w": "was",
+     "s": 222.46,
+     "e": 222.71
+    },
+    {
+     "w": "partitioned",
+     "s": 222.71,
+     "e": 223.349
+    },
+    {
+     "w": "in",
+     "s": 223.349,
+     "e": 223.544
+    },
+    {
+     "w": "1905",
+     "s": 223.544,
+     "e": 224.517
+    },
+    {
+     "w": "and",
+     "s": 224.987,
+     "e": 225.241
+    },
+    {
+     "w": "the",
+     "s": 225.241,
+     "e": 225.438
+    },
+    {
+     "w": "reforms",
+     "s": 225.438,
+     "e": 225.973
+    },
+    {
+     "w": "of",
+     "s": 225.973,
+     "e": 226.17
+    },
+    {
+     "w": "1909",
+     "s": 226.17,
+     "e": 227.155
+    },
+    {
+     "w": "introduced",
+     "s": 227.155,
+     "e": 227.859
+    },
+    {
+     "w": "separate",
+     "s": 227.859,
+     "e": 228.394
+    },
+    {
+     "w": "electorates",
+     "s": 228.394,
+     "e": 229.098
+    },
+    {
+     "w": "for",
+     "s": 229.098,
+     "e": 229.352
+    },
+    {
+     "w": "Muslims",
+     "s": 229.352,
+     "e": 229.887
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In real history,",
+     "s": 220.737,
+     "e": 221.637
+    },
+    {
+     "text": "Bengal was partitioned in 1905,",
+     "s": 221.987,
+     "e": 224.517
+    },
+    {
+     "text": "and the reforms of 1909 introduced separate electorates for Muslims.",
+     "s": 224.987,
+     "e": 229.887
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "bm_george",
+   "text": "The 1947 division of British India emerged from a complicated combination of political disagreements, competing nationalisms, colonial policies, and failures of negotiation.",
+   "start": 230.397,
+   "end": 244.063,
+   "words": [
+    {
+     "w": "The",
+     "s": 230.397,
+     "e": 230.619
+    },
+    {
+     "w": "1947",
+     "s": 230.619,
+     "e": 232.107
+    },
+    {
+     "w": "division",
+     "s": 232.107,
+     "e": 232.709
+    },
+    {
+     "w": "of",
+     "s": 232.709,
+     "e": 232.93
+    },
+    {
+     "w": "British",
+     "s": 232.93,
+     "e": 233.469
+    },
+    {
+     "w": "India",
+     "s": 233.469,
+     "e": 233.944
+    },
+    {
+     "w": "emerged",
+     "s": 233.944,
+     "e": 234.482
+    },
+    {
+     "w": "from",
+     "s": 234.482,
+     "e": 234.83
+    },
+    {
+     "w": "a",
+     "s": 234.83,
+     "e": 234.989
+    },
+    {
+     "w": "complicated",
+     "s": 234.989,
+     "e": 235.907
+    },
+    {
+     "w": "combination",
+     "s": 235.907,
+     "e": 236.762
+    },
+    {
+     "w": "of",
+     "s": 236.762,
+     "e": 236.984
+    },
+    {
+     "w": "political",
+     "s": 236.984,
+     "e": 237.712
+    },
+    {
+     "w": "disagreements",
+     "s": 237.712,
+     "e": 238.694
+    },
+    {
+     "w": "competing",
+     "s": 238.694,
+     "e": 239.359
+    },
+    {
+     "w": "nationalisms",
+     "s": 239.359,
+     "e": 240.34
+    },
+    {
+     "w": "colonial",
+     "s": 240.34,
+     "e": 241.005
+    },
+    {
+     "w": "policies",
+     "s": 241.005,
+     "e": 241.607
+    },
+    {
+     "w": "and",
+     "s": 241.987,
+     "e": 242.288
+    },
+    {
+     "w": "failures",
+     "s": 242.288,
+     "e": 242.925
+    },
+    {
+     "w": "of",
+     "s": 242.925,
+     "e": 243.159
+    },
+    {
+     "w": "negotiation",
+     "s": 243.159,
+     "e": 244.063
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The 1947 division of British India emerged from",
+     "s": 230.397,
+     "e": 234.83
+    },
+    {
+     "text": "a complicated combination of political disagreements,",
+     "s": 234.83,
+     "e": 238.694
+    },
+    {
+     "text": "competing nationalisms, colonial policies,",
+     "s": 238.694,
+     "e": 241.607
+    },
+    {
+     "text": "and failures of negotiation.",
+     "s": 241.987,
+     "e": 244.063
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "bm_george",
+   "text": "In this alternate timeline, earlier self-government might give political leaders more time to negotiate power-sharing, provincial autonomy and minority protections.",
+   "start": 244.828,
+   "end": 255.976,
+   "words": [
+    {
+     "w": "In",
+     "s": 244.828,
+     "e": 245.03
+    },
+    {
+     "w": "this",
+     "s": 245.03,
+     "e": 245.288
+    },
+    {
+     "w": "alternate",
+     "s": 245.288,
+     "e": 245.892
+    },
+    {
+     "w": "timeline",
+     "s": 245.892,
+     "e": 246.438
+    },
+    {
+     "w": "earlier",
+     "s": 246.808,
+     "e": 247.324
+    },
+    {
+     "w": "self-government",
+     "s": 247.324,
+     "e": 248.385
+    },
+    {
+     "w": "might",
+     "s": 248.385,
+     "e": 248.718
+    },
+    {
+     "w": "give",
+     "s": 248.718,
+     "e": 249.052
+    },
+    {
+     "w": "political",
+     "s": 249.052,
+     "e": 249.749
+    },
+    {
+     "w": "leaders",
+     "s": 249.749,
+     "e": 250.264
+    },
+    {
+     "w": "more",
+     "s": 250.264,
+     "e": 250.598
+    },
+    {
+     "w": "time",
+     "s": 250.598,
+     "e": 250.931
+    },
+    {
+     "w": "to",
+     "s": 250.931,
+     "e": 251.143
+    },
+    {
+     "w": "negotiate",
+     "s": 251.143,
+     "e": 251.841
+    },
+    {
+     "w": "power-sharing",
+     "s": 251.841,
+     "e": 252.598
+    },
+    {
+     "w": "provincial",
+     "s": 252.978,
+     "e": 253.689
+    },
+    {
+     "w": "autonomy",
+     "s": 253.689,
+     "e": 254.277
+    },
+    {
+     "w": "and",
+     "s": 254.277,
+     "e": 254.555
+    },
+    {
+     "w": "minority",
+     "s": 254.555,
+     "e": 255.204
+    },
+    {
+     "w": "protections",
+     "s": 255.204,
+     "e": 255.976
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In this alternate timeline,",
+     "s": 244.828,
+     "e": 246.438
+    },
+    {
+     "text": "earlier self-government might give political leaders more time",
+     "s": 246.808,
+     "e": 250.931
+    },
+    {
+     "text": "to negotiate power-sharing,",
+     "s": 250.931,
+     "e": 252.598
+    },
+    {
+     "text": "provincial autonomy and minority protections.",
+     "s": 252.978,
+     "e": 255.976
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "bm_george",
+   "text": "Could that prevent Partition? Possibly. But it is far from certain. Religious, regional and political divisions would not simply disappear because India received autonomy earlier.",
+   "start": 256.656,
+   "end": 268.94,
+   "words": [
+    {
+     "w": "Could",
+     "s": 256.656,
+     "e": 256.886
+    },
+    {
+     "w": "that",
+     "s": 256.886,
+     "e": 257.116
+    },
+    {
+     "w": "prevent",
+     "s": 257.116,
+     "e": 257.6
+    },
+    {
+     "w": "Partition",
+     "s": 257.6,
+     "e": 258.136
+    },
+    {
+     "w": "Possibly",
+     "s": 258.426,
+     "e": 259.056
+    },
+    {
+     "w": "But",
+     "s": 259.526,
+     "e": 259.782
+    },
+    {
+     "w": "it",
+     "s": 259.782,
+     "e": 259.944
+    },
+    {
+     "w": "is",
+     "s": 259.944,
+     "e": 260.107
+    },
+    {
+     "w": "far",
+     "s": 260.107,
+     "e": 260.362
+    },
+    {
+     "w": "from",
+     "s": 260.362,
+     "e": 260.618
+    },
+    {
+     "w": "certain",
+     "s": 260.618,
+     "e": 260.966
+    },
+    {
+     "w": "Religious",
+     "s": 261.436,
+     "e": 262.126
+    },
+    {
+     "w": "regional",
+     "s": 262.336,
+     "e": 262.925
+    },
+    {
+     "w": "and",
+     "s": 262.925,
+     "e": 263.204
+    },
+    {
+     "w": "political",
+     "s": 263.204,
+     "e": 263.918
+    },
+    {
+     "w": "divisions",
+     "s": 263.918,
+     "e": 264.569
+    },
+    {
+     "w": "would",
+     "s": 264.569,
+     "e": 264.848
+    },
+    {
+     "w": "not",
+     "s": 264.848,
+     "e": 265.189
+    },
+    {
+     "w": "simply",
+     "s": 265.189,
+     "e": 265.716
+    },
+    {
+     "w": "disappear",
+     "s": 265.716,
+     "e": 266.367
+    },
+    {
+     "w": "because",
+     "s": 266.367,
+     "e": 266.832
+    },
+    {
+     "w": "India",
+     "s": 266.832,
+     "e": 267.297
+    },
+    {
+     "w": "received",
+     "s": 267.297,
+     "e": 267.824
+    },
+    {
+     "w": "autonomy",
+     "s": 267.824,
+     "e": 268.413
+    },
+    {
+     "w": "earlier",
+     "s": 268.413,
+     "e": 268.94
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Could that prevent Partition?",
+     "s": 256.656,
+     "e": 258.136
+    },
+    {
+     "text": "Possibly. But it is far from certain.",
+     "s": 258.426,
+     "e": 260.966
+    },
+    {
+     "text": "Religious, regional and political divisions would not simply",
+     "s": 261.436,
+     "e": 265.716
+    },
+    {
+     "text": "disappear because India received autonomy earlier.",
+     "s": 265.716,
+     "e": 268.94
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "bm_george",
+   "text": "Then history throws another challenge at this young, self-governing India.",
+   "start": 270.14,
+   "end": 275.13,
+   "words": [
+    {
+     "w": "Then",
+     "s": 270.14,
+     "e": 270.482
+    },
+    {
+     "w": "history",
+     "s": 270.482,
+     "e": 271.072
+    },
+    {
+     "w": "throws",
+     "s": 271.072,
+     "e": 271.476
+    },
+    {
+     "w": "another",
+     "s": 271.476,
+     "e": 272.004
+    },
+    {
+     "w": "challenge",
+     "s": 272.004,
+     "e": 272.532
+    },
+    {
+     "w": "at",
+     "s": 272.532,
+     "e": 272.749
+    },
+    {
+     "w": "this",
+     "s": 272.749,
+     "e": 273.029
+    },
+    {
+     "w": "young",
+     "s": 273.029,
+     "e": 273.37
+    },
+    {
+     "w": "self-governing",
+     "s": 273.68,
+     "e": 274.657
+    },
+    {
+     "w": "India",
+     "s": 274.657,
+     "e": 275.13
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Then history throws another challenge at this young, self-governing India.",
+     "s": 270.14,
+     "e": 275.13
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "bm_george",
+   "text": "The First World War begins in 1914. In real history, Britain controlled India's war policy, and more than a million Indians served overseas.",
+   "start": 275.64,
+   "end": 286.038,
+   "words": [
+    {
+     "w": "The",
+     "s": 275.64,
+     "e": 275.839
+    },
+    {
+     "w": "First",
+     "s": 275.839,
+     "e": 276.266
+    },
+    {
+     "w": "World",
+     "s": 276.266,
+     "e": 276.692
+    },
+    {
+     "w": "War",
+     "s": 276.692,
+     "e": 277.005
+    },
+    {
+     "w": "begins",
+     "s": 277.005,
+     "e": 277.489
+    },
+    {
+     "w": "in",
+     "s": 277.489,
+     "e": 277.688
+    },
+    {
+     "w": "1914",
+     "s": 277.688,
+     "e": 278.74
+    },
+    {
+     "w": "In",
+     "s": 279.27,
+     "e": 279.442
+    },
+    {
+     "w": "real",
+     "s": 279.442,
+     "e": 279.762
+    },
+    {
+     "w": "history",
+     "s": 279.762,
+     "e": 280.23
+    },
+    {
+     "w": "Britain",
+     "s": 280.62,
+     "e": 281.062
+    },
+    {
+     "w": "controlled",
+     "s": 281.062,
+     "e": 281.609
+    },
+    {
+     "w": "India's",
+     "s": 281.609,
+     "e": 282.051
+    },
+    {
+     "w": "war",
+     "s": 282.051,
+     "e": 282.338
+    },
+    {
+     "w": "policy",
+     "s": 282.338,
+     "e": 282.78
+    },
+    {
+     "w": "and",
+     "s": 283.18,
+     "e": 283.423
+    },
+    {
+     "w": "more",
+     "s": 283.423,
+     "e": 283.719
+    },
+    {
+     "w": "than",
+     "s": 283.719,
+     "e": 283.962
+    },
+    {
+     "w": "a",
+     "s": 283.962,
+     "e": 284.097
+    },
+    {
+     "w": "million",
+     "s": 284.097,
+     "e": 284.555
+    },
+    {
+     "w": "Indians",
+     "s": 284.555,
+     "e": 285.067
+    },
+    {
+     "w": "served",
+     "s": 285.067,
+     "e": 285.472
+    },
+    {
+     "w": "overseas",
+     "s": 285.472,
+     "e": 286.038
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The First World War begins in 1914.",
+     "s": 275.64,
+     "e": 278.74
+    },
+    {
+     "text": "In real history,",
+     "s": 279.27,
+     "e": 280.23
+    },
+    {
+     "text": "Britain controlled India's war policy,",
+     "s": 280.62,
+     "e": 282.78
+    },
+    {
+     "text": "and more than a million Indians served overseas.",
+     "s": 283.18,
+     "e": 286.038
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "bm_george",
+   "text": "But in our alternate timeline, Indian leaders might have a much stronger voice in deciding whether, and how, the country participates.",
+   "start": 286.548,
+   "end": 294.967,
+   "words": [
+    {
+     "w": "But",
+     "s": 286.548,
+     "e": 286.805
+    },
+    {
+     "w": "in",
+     "s": 286.805,
+     "e": 286.968
+    },
+    {
+     "w": "our",
+     "s": 286.968,
+     "e": 287.225
+    },
+    {
+     "w": "alternate",
+     "s": 287.225,
+     "e": 287.715
+    },
+    {
+     "w": "timeline",
+     "s": 287.715,
+     "e": 288.158
+    },
+    {
+     "w": "Indian",
+     "s": 288.528,
+     "e": 289.064
+    },
+    {
+     "w": "leaders",
+     "s": 289.064,
+     "e": 289.6
+    },
+    {
+     "w": "might",
+     "s": 289.6,
+     "e": 289.947
+    },
+    {
+     "w": "have",
+     "s": 289.947,
+     "e": 290.231
+    },
+    {
+     "w": "a",
+     "s": 290.231,
+     "e": 290.389
+    },
+    {
+     "w": "much",
+     "s": 290.389,
+     "e": 290.736
+    },
+    {
+     "w": "stronger",
+     "s": 290.736,
+     "e": 291.398
+    },
+    {
+     "w": "voice",
+     "s": 291.398,
+     "e": 291.745
+    },
+    {
+     "w": "in",
+     "s": 291.745,
+     "e": 291.966
+    },
+    {
+     "w": "deciding",
+     "s": 291.966,
+     "e": 292.565
+    },
+    {
+     "w": "whether",
+     "s": 292.565,
+     "e": 293.038
+    },
+    {
+     "w": "and",
+     "s": 293.398,
+     "e": 293.597
+    },
+    {
+     "w": "how",
+     "s": 293.597,
+     "e": 293.796
+    },
+    {
+     "w": "the",
+     "s": 293.796,
+     "e": 293.95
+    },
+    {
+     "w": "country",
+     "s": 293.95,
+     "e": 294.326
+    },
+    {
+     "w": "participates",
+     "s": 294.326,
+     "e": 294.967
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But in our alternate timeline,",
+     "s": 286.548,
+     "e": 288.158
+    },
+    {
+     "text": "Indian leaders might have a much stronger voice",
+     "s": 288.528,
+     "e": 291.745
+    },
+    {
+     "text": "in deciding whether,",
+     "s": 291.745,
+     "e": 293.038
+    },
+    {
+     "text": "and how, the country participates.",
+     "s": 293.398,
+     "e": 294.967
+    }
+   ]
+  },
+  {
+   "scene": "S8",
+   "voice": "bm_george",
+   "text": "And by the time the Second World War arrives, India could be an established self-governing power, negotiating its own role on the world stage.",
+   "start": 295.562,
+   "end": 304.695,
+   "words": [
+    {
+     "w": "And",
+     "s": 295.562,
+     "e": 295.775
+    },
+    {
+     "w": "by",
+     "s": 295.775,
+     "e": 295.94
+    },
+    {
+     "w": "the",
+     "s": 295.94,
+     "e": 296.106
+    },
+    {
+     "w": "time",
+     "s": 296.106,
+     "e": 296.366
+    },
+    {
+     "w": "the",
+     "s": 296.366,
+     "e": 296.531
+    },
+    {
+     "w": "Second",
+     "s": 296.531,
+     "e": 296.933
+    },
+    {
+     "w": "World",
+     "s": 296.933,
+     "e": 297.288
+    },
+    {
+     "w": "War",
+     "s": 297.288,
+     "e": 297.548
+    },
+    {
+     "w": "arrives",
+     "s": 297.548,
+     "e": 297.902
+    },
+    {
+     "w": "India",
+     "s": 298.342,
+     "e": 298.756
+    },
+    {
+     "w": "could",
+     "s": 298.756,
+     "e": 299.005
+    },
+    {
+     "w": "be",
+     "s": 299.005,
+     "e": 299.198
+    },
+    {
+     "w": "an",
+     "s": 299.198,
+     "e": 299.392
+    },
+    {
+     "w": "established",
+     "s": 299.392,
+     "e": 300.027
+    },
+    {
+     "w": "self-governing",
+     "s": 300.027,
+     "e": 300.883
+    },
+    {
+     "w": "power",
+     "s": 300.883,
+     "e": 301.242
+    },
+    {
+     "w": "negotiating",
+     "s": 301.672,
+     "e": 302.488
+    },
+    {
+     "w": "its",
+     "s": 302.488,
+     "e": 302.76
+    },
+    {
+     "w": "own",
+     "s": 302.76,
+     "e": 303.033
+    },
+    {
+     "w": "role",
+     "s": 303.033,
+     "e": 303.365
+    },
+    {
+     "w": "on",
+     "s": 303.365,
+     "e": 303.637
+    },
+    {
+     "w": "the",
+     "s": 303.637,
+     "e": 303.849
+    },
+    {
+     "w": "world",
+     "s": 303.849,
+     "e": 304.302
+    },
+    {
+     "w": "stage",
+     "s": 304.302,
+     "e": 304.695
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And by the time the Second World War arrives,",
+     "s": 295.562,
+     "e": 297.902
+    },
+    {
+     "text": "India could be an established self-governing power,",
+     "s": 298.342,
+     "e": 301.242
+    },
+    {
+     "text": "negotiating its own role on the world stage.",
+     "s": 301.672,
+     "e": 304.695
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "bm_george",
+   "text": "Fast-forward to today.",
+   "start": 305.895,
+   "end": 307.888,
+   "words": [
+    {
+     "w": "Fast-forward",
+     "s": 305.895,
+     "e": 307.075
+    },
+    {
+     "w": "to",
+     "s": 307.075,
+     "e": 307.36
+    },
+    {
+     "w": "today",
+     "s": 307.36,
+     "e": 307.888
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Fast-forward to today.",
+     "s": 305.895,
+     "e": 307.888
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "bm_george",
+   "text": "In one possible version of this alternate history, India has had more than a century to develop its own political institutions. Its industrial policies, education system and constitutional structure may have evolved differently.",
+   "start": 308.483,
+   "end": 324.132,
+   "words": [
+    {
+     "w": "In",
+     "s": 308.483,
+     "e": 308.668
+    },
+    {
+     "w": "one",
+     "s": 308.668,
+     "e": 308.958
+    },
+    {
+     "w": "possible",
+     "s": 308.958,
+     "e": 309.459
+    },
+    {
+     "w": "version",
+     "s": 309.459,
+     "e": 309.907
+    },
+    {
+     "w": "of",
+     "s": 309.907,
+     "e": 310.092
+    },
+    {
+     "w": "this",
+     "s": 310.092,
+     "e": 310.329
+    },
+    {
+     "w": "alternate",
+     "s": 310.329,
+     "e": 310.883
+    },
+    {
+     "w": "history",
+     "s": 310.883,
+     "e": 311.383
+    },
+    {
+     "w": "India",
+     "s": 311.813,
+     "e": 312.244
+    },
+    {
+     "w": "has",
+     "s": 312.244,
+     "e": 312.503
+    },
+    {
+     "w": "had",
+     "s": 312.503,
+     "e": 312.761
+    },
+    {
+     "w": "more",
+     "s": 312.761,
+     "e": 313.078
+    },
+    {
+     "w": "than",
+     "s": 313.078,
+     "e": 313.336
+    },
+    {
+     "w": "a",
+     "s": 313.336,
+     "e": 313.48
+    },
+    {
+     "w": "century",
+     "s": 313.48,
+     "e": 314.026
+    },
+    {
+     "w": "to",
+     "s": 314.026,
+     "e": 314.227
+    },
+    {
+     "w": "develop",
+     "s": 314.227,
+     "e": 314.772
+    },
+    {
+     "w": "its",
+     "s": 314.772,
+     "e": 315.031
+    },
+    {
+     "w": "own",
+     "s": 315.031,
+     "e": 315.29
+    },
+    {
+     "w": "political",
+     "s": 315.29,
+     "e": 315.95
+    },
+    {
+     "w": "institutions",
+     "s": 315.95,
+     "e": 316.783
+    },
+    {
+     "w": "Its",
+     "s": 317.373,
+     "e": 317.638
+    },
+    {
+     "w": "industrial",
+     "s": 317.638,
+     "e": 318.374
+    },
+    {
+     "w": "policies",
+     "s": 318.374,
+     "e": 318.933
+    },
+    {
+     "w": "education",
+     "s": 319.273,
+     "e": 319.959
+    },
+    {
+     "w": "system",
+     "s": 319.959,
+     "e": 320.466
+    },
+    {
+     "w": "and",
+     "s": 320.466,
+     "e": 320.734
+    },
+    {
+     "w": "constitutional",
+     "s": 320.734,
+     "e": 321.718
+    },
+    {
+     "w": "structure",
+     "s": 321.718,
+     "e": 322.343
+    },
+    {
+     "w": "may",
+     "s": 322.343,
+     "e": 322.612
+    },
+    {
+     "w": "have",
+     "s": 322.612,
+     "e": 322.88
+    },
+    {
+     "w": "evolved",
+     "s": 322.88,
+     "e": 323.387
+    },
+    {
+     "w": "differently",
+     "s": 323.387,
+     "e": 324.132
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In one possible version of this alternate history,",
+     "s": 308.483,
+     "e": 311.383
+    },
+    {
+     "text": "India has had more than a century to",
+     "s": 311.813,
+     "e": 314.227
+    },
+    {
+     "text": "develop its own political institutions.",
+     "s": 314.227,
+     "e": 316.783
+    },
+    {
+     "text": "Its industrial policies,",
+     "s": 317.373,
+     "e": 318.933
+    },
+    {
+     "text": "education system and constitutional structure may have evolved differently.",
+     "s": 319.273,
+     "e": 324.132
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "bm_george",
+   "text": "But there is another possibility. Early autonomy could still have produced political instability, economic inequality, and disagreements over power.",
+   "start": 324.812,
+   "end": 334.528,
+   "words": [
+    {
+     "w": "But",
+     "s": 324.812,
+     "e": 325.086
+    },
+    {
+     "w": "there",
+     "s": 325.086,
+     "e": 325.31
+    },
+    {
+     "w": "is",
+     "s": 325.31,
+     "e": 325.485
+    },
+    {
+     "w": "another",
+     "s": 325.485,
+     "e": 325.909
+    },
+    {
+     "w": "possibility",
+     "s": 325.909,
+     "e": 326.582
+    },
+    {
+     "w": "Early",
+     "s": 327.102,
+     "e": 327.45
+    },
+    {
+     "w": "autonomy",
+     "s": 327.45,
+     "e": 327.959
+    },
+    {
+     "w": "could",
+     "s": 327.959,
+     "e": 328.2
+    },
+    {
+     "w": "still",
+     "s": 328.2,
+     "e": 328.549
+    },
+    {
+     "w": "have",
+     "s": 328.549,
+     "e": 328.79
+    },
+    {
+     "w": "produced",
+     "s": 328.79,
+     "e": 329.299
+    },
+    {
+     "w": "political",
+     "s": 329.299,
+     "e": 329.915
+    },
+    {
+     "w": "instability",
+     "s": 329.915,
+     "e": 330.692
+    },
+    {
+     "w": "economic",
+     "s": 331.082,
+     "e": 331.675
+    },
+    {
+     "w": "inequality",
+     "s": 331.675,
+     "e": 332.372
+    },
+    {
+     "w": "and",
+     "s": 332.722,
+     "e": 332.968
+    },
+    {
+     "w": "disagreements",
+     "s": 332.968,
+     "e": 333.817
+    },
+    {
+     "w": "over",
+     "s": 333.817,
+     "e": 334.172
+    },
+    {
+     "w": "power",
+     "s": 334.172,
+     "e": 334.528
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there is another possibility.",
+     "s": 324.812,
+     "e": 326.582
+    },
+    {
+     "text": "Early autonomy could still have produced political instability,",
+     "s": 327.102,
+     "e": 330.692
+    },
+    {
+     "text": "economic inequality, and disagreements over power.",
+     "s": 331.082,
+     "e": 334.528
+    }
+   ]
+  },
+  {
+   "scene": "S9",
+   "voice": "bm_george",
+   "text": "History doesn't become perfect just because one decision changes.",
+   "start": 335.123,
+   "end": 339.777,
+   "words": [
+    {
+     "w": "History",
+     "s": 335.123,
+     "e": 335.733
+    },
+    {
+     "w": "doesn't",
+     "s": 335.733,
+     "e": 336.279
+    },
+    {
+     "w": "become",
+     "s": 336.279,
+     "e": 336.76
+    },
+    {
+     "w": "perfect",
+     "s": 336.76,
+     "e": 337.37
+    },
+    {
+     "w": "just",
+     "s": 337.37,
+     "e": 337.787
+    },
+    {
+     "w": "because",
+     "s": 337.787,
+     "e": 338.269
+    },
+    {
+     "w": "one",
+     "s": 338.269,
+     "e": 338.622
+    },
+    {
+     "w": "decision",
+     "s": 338.622,
+     "e": 339.232
+    },
+    {
+     "w": "changes",
+     "s": 339.232,
+     "e": 339.777
+    }
+   ],
+   "chunks": [
+    {
+     "text": "History doesn't become perfect just because one decision changes.",
+     "s": 335.123,
+     "e": 339.777
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "voice": "bm_george",
+   "text": "One decision in 1895 could have changed India's political journey, its economy, and perhaps even the map of South Asia.",
+   "start": 340.977,
+   "end": 350.118,
+   "words": [
+    {
+     "w": "One",
+     "s": 340.977,
+     "e": 341.311
+    },
+    {
+     "w": "decision",
+     "s": 341.311,
+     "e": 341.888
+    },
+    {
+     "w": "in",
+     "s": 341.888,
+     "e": 342.101
+    },
+    {
+     "w": "1895",
+     "s": 342.101,
+     "e": 343.285
+    },
+    {
+     "w": "could",
+     "s": 343.285,
+     "e": 343.558
+    },
+    {
+     "w": "have",
+     "s": 343.558,
+     "e": 343.832
+    },
+    {
+     "w": "changed",
+     "s": 343.832,
+     "e": 344.287
+    },
+    {
+     "w": "India's",
+     "s": 344.287,
+     "e": 344.803
+    },
+    {
+     "w": "political",
+     "s": 344.803,
+     "e": 345.502
+    },
+    {
+     "w": "journey",
+     "s": 345.502,
+     "e": 345.957
+    },
+    {
+     "w": "its",
+     "s": 346.347,
+     "e": 346.617
+    },
+    {
+     "w": "economy",
+     "s": 346.617,
+     "e": 347.187
+    },
+    {
+     "w": "and",
+     "s": 347.587,
+     "e": 347.846
+    },
+    {
+     "w": "perhaps",
+     "s": 347.846,
+     "e": 348.393
+    },
+    {
+     "w": "even",
+     "s": 348.393,
+     "e": 348.766
+    },
+    {
+     "w": "the",
+     "s": 348.766,
+     "e": 348.968
+    },
+    {
+     "w": "map",
+     "s": 348.968,
+     "e": 349.284
+    },
+    {
+     "w": "of",
+     "s": 349.284,
+     "e": 349.485
+    },
+    {
+     "w": "South",
+     "s": 349.485,
+     "e": 349.802
+    },
+    {
+     "w": "Asia",
+     "s": 349.802,
+     "e": 350.118
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One decision in 1895 could have changed India's political journey,",
+     "s": 340.977,
+     "e": 345.957
+    },
+    {
+     "text": "its economy, and perhaps even the map of South Asia.",
+     "s": 346.347,
+     "e": 350.118
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "voice": "bm_george",
+   "text": "But would earlier autonomy have created a stronger India... or simply a different set of challenges?",
+   "start": 350.628,
+   "end": 357.085,
+   "words": [
+    {
+     "w": "But",
+     "s": 350.628,
+     "e": 350.955
+    },
+    {
+     "w": "would",
+     "s": 350.955,
+     "e": 351.222
+    },
+    {
+     "w": "earlier",
+     "s": 351.222,
+     "e": 351.726
+    },
+    {
+     "w": "autonomy",
+     "s": 351.726,
+     "e": 352.29
+    },
+    {
+     "w": "have",
+     "s": 352.29,
+     "e": 352.557
+    },
+    {
+     "w": "created",
+     "s": 352.557,
+     "e": 353.121
+    },
+    {
+     "w": "a",
+     "s": 353.121,
+     "e": 353.27
+    },
+    {
+     "w": "stronger",
+     "s": 353.27,
+     "e": 353.893
+    },
+    {
+     "w": "India",
+     "s": 353.893,
+     "e": 354.338
+    },
+    {
+     "w": "or",
+     "s": 354.798,
+     "e": 354.978
+    },
+    {
+     "w": "simply",
+     "s": 354.978,
+     "e": 355.415
+    },
+    {
+     "w": "a",
+     "s": 355.415,
+     "e": 355.543
+    },
+    {
+     "w": "different",
+     "s": 355.543,
+     "e": 356.083
+    },
+    {
+     "w": "set",
+     "s": 356.083,
+     "e": 356.365
+    },
+    {
+     "w": "of",
+     "s": 356.365,
+     "e": 356.545
+    },
+    {
+     "w": "challenges",
+     "s": 356.545,
+     "e": 357.085
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would earlier autonomy have created a stronger India...",
+     "s": 350.628,
+     "e": 354.338
+    },
+    {
+     "text": "or simply a different set of challenges?",
+     "s": 354.798,
+     "e": 357.085
+    }
+   ]
+  },
+  {
+   "scene": "S10",
+   "voice": "bm_george",
+   "text": "What do you think? Should Britain have granted India self-rule in 1895?",
+   "start": 357.935,
+   "end": 363.252,
+   "words": [
+    {
+     "w": "What",
+     "s": 357.935,
+     "e": 358.16
+    },
+    {
+     "w": "do",
+     "s": 358.16,
+     "e": 358.344
+    },
+    {
+     "w": "you",
+     "s": 358.344,
+     "e": 358.529
+    },
+    {
+     "w": "think",
+     "s": 358.529,
+     "e": 358.795
+    },
+    {
+     "w": "Should",
+     "s": 359.145,
+     "e": 359.472
+    },
+    {
+     "w": "Britain",
+     "s": 359.472,
+     "e": 359.978
+    },
+    {
+     "w": "have",
+     "s": 359.978,
+     "e": 360.246
+    },
+    {
+     "w": "granted",
+     "s": 360.246,
+     "e": 360.811
+    },
+    {
+     "w": "India",
+     "s": 360.811,
+     "e": 361.258
+    },
+    {
+     "w": "self-rule",
+     "s": 361.258,
+     "e": 361.883
+    },
+    {
+     "w": "in",
+     "s": 361.883,
+     "e": 362.091
+    },
+    {
+     "w": "1895",
+     "s": 362.091,
+     "e": 363.252
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What do you think?",
+     "s": 357.935,
+     "e": 358.795
+    },
+    {
+     "text": "Should Britain have granted India self-rule in 1895?",
+     "s": 359.145,
+     "e": 363.252
+    }
+   ]
+  }
+ ]
+}
