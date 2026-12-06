@@ -1,0 +1,1319 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 83.422,
+ "frames": 2503,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.82
+  },
+  "S2": {
+   "start": 9.82,
+   "end": 22.625
+  },
+  "S3": {
+   "start": 22.625,
+   "end": 34.46
+  },
+  "S4": {
+   "start": 34.46,
+   "end": 50.19
+  },
+  "S5": {
+   "start": 50.19,
+   "end": 66.323
+  },
+  "S6": {
+   "start": 66.323,
+   "end": 83.422
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "What if you could remember absolutely everything you ever saw?",
+   "start": 1.2,
+   "end": 4.61,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.476
+    },
+    {
+     "w": "if",
+     "s": 1.476,
+     "e": 1.651
+    },
+    {
+     "w": "you",
+     "s": 1.651,
+     "e": 1.877
+    },
+    {
+     "w": "could",
+     "s": 1.877,
+     "e": 2.103
+    },
+    {
+     "w": "remember",
+     "s": 2.103,
+     "e": 2.629
+    },
+    {
+     "w": "absolutely",
+     "s": 2.629,
+     "e": 3.256
+    },
+    {
+     "w": "everything",
+     "s": 3.256,
+     "e": 3.833
+    },
+    {
+     "w": "you",
+     "s": 3.833,
+     "e": 4.059
+    },
+    {
+     "w": "ever",
+     "s": 4.059,
+     "e": 4.385
+    },
+    {
+     "w": "saw",
+     "s": 4.385,
+     "e": 4.61
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could remember",
+     "s": 1.2,
+     "e": 2.629
+    },
+    {
+     "text": "{ABSOLUTELY EVERYTHING}",
+     "s": 2.629,
+     "e": 3.833
+    },
+    {
+     "text": "you ever saw?",
+     "s": 3.833,
+     "e": 4.61
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Every face, every street, every tiny detail... forever.",
+   "start": 5.428,
+   "end": 8.676,
+   "words": [
+    {
+     "w": "Every",
+     "s": 5.428,
+     "e": 5.795
+    },
+    {
+     "w": "face",
+     "s": 5.795,
+     "e": 6.064
+    },
+    {
+     "w": "every",
+     "s": 6.064,
+     "e": 6.431
+    },
+    {
+     "w": "street",
+     "s": 6.431,
+     "e": 6.798
+    },
+    {
+     "w": "every",
+     "s": 6.968,
+     "e": 7.381
+    },
+    {
+     "w": "tiny",
+     "s": 7.381,
+     "e": 7.739
+    },
+    {
+     "w": "detail",
+     "s": 7.739,
+     "e": 8.152
+    },
+    {
+     "w": "forever",
+     "s": 8.152,
+     "e": 8.676
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every {FACE,}",
+     "s": 5.428,
+     "e": 6.064
+    },
+    {
+     "text": "every {STREET,}",
+     "s": 6.064,
+     "e": 6.798
+    },
+    {
+     "text": "every tiny detail...",
+     "s": 6.968,
+     "e": 8.152
+    },
+    {
+     "text": "{FOREVER.}",
+     "s": 8.152,
+     "e": 8.676
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Studying would become incredibly easy.",
+   "start": 10.17,
+   "end": 12.192,
+   "words": [
+    {
+     "w": "Studying",
+     "s": 10.17,
+     "e": 10.656
+    },
+    {
+     "w": "would",
+     "s": 10.656,
+     "e": 10.887
+    },
+    {
+     "w": "become",
+     "s": 10.887,
+     "e": 11.271
+    },
+    {
+     "w": "incredibly",
+     "s": 11.271,
+     "e": 11.91
+    },
+    {
+     "w": "easy",
+     "s": 11.91,
+     "e": 12.192
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Studying would become",
+     "s": 10.17,
+     "e": 11.271
+    },
+    {
+     "text": "incredibly {EASY.}",
+     "s": 11.271,
+     "e": 12.192
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "One look at a textbook, and every page could stay in your mind.",
+   "start": 13.154,
+   "end": 16.492,
+   "words": [
+    {
+     "w": "One",
+     "s": 13.154,
+     "e": 13.391
+    },
+    {
+     "w": "look",
+     "s": 13.391,
+     "e": 13.629
+    },
+    {
+     "w": "at",
+     "s": 13.629,
+     "e": 13.78
+    },
+    {
+     "w": "a",
+     "s": 13.78,
+     "e": 13.888
+    },
+    {
+     "w": "textbook",
+     "s": 13.888,
+     "e": 14.384
+    },
+    {
+     "w": "and",
+     "s": 14.484,
+     "e": 14.699
+    },
+    {
+     "w": "every",
+     "s": 14.699,
+     "e": 15.058
+    },
+    {
+     "w": "page",
+     "s": 15.058,
+     "e": 15.321
+    },
+    {
+     "w": "could",
+     "s": 15.321,
+     "e": 15.536
+    },
+    {
+     "w": "stay",
+     "s": 15.536,
+     "e": 15.799
+    },
+    {
+     "w": "in",
+     "s": 15.799,
+     "e": 15.966
+    },
+    {
+     "w": "your",
+     "s": 15.966,
+     "e": 16.182
+    },
+    {
+     "w": "mind",
+     "s": 16.182,
+     "e": 16.492
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One look at a textbook,",
+     "s": 13.154,
+     "e": 14.384
+    },
+    {
+     "text": "and {EVERY PAGE}",
+     "s": 14.484,
+     "e": 15.321
+    },
+    {
+     "text": "could stay in your mind.",
+     "s": 15.321,
+     "e": 16.492
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Languages, maps, faces... learning would feel almost effortless.",
+   "start": 17.455,
+   "end": 20.975,
+   "words": [
+    {
+     "w": "Languages",
+     "s": 17.455,
+     "e": 18.097
+    },
+    {
+     "w": "maps",
+     "s": 18.097,
+     "e": 18.461
+    },
+    {
+     "w": "faces",
+     "s": 18.461,
+     "e": 18.88
+    },
+    {
+     "w": "learning",
+     "s": 18.88,
+     "e": 19.355
+    },
+    {
+     "w": "would",
+     "s": 19.355,
+     "e": 19.606
+    },
+    {
+     "w": "feel",
+     "s": 19.606,
+     "e": 19.914
+    },
+    {
+     "w": "almost",
+     "s": 19.914,
+     "e": 20.389
+    },
+    {
+     "w": "effortless",
+     "s": 20.389,
+     "e": 20.975
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{LANGUAGES,} {MAPS,} {FACES...}",
+     "s": 17.455,
+     "e": 18.88
+    },
+    {
+     "text": "learning would feel",
+     "s": 18.88,
+     "e": 19.914
+    },
+    {
+     "text": "almost {EFFORTLESS.}",
+     "s": 19.914,
+     "e": 20.975
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "You'd recognise people instantly, recall conversations word for word, and notice details everyone else missed.",
+   "start": 22.975,
+   "end": 29.729,
+   "words": [
+    {
+     "w": "You'd",
+     "s": 22.975,
+     "e": 23.3
+    },
+    {
+     "w": "recognise",
+     "s": 23.3,
+     "e": 23.981
+    },
+    {
+     "w": "people",
+     "s": 23.981,
+     "e": 24.425
+    },
+    {
+     "w": "instantly",
+     "s": 24.425,
+     "e": 25.105
+    },
+    {
+     "w": "recall",
+     "s": 25.205,
+     "e": 25.616
+    },
+    {
+     "w": "conversations",
+     "s": 25.616,
+     "e": 26.466
+    },
+    {
+     "w": "word",
+     "s": 26.466,
+     "e": 26.823
+    },
+    {
+     "w": "for",
+     "s": 26.823,
+     "e": 27.069
+    },
+    {
+     "w": "word",
+     "s": 27.069,
+     "e": 27.426
+    },
+    {
+     "w": "and",
+     "s": 27.426,
+     "e": 27.672
+    },
+    {
+     "w": "notice",
+     "s": 27.672,
+     "e": 28.084
+    },
+    {
+     "w": "details",
+     "s": 28.084,
+     "e": 28.55
+    },
+    {
+     "w": "everyone",
+     "s": 28.55,
+     "e": 29.071
+    },
+    {
+     "w": "else",
+     "s": 29.071,
+     "e": 29.372
+    },
+    {
+     "w": "missed",
+     "s": 29.372,
+     "e": 29.729
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You'd recognise people {INSTANTLY,}",
+     "s": 22.975,
+     "e": 25.105
+    },
+    {
+     "text": "recall conversations",
+     "s": 25.205,
+     "e": 26.466
+    },
+    {
+     "text": "{WORD FOR WORD,}",
+     "s": 26.466,
+     "e": 27.426
+    },
+    {
+     "text": "and notice details",
+     "s": 27.426,
+     "e": 28.55
+    },
+    {
+     "text": "everyone else {MISSED.}",
+     "s": 28.55,
+     "e": 29.729
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "You could become an incredible scientist, detective, or researcher.",
+   "start": 30.091,
+   "end": 33.825,
+   "words": [
+    {
+     "w": "You",
+     "s": 30.091,
+     "e": 30.313
+    },
+    {
+     "w": "could",
+     "s": 30.313,
+     "e": 30.535
+    },
+    {
+     "w": "become",
+     "s": 30.535,
+     "e": 30.905
+    },
+    {
+     "w": "an",
+     "s": 30.905,
+     "e": 31.077
+    },
+    {
+     "w": "incredible",
+     "s": 31.077,
+     "e": 31.694
+    },
+    {
+     "w": "scientist",
+     "s": 31.694,
+     "e": 32.211
+    },
+    {
+     "w": "detective",
+     "s": 32.351,
+     "e": 32.641
+    },
+    {
+     "w": "or",
+     "s": 32.731,
+     "e": 33.005
+    },
+    {
+     "w": "researcher",
+     "s": 33.005,
+     "e": 33.825
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could become",
+     "s": 30.091,
+     "e": 30.905
+    },
+    {
+     "text": "an incredible {SCIENTIST,}",
+     "s": 30.905,
+     "e": 32.211
+    },
+    {
+     "text": "{DETECTIVE,} or {RESEARCHER.}",
+     "s": 32.351,
+     "e": 33.825
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "But here's the problem.",
+   "start": 34.81,
+   "end": 36.046,
+   "words": [
+    {
+     "w": "But",
+     "s": 34.81,
+     "e": 35.082
+    },
+    {
+     "w": "here's",
+     "s": 35.082,
+     "e": 35.403
+    },
+    {
+     "w": "the",
+     "s": 35.403,
+     "e": 35.577
+    },
+    {
+     "w": "problem",
+     "s": 35.577,
+     "e": 36.046
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {PROBLEM.}",
+     "s": 34.81,
+     "e": 36.046
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "You could never forget embarrassing moments, painful memories, or things you desperately wanted to leave behind.",
+   "start": 37.379,
+   "end": 44.016,
+   "words": [
+    {
+     "w": "You",
+     "s": 37.379,
+     "e": 37.627
+    },
+    {
+     "w": "could",
+     "s": 37.627,
+     "e": 37.876
+    },
+    {
+     "w": "never",
+     "s": 37.876,
+     "e": 38.289
+    },
+    {
+     "w": "forget",
+     "s": 38.289,
+     "e": 38.758
+    },
+    {
+     "w": "embarrassing",
+     "s": 38.758,
+     "e": 39.392
+    },
+    {
+     "w": "moments",
+     "s": 39.392,
+     "e": 39.916
+    },
+    {
+     "w": "painful",
+     "s": 39.916,
+     "e": 40.385
+    },
+    {
+     "w": "memories",
+     "s": 40.385,
+     "e": 40.909
+    },
+    {
+     "w": "or",
+     "s": 40.999,
+     "e": 41.198
+    },
+    {
+     "w": "things",
+     "s": 41.198,
+     "e": 41.568
+    },
+    {
+     "w": "you",
+     "s": 41.568,
+     "e": 41.825
+    },
+    {
+     "w": "desperately",
+     "s": 41.825,
+     "e": 42.536
+    },
+    {
+     "w": "wanted",
+     "s": 42.536,
+     "e": 43.02
+    },
+    {
+     "w": "to",
+     "s": 43.02,
+     "e": 43.219
+    },
+    {
+     "w": "leave",
+     "s": 43.219,
+     "e": 43.532
+    },
+    {
+     "w": "behind",
+     "s": 43.532,
+     "e": 44.016
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could never forget",
+     "s": 37.379,
+     "e": 38.758
+    },
+    {
+     "text": "{EMBARRASSING} moments,",
+     "s": 38.758,
+     "e": 39.916
+    },
+    {
+     "text": "{PAINFUL} memories,",
+     "s": 39.916,
+     "e": 40.909
+    },
+    {
+     "text": "or things you desperately",
+     "s": 40.999,
+     "e": 42.536
+    },
+    {
+     "text": "wanted to {LEAVE BEHIND.}",
+     "s": 42.536,
+     "e": 44.016
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Even yesterday's mistakes could feel like they happened just now.",
+   "start": 45.127,
+   "end": 48.635,
+   "words": [
+    {
+     "w": "Even",
+     "s": 45.127,
+     "e": 45.467
+    },
+    {
+     "w": "yesterday's",
+     "s": 45.467,
+     "e": 46.122
+    },
+    {
+     "w": "mistakes",
+     "s": 46.122,
+     "e": 46.619
+    },
+    {
+     "w": "could",
+     "s": 46.619,
+     "e": 46.855
+    },
+    {
+     "w": "feel",
+     "s": 46.855,
+     "e": 47.143
+    },
+    {
+     "w": "like",
+     "s": 47.143,
+     "e": 47.431
+    },
+    {
+     "w": "they",
+     "s": 47.431,
+     "e": 47.614
+    },
+    {
+     "w": "happened",
+     "s": 47.614,
+     "e": 48.059
+    },
+    {
+     "w": "just",
+     "s": 48.059,
+     "e": 48.399
+    },
+    {
+     "w": "now",
+     "s": 48.399,
+     "e": 48.635
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even yesterday's mistakes",
+     "s": 45.127,
+     "e": 46.619
+    },
+    {
+     "text": "could feel like they happened",
+     "s": 46.619,
+     "e": 48.059
+    },
+    {
+     "text": "{JUST NOW.}",
+     "s": 48.059,
+     "e": 48.635
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "And remembering everything wouldn't automatically make you smarter.",
+   "start": 50.54,
+   "end": 54.144,
+   "words": [
+    {
+     "w": "And",
+     "s": 50.54,
+     "e": 50.768
+    },
+    {
+     "w": "remembering",
+     "s": 50.768,
+     "e": 51.403
+    },
+    {
+     "w": "everything",
+     "s": 51.403,
+     "e": 51.987
+    },
+    {
+     "w": "wouldn't",
+     "s": 51.987,
+     "e": 52.418
+    },
+    {
+     "w": "automatically",
+     "s": 52.418,
+     "e": 53.154
+    },
+    {
+     "w": "make",
+     "s": 53.154,
+     "e": 53.434
+    },
+    {
+     "w": "you",
+     "s": 53.434,
+     "e": 53.662
+    },
+    {
+     "w": "smarter",
+     "s": 53.662,
+     "e": 54.144
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And remembering everything",
+     "s": 50.54,
+     "e": 51.987
+    },
+    {
+     "text": "wouldn't automatically",
+     "s": 51.987,
+     "e": 53.154
+    },
+    {
+     "text": "make you {SMARTER.}",
+     "s": 53.154,
+     "e": 54.144
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Your brain would still need to organise information, understand it, and decide what matters.",
+   "start": 54.484,
+   "end": 59.577,
+   "words": [
+    {
+     "w": "Your",
+     "s": 54.484,
+     "e": 54.704
+    },
+    {
+     "w": "brain",
+     "s": 54.704,
+     "e": 55.022
+    },
+    {
+     "w": "would",
+     "s": 55.022,
+     "e": 55.242
+    },
+    {
+     "w": "still",
+     "s": 55.242,
+     "e": 55.56
+    },
+    {
+     "w": "need",
+     "s": 55.56,
+     "e": 55.829
+    },
+    {
+     "w": "to",
+     "s": 55.829,
+     "e": 56.0
+    },
+    {
+     "w": "organise",
+     "s": 56.0,
+     "e": 56.513
+    },
+    {
+     "w": "information",
+     "s": 56.513,
+     "e": 57.173
+    },
+    {
+     "w": "understand",
+     "s": 57.173,
+     "e": 57.833
+    },
+    {
+     "w": "it",
+     "s": 57.833,
+     "e": 58.004
+    },
+    {
+     "w": "and",
+     "s": 58.194,
+     "e": 58.434
+    },
+    {
+     "w": "decide",
+     "s": 58.434,
+     "e": 58.832
+    },
+    {
+     "w": "what",
+     "s": 58.832,
+     "e": 59.125
+    },
+    {
+     "w": "matters",
+     "s": 59.125,
+     "e": 59.577
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your brain would still need",
+     "s": 54.484,
+     "e": 55.829
+    },
+    {
+     "text": "to {ORGANISE} information,",
+     "s": 55.829,
+     "e": 57.173
+    },
+    {
+     "text": "{UNDERSTAND} it,",
+     "s": 57.173,
+     "e": 58.004
+    },
+    {
+     "text": "and decide {WHAT MATTERS.}",
+     "s": 58.194,
+     "e": 59.577
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "Real memory rebuilds the past each time we recall it, and forgetting can actually help us focus.",
+   "start": 59.917,
+   "end": 65.728,
+   "words": [
+    {
+     "w": "Real",
+     "s": 59.917,
+     "e": 60.274
+    },
+    {
+     "w": "memory",
+     "s": 60.274,
+     "e": 60.741
+    },
+    {
+     "w": "rebuilds",
+     "s": 60.741,
+     "e": 61.263
+    },
+    {
+     "w": "the",
+     "s": 61.263,
+     "e": 61.455
+    },
+    {
+     "w": "past",
+     "s": 61.455,
+     "e": 61.812
+    },
+    {
+     "w": "each",
+     "s": 61.812,
+     "e": 62.059
+    },
+    {
+     "w": "time",
+     "s": 62.059,
+     "e": 62.361
+    },
+    {
+     "w": "we",
+     "s": 62.361,
+     "e": 62.553
+    },
+    {
+     "w": "recall",
+     "s": 62.553,
+     "e": 62.965
+    },
+    {
+     "w": "it",
+     "s": 62.965,
+     "e": 63.157
+    },
+    {
+     "w": "and",
+     "s": 63.447,
+     "e": 63.659
+    },
+    {
+     "w": "forgetting",
+     "s": 63.659,
+     "e": 64.152
+    },
+    {
+     "w": "can",
+     "s": 64.152,
+     "e": 64.364
+    },
+    {
+     "w": "actually",
+     "s": 64.364,
+     "e": 64.858
+    },
+    {
+     "w": "help",
+     "s": 64.858,
+     "e": 65.163
+    },
+    {
+     "w": "us",
+     "s": 65.163,
+     "e": 65.375
+    },
+    {
+     "w": "focus",
+     "s": 65.375,
+     "e": 65.728
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Real memory {REBUILDS} the past",
+     "s": 59.917,
+     "e": 61.812
+    },
+    {
+     "text": "each time we recall it,",
+     "s": 61.812,
+     "e": 63.157
+    },
+    {
+     "text": "and {FORGETTING}",
+     "s": 63.447,
+     "e": 64.152
+    },
+    {
+     "text": "can actually help us {FOCUS.}",
+     "s": 64.152,
+     "e": 65.728
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "A perfect memory might help you remember your entire life... but it could also make it impossible to move on.",
+   "start": 66.673,
+   "end": 73.097,
+   "words": [
+    {
+     "w": "A",
+     "s": 66.673,
+     "e": 66.807
+    },
+    {
+     "w": "perfect",
+     "s": 66.807,
+     "e": 67.318
+    },
+    {
+     "w": "memory",
+     "s": 67.318,
+     "e": 67.775
+    },
+    {
+     "w": "might",
+     "s": 67.775,
+     "e": 68.071
+    },
+    {
+     "w": "help",
+     "s": 68.071,
+     "e": 68.421
+    },
+    {
+     "w": "you",
+     "s": 68.421,
+     "e": 68.663
+    },
+    {
+     "w": "remember",
+     "s": 68.663,
+     "e": 69.228
+    },
+    {
+     "w": "your",
+     "s": 69.228,
+     "e": 69.47
+    },
+    {
+     "w": "entire",
+     "s": 69.47,
+     "e": 69.927
+    },
+    {
+     "w": "life",
+     "s": 69.927,
+     "e": 70.223
+    },
+    {
+     "w": "but",
+     "s": 70.523,
+     "e": 70.785
+    },
+    {
+     "w": "it",
+     "s": 70.785,
+     "e": 70.952
+    },
+    {
+     "w": "could",
+     "s": 70.952,
+     "e": 71.166
+    },
+    {
+     "w": "also",
+     "s": 71.166,
+     "e": 71.476
+    },
+    {
+     "w": "make",
+     "s": 71.476,
+     "e": 71.738
+    },
+    {
+     "w": "it",
+     "s": 71.738,
+     "e": 71.905
+    },
+    {
+     "w": "impossible",
+     "s": 71.905,
+     "e": 72.454
+    },
+    {
+     "w": "to",
+     "s": 72.454,
+     "e": 72.62
+    },
+    {
+     "w": "move",
+     "s": 72.62,
+     "e": 72.883
+    },
+    {
+     "w": "on",
+     "s": 72.883,
+     "e": 73.097
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A perfect memory might help you",
+     "s": 66.673,
+     "e": 68.663
+    },
+    {
+     "text": "remember your {ENTIRE LIFE...}",
+     "s": 68.663,
+     "e": 70.223
+    },
+    {
+     "text": "but it could also make it",
+     "s": 70.523,
+     "e": 71.905
+    },
+    {
+     "text": "impossible to {MOVE ON.}",
+     "s": 71.905,
+     "e": 73.097
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:af_kore:0.6,af_aoede:0.4",
+   "text": "So, would you choose a mind that remembers everything... even if it could never forget anything?",
+   "start": 73.607,
+   "end": 79.222,
+   "words": [
+    {
+     "w": "So",
+     "s": 73.607,
+     "e": 73.859
+    },
+    {
+     "w": "would",
+     "s": 73.859,
+     "e": 74.11
+    },
+    {
+     "w": "you",
+     "s": 74.11,
+     "e": 74.361
+    },
+    {
+     "w": "choose",
+     "s": 74.361,
+     "e": 74.668
+    },
+    {
+     "w": "a",
+     "s": 74.668,
+     "e": 74.808
+    },
+    {
+     "w": "mind",
+     "s": 74.808,
+     "e": 75.171
+    },
+    {
+     "w": "that",
+     "s": 75.171,
+     "e": 75.423
+    },
+    {
+     "w": "remembers",
+     "s": 75.423,
+     "e": 76.065
+    },
+    {
+     "w": "everything",
+     "s": 76.065,
+     "e": 76.707
+    },
+    {
+     "w": "even",
+     "s": 77.007,
+     "e": 77.338
+    },
+    {
+     "w": "if",
+     "s": 77.338,
+     "e": 77.516
+    },
+    {
+     "w": "it",
+     "s": 77.516,
+     "e": 77.695
+    },
+    {
+     "w": "could",
+     "s": 77.695,
+     "e": 77.924
+    },
+    {
+     "w": "never",
+     "s": 77.924,
+     "e": 78.306
+    },
+    {
+     "w": "forget",
+     "s": 78.306,
+     "e": 78.738
+    },
+    {
+     "w": "anything",
+     "s": 78.738,
+     "e": 79.222
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you choose a mind",
+     "s": 73.607,
+     "e": 75.171
+    },
+    {
+     "text": "that remembers {EVERYTHING...}",
+     "s": 75.171,
+     "e": 76.707
+    },
+    {
+     "text": "even if it could never",
+     "s": 77.007,
+     "e": 78.306
+    },
+    {
+     "text": "{FORGET} anything?",
+     "s": 78.306,
+     "e": 79.222
+    }
+   ]
+  }
+ ]
+}
