@@ -1,0 +1,1244 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 77.936,
+ "frames": 2339,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.521
+  },
+  "S2": {
+   "start": 9.521,
+   "end": 23.401
+  },
+  "S3": {
+   "start": 23.401,
+   "end": 37.296
+  },
+  "S4": {
+   "start": 37.296,
+   "end": 51.041
+  },
+  "S5": {
+   "start": 51.041,
+   "end": 66.816
+  },
+  "S6": {
+   "start": 66.816,
+   "end": 77.936
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if humans evolved to breathe underwater?",
+   "start": 1.2,
+   "end": 3.647,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.467
+    },
+    {
+     "w": "if",
+     "s": 1.467,
+     "e": 1.636
+    },
+    {
+     "w": "humans",
+     "s": 1.636,
+     "e": 2.096
+    },
+    {
+     "w": "evolved",
+     "s": 2.096,
+     "e": 2.508
+    },
+    {
+     "w": "to",
+     "s": 2.508,
+     "e": 2.678
+    },
+    {
+     "w": "breathe",
+     "s": 2.678,
+     "e": 2.993
+    },
+    {
+     "w": "underwater",
+     "s": 2.993,
+     "e": 3.647
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans evolved",
+     "s": 1.2,
+     "e": 2.508
+    },
+    {
+     "text": "to {BREATHE UNDERWATER?}",
+     "s": 2.508,
+     "e": 3.647
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No oxygen tanks. No scuba gear.",
+   "start": 4.157,
+   "end": 6.379,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.157,
+     "e": 4.413
+    },
+    {
+     "w": "oxygen",
+     "s": 4.413,
+     "e": 4.955
+    },
+    {
+     "w": "tanks",
+     "s": 4.955,
+     "e": 5.382
+    },
+    {
+     "w": "No",
+     "s": 5.382,
+     "e": 5.639
+    },
+    {
+     "w": "scuba",
+     "s": 5.639,
+     "e": 6.066
+    },
+    {
+     "w": "gear",
+     "s": 6.066,
+     "e": 6.379
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No {OXYGEN TANKS.}",
+     "s": 4.157,
+     "e": 5.382
+    },
+    {
+     "text": "No {SCUBA GEAR.}",
+     "s": 5.382,
+     "e": 6.379
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Just you... breathing beneath the waves.",
+   "start": 6.762,
+   "end": 8.926,
+   "words": [
+    {
+     "w": "Just",
+     "s": 6.762,
+     "e": 7.142
+    },
+    {
+     "w": "you",
+     "s": 7.142,
+     "e": 7.405
+    },
+    {
+     "w": "breathing",
+     "s": 7.405,
+     "e": 7.902
+    },
+    {
+     "w": "beneath",
+     "s": 7.902,
+     "e": 8.341
+    },
+    {
+     "w": "the",
+     "s": 8.341,
+     "e": 8.546
+    },
+    {
+     "w": "waves",
+     "s": 8.546,
+     "e": 8.926
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Just you...",
+     "s": 6.762,
+     "e": 7.405
+    },
+    {
+     "text": "breathing beneath the {WAVES.}",
+     "s": 7.405,
+     "e": 8.926
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Suddenly, the ocean isn't just something we visit. It's another world we can actually live in.",
+   "start": 9.871,
+   "end": 14.861,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 9.871,
+     "e": 10.284
+    },
+    {
+     "w": "the",
+     "s": 10.284,
+     "e": 10.436
+    },
+    {
+     "w": "ocean",
+     "s": 10.436,
+     "e": 10.719
+    },
+    {
+     "w": "isn't",
+     "s": 10.719,
+     "e": 11.046
+    },
+    {
+     "w": "just",
+     "s": 11.046,
+     "e": 11.329
+    },
+    {
+     "w": "something",
+     "s": 11.329,
+     "e": 11.742
+    },
+    {
+     "w": "we",
+     "s": 11.742,
+     "e": 11.894
+    },
+    {
+     "w": "visit",
+     "s": 11.894,
+     "e": 12.221
+    },
+    {
+     "w": "It's",
+     "s": 12.701,
+     "e": 12.903
+    },
+    {
+     "w": "another",
+     "s": 12.903,
+     "e": 13.286
+    },
+    {
+     "w": "world",
+     "s": 13.286,
+     "e": 13.623
+    },
+    {
+     "w": "we",
+     "s": 13.623,
+     "e": 13.781
+    },
+    {
+     "w": "can",
+     "s": 13.781,
+     "e": 13.983
+    },
+    {
+     "w": "actually",
+     "s": 13.983,
+     "e": 14.456
+    },
+    {
+     "w": "live",
+     "s": 14.456,
+     "e": 14.703
+    },
+    {
+     "w": "in",
+     "s": 14.703,
+     "e": 14.861
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, the ocean isn't just",
+     "s": 9.871,
+     "e": 11.329
+    },
+    {
+     "text": "something we {VISIT.}",
+     "s": 11.329,
+     "e": 12.221
+    },
+    {
+     "text": "It's another world",
+     "s": 12.701,
+     "e": 13.623
+    },
+    {
+     "text": "we can actually {LIVE IN.}",
+     "s": 13.623,
+     "e": 14.861
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Coral reefs, sea turtles and endless blue become your neighbourhood.",
+   "start": 15.201,
+   "end": 18.596,
+   "words": [
+    {
+     "w": "Coral",
+     "s": 15.201,
+     "e": 15.565
+    },
+    {
+     "w": "reefs",
+     "s": 15.565,
+     "e": 15.88
+    },
+    {
+     "w": "sea",
+     "s": 15.88,
+     "e": 16.098
+    },
+    {
+     "w": "turtles",
+     "s": 16.098,
+     "e": 16.559
+    },
+    {
+     "w": "and",
+     "s": 16.559,
+     "e": 16.777
+    },
+    {
+     "w": "endless",
+     "s": 16.777,
+     "e": 17.189
+    },
+    {
+     "w": "blue",
+     "s": 17.189,
+     "e": 17.456
+    },
+    {
+     "w": "become",
+     "s": 17.456,
+     "e": 17.82
+    },
+    {
+     "w": "your",
+     "s": 17.82,
+     "e": 18.038
+    },
+    {
+     "w": "neighbourhood",
+     "s": 18.038,
+     "e": 18.596
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Coral reefs, sea turtles",
+     "s": 15.201,
+     "e": 16.559
+    },
+    {
+     "text": "and endless blue",
+     "s": 16.559,
+     "e": 17.456
+    },
+    {
+     "text": "become your {NEIGHBOURHOOD.}",
+     "s": 17.456,
+     "e": 18.596
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Millions of square kilometres of underwater territory become accessible.",
+   "start": 18.893,
+   "end": 22.891,
+   "words": [
+    {
+     "w": "Millions",
+     "s": 18.893,
+     "e": 19.365
+    },
+    {
+     "w": "of",
+     "s": 19.365,
+     "e": 19.539
+    },
+    {
+     "w": "square",
+     "s": 19.539,
+     "e": 19.911
+    },
+    {
+     "w": "kilometres",
+     "s": 19.911,
+     "e": 20.532
+    },
+    {
+     "w": "of",
+     "s": 20.532,
+     "e": 20.706
+    },
+    {
+     "w": "underwater",
+     "s": 20.706,
+     "e": 21.377
+    },
+    {
+     "w": "territory",
+     "s": 21.377,
+     "e": 21.948
+    },
+    {
+     "w": "become",
+     "s": 21.948,
+     "e": 22.32
+    },
+    {
+     "w": "accessible",
+     "s": 22.32,
+     "e": 22.891
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{MILLIONS} of square kilometres",
+     "s": 18.893,
+     "e": 20.532
+    },
+    {
+     "text": "of underwater territory",
+     "s": 20.532,
+     "e": 21.948
+    },
+    {
+     "text": "become {ACCESSIBLE.}",
+     "s": 21.948,
+     "e": 22.891
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "We could build underwater cities, explore the deepest ecosystems, grow new kinds of food, and discover resources hidden beneath the sea.",
+   "start": 23.751,
+   "end": 31.001,
+   "words": [
+    {
+     "w": "We",
+     "s": 23.751,
+     "e": 23.909
+    },
+    {
+     "w": "could",
+     "s": 23.909,
+     "e": 24.112
+    },
+    {
+     "w": "build",
+     "s": 24.112,
+     "e": 24.405
+    },
+    {
+     "w": "underwater",
+     "s": 24.405,
+     "e": 25.013
+    },
+    {
+     "w": "cities",
+     "s": 25.013,
+     "e": 25.351
+    },
+    {
+     "w": "explore",
+     "s": 25.441,
+     "e": 25.914
+    },
+    {
+     "w": "the",
+     "s": 25.914,
+     "e": 26.088
+    },
+    {
+     "w": "deepest",
+     "s": 26.088,
+     "e": 26.51
+    },
+    {
+     "w": "ecosystems",
+     "s": 26.51,
+     "e": 27.181
+    },
+    {
+     "w": "grow",
+     "s": 27.431,
+     "e": 27.685
+    },
+    {
+     "w": "new",
+     "s": 27.685,
+     "e": 27.892
+    },
+    {
+     "w": "kinds",
+     "s": 27.892,
+     "e": 28.237
+    },
+    {
+     "w": "of",
+     "s": 28.237,
+     "e": 28.398
+    },
+    {
+     "w": "food",
+     "s": 28.398,
+     "e": 28.651
+    },
+    {
+     "w": "and",
+     "s": 28.781,
+     "e": 28.987
+    },
+    {
+     "w": "discover",
+     "s": 28.987,
+     "e": 29.468
+    },
+    {
+     "w": "resources",
+     "s": 29.468,
+     "e": 29.948
+    },
+    {
+     "w": "hidden",
+     "s": 29.948,
+     "e": 30.292
+    },
+    {
+     "w": "beneath",
+     "s": 30.292,
+     "e": 30.635
+    },
+    {
+     "w": "the",
+     "s": 30.635,
+     "e": 30.795
+    },
+    {
+     "w": "sea",
+     "s": 30.795,
+     "e": 31.001
+    }
+   ],
+   "chunks": [
+    {
+     "text": "We could build",
+     "s": 23.751,
+     "e": 24.405
+    },
+    {
+     "text": "{UNDERWATER CITIES,}",
+     "s": 24.405,
+     "e": 25.351
+    },
+    {
+     "text": "explore the deepest ecosystems,",
+     "s": 25.441,
+     "e": 27.181
+    },
+    {
+     "text": "grow new kinds of {FOOD,}",
+     "s": 27.431,
+     "e": 28.651
+    },
+    {
+     "text": "and discover resources",
+     "s": 28.781,
+     "e": 29.948
+    },
+    {
+     "text": "hidden beneath the {SEA.}",
+     "s": 29.948,
+     "e": 31.001
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But the ocean has dangers.",
+   "start": 37.646,
+   "end": 39.413,
+   "words": [
+    {
+     "w": "But",
+     "s": 37.646,
+     "e": 37.976
+    },
+    {
+     "w": "the",
+     "s": 37.976,
+     "e": 38.185
+    },
+    {
+     "w": "ocean",
+     "s": 38.185,
+     "e": 38.575
+    },
+    {
+     "w": "has",
+     "s": 38.575,
+     "e": 38.844
+    },
+    {
+     "w": "dangers",
+     "s": 38.844,
+     "e": 39.413
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But the ocean has {DANGERS.}",
+     "s": 37.646,
+     "e": 39.413
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Powerful currents, freezing temperatures, crushing pressure, and predators.",
+   "start": 40.842,
+   "end": 44.618,
+   "words": [
+    {
+     "w": "Powerful",
+     "s": 40.842,
+     "e": 41.312
+    },
+    {
+     "w": "currents",
+     "s": 41.312,
+     "e": 41.782
+    },
+    {
+     "w": "freezing",
+     "s": 41.902,
+     "e": 42.322
+    },
+    {
+     "w": "temperatures",
+     "s": 42.322,
+     "e": 42.988
+    },
+    {
+     "w": "crushing",
+     "s": 42.988,
+     "e": 43.408
+    },
+    {
+     "w": "pressure",
+     "s": 43.408,
+     "e": 43.828
+    },
+    {
+     "w": "and",
+     "s": 43.828,
+     "e": 44.05
+    },
+    {
+     "w": "predators",
+     "s": 44.05,
+     "e": 44.618
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Powerful {CURRENTS,}",
+     "s": 40.842,
+     "e": 41.782
+    },
+    {
+     "text": "freezing {TEMPERATURES,}",
+     "s": 41.902,
+     "e": 42.988
+    },
+    {
+     "text": "crushing {PRESSURE,}",
+     "s": 42.988,
+     "e": 43.828
+    },
+    {
+     "text": "and {PREDATORS.}",
+     "s": 43.828,
+     "e": 44.618
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Breathing underwater doesn't mean surviving every depth.",
+   "start": 46.047,
+   "end": 49.041,
+   "words": [
+    {
+     "w": "Breathing",
+     "s": 46.047,
+     "e": 46.467
+    },
+    {
+     "w": "underwater",
+     "s": 46.467,
+     "e": 47.135
+    },
+    {
+     "w": "doesn't",
+     "s": 47.135,
+     "e": 47.556
+    },
+    {
+     "w": "mean",
+     "s": 47.556,
+     "e": 47.828
+    },
+    {
+     "w": "surviving",
+     "s": 47.828,
+     "e": 48.348
+    },
+    {
+     "w": "every",
+     "s": 48.348,
+     "e": 48.719
+    },
+    {
+     "w": "depth",
+     "s": 48.719,
+     "e": 49.041
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Breathing underwater",
+     "s": 46.047,
+     "e": 47.135
+    },
+    {
+     "text": "doesn't mean surviving",
+     "s": 47.135,
+     "e": 48.348
+    },
+    {
+     "text": "{EVERY DEPTH.}",
+     "s": 48.348,
+     "e": 49.041
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Here's the catch: water contains far less available oxygen than air.",
+   "start": 51.391,
+   "end": 55.148,
+   "words": [
+    {
+     "w": "Here's",
+     "s": 51.391,
+     "e": 51.71
+    },
+    {
+     "w": "the",
+     "s": 51.71,
+     "e": 51.882
+    },
+    {
+     "w": "catch",
+     "s": 51.882,
+     "e": 52.151
+    },
+    {
+     "w": "water",
+     "s": 52.261,
+     "e": 52.641
+    },
+    {
+     "w": "contains",
+     "s": 52.641,
+     "e": 53.122
+    },
+    {
+     "w": "far",
+     "s": 53.122,
+     "e": 53.401
+    },
+    {
+     "w": "less",
+     "s": 53.401,
+     "e": 53.679
+    },
+    {
+     "w": "available",
+     "s": 53.679,
+     "e": 54.211
+    },
+    {
+     "w": "oxygen",
+     "s": 54.211,
+     "e": 54.692
+    },
+    {
+     "w": "than",
+     "s": 54.692,
+     "e": 54.92
+    },
+    {
+     "w": "air",
+     "s": 54.92,
+     "e": 55.148
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Here's the {CATCH:}",
+     "s": 51.391,
+     "e": 52.151
+    },
+    {
+     "text": "water contains far less",
+     "s": 52.261,
+     "e": 53.679
+    },
+    {
+     "text": "available {OXYGEN}",
+     "s": 53.679,
+     "e": 54.692
+    },
+    {
+     "text": "than air.",
+     "s": 54.692,
+     "e": 55.148
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Humans would need specialised gills, powerful circulation, and ways to manage salt and water balance.",
+   "start": 55.535,
+   "end": 60.971,
+   "words": [
+    {
+     "w": "Humans",
+     "s": 55.535,
+     "e": 55.986
+    },
+    {
+     "w": "would",
+     "s": 55.986,
+     "e": 56.2
+    },
+    {
+     "w": "need",
+     "s": 56.2,
+     "e": 56.461
+    },
+    {
+     "w": "specialised",
+     "s": 56.461,
+     "e": 57.055
+    },
+    {
+     "w": "gills",
+     "s": 57.055,
+     "e": 57.364
+    },
+    {
+     "w": "powerful",
+     "s": 57.364,
+     "e": 57.816
+    },
+    {
+     "w": "circulation",
+     "s": 57.816,
+     "e": 58.505
+    },
+    {
+     "w": "and",
+     "s": 58.715,
+     "e": 58.926
+    },
+    {
+     "w": "ways",
+     "s": 58.926,
+     "e": 59.185
+    },
+    {
+     "w": "to",
+     "s": 59.185,
+     "e": 59.349
+    },
+    {
+     "w": "manage",
+     "s": 59.349,
+     "e": 59.702
+    },
+    {
+     "w": "salt",
+     "s": 59.702,
+     "e": 60.007
+    },
+    {
+     "w": "and",
+     "s": 60.007,
+     "e": 60.219
+    },
+    {
+     "w": "water",
+     "s": 60.219,
+     "e": 60.571
+    },
+    {
+     "w": "balance",
+     "s": 60.571,
+     "e": 60.971
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humans would need",
+     "s": 55.535,
+     "e": 56.461
+    },
+    {
+     "text": "specialised {GILLS,}",
+     "s": 56.461,
+     "e": 57.364
+    },
+    {
+     "text": "powerful {CIRCULATION,}",
+     "s": 57.364,
+     "e": 58.505
+    },
+    {
+     "text": "and ways to manage",
+     "s": 58.715,
+     "e": 59.702
+    },
+    {
+     "text": "{SALT AND WATER} balance.",
+     "s": 59.702,
+     "e": 60.971
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "In this imaginary future, evolution rebuilt our biology, while we kept our lungs for land.",
+   "start": 61.357,
+   "end": 66.301,
+   "words": [
+    {
+     "w": "In",
+     "s": 61.357,
+     "e": 61.528
+    },
+    {
+     "w": "this",
+     "s": 61.528,
+     "e": 61.749
+    },
+    {
+     "w": "imaginary",
+     "s": 61.749,
+     "e": 62.361
+    },
+    {
+     "w": "future",
+     "s": 62.361,
+     "e": 62.777
+    },
+    {
+     "w": "evolution",
+     "s": 62.867,
+     "e": 63.409
+    },
+    {
+     "w": "rebuilt",
+     "s": 63.409,
+     "e": 63.81
+    },
+    {
+     "w": "our",
+     "s": 63.81,
+     "e": 64.069
+    },
+    {
+     "w": "biology",
+     "s": 64.069,
+     "e": 64.517
+    },
+    {
+     "w": "while",
+     "s": 64.747,
+     "e": 64.969
+    },
+    {
+     "w": "we",
+     "s": 64.969,
+     "e": 65.11
+    },
+    {
+     "w": "kept",
+     "s": 65.11,
+     "e": 65.373
+    },
+    {
+     "w": "our",
+     "s": 65.373,
+     "e": 65.595
+    },
+    {
+     "w": "lungs",
+     "s": 65.595,
+     "e": 65.857
+    },
+    {
+     "w": "for",
+     "s": 65.857,
+     "e": 66.039
+    },
+    {
+     "w": "land",
+     "s": 66.039,
+     "e": 66.301
+    }
+   ],
+   "chunks": [
+    {
+     "text": "In this {IMAGINARY} future,",
+     "s": 61.357,
+     "e": 62.777
+    },
+    {
+     "text": "evolution rebuilt our biology,",
+     "s": 62.867,
+     "e": 64.517
+    },
+    {
+     "text": "while we kept our {LUNGS}",
+     "s": 64.747,
+     "e": 65.857
+    },
+    {
+     "text": "for land.",
+     "s": 65.857,
+     "e": 66.301
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "We might become a species that belongs to two worlds.",
+   "start": 67.166,
+   "end": 70.167,
+   "words": [
+    {
+     "w": "We",
+     "s": 67.166,
+     "e": 67.351
+    },
+    {
+     "w": "might",
+     "s": 67.351,
+     "e": 67.64
+    },
+    {
+     "w": "become",
+     "s": 67.64,
+     "e": 68.035
+    },
+    {
+     "w": "a",
+     "s": 68.035,
+     "e": 68.167
+    },
+    {
+     "w": "species",
+     "s": 68.167,
+     "e": 68.614
+    },
+    {
+     "w": "that",
+     "s": 68.614,
+     "e": 68.851
+    },
+    {
+     "w": "belongs",
+     "s": 68.851,
+     "e": 69.299
+    },
+    {
+     "w": "to",
+     "s": 69.299,
+     "e": 69.483
+    },
+    {
+     "w": "two",
+     "s": 69.483,
+     "e": 69.72
+    },
+    {
+     "w": "worlds",
+     "s": 69.72,
+     "e": 70.167
+    }
+   ],
+   "chunks": [
+    {
+     "text": "We might become a species",
+     "s": 67.166,
+     "e": 68.614
+    },
+    {
+     "text": "that belongs to",
+     "s": 68.614,
+     "e": 69.483
+    },
+    {
+     "text": "{TWO WORLDS.}",
+     "s": 69.483,
+     "e": 70.167
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you trade life on land for the freedom of the ocean?",
+   "start": 70.677,
+   "end": 73.736,
+   "words": [
+    {
+     "w": "But",
+     "s": 70.677,
+     "e": 70.927
+    },
+    {
+     "w": "would",
+     "s": 70.927,
+     "e": 71.13
+    },
+    {
+     "w": "you",
+     "s": 71.13,
+     "e": 71.334
+    },
+    {
+     "w": "trade",
+     "s": 71.334,
+     "e": 71.629
+    },
+    {
+     "w": "life",
+     "s": 71.629,
+     "e": 71.878
+    },
+    {
+     "w": "on",
+     "s": 71.878,
+     "e": 72.082
+    },
+    {
+     "w": "land",
+     "s": 72.082,
+     "e": 72.376
+    },
+    {
+     "w": "for",
+     "s": 72.376,
+     "e": 72.58
+    },
+    {
+     "w": "the",
+     "s": 72.58,
+     "e": 72.739
+    },
+    {
+     "w": "freedom",
+     "s": 72.739,
+     "e": 73.124
+    },
+    {
+     "w": "of",
+     "s": 73.124,
+     "e": 73.283
+    },
+    {
+     "w": "the",
+     "s": 73.283,
+     "e": 73.441
+    },
+    {
+     "w": "ocean",
+     "s": 73.441,
+     "e": 73.736
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you trade",
+     "s": 70.677,
+     "e": 71.629
+    },
+    {
+     "text": "life on {LAND}",
+     "s": 71.629,
+     "e": 72.376
+    },
+    {
+     "text": "for the freedom",
+     "s": 72.376,
+     "e": 73.124
+    },
+    {
+     "text": "of the {OCEAN?}",
+     "s": 73.124,
+     "e": 73.736
+    }
+   ]
+  }
+ ]
+}
