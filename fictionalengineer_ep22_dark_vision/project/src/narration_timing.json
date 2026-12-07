@@ -1,0 +1,1255 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 79.567,
+ "frames": 2388,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.82
+  },
+  "S2": {
+   "start": 8.82,
+   "end": 21.595
+  },
+  "S3": {
+   "start": 21.595,
+   "end": 34.938
+  },
+  "S4": {
+   "start": 34.938,
+   "end": 51.275
+  },
+  "S5": {
+   "start": 51.275,
+   "end": 66.543
+  },
+  "S6": {
+   "start": 66.543,
+   "end": 79.567
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if humans could see perfectly in complete darkness?",
+   "start": 1.2,
+   "end": 4.235,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.471
+    },
+    {
+     "w": "if",
+     "s": 1.471,
+     "e": 1.644
+    },
+    {
+     "w": "humans",
+     "s": 1.644,
+     "e": 2.113
+    },
+    {
+     "w": "could",
+     "s": 2.113,
+     "e": 2.335
+    },
+    {
+     "w": "see",
+     "s": 2.335,
+     "e": 2.557
+    },
+    {
+     "w": "perfectly",
+     "s": 2.557,
+     "e": 3.125
+    },
+    {
+     "w": "in",
+     "s": 3.125,
+     "e": 3.298
+    },
+    {
+     "w": "complete",
+     "s": 3.298,
+     "e": 3.766
+    },
+    {
+     "w": "darkness",
+     "s": 3.766,
+     "e": 4.235
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans could see perfectly",
+     "s": 1.2,
+     "e": 3.125
+    },
+    {
+     "text": "in {COMPLETE DARKNESS?}",
+     "s": 3.125,
+     "e": 4.235
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine switching off every light... and still seeing everything!",
+   "start": 4.818,
+   "end": 8.004,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.818,
+     "e": 5.237
+    },
+    {
+     "w": "switching",
+     "s": 5.237,
+     "e": 5.656
+    },
+    {
+     "w": "off",
+     "s": 5.656,
+     "e": 5.878
+    },
+    {
+     "w": "every",
+     "s": 5.878,
+     "e": 6.247
+    },
+    {
+     "w": "light",
+     "s": 6.247,
+     "e": 6.518
+    },
+    {
+     "w": "and",
+     "s": 6.678,
+     "e": 6.884
+    },
+    {
+     "w": "still",
+     "s": 6.884,
+     "e": 7.181
+    },
+    {
+     "w": "seeing",
+     "s": 7.181,
+     "e": 7.478
+    },
+    {
+     "w": "everything",
+     "s": 7.478,
+     "e": 8.004
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine switching off",
+     "s": 4.818,
+     "e": 5.878
+    },
+    {
+     "text": "{EVERY LIGHT...}",
+     "s": 5.878,
+     "e": 6.518
+    },
+    {
+     "text": "and still seeing {EVERYTHING!}",
+     "s": 6.678,
+     "e": 8.004
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your eyes would work like biological night-vision cameras,",
+   "start": 9.17,
+   "end": 12.365,
+   "words": [
+    {
+     "w": "Your",
+     "s": 9.17,
+     "e": 9.41
+    },
+    {
+     "w": "eyes",
+     "s": 9.41,
+     "e": 9.649
+    },
+    {
+     "w": "would",
+     "s": 9.649,
+     "e": 9.889
+    },
+    {
+     "w": "work",
+     "s": 9.889,
+     "e": 10.235
+    },
+    {
+     "w": "like",
+     "s": 10.235,
+     "e": 10.528
+    },
+    {
+     "w": "biological",
+     "s": 10.528,
+     "e": 11.247
+    },
+    {
+     "w": "night-vision",
+     "s": 11.247,
+     "e": 11.859
+    },
+    {
+     "w": "cameras",
+     "s": 11.859,
+     "e": 12.365
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your eyes would work like",
+     "s": 9.17,
+     "e": 10.528
+    },
+    {
+     "text": "biological {NIGHT-VISION} cameras,",
+     "s": 10.528,
+     "e": 12.365
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "detecting reflected signals and turning pitch-black surroundings into a clear image.",
+   "start": 12.799,
+   "end": 17.287,
+   "words": [
+    {
+     "w": "detecting",
+     "s": 12.799,
+     "e": 13.332
+    },
+    {
+     "w": "reflected",
+     "s": 13.332,
+     "e": 13.915
+    },
+    {
+     "w": "signals",
+     "s": 13.915,
+     "e": 14.397
+    },
+    {
+     "w": "and",
+     "s": 14.397,
+     "e": 14.625
+    },
+    {
+     "w": "turning",
+     "s": 14.625,
+     "e": 15.056
+    },
+    {
+     "w": "pitch-black",
+     "s": 15.056,
+     "e": 15.589
+    },
+    {
+     "w": "surroundings",
+     "s": 15.589,
+     "e": 16.172
+    },
+    {
+     "w": "into",
+     "s": 16.172,
+     "e": 16.501
+    },
+    {
+     "w": "a",
+     "s": 16.501,
+     "e": 16.628
+    },
+    {
+     "w": "clear",
+     "s": 16.628,
+     "e": 16.958
+    },
+    {
+     "w": "image",
+     "s": 16.958,
+     "e": 17.287
+    }
+   ],
+   "chunks": [
+    {
+     "text": "detecting {REFLECTED SIGNALS}",
+     "s": 12.799,
+     "e": 14.397
+    },
+    {
+     "text": "and turning pitch-black surroundings",
+     "s": 14.397,
+     "e": 16.172
+    },
+    {
+     "text": "into a {CLEAR IMAGE.}",
+     "s": 16.172,
+     "e": 17.287
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Where everyone else stumbles, you'd walk straight through.",
+   "start": 18.012,
+   "end": 20.581,
+   "words": [
+    {
+     "w": "Where",
+     "s": 18.012,
+     "e": 18.273
+    },
+    {
+     "w": "everyone",
+     "s": 18.273,
+     "e": 18.725
+    },
+    {
+     "w": "else",
+     "s": 18.725,
+     "e": 18.987
+    },
+    {
+     "w": "stumbles",
+     "s": 18.987,
+     "e": 19.487
+    },
+    {
+     "w": "you'd",
+     "s": 19.487,
+     "e": 19.749
+    },
+    {
+     "w": "walk",
+     "s": 19.749,
+     "e": 20.01
+    },
+    {
+     "w": "straight",
+     "s": 20.01,
+     "e": 20.367
+    },
+    {
+     "w": "through",
+     "s": 20.367,
+     "e": 20.581
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Where everyone else {STUMBLES,}",
+     "s": 18.012,
+     "e": 19.487
+    },
+    {
+     "text": "you'd walk {STRAIGHT THROUGH.}",
+     "s": 19.487,
+     "e": 20.581
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No more stumbling around at night.",
+   "start": 21.945,
+   "end": 23.92,
+   "words": [
+    {
+     "w": "No",
+     "s": 21.945,
+     "e": 22.179
+    },
+    {
+     "w": "more",
+     "s": 22.179,
+     "e": 22.465
+    },
+    {
+     "w": "stumbling",
+     "s": 22.465,
+     "e": 23.062
+    },
+    {
+     "w": "around",
+     "s": 23.062,
+     "e": 23.452
+    },
+    {
+     "w": "at",
+     "s": 23.452,
+     "e": 23.634
+    },
+    {
+     "w": "night",
+     "s": 23.634,
+     "e": 23.92
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No more stumbling",
+     "s": 21.945,
+     "e": 23.062
+    },
+    {
+     "text": "around at {NIGHT.}",
+     "s": 23.062,
+     "e": 23.92
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Exploring dark caves, navigating blackouts, and discovering nocturnal wildlife would become much easier.",
+   "start": 25.647,
+   "end": 31.484,
+   "words": [
+    {
+     "w": "Exploring",
+     "s": 25.647,
+     "e": 26.279
+    },
+    {
+     "w": "dark",
+     "s": 26.279,
+     "e": 26.636
+    },
+    {
+     "w": "caves",
+     "s": 26.636,
+     "e": 26.993
+    },
+    {
+     "w": "navigating",
+     "s": 26.993,
+     "e": 27.68
+    },
+    {
+     "w": "blackouts",
+     "s": 27.68,
+     "e": 28.257
+    },
+    {
+     "w": "and",
+     "s": 28.477,
+     "e": 28.688
+    },
+    {
+     "w": "discovering",
+     "s": 28.688,
+     "e": 29.276
+    },
+    {
+     "w": "nocturnal",
+     "s": 29.276,
+     "e": 29.816
+    },
+    {
+     "w": "wildlife",
+     "s": 29.816,
+     "e": 30.309
+    },
+    {
+     "w": "would",
+     "s": 30.309,
+     "e": 30.521
+    },
+    {
+     "w": "become",
+     "s": 30.521,
+     "e": 30.873
+    },
+    {
+     "w": "much",
+     "s": 30.873,
+     "e": 31.132
+    },
+    {
+     "w": "easier",
+     "s": 31.132,
+     "e": 31.484
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Exploring dark {CAVES,}",
+     "s": 25.647,
+     "e": 26.993
+    },
+    {
+     "text": "navigating {BLACKOUTS,}",
+     "s": 26.993,
+     "e": 28.257
+    },
+    {
+     "text": "and discovering",
+     "s": 28.477,
+     "e": 29.276
+    },
+    {
+     "text": "nocturnal {WILDLIFE}",
+     "s": 29.276,
+     "e": 30.309
+    },
+    {
+     "text": "would become much easier.",
+     "s": 30.309,
+     "e": 31.484
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But how could that work? Normal eyes need light. With zero light, they see nothing.",
+   "start": 35.288,
+   "end": 39.283,
+   "words": [
+    {
+     "w": "But",
+     "s": 35.288,
+     "e": 35.542
+    },
+    {
+     "w": "how",
+     "s": 35.542,
+     "e": 35.75
+    },
+    {
+     "w": "could",
+     "s": 35.75,
+     "e": 35.958
+    },
+    {
+     "w": "that",
+     "s": 35.958,
+     "e": 36.166
+    },
+    {
+     "w": "work",
+     "s": 36.166,
+     "e": 36.467
+    },
+    {
+     "w": "Normal",
+     "s": 36.467,
+     "e": 36.86
+    },
+    {
+     "w": "eyes",
+     "s": 36.86,
+     "e": 37.069
+    },
+    {
+     "w": "need",
+     "s": 37.069,
+     "e": 37.323
+    },
+    {
+     "w": "light",
+     "s": 37.323,
+     "e": 37.578
+    },
+    {
+     "w": "With",
+     "s": 37.748,
+     "e": 37.963
+    },
+    {
+     "w": "zero",
+     "s": 37.963,
+     "e": 38.275
+    },
+    {
+     "w": "light",
+     "s": 38.275,
+     "e": 38.539
+    },
+    {
+     "w": "they",
+     "s": 38.539,
+     "e": 38.707
+    },
+    {
+     "w": "see",
+     "s": 38.707,
+     "e": 38.923
+    },
+    {
+     "w": "nothing",
+     "s": 38.923,
+     "e": 39.283
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But how could that work?",
+     "s": 35.288,
+     "e": 36.467
+    },
+    {
+     "text": "Normal eyes need {LIGHT.}",
+     "s": 36.467,
+     "e": 37.578
+    },
+    {
+     "text": "With zero light,",
+     "s": 37.748,
+     "e": 38.539
+    },
+    {
+     "text": "they see {NOTHING.}",
+     "s": 38.539,
+     "e": 39.283
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So imagine a fictional new sensing system inside your eyes, sending invisible infrared signals outward.",
+   "start": 39.708,
+   "end": 46.054,
+   "words": [
+    {
+     "w": "So",
+     "s": 39.708,
+     "e": 39.95
+    },
+    {
+     "w": "imagine",
+     "s": 39.95,
+     "e": 40.407
+    },
+    {
+     "w": "a",
+     "s": 40.407,
+     "e": 40.541
+    },
+    {
+     "w": "fictional",
+     "s": 40.541,
+     "e": 41.105
+    },
+    {
+     "w": "new",
+     "s": 41.105,
+     "e": 41.347
+    },
+    {
+     "w": "sensing",
+     "s": 41.347,
+     "e": 41.804
+    },
+    {
+     "w": "system",
+     "s": 41.804,
+     "e": 42.261
+    },
+    {
+     "w": "inside",
+     "s": 42.261,
+     "e": 42.664
+    },
+    {
+     "w": "your",
+     "s": 42.664,
+     "e": 42.906
+    },
+    {
+     "w": "eyes",
+     "s": 42.906,
+     "e": 43.148
+    },
+    {
+     "w": "sending",
+     "s": 43.568,
+     "e": 43.995
+    },
+    {
+     "w": "invisible",
+     "s": 43.995,
+     "e": 44.572
+    },
+    {
+     "w": "infrared",
+     "s": 44.572,
+     "e": 45.15
+    },
+    {
+     "w": "signals",
+     "s": 45.15,
+     "e": 45.627
+    },
+    {
+     "w": "outward",
+     "s": 45.627,
+     "e": 46.054
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So imagine a {FICTIONAL}",
+     "s": 39.708,
+     "e": 41.105
+    },
+    {
+     "text": "new sensing system",
+     "s": 41.105,
+     "e": 42.261
+    },
+    {
+     "text": "inside your eyes, sending",
+     "s": 42.261,
+     "e": 43.995
+    },
+    {
+     "text": "invisible {INFRARED} signals outward.",
+     "s": 43.995,
+     "e": 46.054
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Reflections would return, allowing your brain to reconstruct the world around you.",
+   "start": 46.394,
+   "end": 50.68,
+   "words": [
+    {
+     "w": "Reflections",
+     "s": 46.394,
+     "e": 47.051
+    },
+    {
+     "w": "would",
+     "s": 47.051,
+     "e": 47.287
+    },
+    {
+     "w": "return",
+     "s": 47.287,
+     "e": 47.734
+    },
+    {
+     "w": "allowing",
+     "s": 47.944,
+     "e": 48.289
+    },
+    {
+     "w": "your",
+     "s": 48.289,
+     "e": 48.496
+    },
+    {
+     "w": "brain",
+     "s": 48.496,
+     "e": 48.795
+    },
+    {
+     "w": "to",
+     "s": 48.795,
+     "e": 48.956
+    },
+    {
+     "w": "reconstruct",
+     "s": 48.956,
+     "e": 49.622
+    },
+    {
+     "w": "the",
+     "s": 49.622,
+     "e": 49.783
+    },
+    {
+     "w": "world",
+     "s": 49.783,
+     "e": 50.128
+    },
+    {
+     "w": "around",
+     "s": 50.128,
+     "e": 50.473
+    },
+    {
+     "w": "you",
+     "s": 50.473,
+     "e": 50.68
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{REFLECTIONS} would return,",
+     "s": 46.394,
+     "e": 47.734
+    },
+    {
+     "text": "allowing your {BRAIN}",
+     "s": 47.944,
+     "e": 48.795
+    },
+    {
+     "text": "to reconstruct",
+     "s": 48.795,
+     "e": 49.622
+    },
+    {
+     "text": "the world around you.",
+     "s": 49.622,
+     "e": 50.68
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But this wouldn't be X-ray vision.",
+   "start": 51.625,
+   "end": 53.587,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.625,
+     "e": 51.909
+    },
+    {
+     "w": "this",
+     "s": 51.909,
+     "e": 52.142
+    },
+    {
+     "w": "wouldn't",
+     "s": 52.142,
+     "e": 52.581
+    },
+    {
+     "w": "be",
+     "s": 52.581,
+     "e": 52.761
+    },
+    {
+     "w": "X-ray",
+     "s": 52.761,
+     "e": 53.2
+    },
+    {
+     "w": "vision",
+     "s": 53.2,
+     "e": 53.587
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But this wouldn't be",
+     "s": 51.625,
+     "e": 52.761
+    },
+    {
+     "text": "{X-RAY VISION.}",
+     "s": 52.761,
+     "e": 53.587
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Walls would still block your view, and heavy fog, dust, or rain could interfere with the signals.",
+   "start": 54.916,
+   "end": 59.835,
+   "words": [
+    {
+     "w": "Walls",
+     "s": 54.916,
+     "e": 55.203
+    },
+    {
+     "w": "would",
+     "s": 55.203,
+     "e": 55.402
+    },
+    {
+     "w": "still",
+     "s": 55.402,
+     "e": 55.688
+    },
+    {
+     "w": "block",
+     "s": 55.688,
+     "e": 55.975
+    },
+    {
+     "w": "your",
+     "s": 55.975,
+     "e": 56.174
+    },
+    {
+     "w": "view",
+     "s": 56.174,
+     "e": 56.416
+    },
+    {
+     "w": "and",
+     "s": 56.576,
+     "e": 56.825
+    },
+    {
+     "w": "heavy",
+     "s": 56.825,
+     "e": 57.184
+    },
+    {
+     "w": "fog",
+     "s": 57.184,
+     "e": 57.487
+    },
+    {
+     "w": "dust",
+     "s": 57.487,
+     "e": 57.846
+    },
+    {
+     "w": "or",
+     "s": 57.936,
+     "e": 58.093
+    },
+    {
+     "w": "rain",
+     "s": 58.093,
+     "e": 58.338
+    },
+    {
+     "w": "could",
+     "s": 58.338,
+     "e": 58.539
+    },
+    {
+     "w": "interfere",
+     "s": 58.539,
+     "e": 59.053
+    },
+    {
+     "w": "with",
+     "s": 59.053,
+     "e": 59.254
+    },
+    {
+     "w": "the",
+     "s": 59.254,
+     "e": 59.411
+    },
+    {
+     "w": "signals",
+     "s": 59.411,
+     "e": 59.835
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WALLS} would still block your view,",
+     "s": 54.916,
+     "e": 56.416
+    },
+    {
+     "text": "and heavy {FOG,} {DUST,}",
+     "s": 56.576,
+     "e": 57.846
+    },
+    {
+     "text": "or {RAIN}",
+     "s": 57.936,
+     "e": 58.338
+    },
+    {
+     "text": "could interfere with the signals.",
+     "s": 58.338,
+     "e": 59.835
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And the farther away something is, the fainter its echo.",
+   "start": 61.33,
+   "end": 64.217,
+   "words": [
+    {
+     "w": "And",
+     "s": 61.33,
+     "e": 61.558
+    },
+    {
+     "w": "the",
+     "s": 61.558,
+     "e": 61.735
+    },
+    {
+     "w": "farther",
+     "s": 61.735,
+     "e": 62.166
+    },
+    {
+     "w": "away",
+     "s": 62.166,
+     "e": 62.444
+    },
+    {
+     "w": "something",
+     "s": 62.444,
+     "e": 62.926
+    },
+    {
+     "w": "is",
+     "s": 62.926,
+     "e": 63.103
+    },
+    {
+     "w": "the",
+     "s": 63.103,
+     "e": 63.28
+    },
+    {
+     "w": "fainter",
+     "s": 63.28,
+     "e": 63.711
+    },
+    {
+     "w": "its",
+     "s": 63.711,
+     "e": 63.939
+    },
+    {
+     "w": "echo",
+     "s": 63.939,
+     "e": 64.217
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And the farther away",
+     "s": 61.33,
+     "e": 62.444
+    },
+    {
+     "text": "something is,",
+     "s": 62.444,
+     "e": 63.103
+    },
+    {
+     "text": "the {FAINTER} its echo.",
+     "s": 63.103,
+     "e": 64.217
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Darkness would no longer be an obstacle.",
+   "start": 66.893,
+   "end": 69.124,
+   "words": [
+    {
+     "w": "Darkness",
+     "s": 66.893,
+     "e": 67.369
+    },
+    {
+     "w": "would",
+     "s": 67.369,
+     "e": 67.595
+    },
+    {
+     "w": "no",
+     "s": 67.595,
+     "e": 67.821
+    },
+    {
+     "w": "longer",
+     "s": 67.821,
+     "e": 68.247
+    },
+    {
+     "w": "be",
+     "s": 68.247,
+     "e": 68.422
+    },
+    {
+     "w": "an",
+     "s": 68.422,
+     "e": 68.598
+    },
+    {
+     "w": "obstacle",
+     "s": 68.598,
+     "e": 69.124
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Darkness would no longer",
+     "s": 66.893,
+     "e": 68.247
+    },
+    {
+     "text": "be an {OBSTACLE.}",
+     "s": 68.247,
+     "e": 69.124
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But imagine seeing everything, even when the entire world is asleep.",
+   "start": 69.507,
+   "end": 73.224,
+   "words": [
+    {
+     "w": "But",
+     "s": 69.507,
+     "e": 69.766
+    },
+    {
+     "w": "imagine",
+     "s": 69.766,
+     "e": 70.168
+    },
+    {
+     "w": "seeing",
+     "s": 70.168,
+     "e": 70.474
+    },
+    {
+     "w": "everything",
+     "s": 70.474,
+     "e": 71.017
+    },
+    {
+     "w": "even",
+     "s": 71.227,
+     "e": 71.532
+    },
+    {
+     "w": "when",
+     "s": 71.532,
+     "e": 71.791
+    },
+    {
+     "w": "the",
+     "s": 71.791,
+     "e": 71.955
+    },
+    {
+     "w": "entire",
+     "s": 71.955,
+     "e": 72.355
+    },
+    {
+     "w": "world",
+     "s": 72.355,
+     "e": 72.707
+    },
+    {
+     "w": "is",
+     "s": 72.707,
+     "e": 72.872
+    },
+    {
+     "w": "asleep",
+     "s": 72.872,
+     "e": 73.224
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But imagine seeing everything,",
+     "s": 69.507,
+     "e": 71.017
+    },
+    {
+     "text": "even when the entire world",
+     "s": 71.227,
+     "e": 72.707
+    },
+    {
+     "text": "is {ASLEEP.}",
+     "s": 72.707,
+     "e": 73.224
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you want this ability?",
+   "start": 73.649,
+   "end": 75.367,
+   "words": [
+    {
+     "w": "Would",
+     "s": 73.649,
+     "e": 73.911
+    },
+    {
+     "w": "you",
+     "s": 73.911,
+     "e": 74.173
+    },
+    {
+     "w": "want",
+     "s": 74.173,
+     "e": 74.552
+    },
+    {
+     "w": "this",
+     "s": 74.552,
+     "e": 74.814
+    },
+    {
+     "w": "ability",
+     "s": 74.814,
+     "e": 75.367
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would {YOU} want",
+     "s": 73.649,
+     "e": 74.552
+    },
+    {
+     "text": "this {ABILITY?}",
+     "s": 74.552,
+     "e": 75.367
+    }
+   ]
+  }
+ ]
+}
