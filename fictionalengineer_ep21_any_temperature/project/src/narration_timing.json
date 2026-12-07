@@ -1,0 +1,1234 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 80.16,
+ "frames": 2405,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.117
+  },
+  "S2": {
+   "start": 9.117,
+   "end": 21.952
+  },
+  "S3": {
+   "start": 21.952,
+   "end": 36.794
+  },
+  "S4": {
+   "start": 36.794,
+   "end": 51.547
+  },
+  "S5": {
+   "start": 51.547,
+   "end": 67.314
+  },
+  "S6": {
+   "start": 67.314,
+   "end": 80.16
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if humans could survive any temperature?",
+   "start": 1.2,
+   "end": 3.635,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.476
+    },
+    {
+     "w": "if",
+     "s": 1.476,
+     "e": 1.652
+    },
+    {
+     "w": "humans",
+     "s": 1.652,
+     "e": 2.129
+    },
+    {
+     "w": "could",
+     "s": 2.129,
+     "e": 2.355
+    },
+    {
+     "w": "survive",
+     "s": 2.355,
+     "e": 2.782
+    },
+    {
+     "w": "any",
+     "s": 2.782,
+     "e": 3.058
+    },
+    {
+     "w": "temperature",
+     "s": 3.058,
+     "e": 3.635
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans could survive",
+     "s": 1.2,
+     "e": 2.782
+    },
+    {
+     "text": "{ANY TEMPERATURE?}",
+     "s": 2.782,
+     "e": 3.635
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine walking through a freezing blizzard... then straight into the hottest place on Earth!",
+   "start": 4.06,
+   "end": 8.522,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.06,
+     "e": 4.514
+    },
+    {
+     "w": "walking",
+     "s": 4.514,
+     "e": 4.915
+    },
+    {
+     "w": "through",
+     "s": 4.915,
+     "e": 5.155
+    },
+    {
+     "w": "a",
+     "s": 5.155,
+     "e": 5.289
+    },
+    {
+     "w": "freezing",
+     "s": 5.289,
+     "e": 5.743
+    },
+    {
+     "w": "blizzard",
+     "s": 5.743,
+     "e": 6.25
+    },
+    {
+     "w": "then",
+     "s": 6.59,
+     "e": 6.812
+    },
+    {
+     "w": "straight",
+     "s": 6.812,
+     "e": 7.113
+    },
+    {
+     "w": "into",
+     "s": 7.113,
+     "e": 7.375
+    },
+    {
+     "w": "the",
+     "s": 7.375,
+     "e": 7.516
+    },
+    {
+     "w": "hottest",
+     "s": 7.516,
+     "e": 7.858
+    },
+    {
+     "w": "place",
+     "s": 7.858,
+     "e": 8.12
+    },
+    {
+     "w": "on",
+     "s": 8.12,
+     "e": 8.301
+    },
+    {
+     "w": "Earth",
+     "s": 8.301,
+     "e": 8.522
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine walking through",
+     "s": 4.06,
+     "e": 5.155
+    },
+    {
+     "text": "a freezing {BLIZZARD...}",
+     "s": 5.155,
+     "e": 6.25
+    },
+    {
+     "text": "then straight into",
+     "s": 6.59,
+     "e": 7.375
+    },
+    {
+     "text": "the {HOTTEST} place on Earth!",
+     "s": 7.375,
+     "e": 8.522
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No more freezing to death. No more heatstroke.",
+   "start": 9.467,
+   "end": 11.943,
+   "words": [
+    {
+     "w": "No",
+     "s": 9.467,
+     "e": 9.675
+    },
+    {
+     "w": "more",
+     "s": 9.675,
+     "e": 9.929
+    },
+    {
+     "w": "freezing",
+     "s": 9.929,
+     "e": 10.321
+    },
+    {
+     "w": "to",
+     "s": 10.321,
+     "e": 10.483
+    },
+    {
+     "w": "death",
+     "s": 10.483,
+     "e": 10.737
+    },
+    {
+     "w": "No",
+     "s": 10.887,
+     "e": 11.108
+    },
+    {
+     "w": "more",
+     "s": 11.108,
+     "e": 11.378
+    },
+    {
+     "w": "heatstroke",
+     "s": 11.378,
+     "e": 11.943
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No more {FREEZING} to death.",
+     "s": 9.467,
+     "e": 10.737
+    },
+    {
+     "text": "No more {HEATSTROKE.}",
+     "s": 10.887,
+     "e": 11.943
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would stay perfectly functional, even when the environment becomes unbearable.",
+   "start": 13.922,
+   "end": 18.489,
+   "words": [
+    {
+     "w": "Your",
+     "s": 13.922,
+     "e": 14.128
+    },
+    {
+     "w": "body",
+     "s": 14.128,
+     "e": 14.427
+    },
+    {
+     "w": "would",
+     "s": 14.427,
+     "e": 14.633
+    },
+    {
+     "w": "stay",
+     "s": 14.633,
+     "e": 14.886
+    },
+    {
+     "w": "perfectly",
+     "s": 14.886,
+     "e": 15.414
+    },
+    {
+     "w": "functional",
+     "s": 15.414,
+     "e": 15.942
+    },
+    {
+     "w": "even",
+     "s": 16.232,
+     "e": 16.531
+    },
+    {
+     "w": "when",
+     "s": 16.531,
+     "e": 16.785
+    },
+    {
+     "w": "the",
+     "s": 16.785,
+     "e": 16.946
+    },
+    {
+     "w": "environment",
+     "s": 16.946,
+     "e": 17.568
+    },
+    {
+     "w": "becomes",
+     "s": 17.568,
+     "e": 17.959
+    },
+    {
+     "w": "unbearable",
+     "s": 17.959,
+     "e": 18.489
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would stay",
+     "s": 13.922,
+     "e": 14.886
+    },
+    {
+     "text": "perfectly {FUNCTIONAL,}",
+     "s": 14.886,
+     "e": 15.942
+    },
+    {
+     "text": "even when the environment",
+     "s": 16.232,
+     "e": 17.568
+    },
+    {
+     "text": "becomes {UNBEARABLE.}",
+     "s": 17.568,
+     "e": 18.489
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Suddenly, extreme climates become easier to explore.",
+   "start": 22.302,
+   "end": 25.358,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 22.302,
+     "e": 22.816
+    },
+    {
+     "w": "extreme",
+     "s": 22.816,
+     "e": 23.33
+    },
+    {
+     "w": "climates",
+     "s": 23.33,
+     "e": 23.844
+    },
+    {
+     "w": "become",
+     "s": 23.844,
+     "e": 24.249
+    },
+    {
+     "w": "easier",
+     "s": 24.249,
+     "e": 24.655
+    },
+    {
+     "w": "to",
+     "s": 24.655,
+     "e": 24.844
+    },
+    {
+     "w": "explore",
+     "s": 24.844,
+     "e": 25.358
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, {EXTREME CLIMATES}",
+     "s": 22.302,
+     "e": 23.844
+    },
+    {
+     "text": "become easier to explore.",
+     "s": 23.844,
+     "e": 25.358
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Humans could work in places once considered too hot or too cold, opening entirely new possibilities for exploration and construction.",
+   "start": 26.635,
+   "end": 34.241,
+   "words": [
+    {
+     "w": "Humans",
+     "s": 26.635,
+     "e": 27.079
+    },
+    {
+     "w": "could",
+     "s": 27.079,
+     "e": 27.289
+    },
+    {
+     "w": "work",
+     "s": 27.289,
+     "e": 27.592
+    },
+    {
+     "w": "in",
+     "s": 27.592,
+     "e": 27.755
+    },
+    {
+     "w": "places",
+     "s": 27.755,
+     "e": 28.152
+    },
+    {
+     "w": "once",
+     "s": 28.152,
+     "e": 28.455
+    },
+    {
+     "w": "considered",
+     "s": 28.455,
+     "e": 28.992
+    },
+    {
+     "w": "too",
+     "s": 28.992,
+     "e": 29.202
+    },
+    {
+     "w": "hot",
+     "s": 29.202,
+     "e": 29.459
+    },
+    {
+     "w": "or",
+     "s": 29.459,
+     "e": 29.622
+    },
+    {
+     "w": "too",
+     "s": 29.622,
+     "e": 29.832
+    },
+    {
+     "w": "cold",
+     "s": 29.832,
+     "e": 30.135
+    },
+    {
+     "w": "opening",
+     "s": 30.605,
+     "e": 31.017
+    },
+    {
+     "w": "entirely",
+     "s": 31.017,
+     "e": 31.526
+    },
+    {
+     "w": "new",
+     "s": 31.526,
+     "e": 31.744
+    },
+    {
+     "w": "possibilities",
+     "s": 31.744,
+     "e": 32.447
+    },
+    {
+     "w": "for",
+     "s": 32.447,
+     "e": 32.665
+    },
+    {
+     "w": "exploration",
+     "s": 32.665,
+     "e": 33.368
+    },
+    {
+     "w": "and",
+     "s": 33.368,
+     "e": 33.586
+    },
+    {
+     "w": "construction",
+     "s": 33.586,
+     "e": 34.241
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humans could work in places",
+     "s": 26.635,
+     "e": 28.152
+    },
+    {
+     "text": "once considered",
+     "s": 28.152,
+     "e": 28.992
+    },
+    {
+     "text": "too {HOT} or too {COLD,}",
+     "s": 28.992,
+     "e": 30.135
+    },
+    {
+     "text": "opening entirely new possibilities",
+     "s": 30.605,
+     "e": 32.447
+    },
+    {
+     "text": "for {EXPLORATION}",
+     "s": 32.447,
+     "e": 33.368
+    },
+    {
+     "text": "and {CONSTRUCTION.}",
+     "s": 33.368,
+     "e": 34.241
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the strange part.",
+   "start": 37.144,
+   "end": 38.826,
+   "words": [
+    {
+     "w": "But",
+     "s": 37.144,
+     "e": 37.448
+    },
+    {
+     "w": "here's",
+     "s": 37.448,
+     "e": 37.806
+    },
+    {
+     "w": "the",
+     "s": 37.806,
+     "e": 37.999
+    },
+    {
+     "w": "strange",
+     "s": 37.999,
+     "e": 38.467
+    },
+    {
+     "w": "part",
+     "s": 38.467,
+     "e": 38.826
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {STRANGE} part.",
+     "s": 37.144,
+     "e": 38.826
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would need an entirely new way to protect its cells, proteins, and organs from extreme heat and freezing.",
+   "start": 39.741,
+   "end": 45.746,
+   "words": [
+    {
+     "w": "Your",
+     "s": 39.741,
+     "e": 39.941
+    },
+    {
+     "w": "body",
+     "s": 39.941,
+     "e": 40.228
+    },
+    {
+     "w": "would",
+     "s": 40.228,
+     "e": 40.427
+    },
+    {
+     "w": "need",
+     "s": 40.427,
+     "e": 40.671
+    },
+    {
+     "w": "an",
+     "s": 40.671,
+     "e": 40.826
+    },
+    {
+     "w": "entirely",
+     "s": 40.826,
+     "e": 41.291
+    },
+    {
+     "w": "new",
+     "s": 41.291,
+     "e": 41.49
+    },
+    {
+     "w": "way",
+     "s": 41.49,
+     "e": 41.689
+    },
+    {
+     "w": "to",
+     "s": 41.689,
+     "e": 41.844
+    },
+    {
+     "w": "protect",
+     "s": 41.844,
+     "e": 42.264
+    },
+    {
+     "w": "its",
+     "s": 42.264,
+     "e": 42.464
+    },
+    {
+     "w": "cells",
+     "s": 42.464,
+     "e": 42.751
+    },
+    {
+     "w": "proteins",
+     "s": 42.921,
+     "e": 43.541
+    },
+    {
+     "w": "and",
+     "s": 43.631,
+     "e": 43.836
+    },
+    {
+     "w": "organs",
+     "s": 43.836,
+     "e": 44.222
+    },
+    {
+     "w": "from",
+     "s": 44.222,
+     "e": 44.472
+    },
+    {
+     "w": "extreme",
+     "s": 44.472,
+     "e": 44.904
+    },
+    {
+     "w": "heat",
+     "s": 44.904,
+     "e": 45.154
+    },
+    {
+     "w": "and",
+     "s": 45.154,
+     "e": 45.359
+    },
+    {
+     "w": "freezing",
+     "s": 45.359,
+     "e": 45.746
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would need",
+     "s": 39.741,
+     "e": 40.671
+    },
+    {
+     "text": "an entirely new way",
+     "s": 40.671,
+     "e": 41.689
+    },
+    {
+     "text": "to protect its {CELLS,}",
+     "s": 41.689,
+     "e": 42.751
+    },
+    {
+     "text": "{PROTEINS,} and {ORGANS}",
+     "s": 42.921,
+     "e": 44.222
+    },
+    {
+     "text": "from extreme heat and freezing.",
+     "s": 44.222,
+     "e": 45.746
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Real human bodies only work within a narrow temperature range.",
+   "start": 46.57,
+   "end": 50.265,
+   "words": [
+    {
+     "w": "Real",
+     "s": 46.57,
+     "e": 46.913
+    },
+    {
+     "w": "human",
+     "s": 46.913,
+     "e": 47.362
+    },
+    {
+     "w": "bodies",
+     "s": 47.362,
+     "e": 47.757
+    },
+    {
+     "w": "only",
+     "s": 47.757,
+     "e": 48.101
+    },
+    {
+     "w": "work",
+     "s": 48.101,
+     "e": 48.444
+    },
+    {
+     "w": "within",
+     "s": 48.444,
+     "e": 48.84
+    },
+    {
+     "w": "a",
+     "s": 48.84,
+     "e": 48.972
+    },
+    {
+     "w": "narrow",
+     "s": 48.972,
+     "e": 49.315
+    },
+    {
+     "w": "temperature",
+     "s": 49.315,
+     "e": 49.922
+    },
+    {
+     "w": "range",
+     "s": 49.922,
+     "e": 50.265
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Real human bodies only work",
+     "s": 46.57,
+     "e": 48.444
+    },
+    {
+     "text": "within a {NARROW}",
+     "s": 48.444,
+     "e": 49.315
+    },
+    {
+     "text": "temperature range.",
+     "s": 49.315,
+     "e": 50.265
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But surviving temperature doesn't make you invincible.",
+   "start": 51.897,
+   "end": 54.814,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.897,
+     "e": 52.171
+    },
+    {
+     "w": "surviving",
+     "s": 52.171,
+     "e": 52.695
+    },
+    {
+     "w": "temperature",
+     "s": 52.695,
+     "e": 53.268
+    },
+    {
+     "w": "doesn't",
+     "s": 53.268,
+     "e": 53.692
+    },
+    {
+     "w": "make",
+     "s": 53.692,
+     "e": 53.966
+    },
+    {
+     "w": "you",
+     "s": 53.966,
+     "e": 54.191
+    },
+    {
+     "w": "invincible",
+     "s": 54.191,
+     "e": 54.814
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But surviving temperature",
+     "s": 51.897,
+     "e": 53.268
+    },
+    {
+     "text": "doesn't make you {INVINCIBLE.}",
+     "s": 53.268,
+     "e": 54.814
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could still die from dehydration, lack of oxygen, radiation, toxic gases, or a serious injury.",
+   "start": 55.517,
+   "end": 61.464,
+   "words": [
+    {
+     "w": "You",
+     "s": 55.517,
+     "e": 55.726
+    },
+    {
+     "w": "could",
+     "s": 55.726,
+     "e": 55.935
+    },
+    {
+     "w": "still",
+     "s": 55.935,
+     "e": 56.237
+    },
+    {
+     "w": "die",
+     "s": 56.237,
+     "e": 56.445
+    },
+    {
+     "w": "from",
+     "s": 56.445,
+     "e": 56.701
+    },
+    {
+     "w": "dehydration",
+     "s": 56.701,
+     "e": 57.327
+    },
+    {
+     "w": "lack",
+     "s": 57.687,
+     "e": 57.988
+    },
+    {
+     "w": "of",
+     "s": 57.988,
+     "e": 58.18
+    },
+    {
+     "w": "oxygen",
+     "s": 58.18,
+     "e": 58.7
+    },
+    {
+     "w": "radiation",
+     "s": 58.7,
+     "e": 59.329
+    },
+    {
+     "w": "toxic",
+     "s": 59.329,
+     "e": 59.794
+    },
+    {
+     "w": "gases",
+     "s": 59.794,
+     "e": 60.205
+    },
+    {
+     "w": "or",
+     "s": 60.205,
+     "e": 60.396
+    },
+    {
+     "w": "a",
+     "s": 60.396,
+     "e": 60.533
+    },
+    {
+     "w": "serious",
+     "s": 60.533,
+     "e": 60.998
+    },
+    {
+     "w": "injury",
+     "s": 60.998,
+     "e": 61.464
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could still die from",
+     "s": 55.517,
+     "e": 56.701
+    },
+    {
+     "text": "{DEHYDRATION,}",
+     "s": 56.701,
+     "e": 57.327
+    },
+    {
+     "text": "lack of {OXYGEN,}",
+     "s": 57.687,
+     "e": 58.7
+    },
+    {
+     "text": "{RADIATION,} toxic {GASES,}",
+     "s": 58.7,
+     "e": 60.205
+    },
+    {
+     "text": "or a serious {INJURY.}",
+     "s": 60.205,
+     "e": 61.464
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And any temperature has limits. Hot enough, and matter itself falls apart.",
+   "start": 62.255,
+   "end": 66.083,
+   "words": [
+    {
+     "w": "And",
+     "s": 62.255,
+     "e": 62.449
+    },
+    {
+     "w": "any",
+     "s": 62.449,
+     "e": 62.687
+    },
+    {
+     "w": "temperature",
+     "s": 62.687,
+     "e": 63.184
+    },
+    {
+     "w": "has",
+     "s": 63.184,
+     "e": 63.378
+    },
+    {
+     "w": "limits",
+     "s": 63.378,
+     "e": 63.745
+    },
+    {
+     "w": "Hot",
+     "s": 63.895,
+     "e": 64.12
+    },
+    {
+     "w": "enough",
+     "s": 64.12,
+     "e": 64.385
+    },
+    {
+     "w": "and",
+     "s": 64.475,
+     "e": 64.685
+    },
+    {
+     "w": "matter",
+     "s": 64.685,
+     "e": 65.034
+    },
+    {
+     "w": "itself",
+     "s": 65.034,
+     "e": 65.431
+    },
+    {
+     "w": "falls",
+     "s": 65.431,
+     "e": 65.734
+    },
+    {
+     "w": "apart",
+     "s": 65.734,
+     "e": 66.083
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And any temperature",
+     "s": 62.255,
+     "e": 63.184
+    },
+    {
+     "text": "has {LIMITS.}",
+     "s": 63.184,
+     "e": 63.745
+    },
+    {
+     "text": "Hot enough, and matter itself",
+     "s": 63.895,
+     "e": 65.431
+    },
+    {
+     "text": "{FALLS APART.}",
+     "s": 65.431,
+     "e": 66.083
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Humanity would no longer fear extreme heat or cold.",
+   "start": 67.664,
+   "end": 70.71,
+   "words": [
+    {
+     "w": "Humanity",
+     "s": 67.664,
+     "e": 68.253
+    },
+    {
+     "w": "would",
+     "s": 68.253,
+     "e": 68.484
+    },
+    {
+     "w": "no",
+     "s": 68.484,
+     "e": 68.714
+    },
+    {
+     "w": "longer",
+     "s": 68.714,
+     "e": 69.149
+    },
+    {
+     "w": "fear",
+     "s": 69.149,
+     "e": 69.431
+    },
+    {
+     "w": "extreme",
+     "s": 69.431,
+     "e": 69.917
+    },
+    {
+     "w": "heat",
+     "s": 69.917,
+     "e": 70.198
+    },
+    {
+     "w": "or",
+     "s": 70.198,
+     "e": 70.378
+    },
+    {
+     "w": "cold",
+     "s": 70.378,
+     "e": 70.71
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humanity would no longer fear",
+     "s": 67.664,
+     "e": 69.431
+    },
+    {
+     "text": "extreme {HEAT} or {COLD.}",
+     "s": 69.431,
+     "e": 70.71
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you really want this power?",
+   "start": 71.093,
+   "end": 73.12,
+   "words": [
+    {
+     "w": "But",
+     "s": 71.093,
+     "e": 71.375
+    },
+    {
+     "w": "would",
+     "s": 71.375,
+     "e": 71.606
+    },
+    {
+     "w": "you",
+     "s": 71.606,
+     "e": 71.837
+    },
+    {
+     "w": "really",
+     "s": 71.837,
+     "e": 72.222
+    },
+    {
+     "w": "want",
+     "s": 72.222,
+     "e": 72.556
+    },
+    {
+     "w": "this",
+     "s": 72.556,
+     "e": 72.786
+    },
+    {
+     "w": "power",
+     "s": 72.786,
+     "e": 73.12
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you really want",
+     "s": 71.093,
+     "e": 72.556
+    },
+    {
+     "text": "this {POWER?}",
+     "s": 72.556,
+     "e": 73.12
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Which extreme world would you explore first?",
+   "start": 73.545,
+   "end": 75.96,
+   "words": [
+    {
+     "w": "Which",
+     "s": 73.545,
+     "e": 73.819
+    },
+    {
+     "w": "extreme",
+     "s": 73.819,
+     "e": 74.292
+    },
+    {
+     "w": "world",
+     "s": 74.292,
+     "e": 74.665
+    },
+    {
+     "w": "would",
+     "s": 74.665,
+     "e": 74.889
+    },
+    {
+     "w": "you",
+     "s": 74.889,
+     "e": 75.113
+    },
+    {
+     "w": "explore",
+     "s": 75.113,
+     "e": 75.586
+    },
+    {
+     "w": "first",
+     "s": 75.586,
+     "e": 75.96
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Which extreme world",
+     "s": 73.545,
+     "e": 74.665
+    },
+    {
+     "text": "would {YOU} explore first?",
+     "s": 74.665,
+     "e": 75.96
+    }
+   ]
+  }
+ ]
+}
