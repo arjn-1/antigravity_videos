@@ -1,0 +1,1085 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 78.285,
+ "frames": 2349,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.82
+  },
+  "S2": {
+   "start": 8.82,
+   "end": 20.625
+  },
+  "S3": {
+   "start": 20.625,
+   "end": 34.93
+  },
+  "S4": {
+   "start": 34.93,
+   "end": 49.258
+  },
+  "S5": {
+   "start": 49.258,
+   "end": 65.025
+  },
+  "S6": {
+   "start": 65.025,
+   "end": 78.285
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could understand every animal on Earth?",
+   "start": 1.2,
+   "end": 3.94,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.462
+    },
+    {
+     "w": "if",
+     "s": 1.462,
+     "e": 1.629
+    },
+    {
+     "w": "you",
+     "s": 1.629,
+     "e": 1.843
+    },
+    {
+     "w": "could",
+     "s": 1.843,
+     "e": 2.058
+    },
+    {
+     "w": "understand",
+     "s": 2.058,
+     "e": 2.701
+    },
+    {
+     "w": "every",
+     "s": 2.701,
+     "e": 3.058
+    },
+    {
+     "w": "animal",
+     "s": 3.058,
+     "e": 3.463
+    },
+    {
+     "w": "on",
+     "s": 3.463,
+     "e": 3.678
+    },
+    {
+     "w": "Earth",
+     "s": 3.678,
+     "e": 3.94
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could understand",
+     "s": 1.2,
+     "e": 2.701
+    },
+    {
+     "text": "{EVERY ANIMAL} on Earth?",
+     "s": 2.701,
+     "e": 3.94
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine your dog finally telling you what it's really thinking!",
+   "start": 4.684,
+   "end": 7.778,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.684,
+     "e": 5.089
+    },
+    {
+     "w": "your",
+     "s": 5.089,
+     "e": 5.303
+    },
+    {
+     "w": "dog",
+     "s": 5.303,
+     "e": 5.565
+    },
+    {
+     "w": "finally",
+     "s": 5.565,
+     "e": 5.969
+    },
+    {
+     "w": "telling",
+     "s": 5.969,
+     "e": 6.326
+    },
+    {
+     "w": "you",
+     "s": 6.326,
+     "e": 6.541
+    },
+    {
+     "w": "what",
+     "s": 6.541,
+     "e": 6.802
+    },
+    {
+     "w": "it's",
+     "s": 6.802,
+     "e": 7.016
+    },
+    {
+     "w": "really",
+     "s": 7.016,
+     "e": 7.373
+    },
+    {
+     "w": "thinking",
+     "s": 7.373,
+     "e": 7.778
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine your dog finally",
+     "s": 4.684,
+     "e": 5.969
+    },
+    {
+     "text": "telling you what it's",
+     "s": 5.969,
+     "e": 7.016
+    },
+    {
+     "text": "{REALLY} thinking!",
+     "s": 7.016,
+     "e": 7.778
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your dog might warn you about strangers,",
+   "start": 9.17,
+   "end": 11.471,
+   "words": [
+    {
+     "w": "Your",
+     "s": 9.17,
+     "e": 9.403
+    },
+    {
+     "w": "dog",
+     "s": 9.403,
+     "e": 9.687
+    },
+    {
+     "w": "might",
+     "s": 9.687,
+     "e": 9.972
+    },
+    {
+     "w": "warn",
+     "s": 9.972,
+     "e": 10.308
+    },
+    {
+     "w": "you",
+     "s": 10.308,
+     "e": 10.54
+    },
+    {
+     "w": "about",
+     "s": 10.54,
+     "e": 10.877
+    },
+    {
+     "w": "strangers",
+     "s": 10.877,
+     "e": 11.471
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {DOG} might warn you",
+     "s": 9.17,
+     "e": 10.54
+    },
+    {
+     "text": "about {STRANGERS,}",
+     "s": 10.54,
+     "e": 11.471
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "your cat might demand its own space,",
+   "start": 12.511,
+   "end": 14.552,
+   "words": [
+    {
+     "w": "your",
+     "s": 12.511,
+     "e": 12.744
+    },
+    {
+     "w": "cat",
+     "s": 12.744,
+     "e": 13.028
+    },
+    {
+     "w": "might",
+     "s": 13.028,
+     "e": 13.312
+    },
+    {
+     "w": "demand",
+     "s": 13.312,
+     "e": 13.751
+    },
+    {
+     "w": "its",
+     "s": 13.751,
+     "e": 13.984
+    },
+    {
+     "w": "own",
+     "s": 13.984,
+     "e": 14.216
+    },
+    {
+     "w": "space",
+     "s": 14.216,
+     "e": 14.552
+    }
+   ],
+   "chunks": [
+    {
+     "text": "your {CAT} might demand",
+     "s": 12.511,
+     "e": 13.751
+    },
+    {
+     "text": "its own {SPACE,}",
+     "s": 13.751,
+     "e": 14.552
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and your parrot might have a few opinions about you!",
+   "start": 15.592,
+   "end": 18.198,
+   "words": [
+    {
+     "w": "and",
+     "s": 15.592,
+     "e": 15.801
+    },
+    {
+     "w": "your",
+     "s": 15.801,
+     "e": 16.011
+    },
+    {
+     "w": "parrot",
+     "s": 16.011,
+     "e": 16.36
+    },
+    {
+     "w": "might",
+     "s": 16.36,
+     "e": 16.616
+    },
+    {
+     "w": "have",
+     "s": 16.616,
+     "e": 16.825
+    },
+    {
+     "w": "a",
+     "s": 16.825,
+     "e": 16.942
+    },
+    {
+     "w": "few",
+     "s": 16.942,
+     "e": 17.198
+    },
+    {
+     "w": "opinions",
+     "s": 17.198,
+     "e": 17.686
+    },
+    {
+     "w": "about",
+     "s": 17.686,
+     "e": 17.989
+    },
+    {
+     "w": "you",
+     "s": 17.989,
+     "e": 18.198
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and your {PARROT} might have",
+     "s": 15.592,
+     "e": 16.825
+    },
+    {
+     "text": "a few {OPINIONS} about you!",
+     "s": 16.825,
+     "e": 18.198
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Elephants could share messages with their families,",
+   "start": 20.975,
+   "end": 23.566,
+   "words": [
+    {
+     "w": "Elephants",
+     "s": 20.975,
+     "e": 21.536
+    },
+    {
+     "w": "could",
+     "s": 21.536,
+     "e": 21.776
+    },
+    {
+     "w": "share",
+     "s": 21.776,
+     "e": 22.07
+    },
+    {
+     "w": "messages",
+     "s": 22.07,
+     "e": 22.578
+    },
+    {
+     "w": "with",
+     "s": 22.578,
+     "e": 22.818
+    },
+    {
+     "w": "their",
+     "s": 22.818,
+     "e": 23.058
+    },
+    {
+     "w": "families",
+     "s": 23.058,
+     "e": 23.566
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{ELEPHANTS} could share messages",
+     "s": 20.975,
+     "e": 22.578
+    },
+    {
+     "text": "with their families,",
+     "s": 22.578,
+     "e": 23.566
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "wolves could warn each other about danger,",
+   "start": 25.081,
+   "end": 27.291,
+   "words": [
+    {
+     "w": "wolves",
+     "s": 25.081,
+     "e": 25.453
+    },
+    {
+     "w": "could",
+     "s": 25.453,
+     "e": 25.677
+    },
+    {
+     "w": "warn",
+     "s": 25.677,
+     "e": 26.0
+    },
+    {
+     "w": "each",
+     "s": 26.0,
+     "e": 26.223
+    },
+    {
+     "w": "other",
+     "s": 26.223,
+     "e": 26.546
+    },
+    {
+     "w": "about",
+     "s": 26.546,
+     "e": 26.869
+    },
+    {
+     "w": "danger",
+     "s": 26.869,
+     "e": 27.291
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WOLVES} could warn each other",
+     "s": 25.081,
+     "e": 26.546
+    },
+    {
+     "text": "about {DANGER,}",
+     "s": 26.546,
+     "e": 27.291
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and bees could show exactly where food is hiding.",
+   "start": 28.806,
+   "end": 31.395,
+   "words": [
+    {
+     "w": "and",
+     "s": 28.806,
+     "e": 29.033
+    },
+    {
+     "w": "bees",
+     "s": 29.033,
+     "e": 29.309
+    },
+    {
+     "w": "could",
+     "s": 29.309,
+     "e": 29.535
+    },
+    {
+     "w": "show",
+     "s": 29.535,
+     "e": 29.761
+    },
+    {
+     "w": "exactly",
+     "s": 29.761,
+     "e": 30.289
+    },
+    {
+     "w": "where",
+     "s": 30.289,
+     "e": 30.565
+    },
+    {
+     "w": "food",
+     "s": 30.565,
+     "e": 30.842
+    },
+    {
+     "w": "is",
+     "s": 30.842,
+     "e": 31.018
+    },
+    {
+     "w": "hiding",
+     "s": 31.018,
+     "e": 31.395
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and {BEES} could show exactly",
+     "s": 28.806,
+     "e": 30.289
+    },
+    {
+     "text": "where {FOOD} is hiding.",
+     "s": 30.289,
+     "e": 31.395
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And beneath the ocean, dolphins could finally share what their clicks and whistles mean.",
+   "start": 35.28,
+   "end": 39.376,
+   "words": [
+    {
+     "w": "And",
+     "s": 35.28,
+     "e": 35.495
+    },
+    {
+     "w": "beneath",
+     "s": 35.495,
+     "e": 35.853
+    },
+    {
+     "w": "the",
+     "s": 35.853,
+     "e": 36.02
+    },
+    {
+     "w": "ocean",
+     "s": 36.02,
+     "e": 36.33
+    },
+    {
+     "w": "dolphins",
+     "s": 36.42,
+     "e": 36.859
+    },
+    {
+     "w": "could",
+     "s": 36.859,
+     "e": 37.067
+    },
+    {
+     "w": "finally",
+     "s": 37.067,
+     "e": 37.459
+    },
+    {
+     "w": "share",
+     "s": 37.459,
+     "e": 37.713
+    },
+    {
+     "w": "what",
+     "s": 37.713,
+     "e": 37.967
+    },
+    {
+     "w": "their",
+     "s": 37.967,
+     "e": 38.175
+    },
+    {
+     "w": "clicks",
+     "s": 38.175,
+     "e": 38.521
+    },
+    {
+     "w": "and",
+     "s": 38.521,
+     "e": 38.729
+    },
+    {
+     "w": "whistles",
+     "s": 38.729,
+     "e": 39.122
+    },
+    {
+     "w": "mean",
+     "s": 39.122,
+     "e": 39.376
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And beneath the {OCEAN,}",
+     "s": 35.28,
+     "e": 36.33
+    },
+    {
+     "text": "{DOLPHINS} could finally share",
+     "s": 36.42,
+     "e": 37.713
+    },
+    {
+     "text": "what their {CLICKS}",
+     "s": 37.713,
+     "e": 38.521
+    },
+    {
+     "text": "and {WHISTLES} mean.",
+     "s": 38.521,
+     "e": 39.376
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine discovering an entirely different world of communication!",
+   "start": 41.824,
+   "end": 45.449,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 41.824,
+     "e": 42.252
+    },
+    {
+     "w": "discovering",
+     "s": 42.252,
+     "e": 42.881
+    },
+    {
+     "w": "an",
+     "s": 42.881,
+     "e": 43.057
+    },
+    {
+     "w": "entirely",
+     "s": 43.057,
+     "e": 43.586
+    },
+    {
+     "w": "different",
+     "s": 43.586,
+     "e": 44.115
+    },
+    {
+     "w": "world",
+     "s": 44.115,
+     "e": 44.492
+    },
+    {
+     "w": "of",
+     "s": 44.492,
+     "e": 44.668
+    },
+    {
+     "w": "communication",
+     "s": 44.668,
+     "e": 45.449
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine discovering",
+     "s": 41.824,
+     "e": 42.881
+    },
+    {
+     "text": "an entirely {DIFFERENT WORLD}",
+     "s": 42.881,
+     "e": 44.492
+    },
+    {
+     "text": "of communication!",
+     "s": 44.492,
+     "e": 45.449
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the catch.",
+   "start": 49.608,
+   "end": 50.837,
+   "words": [
+    {
+     "w": "But",
+     "s": 49.608,
+     "e": 49.93
+    },
+    {
+     "w": "here's",
+     "s": 49.93,
+     "e": 50.31
+    },
+    {
+     "w": "the",
+     "s": 50.31,
+     "e": 50.515
+    },
+    {
+     "w": "catch",
+     "s": 50.515,
+     "e": 50.837
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {CATCH.}",
+     "s": 49.608,
+     "e": 50.837
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Animals wouldn't suddenly become friendly.",
+   "start": 53.093,
+   "end": 55.455,
+   "words": [
+    {
+     "w": "Animals",
+     "s": 53.093,
+     "e": 53.597
+    },
+    {
+     "w": "wouldn't",
+     "s": 53.597,
+     "e": 54.048
+    },
+    {
+     "w": "suddenly",
+     "s": 54.048,
+     "e": 54.552
+    },
+    {
+     "w": "become",
+     "s": 54.552,
+     "e": 54.951
+    },
+    {
+     "w": "friendly",
+     "s": 54.951,
+     "e": 55.455
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Animals wouldn't suddenly",
+     "s": 53.093,
+     "e": 54.552
+    },
+    {
+     "text": "become {FRIENDLY.}",
+     "s": 54.552,
+     "e": 55.455
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Some would be scared, some territorial, and some would see you as their next meal!",
+   "start": 57.46,
+   "end": 61.517,
+   "words": [
+    {
+     "w": "Some",
+     "s": 57.46,
+     "e": 57.737
+    },
+    {
+     "w": "would",
+     "s": 57.737,
+     "e": 57.965
+    },
+    {
+     "w": "be",
+     "s": 57.965,
+     "e": 58.141
+    },
+    {
+     "w": "scared",
+     "s": 58.141,
+     "e": 58.52
+    },
+    {
+     "w": "some",
+     "s": 58.52,
+     "e": 58.798
+    },
+    {
+     "w": "territorial",
+     "s": 58.798,
+     "e": 59.48
+    },
+    {
+     "w": "and",
+     "s": 59.61,
+     "e": 59.803
+    },
+    {
+     "w": "some",
+     "s": 59.803,
+     "e": 60.038
+    },
+    {
+     "w": "would",
+     "s": 60.038,
+     "e": 60.231
+    },
+    {
+     "w": "see",
+     "s": 60.231,
+     "e": 60.424
+    },
+    {
+     "w": "you",
+     "s": 60.424,
+     "e": 60.617
+    },
+    {
+     "w": "as",
+     "s": 60.617,
+     "e": 60.767
+    },
+    {
+     "w": "their",
+     "s": 60.767,
+     "e": 60.96
+    },
+    {
+     "w": "next",
+     "s": 60.96,
+     "e": 61.281
+    },
+    {
+     "w": "meal",
+     "s": 61.281,
+     "e": 61.517
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Some would be {SCARED,}",
+     "s": 57.46,
+     "e": 58.52
+    },
+    {
+     "text": "some {TERRITORIAL,}",
+     "s": 58.52,
+     "e": 59.48
+    },
+    {
+     "text": "and some would see you",
+     "s": 59.61,
+     "e": 60.617
+    },
+    {
+     "text": "as their {NEXT MEAL!}",
+     "s": 60.617,
+     "e": 61.517
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Suddenly, Earth wouldn't just belong to humans.",
+   "start": 65.375,
+   "end": 67.915,
+   "words": [
+    {
+     "w": "Suddenly",
+     "s": 65.375,
+     "e": 65.853
+    },
+    {
+     "w": "Earth",
+     "s": 65.853,
+     "e": 66.129
+    },
+    {
+     "w": "wouldn't",
+     "s": 66.129,
+     "e": 66.557
+    },
+    {
+     "w": "just",
+     "s": 66.557,
+     "e": 66.884
+    },
+    {
+     "w": "belong",
+     "s": 66.884,
+     "e": 67.261
+    },
+    {
+     "w": "to",
+     "s": 67.261,
+     "e": 67.437
+    },
+    {
+     "w": "humans",
+     "s": 67.437,
+     "e": 67.914
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Suddenly, Earth wouldn't",
+     "s": 65.375,
+     "e": 66.557
+    },
+    {
+     "text": "just belong to {HUMANS.}",
+     "s": 66.557,
+     "e": 67.914
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "We'd finally understand the creatures we've shared this planet with.",
+   "start": 68.255,
+   "end": 71.389,
+   "words": [
+    {
+     "w": "We'd",
+     "s": 68.254,
+     "e": 68.462
+    },
+    {
+     "w": "finally",
+     "s": 68.462,
+     "e": 68.854
+    },
+    {
+     "w": "understand",
+     "s": 68.854,
+     "e": 69.476
+    },
+    {
+     "w": "the",
+     "s": 69.476,
+     "e": 69.637
+    },
+    {
+     "w": "creatures",
+     "s": 69.637,
+     "e": 70.075
+    },
+    {
+     "w": "we've",
+     "s": 70.075,
+     "e": 70.283
+    },
+    {
+     "w": "shared",
+     "s": 70.283,
+     "e": 70.582
+    },
+    {
+     "w": "this",
+     "s": 70.582,
+     "e": 70.79
+    },
+    {
+     "w": "planet",
+     "s": 70.79,
+     "e": 71.182
+    },
+    {
+     "w": "with",
+     "s": 71.182,
+     "e": 71.389
+    }
+   ],
+   "chunks": [
+    {
+     "text": "We'd finally understand",
+     "s": 68.254,
+     "e": 69.476
+    },
+    {
+     "text": "the {CREATURES}",
+     "s": 69.476,
+     "e": 70.075
+    },
+    {
+     "text": "we've shared this {PLANET} with.",
+     "s": 70.075,
+     "e": 71.389
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, which animal would you talk to first?",
+   "start": 71.814,
+   "end": 74.085,
+   "words": [
+    {
+     "w": "So",
+     "s": 71.814,
+     "e": 72.046
+    },
+    {
+     "w": "which",
+     "s": 72.046,
+     "e": 72.33
+    },
+    {
+     "w": "animal",
+     "s": 72.33,
+     "e": 72.769
+    },
+    {
+     "w": "would",
+     "s": 72.769,
+     "e": 73.001
+    },
+    {
+     "w": "you",
+     "s": 73.001,
+     "e": 73.233
+    },
+    {
+     "w": "talk",
+     "s": 73.233,
+     "e": 73.517
+    },
+    {
+     "w": "to",
+     "s": 73.517,
+     "e": 73.698
+    },
+    {
+     "w": "first",
+     "s": 73.698,
+     "e": 74.085
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, which animal",
+     "s": 71.814,
+     "e": 72.769
+    },
+    {
+     "text": "would {YOU} talk to first?",
+     "s": 72.769,
+     "e": 74.085
+    }
+   ]
+  }
+ ]
+}
