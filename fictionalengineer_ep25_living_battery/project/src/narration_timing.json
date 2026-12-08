@@ -1,0 +1,1193 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 79.636,
+ "frames": 2390,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.072
+  },
+  "S2": {
+   "start": 9.072,
+   "end": 21.9
+  },
+  "S3": {
+   "start": 21.9,
+   "end": 35.235
+  },
+  "S4": {
+   "start": 35.235,
+   "end": 51.502
+  },
+  "S5": {
+   "start": 51.502,
+   "end": 67.762
+  },
+  "S6": {
+   "start": 67.762,
+   "end": 79.636
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if your body could generate and store electricity?",
+   "start": 1.2,
+   "end": 4.002,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.455
+    },
+    {
+     "w": "if",
+     "s": 1.455,
+     "e": 1.617
+    },
+    {
+     "w": "your",
+     "s": 1.617,
+     "e": 1.825
+    },
+    {
+     "w": "body",
+     "s": 1.825,
+     "e": 2.126
+    },
+    {
+     "w": "could",
+     "s": 2.126,
+     "e": 2.335
+    },
+    {
+     "w": "generate",
+     "s": 2.335,
+     "e": 2.821
+    },
+    {
+     "w": "and",
+     "s": 2.821,
+     "e": 3.03
+    },
+    {
+     "w": "store",
+     "s": 3.03,
+     "e": 3.331
+    },
+    {
+     "w": "electricity",
+     "s": 3.331,
+     "e": 4.002
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if your body could",
+     "s": 1.2,
+     "e": 2.335
+    },
+    {
+     "text": "generate and store {ELECTRICITY?}",
+     "s": 2.335,
+     "e": 4.002
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine controlling electric sparks... using nothing but your own hands!",
+   "start": 4.427,
+   "end": 8.477,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.427,
+     "e": 4.902
+    },
+    {
+     "w": "controlling",
+     "s": 4.902,
+     "e": 5.545
+    },
+    {
+     "w": "electric",
+     "s": 5.545,
+     "e": 6.132
+    },
+    {
+     "w": "sparks",
+     "s": 6.132,
+     "e": 6.607
+    },
+    {
+     "w": "using",
+     "s": 6.797,
+     "e": 7.138
+    },
+    {
+     "w": "nothing",
+     "s": 7.138,
+     "e": 7.478
+    },
+    {
+     "w": "but",
+     "s": 7.478,
+     "e": 7.728
+    },
+    {
+     "w": "your",
+     "s": 7.728,
+     "e": 7.932
+    },
+    {
+     "w": "own",
+     "s": 7.932,
+     "e": 8.137
+    },
+    {
+     "w": "hands",
+     "s": 8.137,
+     "e": 8.477
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine controlling",
+     "s": 4.427,
+     "e": 5.545
+    },
+    {
+     "text": "{ELECTRIC SPARKS...}",
+     "s": 5.545,
+     "e": 6.607
+    },
+    {
+     "text": "using nothing but",
+     "s": 6.797,
+     "e": 7.728
+    },
+    {
+     "text": "your own {HANDS!}",
+     "s": 7.728,
+     "e": 8.477
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could release controlled electrical pulses, light small devices, and power specially designed emergency equipment.",
+   "start": 9.422,
+   "end": 15.799,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.422,
+     "e": 9.641
+    },
+    {
+     "w": "could",
+     "s": 9.641,
+     "e": 9.859
+    },
+    {
+     "w": "release",
+     "s": 9.859,
+     "e": 10.223
+    },
+    {
+     "w": "controlled",
+     "s": 10.223,
+     "e": 10.733
+    },
+    {
+     "w": "electrical",
+     "s": 10.733,
+     "e": 11.34
+    },
+    {
+     "w": "pulses",
+     "s": 11.34,
+     "e": 11.752
+    },
+    {
+     "w": "light",
+     "s": 12.082,
+     "e": 12.36
+    },
+    {
+     "w": "small",
+     "s": 12.36,
+     "e": 12.689
+    },
+    {
+     "w": "devices",
+     "s": 12.689,
+     "e": 13.17
+    },
+    {
+     "w": "and",
+     "s": 13.17,
+     "e": 13.397
+    },
+    {
+     "w": "power",
+     "s": 13.397,
+     "e": 13.726
+    },
+    {
+     "w": "specially",
+     "s": 13.726,
+     "e": 14.206
+    },
+    {
+     "w": "designed",
+     "s": 14.206,
+     "e": 14.636
+    },
+    {
+     "w": "emergency",
+     "s": 14.636,
+     "e": 15.218
+    },
+    {
+     "w": "equipment",
+     "s": 15.218,
+     "e": 15.799
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could release",
+     "s": 9.422,
+     "e": 10.223
+    },
+    {
+     "text": "controlled electrical {PULSES,}",
+     "s": 10.223,
+     "e": 11.752
+    },
+    {
+     "text": "light small {DEVICES,}",
+     "s": 12.082,
+     "e": 13.17
+    },
+    {
+     "text": "and power specially designed",
+     "s": 13.17,
+     "e": 14.636
+    },
+    {
+     "text": "{EMERGENCY} equipment.",
+     "s": 14.636,
+     "e": 15.799
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would become a living biological battery!",
+   "start": 17.027,
+   "end": 19.989,
+   "words": [
+    {
+     "w": "Your",
+     "s": 17.027,
+     "e": 17.27
+    },
+    {
+     "w": "body",
+     "s": 17.27,
+     "e": 17.62
+    },
+    {
+     "w": "would",
+     "s": 17.62,
+     "e": 17.862
+    },
+    {
+     "w": "become",
+     "s": 17.862,
+     "e": 18.266
+    },
+    {
+     "w": "a",
+     "s": 18.266,
+     "e": 18.401
+    },
+    {
+     "w": "living",
+     "s": 18.401,
+     "e": 18.805
+    },
+    {
+     "w": "biological",
+     "s": 18.805,
+     "e": 19.531
+    },
+    {
+     "w": "battery",
+     "s": 19.531,
+     "e": 19.989
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would become",
+     "s": 17.027,
+     "e": 18.266
+    },
+    {
+     "text": "a living biological {BATTERY!}",
+     "s": 18.266,
+     "e": 19.989
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine never being completely powerless during a blackout.",
+   "start": 22.25,
+   "end": 25.296,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 22.25,
+     "e": 22.661
+    },
+    {
+     "w": "never",
+     "s": 22.661,
+     "e": 23.023
+    },
+    {
+     "w": "being",
+     "s": 23.023,
+     "e": 23.338
+    },
+    {
+     "w": "completely",
+     "s": 23.338,
+     "e": 23.894
+    },
+    {
+     "w": "powerless",
+     "s": 23.894,
+     "e": 24.353
+    },
+    {
+     "w": "during",
+     "s": 24.353,
+     "e": 24.716
+    },
+    {
+     "w": "a",
+     "s": 24.716,
+     "e": 24.836
+    },
+    {
+     "w": "blackout",
+     "s": 24.836,
+     "e": 25.296
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine never being",
+     "s": 22.25,
+     "e": 23.338
+    },
+    {
+     "text": "completely {POWERLESS}",
+     "s": 23.338,
+     "e": 24.353
+    },
+    {
+     "text": "during a blackout.",
+     "s": 24.353,
+     "e": 25.296
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body could provide a little electricity when the world suddenly goes dark.",
+   "start": 27.478,
+   "end": 31.416,
+   "words": [
+    {
+     "w": "Your",
+     "s": 27.478,
+     "e": 27.683
+    },
+    {
+     "w": "body",
+     "s": 27.683,
+     "e": 27.979
+    },
+    {
+     "w": "could",
+     "s": 27.979,
+     "e": 28.184
+    },
+    {
+     "w": "provide",
+     "s": 28.184,
+     "e": 28.571
+    },
+    {
+     "w": "a",
+     "s": 28.571,
+     "e": 28.684
+    },
+    {
+     "w": "little",
+     "s": 28.684,
+     "e": 29.026
+    },
+    {
+     "w": "electricity",
+     "s": 29.026,
+     "e": 29.686
+    },
+    {
+     "w": "when",
+     "s": 29.686,
+     "e": 29.936
+    },
+    {
+     "w": "the",
+     "s": 29.936,
+     "e": 30.096
+    },
+    {
+     "w": "world",
+     "s": 30.096,
+     "e": 30.437
+    },
+    {
+     "w": "suddenly",
+     "s": 30.437,
+     "e": 30.869
+    },
+    {
+     "w": "goes",
+     "s": 30.869,
+     "e": 31.12
+    },
+    {
+     "w": "dark",
+     "s": 31.12,
+     "e": 31.416
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body could provide",
+     "s": 27.478,
+     "e": 28.571
+    },
+    {
+     "text": "a {LITTLE} electricity",
+     "s": 28.571,
+     "e": 29.686
+    },
+    {
+     "text": "when the world",
+     "s": 29.686,
+     "e": 30.437
+    },
+    {
+     "text": "suddenly goes {DARK.}",
+     "s": 30.437,
+     "e": 31.416
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Scientists already know how electric eels do something similar.",
+   "start": 35.585,
+   "end": 38.951,
+   "words": [
+    {
+     "w": "Scientists",
+     "s": 35.585,
+     "e": 36.142
+    },
+    {
+     "w": "already",
+     "s": 36.142,
+     "e": 36.602
+    },
+    {
+     "w": "know",
+     "s": 36.602,
+     "e": 36.82
+    },
+    {
+     "w": "how",
+     "s": 36.82,
+     "e": 37.038
+    },
+    {
+     "w": "electric",
+     "s": 37.038,
+     "e": 37.546
+    },
+    {
+     "w": "eels",
+     "s": 37.546,
+     "e": 37.812
+    },
+    {
+     "w": "do",
+     "s": 37.812,
+     "e": 38.03
+    },
+    {
+     "w": "something",
+     "s": 38.03,
+     "e": 38.49
+    },
+    {
+     "w": "similar",
+     "s": 38.49,
+     "e": 38.951
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Scientists already know",
+     "s": 35.585,
+     "e": 36.82
+    },
+    {
+     "text": "how {ELECTRIC EELS}",
+     "s": 36.82,
+     "e": 37.812
+    },
+    {
+     "text": "do something similar.",
+     "s": 37.812,
+     "e": 38.951
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Specialised cells called electrocytes work together like tiny biological batteries, producing powerful electrical pulses.",
+   "start": 39.331,
+   "end": 46.595,
+   "words": [
+    {
+     "w": "Specialised",
+     "s": 39.331,
+     "e": 39.971
+    },
+    {
+     "w": "cells",
+     "s": 39.971,
+     "e": 40.304
+    },
+    {
+     "w": "called",
+     "s": 40.304,
+     "e": 40.637
+    },
+    {
+     "w": "electrocytes",
+     "s": 40.637,
+     "e": 41.38
+    },
+    {
+     "w": "work",
+     "s": 41.38,
+     "e": 41.712
+    },
+    {
+     "w": "together",
+     "s": 41.712,
+     "e": 42.199
+    },
+    {
+     "w": "like",
+     "s": 42.199,
+     "e": 42.481
+    },
+    {
+     "w": "tiny",
+     "s": 42.481,
+     "e": 42.813
+    },
+    {
+     "w": "biological",
+     "s": 42.813,
+     "e": 43.505
+    },
+    {
+     "w": "batteries",
+     "s": 43.505,
+     "e": 43.991
+    },
+    {
+     "w": "producing",
+     "s": 44.421,
+     "e": 44.978
+    },
+    {
+     "w": "powerful",
+     "s": 44.978,
+     "e": 45.482
+    },
+    {
+     "w": "electrical",
+     "s": 45.482,
+     "e": 46.145
+    },
+    {
+     "w": "pulses",
+     "s": 46.145,
+     "e": 46.595
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Specialised cells called",
+     "s": 39.331,
+     "e": 40.637
+    },
+    {
+     "text": "{ELECTROCYTES}",
+     "s": 40.637,
+     "e": 41.38
+    },
+    {
+     "text": "work together like",
+     "s": 41.38,
+     "e": 42.481
+    },
+    {
+     "text": "tiny biological batteries,",
+     "s": 42.481,
+     "e": 43.991
+    },
+    {
+     "text": "producing powerful",
+     "s": 44.421,
+     "e": 45.482
+    },
+    {
+     "text": "electrical {PULSES.}",
+     "s": 45.482,
+     "e": 46.595
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your nerves already use tiny electrical signals, but nothing this strong.",
+   "start": 47.024,
+   "end": 50.836,
+   "words": [
+    {
+     "w": "Your",
+     "s": 47.024,
+     "e": 47.237
+    },
+    {
+     "w": "nerves",
+     "s": 47.237,
+     "e": 47.592
+    },
+    {
+     "w": "already",
+     "s": 47.592,
+     "e": 48.042
+    },
+    {
+     "w": "use",
+     "s": 48.042,
+     "e": 48.302
+    },
+    {
+     "w": "tiny",
+     "s": 48.302,
+     "e": 48.61
+    },
+    {
+     "w": "electrical",
+     "s": 48.61,
+     "e": 49.202
+    },
+    {
+     "w": "signals",
+     "s": 49.202,
+     "e": 49.652
+    },
+    {
+     "w": "but",
+     "s": 49.652,
+     "e": 49.913
+    },
+    {
+     "w": "nothing",
+     "s": 49.913,
+     "e": 50.268
+    },
+    {
+     "w": "this",
+     "s": 50.268,
+     "e": 50.481
+    },
+    {
+     "w": "strong",
+     "s": 50.481,
+     "e": 50.836
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {NERVES} already use",
+     "s": 47.024,
+     "e": 48.302
+    },
+    {
+     "text": "tiny electrical signals,",
+     "s": 48.302,
+     "e": 49.652
+    },
+    {
+     "text": "but nothing this {STRONG.}",
+     "s": 49.652,
+     "e": 50.836
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there's a catch. Electricity isn't free.",
+   "start": 51.852,
+   "end": 54.314,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.852,
+     "e": 52.143
+    },
+    {
+     "w": "there's",
+     "s": 52.143,
+     "e": 52.435
+    },
+    {
+     "w": "a",
+     "s": 52.435,
+     "e": 52.567
+    },
+    {
+     "w": "catch",
+     "s": 52.567,
+     "e": 52.858
+    },
+    {
+     "w": "Electricity",
+     "s": 52.858,
+     "e": 53.626
+    },
+    {
+     "w": "isn't",
+     "s": 53.626,
+     "e": 54.023
+    },
+    {
+     "w": "free",
+     "s": 54.023,
+     "e": 54.314
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there's a {CATCH.}",
+     "s": 51.852,
+     "e": 52.858
+    },
+    {
+     "text": "Electricity isn't {FREE.}",
+     "s": 52.858,
+     "e": 54.314
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every discharge uses stored energy, and too much could exhaust your body.",
+   "start": 55.739,
+   "end": 59.726,
+   "words": [
+    {
+     "w": "Every",
+     "s": 55.739,
+     "e": 56.119
+    },
+    {
+     "w": "discharge",
+     "s": 56.119,
+     "e": 56.6
+    },
+    {
+     "w": "uses",
+     "s": 56.6,
+     "e": 56.98
+    },
+    {
+     "w": "stored",
+     "s": 56.98,
+     "e": 57.359
+    },
+    {
+     "w": "energy",
+     "s": 57.359,
+     "e": 57.789
+    },
+    {
+     "w": "and",
+     "s": 57.999,
+     "e": 58.201
+    },
+    {
+     "w": "too",
+     "s": 58.201,
+     "e": 58.403
+    },
+    {
+     "w": "much",
+     "s": 58.403,
+     "e": 58.65
+    },
+    {
+     "w": "could",
+     "s": 58.65,
+     "e": 58.851
+    },
+    {
+     "w": "exhaust",
+     "s": 58.851,
+     "e": 59.232
+    },
+    {
+     "w": "your",
+     "s": 59.232,
+     "e": 59.434
+    },
+    {
+     "w": "body",
+     "s": 59.434,
+     "e": 59.726
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every discharge uses",
+     "s": 55.739,
+     "e": 56.98
+    },
+    {
+     "text": "{STORED ENERGY,}",
+     "s": 56.98,
+     "e": 57.789
+    },
+    {
+     "text": "and too much could",
+     "s": 57.999,
+     "e": 58.851
+    },
+    {
+     "text": "{EXHAUST} your body.",
+     "s": 58.851,
+     "e": 59.726
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Wet environments could also make electrical paths unpredictable and dangerous.",
+   "start": 61.151,
+   "end": 65.544,
+   "words": [
+    {
+     "w": "Wet",
+     "s": 61.151,
+     "e": 61.429
+    },
+    {
+     "w": "environments",
+     "s": 61.429,
+     "e": 62.161
+    },
+    {
+     "w": "could",
+     "s": 62.161,
+     "e": 62.388
+    },
+    {
+     "w": "also",
+     "s": 62.388,
+     "e": 62.717
+    },
+    {
+     "w": "make",
+     "s": 62.717,
+     "e": 62.994
+    },
+    {
+     "w": "electrical",
+     "s": 62.994,
+     "e": 63.626
+    },
+    {
+     "w": "paths",
+     "s": 63.626,
+     "e": 63.954
+    },
+    {
+     "w": "unpredictable",
+     "s": 63.954,
+     "e": 64.787
+    },
+    {
+     "w": "and",
+     "s": 64.787,
+     "e": 65.014
+    },
+    {
+     "w": "dangerous",
+     "s": 65.014,
+     "e": 65.544
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{WET} environments could also",
+     "s": 61.151,
+     "e": 62.717
+    },
+    {
+     "text": "make electrical paths",
+     "s": 62.717,
+     "e": 63.954
+    },
+    {
+     "text": "{UNPREDICTABLE}",
+     "s": 63.954,
+     "e": 64.787
+    },
+    {
+     "text": "and {DANGEROUS.}",
+     "s": 64.787,
+     "e": 65.544
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, would you want a body that could store and release electricity?",
+   "start": 68.112,
+   "end": 71.384,
+   "words": [
+    {
+     "w": "So",
+     "s": 68.112,
+     "e": 68.32
+    },
+    {
+     "w": "would",
+     "s": 68.32,
+     "e": 68.527
+    },
+    {
+     "w": "you",
+     "s": 68.527,
+     "e": 68.734
+    },
+    {
+     "w": "want",
+     "s": 68.734,
+     "e": 69.034
+    },
+    {
+     "w": "a",
+     "s": 69.034,
+     "e": 69.149
+    },
+    {
+     "w": "body",
+     "s": 69.149,
+     "e": 69.449
+    },
+    {
+     "w": "that",
+     "s": 69.449,
+     "e": 69.656
+    },
+    {
+     "w": "could",
+     "s": 69.656,
+     "e": 69.863
+    },
+    {
+     "w": "store",
+     "s": 69.863,
+     "e": 70.163
+    },
+    {
+     "w": "and",
+     "s": 70.163,
+     "e": 70.37
+    },
+    {
+     "w": "release",
+     "s": 70.37,
+     "e": 70.716
+    },
+    {
+     "w": "electricity",
+     "s": 70.716,
+     "e": 71.384
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you want a body",
+     "s": 68.112,
+     "e": 69.449
+    },
+    {
+     "text": "that could store and",
+     "s": 69.449,
+     "e": 70.37
+    },
+    {
+     "text": "release {ELECTRICITY?}",
+     "s": 70.37,
+     "e": 71.384
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you use it to power your devices... or would you rather stay human?",
+   "start": 71.766,
+   "end": 75.436,
+   "words": [
+    {
+     "w": "Would",
+     "s": 71.766,
+     "e": 71.97
+    },
+    {
+     "w": "you",
+     "s": 71.97,
+     "e": 72.174
+    },
+    {
+     "w": "use",
+     "s": 72.174,
+     "e": 72.422
+    },
+    {
+     "w": "it",
+     "s": 72.422,
+     "e": 72.581
+    },
+    {
+     "w": "to",
+     "s": 72.581,
+     "e": 72.739
+    },
+    {
+     "w": "power",
+     "s": 72.739,
+     "e": 73.033
+    },
+    {
+     "w": "your",
+     "s": 73.033,
+     "e": 73.237
+    },
+    {
+     "w": "devices",
+     "s": 73.237,
+     "e": 73.666
+    },
+    {
+     "w": "or",
+     "s": 73.776,
+     "e": 73.947
+    },
+    {
+     "w": "would",
+     "s": 73.947,
+     "e": 74.167
+    },
+    {
+     "w": "you",
+     "s": 74.167,
+     "e": 74.386
+    },
+    {
+     "w": "rather",
+     "s": 74.386,
+     "e": 74.752
+    },
+    {
+     "w": "stay",
+     "s": 74.752,
+     "e": 75.021
+    },
+    {
+     "w": "human",
+     "s": 75.021,
+     "e": 75.436
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you use it",
+     "s": 71.766,
+     "e": 72.581
+    },
+    {
+     "text": "to power your {DEVICES...}",
+     "s": 72.581,
+     "e": 73.666
+    },
+    {
+     "text": "or would you rather",
+     "s": 73.776,
+     "e": 74.752
+    },
+    {
+     "text": "stay {HUMAN?}",
+     "s": 74.752,
+     "e": 75.436
+    }
+   ]
+  }
+ ]
+}
