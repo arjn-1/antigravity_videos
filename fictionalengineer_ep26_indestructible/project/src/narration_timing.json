@@ -1,0 +1,1099 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 81.597,
+ "frames": 2448,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 11.053
+  },
+  "S2": {
+   "start": 11.053,
+   "end": 23.283
+  },
+  "S3": {
+   "start": 23.283,
+   "end": 36.611
+  },
+  "S4": {
+   "start": 36.611,
+   "end": 51.938
+  },
+  "S5": {
+   "start": 51.938,
+   "end": 68.698
+  },
+  "S6": {
+   "start": 68.698,
+   "end": 81.597
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if nothing could ever hurt you?",
+   "start": 1.2,
+   "end": 3.207,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.487
+    },
+    {
+     "w": "if",
+     "s": 1.487,
+     "e": 1.669
+    },
+    {
+     "w": "nothing",
+     "s": 1.669,
+     "e": 2.06
+    },
+    {
+     "w": "could",
+     "s": 2.06,
+     "e": 2.295
+    },
+    {
+     "w": "ever",
+     "s": 2.295,
+     "e": 2.633
+    },
+    {
+     "w": "hurt",
+     "s": 2.633,
+     "e": 2.972
+    },
+    {
+     "w": "you",
+     "s": 2.972,
+     "e": 3.207
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if nothing could",
+     "s": 1.2,
+     "e": 2.295
+    },
+    {
+     "text": "ever {HURT} you?",
+     "s": 2.295,
+     "e": 3.207
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Fire, crushing impacts, freezing temperatures... your body would survive them all.",
+   "start": 3.589,
+   "end": 7.86,
+   "words": [
+    {
+     "w": "Fire",
+     "s": 3.589,
+     "e": 3.949
+    },
+    {
+     "w": "crushing",
+     "s": 3.949,
+     "e": 4.419
+    },
+    {
+     "w": "impacts",
+     "s": 4.419,
+     "e": 4.999
+    },
+    {
+     "w": "freezing",
+     "s": 5.089,
+     "e": 5.503
+    },
+    {
+     "w": "temperatures",
+     "s": 5.503,
+     "e": 6.159
+    },
+    {
+     "w": "your",
+     "s": 6.299,
+     "e": 6.506
+    },
+    {
+     "w": "body",
+     "s": 6.506,
+     "e": 6.804
+    },
+    {
+     "w": "would",
+     "s": 6.804,
+     "e": 7.011
+    },
+    {
+     "w": "survive",
+     "s": 7.011,
+     "e": 7.401
+    },
+    {
+     "w": "them",
+     "s": 7.401,
+     "e": 7.653
+    },
+    {
+     "w": "all",
+     "s": 7.653,
+     "e": 7.86
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FIRE,} crushing {IMPACTS,}",
+     "s": 3.589,
+     "e": 4.999
+    },
+    {
+     "text": "{FREEZING} temperatures...",
+     "s": 5.089,
+     "e": 6.159
+    },
+    {
+     "text": "your body would",
+     "s": 6.299,
+     "e": 7.011
+    },
+    {
+     "text": "survive them all.",
+     "s": 7.011,
+     "e": 7.86
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You'd become completely indestructible.",
+   "start": 8.157,
+   "end": 10.458,
+   "words": [
+    {
+     "w": "You'd",
+     "s": 8.157,
+     "e": 8.459
+    },
+    {
+     "w": "become",
+     "s": 8.459,
+     "e": 8.87
+    },
+    {
+     "w": "completely",
+     "s": 8.87,
+     "e": 9.5
+    },
+    {
+     "w": "indestructible",
+     "s": 9.5,
+     "e": 10.458
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You'd become completely",
+     "s": 8.157,
+     "e": 9.5
+    },
+    {
+     "text": "{INDESTRUCTIBLE.}",
+     "s": 9.5,
+     "e": 10.458
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Flames couldn't burn you.",
+   "start": 11.403,
+   "end": 12.982,
+   "words": [
+    {
+     "w": "Flames",
+     "s": 11.403,
+     "e": 11.842
+    },
+    {
+     "w": "couldn't",
+     "s": 11.842,
+     "e": 12.339
+    },
+    {
+     "w": "burn",
+     "s": 12.339,
+     "e": 12.719
+    },
+    {
+     "w": "you",
+     "s": 12.719,
+     "e": 12.982
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Flames couldn't {BURN} you.",
+     "s": 11.403,
+     "e": 12.982
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Extreme cold couldn't freeze you.",
+   "start": 14.684,
+   "end": 16.654,
+   "words": [
+    {
+     "w": "Extreme",
+     "s": 14.684,
+     "e": 15.211
+    },
+    {
+     "w": "cold",
+     "s": 15.211,
+     "e": 15.572
+    },
+    {
+     "w": "couldn't",
+     "s": 15.572,
+     "e": 16.043
+    },
+    {
+     "w": "freeze",
+     "s": 16.043,
+     "e": 16.404
+    },
+    {
+     "w": "you",
+     "s": 16.404,
+     "e": 16.654
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Extreme cold",
+     "s": 14.684,
+     "e": 15.572
+    },
+    {
+     "text": "couldn't {FREEZE} you.",
+     "s": 15.572,
+     "e": 16.654
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even crushing impacts couldn't break a single bone.",
+   "start": 18.355,
+   "end": 21.118,
+   "words": [
+    {
+     "w": "Even",
+     "s": 18.355,
+     "e": 18.67
+    },
+    {
+     "w": "crushing",
+     "s": 18.67,
+     "e": 19.082
+    },
+    {
+     "w": "impacts",
+     "s": 19.082,
+     "e": 19.591
+    },
+    {
+     "w": "couldn't",
+     "s": 19.591,
+     "e": 20.003
+    },
+    {
+     "w": "break",
+     "s": 20.003,
+     "e": 20.318
+    },
+    {
+     "w": "a",
+     "s": 20.318,
+     "e": 20.439
+    },
+    {
+     "w": "single",
+     "s": 20.439,
+     "e": 20.851
+    },
+    {
+     "w": "bone",
+     "s": 20.851,
+     "e": 21.118
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even crushing impacts",
+     "s": 18.355,
+     "e": 19.591
+    },
+    {
+     "text": "couldn't break",
+     "s": 19.591,
+     "e": 20.318
+    },
+    {
+     "text": "a {SINGLE BONE.}",
+     "s": 20.318,
+     "e": 21.118
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Disaster zones, extreme environments, and dangerous exploration would suddenly become easier.",
+   "start": 23.633,
+   "end": 28.767,
+   "words": [
+    {
+     "w": "Disaster",
+     "s": 23.633,
+     "e": 24.175
+    },
+    {
+     "w": "zones",
+     "s": 24.175,
+     "e": 24.511
+    },
+    {
+     "w": "extreme",
+     "s": 24.511,
+     "e": 25.001
+    },
+    {
+     "w": "environments",
+     "s": 25.001,
+     "e": 25.749
+    },
+    {
+     "w": "and",
+     "s": 25.749,
+     "e": 25.981
+    },
+    {
+     "w": "dangerous",
+     "s": 25.981,
+     "e": 26.523
+    },
+    {
+     "w": "exploration",
+     "s": 26.523,
+     "e": 27.271
+    },
+    {
+     "w": "would",
+     "s": 27.271,
+     "e": 27.503
+    },
+    {
+     "w": "suddenly",
+     "s": 27.503,
+     "e": 27.993
+    },
+    {
+     "w": "become",
+     "s": 27.993,
+     "e": 28.38
+    },
+    {
+     "w": "easier",
+     "s": 28.38,
+     "e": 28.767
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{DISASTER ZONES,}",
+     "s": 23.633,
+     "e": 24.511
+    },
+    {
+     "text": "extreme {ENVIRONMENTS,}",
+     "s": 24.511,
+     "e": 25.749
+    },
+    {
+     "text": "and dangerous {EXPLORATION}",
+     "s": 25.749,
+     "e": 27.271
+    },
+    {
+     "text": "would suddenly become easier.",
+     "s": 27.271,
+     "e": 28.767
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Humanity could reach places we once considered impossible.",
+   "start": 30.557,
+   "end": 33.827,
+   "words": [
+    {
+     "w": "Humanity",
+     "s": 30.557,
+     "e": 31.154
+    },
+    {
+     "w": "could",
+     "s": 31.154,
+     "e": 31.388
+    },
+    {
+     "w": "reach",
+     "s": 31.388,
+     "e": 31.673
+    },
+    {
+     "w": "places",
+     "s": 31.673,
+     "e": 32.114
+    },
+    {
+     "w": "we",
+     "s": 32.114,
+     "e": 32.296
+    },
+    {
+     "w": "once",
+     "s": 32.296,
+     "e": 32.633
+    },
+    {
+     "w": "considered",
+     "s": 32.633,
+     "e": 33.23
+    },
+    {
+     "w": "impossible",
+     "s": 33.23,
+     "e": 33.827
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Humanity could reach places",
+     "s": 30.557,
+     "e": 32.114
+    },
+    {
+     "text": "we once considered",
+     "s": 32.114,
+     "e": 33.23
+    },
+    {
+     "text": "{IMPOSSIBLE.}",
+     "s": 33.23,
+     "e": 33.827
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your cells, bones, and organs would need extraordinary protection.",
+   "start": 36.961,
+   "end": 40.433,
+   "words": [
+    {
+     "w": "Your",
+     "s": 36.961,
+     "e": 37.189
+    },
+    {
+     "w": "cells",
+     "s": 37.189,
+     "e": 37.518
+    },
+    {
+     "w": "bones",
+     "s": 37.518,
+     "e": 37.848
+    },
+    {
+     "w": "and",
+     "s": 37.848,
+     "e": 38.076
+    },
+    {
+     "w": "organs",
+     "s": 38.076,
+     "e": 38.507
+    },
+    {
+     "w": "would",
+     "s": 38.507,
+     "e": 38.735
+    },
+    {
+     "w": "need",
+     "s": 38.735,
+     "e": 39.014
+    },
+    {
+     "w": "extraordinary",
+     "s": 39.014,
+     "e": 39.85
+    },
+    {
+     "w": "protection",
+     "s": 39.85,
+     "e": 40.433
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {CELLS,} {BONES,}",
+     "s": 36.961,
+     "e": 37.848
+    },
+    {
+     "text": "and {ORGANS} would need",
+     "s": 37.848,
+     "e": 39.014
+    },
+    {
+     "text": "extraordinary protection.",
+     "s": 39.014,
+     "e": 40.433
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine a biological defence system that prevents external forces from destroying your body.",
+   "start": 42.812,
+   "end": 48.238,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 42.812,
+     "e": 43.257
+    },
+    {
+     "w": "a",
+     "s": 43.257,
+     "e": 43.388
+    },
+    {
+     "w": "biological",
+     "s": 43.388,
+     "e": 44.096
+    },
+    {
+     "w": "defence",
+     "s": 44.096,
+     "e": 44.542
+    },
+    {
+     "w": "system",
+     "s": 44.542,
+     "e": 44.987
+    },
+    {
+     "w": "that",
+     "s": 44.987,
+     "e": 45.223
+    },
+    {
+     "w": "prevents",
+     "s": 45.223,
+     "e": 45.774
+    },
+    {
+     "w": "external",
+     "s": 45.774,
+     "e": 46.377
+    },
+    {
+     "w": "forces",
+     "s": 46.377,
+     "e": 46.822
+    },
+    {
+     "w": "from",
+     "s": 46.822,
+     "e": 47.111
+    },
+    {
+     "w": "destroying",
+     "s": 47.111,
+     "e": 47.661
+    },
+    {
+     "w": "your",
+     "s": 47.661,
+     "e": 47.897
+    },
+    {
+     "w": "body",
+     "s": 47.897,
+     "e": 48.238
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine a biological",
+     "s": 42.812,
+     "e": 44.096
+    },
+    {
+     "text": "{DEFENCE SYSTEM}",
+     "s": 44.096,
+     "e": 44.987
+    },
+    {
+     "text": "that prevents external forces",
+     "s": 44.987,
+     "e": 46.822
+    },
+    {
+     "text": "from destroying your body.",
+     "s": 46.822,
+     "e": 48.238
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the catch. Indestructible doesn't mean unstoppable.",
+   "start": 52.288,
+   "end": 55.699,
+   "words": [
+    {
+     "w": "But",
+     "s": 52.288,
+     "e": 52.571
+    },
+    {
+     "w": "here's",
+     "s": 52.571,
+     "e": 52.906
+    },
+    {
+     "w": "the",
+     "s": 52.906,
+     "e": 53.086
+    },
+    {
+     "w": "catch",
+     "s": 53.086,
+     "e": 53.368
+    },
+    {
+     "w": "Indestructible",
+     "s": 53.508,
+     "e": 54.36
+    },
+    {
+     "w": "doesn't",
+     "s": 54.36,
+     "e": 54.774
+    },
+    {
+     "w": "mean",
+     "s": 54.774,
+     "e": 55.042
+    },
+    {
+     "w": "unstoppable",
+     "s": 55.042,
+     "e": 55.699
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {CATCH.}",
+     "s": 52.288,
+     "e": 53.368
+    },
+    {
+     "text": "Indestructible doesn't mean",
+     "s": 53.508,
+     "e": 55.042
+    },
+    {
+     "text": "{UNSTOPPABLE.}",
+     "s": 55.042,
+     "e": 55.699
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could still be buried, trapped, or thrown around.",
+   "start": 57.524,
+   "end": 60.218,
+   "words": [
+    {
+     "w": "You",
+     "s": 57.524,
+     "e": 57.759
+    },
+    {
+     "w": "could",
+     "s": 57.759,
+     "e": 57.995
+    },
+    {
+     "w": "still",
+     "s": 57.995,
+     "e": 58.335
+    },
+    {
+     "w": "be",
+     "s": 58.335,
+     "e": 58.518
+    },
+    {
+     "w": "buried",
+     "s": 58.518,
+     "e": 58.91
+    },
+    {
+     "w": "trapped",
+     "s": 58.91,
+     "e": 59.302
+    },
+    {
+     "w": "or",
+     "s": 59.302,
+     "e": 59.485
+    },
+    {
+     "w": "thrown",
+     "s": 59.485,
+     "e": 59.825
+    },
+    {
+     "w": "around",
+     "s": 59.825,
+     "e": 60.218
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could still be {BURIED,}",
+     "s": 57.524,
+     "e": 58.91
+    },
+    {
+     "text": "{TRAPPED,} or {THROWN} around.",
+     "s": 58.91,
+     "e": 60.218
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And if you still need oxygen, food, and water, those needs don't disappear.",
+   "start": 62.043,
+   "end": 65.859,
+   "words": [
+    {
+     "w": "And",
+     "s": 62.043,
+     "e": 62.259
+    },
+    {
+     "w": "if",
+     "s": 62.259,
+     "e": 62.427
+    },
+    {
+     "w": "you",
+     "s": 62.427,
+     "e": 62.643
+    },
+    {
+     "w": "still",
+     "s": 62.643,
+     "e": 62.955
+    },
+    {
+     "w": "need",
+     "s": 62.955,
+     "e": 63.219
+    },
+    {
+     "w": "oxygen",
+     "s": 63.219,
+     "e": 63.675
+    },
+    {
+     "w": "food",
+     "s": 63.675,
+     "e": 63.939
+    },
+    {
+     "w": "and",
+     "s": 63.939,
+     "e": 64.155
+    },
+    {
+     "w": "water",
+     "s": 64.155,
+     "e": 64.515
+    },
+    {
+     "w": "those",
+     "s": 64.515,
+     "e": 64.731
+    },
+    {
+     "w": "needs",
+     "s": 64.731,
+     "e": 65.043
+    },
+    {
+     "w": "don't",
+     "s": 65.043,
+     "e": 65.355
+    },
+    {
+     "w": "disappear",
+     "s": 65.355,
+     "e": 65.859
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And if you still need",
+     "s": 62.043,
+     "e": 63.219
+    },
+    {
+     "text": "{OXYGEN,} {FOOD,} and {WATER,}",
+     "s": 63.219,
+     "e": 64.515
+    },
+    {
+     "text": "those needs don't {DISAPPEAR.}",
+     "s": 64.515,
+     "e": 65.859
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could survive things no ordinary human could.",
+   "start": 69.048,
+   "end": 71.914,
+   "words": [
+    {
+     "w": "You",
+     "s": 69.048,
+     "e": 69.292
+    },
+    {
+     "w": "could",
+     "s": 69.292,
+     "e": 69.535
+    },
+    {
+     "w": "survive",
+     "s": 69.535,
+     "e": 69.995
+    },
+    {
+     "w": "things",
+     "s": 69.995,
+     "e": 70.346
+    },
+    {
+     "w": "no",
+     "s": 70.346,
+     "e": 70.589
+    },
+    {
+     "w": "ordinary",
+     "s": 70.589,
+     "e": 71.211
+    },
+    {
+     "w": "human",
+     "s": 71.211,
+     "e": 71.671
+    },
+    {
+     "w": "could",
+     "s": 71.671,
+     "e": 71.914
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could survive things",
+     "s": 69.048,
+     "e": 70.346
+    },
+    {
+     "text": "no {ORDINARY} human could.",
+     "s": 70.346,
+     "e": 71.914
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you choose a body that can never be damaged, knowing the world around you could still trap you?",
+   "start": 72.297,
+   "end": 77.397,
+   "words": [
+    {
+     "w": "But",
+     "s": 72.297,
+     "e": 72.536
+    },
+    {
+     "w": "would",
+     "s": 72.536,
+     "e": 72.731
+    },
+    {
+     "w": "you",
+     "s": 72.731,
+     "e": 72.927
+    },
+    {
+     "w": "choose",
+     "s": 72.927,
+     "e": 73.166
+    },
+    {
+     "w": "a",
+     "s": 73.166,
+     "e": 73.275
+    },
+    {
+     "w": "body",
+     "s": 73.275,
+     "e": 73.557
+    },
+    {
+     "w": "that",
+     "s": 73.557,
+     "e": 73.753
+    },
+    {
+     "w": "can",
+     "s": 73.753,
+     "e": 73.949
+    },
+    {
+     "w": "never",
+     "s": 73.949,
+     "e": 74.275
+    },
+    {
+     "w": "be",
+     "s": 74.275,
+     "e": 74.427
+    },
+    {
+     "w": "damaged",
+     "s": 74.427,
+     "e": 74.797
+    },
+    {
+     "w": "knowing",
+     "s": 75.107,
+     "e": 75.396
+    },
+    {
+     "w": "the",
+     "s": 75.396,
+     "e": 75.551
+    },
+    {
+     "w": "world",
+     "s": 75.551,
+     "e": 75.885
+    },
+    {
+     "w": "around",
+     "s": 75.885,
+     "e": 76.218
+    },
+    {
+     "w": "you",
+     "s": 76.218,
+     "e": 76.418
+    },
+    {
+     "w": "could",
+     "s": 76.418,
+     "e": 76.618
+    },
+    {
+     "w": "still",
+     "s": 76.618,
+     "e": 76.907
+    },
+    {
+     "w": "trap",
+     "s": 76.907,
+     "e": 77.197
+    },
+    {
+     "w": "you",
+     "s": 77.197,
+     "e": 77.397
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you choose a body",
+     "s": 72.297,
+     "e": 73.557
+    },
+    {
+     "text": "that can {NEVER} be damaged,",
+     "s": 73.557,
+     "e": 74.797
+    },
+    {
+     "text": "knowing the world around you",
+     "s": 75.107,
+     "e": 76.418
+    },
+    {
+     "text": "could still {TRAP} you?",
+     "s": 76.418,
+     "e": 77.397
+    }
+   ]
+  }
+ ]
+}
