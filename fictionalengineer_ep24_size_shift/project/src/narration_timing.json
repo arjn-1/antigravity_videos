@@ -1,0 +1,1160 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 78.533,
+ "frames": 2356,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.82
+  },
+  "S2": {
+   "start": 8.82,
+   "end": 21.148
+  },
+  "S3": {
+   "start": 21.148,
+   "end": 34.983
+  },
+  "S4": {
+   "start": 34.983,
+   "end": 48.742
+  },
+  "S5": {
+   "start": 48.742,
+   "end": 66.443
+  },
+  "S6": {
+   "start": 66.443,
+   "end": 78.533
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could control your own size?",
+   "start": 1.2,
+   "end": 3.454,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.495
+    },
+    {
+     "w": "if",
+     "s": 1.495,
+     "e": 1.683
+    },
+    {
+     "w": "you",
+     "s": 1.683,
+     "e": 1.924
+    },
+    {
+     "w": "could",
+     "s": 1.924,
+     "e": 2.166
+    },
+    {
+     "w": "control",
+     "s": 2.166,
+     "e": 2.676
+    },
+    {
+     "w": "your",
+     "s": 2.676,
+     "e": 2.917
+    },
+    {
+     "w": "own",
+     "s": 2.917,
+     "e": 3.158
+    },
+    {
+     "w": "size",
+     "s": 3.158,
+     "e": 3.454
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could control",
+     "s": 1.2,
+     "e": 2.676
+    },
+    {
+     "text": "your own {SIZE?}",
+     "s": 2.676,
+     "e": 3.454
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "One moment you're normal... the next, you're smaller than a coffee mug!",
+   "start": 4.365,
+   "end": 7.543,
+   "words": [
+    {
+     "w": "One",
+     "s": 4.365,
+     "e": 4.681
+    },
+    {
+     "w": "moment",
+     "s": 4.681,
+     "e": 5.169
+    },
+    {
+     "w": "you're",
+     "s": 5.169,
+     "e": 5.427
+    },
+    {
+     "w": "normal",
+     "s": 5.427,
+     "e": 5.915
+    },
+    {
+     "w": "the",
+     "s": 6.075,
+     "e": 6.195
+    },
+    {
+     "w": "next",
+     "s": 6.195,
+     "e": 6.451
+    },
+    {
+     "w": "you're",
+     "s": 6.451,
+     "e": 6.605
+    },
+    {
+     "w": "smaller",
+     "s": 6.605,
+     "e": 6.895
+    },
+    {
+     "w": "than",
+     "s": 6.895,
+     "e": 7.048
+    },
+    {
+     "w": "a",
+     "s": 7.048,
+     "e": 7.134
+    },
+    {
+     "w": "coffee",
+     "s": 7.134,
+     "e": 7.356
+    },
+    {
+     "w": "mug",
+     "s": 7.356,
+     "e": 7.543
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One moment you're {NORMAL...}",
+     "s": 4.365,
+     "e": 5.915
+    },
+    {
+     "text": "the next, you're smaller",
+     "s": 6.075,
+     "e": 6.895
+    },
+    {
+     "text": "than a {COFFEE MUG!}",
+     "s": 6.895,
+     "e": 7.543
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "At just five centimetres tall, your bedroom becomes an enormous world.",
+   "start": 9.17,
+   "end": 12.963,
+   "words": [
+    {
+     "w": "At",
+     "s": 9.17,
+     "e": 9.331
+    },
+    {
+     "w": "just",
+     "s": 9.331,
+     "e": 9.629
+    },
+    {
+     "w": "five",
+     "s": 9.629,
+     "e": 9.882
+    },
+    {
+     "w": "centimetres",
+     "s": 9.882,
+     "e": 10.547
+    },
+    {
+     "w": "tall",
+     "s": 10.547,
+     "e": 10.8
+    },
+    {
+     "w": "your",
+     "s": 10.91,
+     "e": 11.125
+    },
+    {
+     "w": "bedroom",
+     "s": 11.125,
+     "e": 11.578
+    },
+    {
+     "w": "becomes",
+     "s": 11.578,
+     "e": 11.984
+    },
+    {
+     "w": "an",
+     "s": 11.984,
+     "e": 12.151
+    },
+    {
+     "w": "enormous",
+     "s": 12.151,
+     "e": 12.605
+    },
+    {
+     "w": "world",
+     "s": 12.605,
+     "e": 12.963
+    }
+   ],
+   "chunks": [
+    {
+     "text": "At just {FIVE CENTIMETRES} tall,",
+     "s": 9.17,
+     "e": 10.8
+    },
+    {
+     "text": "your bedroom becomes",
+     "s": 10.91,
+     "e": 11.984
+    },
+    {
+     "text": "an {ENORMOUS} world.",
+     "s": 11.984,
+     "e": 12.963
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even your pet dog would look like a giant!",
+   "start": 15.267,
+   "end": 17.564,
+   "words": [
+    {
+     "w": "Even",
+     "s": 15.267,
+     "e": 15.581
+    },
+    {
+     "w": "your",
+     "s": 15.581,
+     "e": 15.799
+    },
+    {
+     "w": "pet",
+     "s": 15.799,
+     "e": 16.065
+    },
+    {
+     "w": "dog",
+     "s": 16.065,
+     "e": 16.331
+    },
+    {
+     "w": "would",
+     "s": 16.331,
+     "e": 16.548
+    },
+    {
+     "w": "look",
+     "s": 16.548,
+     "e": 16.814
+    },
+    {
+     "w": "like",
+     "s": 16.814,
+     "e": 17.08
+    },
+    {
+     "w": "a",
+     "s": 17.08,
+     "e": 17.201
+    },
+    {
+     "w": "giant",
+     "s": 17.201,
+     "e": 17.564
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even your pet dog",
+     "s": 15.267,
+     "e": 16.331
+    },
+    {
+     "text": "would look like a {GIANT!}",
+     "s": 16.331,
+     "e": 17.564
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But what if you went the other way?",
+   "start": 21.498,
+   "end": 23.176,
+   "words": [
+    {
+     "w": "But",
+     "s": 21.498,
+     "e": 21.728
+    },
+    {
+     "w": "what",
+     "s": 21.728,
+     "e": 21.959
+    },
+    {
+     "w": "if",
+     "s": 21.959,
+     "e": 22.106
+    },
+    {
+     "w": "you",
+     "s": 22.106,
+     "e": 22.295
+    },
+    {
+     "w": "went",
+     "s": 22.295,
+     "e": 22.567
+    },
+    {
+     "w": "the",
+     "s": 22.567,
+     "e": 22.714
+    },
+    {
+     "w": "other",
+     "s": 22.714,
+     "e": 22.987
+    },
+    {
+     "w": "way",
+     "s": 22.987,
+     "e": 23.176
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But what if you went",
+     "s": 21.498,
+     "e": 22.567
+    },
+    {
+     "text": "the {OTHER WAY?}",
+     "s": 22.567,
+     "e": 23.176
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Grow to thirty metres, and suddenly buildings look tiny, and the entire city opens up beneath you!",
+   "start": 25.516,
+   "end": 30.888,
+   "words": [
+    {
+     "w": "Grow",
+     "s": 25.516,
+     "e": 25.769
+    },
+    {
+     "w": "to",
+     "s": 25.769,
+     "e": 25.931
+    },
+    {
+     "w": "thirty",
+     "s": 25.931,
+     "e": 26.276
+    },
+    {
+     "w": "metres",
+     "s": 26.276,
+     "e": 26.668
+    },
+    {
+     "w": "and",
+     "s": 26.668,
+     "e": 26.876
+    },
+    {
+     "w": "suddenly",
+     "s": 26.876,
+     "e": 27.314
+    },
+    {
+     "w": "buildings",
+     "s": 27.314,
+     "e": 27.752
+    },
+    {
+     "w": "look",
+     "s": 27.752,
+     "e": 28.006
+    },
+    {
+     "w": "tiny",
+     "s": 28.006,
+     "e": 28.306
+    },
+    {
+     "w": "and",
+     "s": 28.646,
+     "e": 28.86
+    },
+    {
+     "w": "the",
+     "s": 28.86,
+     "e": 29.027
+    },
+    {
+     "w": "entire",
+     "s": 29.027,
+     "e": 29.433
+    },
+    {
+     "w": "city",
+     "s": 29.433,
+     "e": 29.743
+    },
+    {
+     "w": "opens",
+     "s": 29.743,
+     "e": 30.101
+    },
+    {
+     "w": "up",
+     "s": 30.101,
+     "e": 30.316
+    },
+    {
+     "w": "beneath",
+     "s": 30.316,
+     "e": 30.673
+    },
+    {
+     "w": "you",
+     "s": 30.673,
+     "e": 30.888
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Grow to {THIRTY METRES,}",
+     "s": 25.516,
+     "e": 26.668
+    },
+    {
+     "text": "and suddenly buildings",
+     "s": 26.668,
+     "e": 27.752
+    },
+    {
+     "text": "look {TINY,}",
+     "s": 27.752,
+     "e": 28.306
+    },
+    {
+     "text": "and the entire city",
+     "s": 28.646,
+     "e": 29.743
+    },
+    {
+     "text": "opens up beneath you!",
+     "s": 29.743,
+     "e": 30.888
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Need to inspect tiny machines? Shrink.",
+   "start": 35.333,
+   "end": 37.52,
+   "words": [
+    {
+     "w": "Need",
+     "s": 35.332,
+     "e": 35.626
+    },
+    {
+     "w": "to",
+     "s": 35.626,
+     "e": 35.813
+    },
+    {
+     "w": "inspect",
+     "s": 35.813,
+     "e": 36.319
+    },
+    {
+     "w": "tiny",
+     "s": 36.319,
+     "e": 36.666
+    },
+    {
+     "w": "machines",
+     "s": 36.666,
+     "e": 37.12
+    },
+    {
+     "w": "Shrink",
+     "s": 37.12,
+     "e": 37.52
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need to inspect",
+     "s": 35.332,
+     "e": 36.319
+    },
+    {
+     "text": "tiny machines? {SHRINK.}",
+     "s": 36.319,
+     "e": 37.52
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Need to see across a huge landscape? Grow.",
+   "start": 39.415,
+   "end": 41.918,
+   "words": [
+    {
+     "w": "Need",
+     "s": 39.415,
+     "e": 39.656
+    },
+    {
+     "w": "to",
+     "s": 39.656,
+     "e": 39.81
+    },
+    {
+     "w": "see",
+     "s": 39.81,
+     "e": 40.007
+    },
+    {
+     "w": "across",
+     "s": 40.007,
+     "e": 40.336
+    },
+    {
+     "w": "a",
+     "s": 40.336,
+     "e": 40.446
+    },
+    {
+     "w": "huge",
+     "s": 40.446,
+     "e": 40.731
+    },
+    {
+     "w": "landscape",
+     "s": 40.731,
+     "e": 41.235
+    },
+    {
+     "w": "Grow",
+     "s": 41.355,
+     "e": 41.918
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need to see across",
+     "s": 39.415,
+     "e": 40.336
+    },
+    {
+     "text": "a huge landscape? {GROW.}",
+     "s": 40.336,
+     "e": 41.918
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The world would become your playground!",
+   "start": 43.813,
+   "end": 45.794,
+   "words": [
+    {
+     "w": "The",
+     "s": 43.813,
+     "e": 43.991
+    },
+    {
+     "w": "world",
+     "s": 43.991,
+     "e": 44.372
+    },
+    {
+     "w": "would",
+     "s": 44.372,
+     "e": 44.601
+    },
+    {
+     "w": "become",
+     "s": 44.601,
+     "e": 44.982
+    },
+    {
+     "w": "your",
+     "s": 44.982,
+     "e": 45.21
+    },
+    {
+     "w": "playground",
+     "s": 45.21,
+     "e": 45.794
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The world would become",
+     "s": 43.813,
+     "e": 44.982
+    },
+    {
+     "text": "your {PLAYGROUND!}",
+     "s": 44.982,
+     "e": 45.794
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there's a catch.",
+   "start": 49.093,
+   "end": 50.259,
+   "words": [
+    {
+     "w": "But",
+     "s": 49.092,
+     "e": 49.43
+    },
+    {
+     "w": "there's",
+     "s": 49.43,
+     "e": 49.768
+    },
+    {
+     "w": "a",
+     "s": 49.768,
+     "e": 49.921
+    },
+    {
+     "w": "catch",
+     "s": 49.921,
+     "e": 50.259
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there's a {CATCH.}",
+     "s": 49.092,
+     "e": 50.259
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "As you grow, your mass increases faster than your muscles' strength.",
+   "start": 51.208,
+   "end": 54.607,
+   "words": [
+    {
+     "w": "As",
+     "s": 51.208,
+     "e": 51.382
+    },
+    {
+     "w": "you",
+     "s": 51.382,
+     "e": 51.605
+    },
+    {
+     "w": "grow",
+     "s": 51.605,
+     "e": 51.878
+    },
+    {
+     "w": "your",
+     "s": 51.878,
+     "e": 52.101
+    },
+    {
+     "w": "mass",
+     "s": 52.101,
+     "e": 52.374
+    },
+    {
+     "w": "increases",
+     "s": 52.374,
+     "e": 52.895
+    },
+    {
+     "w": "faster",
+     "s": 52.895,
+     "e": 53.317
+    },
+    {
+     "w": "than",
+     "s": 53.317,
+     "e": 53.54
+    },
+    {
+     "w": "your",
+     "s": 53.54,
+     "e": 53.763
+    },
+    {
+     "w": "muscles'",
+     "s": 53.763,
+     "e": 54.185
+    },
+    {
+     "w": "strength",
+     "s": 54.185,
+     "e": 54.607
+    }
+   ],
+   "chunks": [
+    {
+     "text": "As you grow, your {MASS}",
+     "s": 51.208,
+     "e": 52.374
+    },
+    {
+     "text": "increases faster",
+     "s": 52.374,
+     "e": 53.317
+    },
+    {
+     "text": "than your muscles' {STRENGTH.}",
+     "s": 53.317,
+     "e": 54.607
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Ten times taller means a thousand times heavier, but only a hundred times stronger.",
+   "start": 55.451,
+   "end": 60.078,
+   "words": [
+    {
+     "w": "Ten",
+     "s": 55.451,
+     "e": 55.725
+    },
+    {
+     "w": "times",
+     "s": 55.725,
+     "e": 56.048
+    },
+    {
+     "w": "taller",
+     "s": 56.048,
+     "e": 56.422
+    },
+    {
+     "w": "means",
+     "s": 56.422,
+     "e": 56.746
+    },
+    {
+     "w": "a",
+     "s": 56.746,
+     "e": 56.87
+    },
+    {
+     "w": "thousand",
+     "s": 56.87,
+     "e": 57.293
+    },
+    {
+     "w": "times",
+     "s": 57.293,
+     "e": 57.617
+    },
+    {
+     "w": "heavier",
+     "s": 57.617,
+     "e": 58.041
+    },
+    {
+     "w": "but",
+     "s": 58.301,
+     "e": 58.539
+    },
+    {
+     "w": "only",
+     "s": 58.539,
+     "e": 58.821
+    },
+    {
+     "w": "a",
+     "s": 58.821,
+     "e": 58.929
+    },
+    {
+     "w": "hundred",
+     "s": 58.929,
+     "e": 59.341
+    },
+    {
+     "w": "times",
+     "s": 59.341,
+     "e": 59.623
+    },
+    {
+     "w": "stronger",
+     "s": 59.623,
+     "e": 60.078
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Ten times taller means",
+     "s": 55.451,
+     "e": 56.746
+    },
+    {
+     "text": "a {THOUSAND} times heavier,",
+     "s": 56.746,
+     "e": 58.041
+    },
+    {
+     "text": "but only a {HUNDRED}",
+     "s": 58.301,
+     "e": 59.341
+    },
+    {
+     "text": "times stronger.",
+     "s": 59.341,
+     "e": 60.078
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Shrink too much, and wind, water, and heat become very different challenges!",
+   "start": 61.027,
+   "end": 64.966,
+   "words": [
+    {
+     "w": "Shrink",
+     "s": 61.027,
+     "e": 61.392
+    },
+    {
+     "w": "too",
+     "s": 61.392,
+     "e": 61.611
+    },
+    {
+     "w": "much",
+     "s": 61.611,
+     "e": 61.878
+    },
+    {
+     "w": "and",
+     "s": 61.878,
+     "e": 62.097
+    },
+    {
+     "w": "wind",
+     "s": 62.097,
+     "e": 62.413
+    },
+    {
+     "w": "water",
+     "s": 62.413,
+     "e": 62.778
+    },
+    {
+     "w": "and",
+     "s": 62.778,
+     "e": 62.997
+    },
+    {
+     "w": "heat",
+     "s": 62.997,
+     "e": 63.264
+    },
+    {
+     "w": "become",
+     "s": 63.264,
+     "e": 63.629
+    },
+    {
+     "w": "very",
+     "s": 63.629,
+     "e": 63.945
+    },
+    {
+     "w": "different",
+     "s": 63.945,
+     "e": 64.456
+    },
+    {
+     "w": "challenges",
+     "s": 64.456,
+     "e": 64.966
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Shrink too much,",
+     "s": 61.027,
+     "e": 61.878
+    },
+    {
+     "text": "and {WIND,} {WATER,} and {HEAT}",
+     "s": 61.878,
+     "e": 63.264
+    },
+    {
+     "text": "become very different",
+     "s": 63.264,
+     "e": 64.456
+    },
+    {
+     "text": "challenges!",
+     "s": 64.456,
+     "e": 64.966
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, would you rather become tiny enough to explore the smallest spaces...",
+   "start": 66.793,
+   "end": 70.44,
+   "words": [
+    {
+     "w": "So",
+     "s": 66.792,
+     "e": 67.008
+    },
+    {
+     "w": "would",
+     "s": 67.008,
+     "e": 67.224
+    },
+    {
+     "w": "you",
+     "s": 67.224,
+     "e": 67.44
+    },
+    {
+     "w": "rather",
+     "s": 67.44,
+     "e": 67.8
+    },
+    {
+     "w": "become",
+     "s": 67.8,
+     "e": 68.16
+    },
+    {
+     "w": "tiny",
+     "s": 68.16,
+     "e": 68.472
+    },
+    {
+     "w": "enough",
+     "s": 68.472,
+     "e": 68.784
+    },
+    {
+     "w": "to",
+     "s": 68.784,
+     "e": 68.952
+    },
+    {
+     "w": "explore",
+     "s": 68.952,
+     "e": 69.408
+    },
+    {
+     "w": "the",
+     "s": 69.408,
+     "e": 69.576
+    },
+    {
+     "w": "smallest",
+     "s": 69.576,
+     "e": 70.032
+    },
+    {
+     "w": "spaces",
+     "s": 70.032,
+     "e": 70.44
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you rather",
+     "s": 66.792,
+     "e": 67.8
+    },
+    {
+     "text": "become {TINY} enough",
+     "s": 67.8,
+     "e": 68.784
+    },
+    {
+     "text": "to explore the smallest spaces...",
+     "s": 68.784,
+     "e": 70.44
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "or grow into a giant towering over the world?",
+   "start": 70.738,
+   "end": 73.182,
+   "words": [
+    {
+     "w": "or",
+     "s": 70.738,
+     "e": 70.904
+    },
+    {
+     "w": "grow",
+     "s": 70.904,
+     "e": 71.165
+    },
+    {
+     "w": "into",
+     "s": 71.165,
+     "e": 71.473
+    },
+    {
+     "w": "a",
+     "s": 71.473,
+     "e": 71.592
+    },
+    {
+     "w": "giant",
+     "s": 71.592,
+     "e": 71.948
+    },
+    {
+     "w": "towering",
+     "s": 71.948,
+     "e": 72.351
+    },
+    {
+     "w": "over",
+     "s": 72.351,
+     "e": 72.66
+    },
+    {
+     "w": "the",
+     "s": 72.66,
+     "e": 72.826
+    },
+    {
+     "w": "world",
+     "s": 72.826,
+     "e": 73.182
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or grow into a {GIANT}",
+     "s": 70.738,
+     "e": 71.948
+    },
+    {
+     "text": "towering over the world?",
+     "s": 71.948,
+     "e": 73.182
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your choice!",
+   "start": 73.565,
+   "end": 74.333,
+   "words": [
+    {
+     "w": "Your",
+     "s": 73.565,
+     "e": 73.91
+    },
+    {
+     "w": "choice",
+     "s": 73.91,
+     "e": 74.333
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {CHOICE!}",
+     "s": 73.565,
+     "e": 74.333
+    }
+   ]
+  }
+ ]
+}
