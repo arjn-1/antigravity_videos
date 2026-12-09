@@ -1,0 +1,1254 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 79.583,
+ "frames": 2388,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 10.433
+  },
+  "S2": {
+   "start": 10.433,
+   "end": 22.76
+  },
+  "S3": {
+   "start": 22.76,
+   "end": 36.103
+  },
+  "S4": {
+   "start": 36.103,
+   "end": 51.863
+  },
+  "S5": {
+   "start": 51.863,
+   "end": 67.638
+  },
+  "S6": {
+   "start": 67.638,
+   "end": 79.583
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could freeze the entire world... but keep moving?",
+   "start": 1.2,
+   "end": 4.232,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.467
+    },
+    {
+     "w": "if",
+     "s": 1.467,
+     "e": 1.637
+    },
+    {
+     "w": "you",
+     "s": 1.637,
+     "e": 1.855
+    },
+    {
+     "w": "could",
+     "s": 1.855,
+     "e": 2.073
+    },
+    {
+     "w": "freeze",
+     "s": 2.073,
+     "e": 2.389
+    },
+    {
+     "w": "the",
+     "s": 2.389,
+     "e": 2.558
+    },
+    {
+     "w": "entire",
+     "s": 2.558,
+     "e": 2.971
+    },
+    {
+     "w": "world",
+     "s": 2.971,
+     "e": 3.335
+    },
+    {
+     "w": "but",
+     "s": 3.335,
+     "e": 3.601
+    },
+    {
+     "w": "keep",
+     "s": 3.601,
+     "e": 3.868
+    },
+    {
+     "w": "moving",
+     "s": 3.868,
+     "e": 4.232
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could {FREEZE}",
+     "s": 1.2,
+     "e": 2.389
+    },
+    {
+     "text": "the entire world...",
+     "s": 2.389,
+     "e": 3.335
+    },
+    {
+     "text": "but keep {MOVING?}",
+     "s": 3.335,
+     "e": 4.232
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "One second, everything is normal.",
+   "start": 4.657,
+   "end": 6.676,
+   "words": [
+    {
+     "w": "One",
+     "s": 4.657,
+     "e": 4.953
+    },
+    {
+     "w": "second",
+     "s": 4.953,
+     "e": 5.411
+    },
+    {
+     "w": "everything",
+     "s": 5.411,
+     "e": 6.03
+    },
+    {
+     "w": "is",
+     "s": 6.03,
+     "e": 6.218
+    },
+    {
+     "w": "normal",
+     "s": 6.218,
+     "e": 6.676
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One second,",
+     "s": 4.657,
+     "e": 5.411
+    },
+    {
+     "text": "everything is {NORMAL.}",
+     "s": 5.411,
+     "e": 6.676
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The next, you're the only one moving in a frozen world!",
+   "start": 6.931,
+   "end": 9.838,
+   "words": [
+    {
+     "w": "The",
+     "s": 6.931,
+     "e": 7.099
+    },
+    {
+     "w": "next",
+     "s": 7.099,
+     "e": 7.459
+    },
+    {
+     "w": "you're",
+     "s": 7.459,
+     "e": 7.676
+    },
+    {
+     "w": "the",
+     "s": 7.676,
+     "e": 7.844
+    },
+    {
+     "w": "only",
+     "s": 7.844,
+     "e": 8.156
+    },
+    {
+     "w": "one",
+     "s": 8.156,
+     "e": 8.42
+    },
+    {
+     "w": "moving",
+     "s": 8.42,
+     "e": 8.781
+    },
+    {
+     "w": "in",
+     "s": 8.781,
+     "e": 8.949
+    },
+    {
+     "w": "a",
+     "s": 8.949,
+     "e": 9.069
+    },
+    {
+     "w": "frozen",
+     "s": 9.069,
+     "e": 9.477
+    },
+    {
+     "w": "world",
+     "s": 9.477,
+     "e": 9.838
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The next, you're the {ONLY ONE}",
+     "s": 6.931,
+     "e": 8.42
+    },
+    {
+     "text": "moving in a",
+     "s": 8.42,
+     "e": 9.069
+    },
+    {
+     "text": "{FROZEN} world!",
+     "s": 9.069,
+     "e": 9.838
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could walk through frozen rain, explore a motionless city, and examine moments everyone else would miss.",
+   "start": 10.783,
+   "end": 16.283,
+   "words": [
+    {
+     "w": "You",
+     "s": 10.783,
+     "e": 11.002
+    },
+    {
+     "w": "could",
+     "s": 11.002,
+     "e": 11.221
+    },
+    {
+     "w": "walk",
+     "s": 11.221,
+     "e": 11.489
+    },
+    {
+     "w": "through",
+     "s": 11.489,
+     "e": 11.708
+    },
+    {
+     "w": "frozen",
+     "s": 11.708,
+     "e": 12.122
+    },
+    {
+     "w": "rain",
+     "s": 12.122,
+     "e": 12.39
+    },
+    {
+     "w": "explore",
+     "s": 12.39,
+     "e": 12.853
+    },
+    {
+     "w": "a",
+     "s": 12.853,
+     "e": 12.975
+    },
+    {
+     "w": "motionless",
+     "s": 12.975,
+     "e": 13.486
+    },
+    {
+     "w": "city",
+     "s": 13.486,
+     "e": 13.803
+    },
+    {
+     "w": "and",
+     "s": 14.053,
+     "e": 14.26
+    },
+    {
+     "w": "examine",
+     "s": 14.26,
+     "e": 14.696
+    },
+    {
+     "w": "moments",
+     "s": 14.696,
+     "e": 15.133
+    },
+    {
+     "w": "everyone",
+     "s": 15.133,
+     "e": 15.57
+    },
+    {
+     "w": "else",
+     "s": 15.57,
+     "e": 15.823
+    },
+    {
+     "w": "would",
+     "s": 15.823,
+     "e": 16.03
+    },
+    {
+     "w": "miss",
+     "s": 16.03,
+     "e": 16.283
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could walk through",
+     "s": 10.783,
+     "e": 11.708
+    },
+    {
+     "text": "{FROZEN RAIN,}",
+     "s": 11.708,
+     "e": 12.39
+    },
+    {
+     "text": "explore a {MOTIONLESS} city,",
+     "s": 12.39,
+     "e": 13.803
+    },
+    {
+     "text": "and examine moments",
+     "s": 14.053,
+     "e": 15.133
+    },
+    {
+     "text": "everyone else would {MISS.}",
+     "s": 15.133,
+     "e": 16.283
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "One second could become hours of your own private time.",
+   "start": 17.701,
+   "end": 20.554,
+   "words": [
+    {
+     "w": "One",
+     "s": 17.701,
+     "e": 17.967
+    },
+    {
+     "w": "second",
+     "s": 17.967,
+     "e": 18.378
+    },
+    {
+     "w": "could",
+     "s": 18.378,
+     "e": 18.596
+    },
+    {
+     "w": "become",
+     "s": 18.596,
+     "e": 18.958
+    },
+    {
+     "w": "hours",
+     "s": 18.958,
+     "e": 19.273
+    },
+    {
+     "w": "of",
+     "s": 19.273,
+     "e": 19.442
+    },
+    {
+     "w": "your",
+     "s": 19.442,
+     "e": 19.659
+    },
+    {
+     "w": "own",
+     "s": 19.659,
+     "e": 19.877
+    },
+    {
+     "w": "private",
+     "s": 19.877,
+     "e": 20.288
+    },
+    {
+     "w": "time",
+     "s": 20.288,
+     "e": 20.554
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One second could become",
+     "s": 17.701,
+     "e": 18.958
+    },
+    {
+     "text": "{HOURS}",
+     "s": 18.958,
+     "e": 19.273
+    },
+    {
+     "text": "of your own private time.",
+     "s": 19.273,
+     "e": 20.554
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine escaping dangerous moments, thinking without interruption,",
+   "start": 23.11,
+   "end": 26.621,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 23.11,
+     "e": 23.58
+    },
+    {
+     "w": "escaping",
+     "s": 23.58,
+     "e": 24.105
+    },
+    {
+     "w": "dangerous",
+     "s": 24.105,
+     "e": 24.685
+    },
+    {
+     "w": "moments",
+     "s": 24.685,
+     "e": 25.21
+    },
+    {
+     "w": "thinking",
+     "s": 25.37,
+     "e": 25.731
+    },
+    {
+     "w": "without",
+     "s": 25.731,
+     "e": 26.049
+    },
+    {
+     "w": "interruption",
+     "s": 26.049,
+     "e": 26.621
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine escaping",
+     "s": 23.11,
+     "e": 24.105
+    },
+    {
+     "text": "{DANGEROUS} moments,",
+     "s": 24.105,
+     "e": 25.21
+    },
+    {
+     "text": "thinking without {INTERRUPTION,}",
+     "s": 25.37,
+     "e": 26.621
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "or taking an entire hour to make a decision while only a second passes for everyone else.",
+   "start": 28.141,
+   "end": 33.063,
+   "words": [
+    {
+     "w": "or",
+     "s": 28.141,
+     "e": 28.314
+    },
+    {
+     "w": "taking",
+     "s": 28.314,
+     "e": 28.685
+    },
+    {
+     "w": "an",
+     "s": 28.685,
+     "e": 28.858
+    },
+    {
+     "w": "entire",
+     "s": 28.858,
+     "e": 29.279
+    },
+    {
+     "w": "hour",
+     "s": 29.279,
+     "e": 29.551
+    },
+    {
+     "w": "to",
+     "s": 29.551,
+     "e": 29.724
+    },
+    {
+     "w": "make",
+     "s": 29.724,
+     "e": 29.996
+    },
+    {
+     "w": "a",
+     "s": 29.996,
+     "e": 30.12
+    },
+    {
+     "w": "decision",
+     "s": 30.12,
+     "e": 30.59
+    },
+    {
+     "w": "while",
+     "s": 30.59,
+     "e": 30.862
+    },
+    {
+     "w": "only",
+     "s": 30.862,
+     "e": 31.183
+    },
+    {
+     "w": "a",
+     "s": 31.183,
+     "e": 31.307
+    },
+    {
+     "w": "second",
+     "s": 31.307,
+     "e": 31.727
+    },
+    {
+     "w": "passes",
+     "s": 31.727,
+     "e": 32.098
+    },
+    {
+     "w": "for",
+     "s": 32.098,
+     "e": 32.321
+    },
+    {
+     "w": "everyone",
+     "s": 32.321,
+     "e": 32.791
+    },
+    {
+     "w": "else",
+     "s": 32.791,
+     "e": 33.063
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or taking an entire {HOUR}",
+     "s": 28.141,
+     "e": 29.551
+    },
+    {
+     "text": "to make a decision",
+     "s": 29.551,
+     "e": 30.59
+    },
+    {
+     "text": "while only a {SECOND}",
+     "s": 30.59,
+     "e": 31.727
+    },
+    {
+     "text": "passes for everyone else.",
+     "s": 31.727,
+     "e": 33.063
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there's a scientific problem.",
+   "start": 36.453,
+   "end": 38.445,
+   "words": [
+    {
+     "w": "But",
+     "s": 36.453,
+     "e": 36.761
+    },
+    {
+     "w": "there's",
+     "s": 36.761,
+     "e": 37.07
+    },
+    {
+     "w": "a",
+     "s": 37.07,
+     "e": 37.21
+    },
+    {
+     "w": "scientific",
+     "s": 37.21,
+     "e": 37.912
+    },
+    {
+     "w": "problem",
+     "s": 37.912,
+     "e": 38.445
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there's a",
+     "s": 36.453,
+     "e": 37.21
+    },
+    {
+     "text": "scientific {PROBLEM.}",
+     "s": 37.21,
+     "e": 38.445
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "If absolutely everything stopped, even light and air would stop moving. You couldn't see or breathe.",
+   "start": 39.723,
+   "end": 45.027,
+   "words": [
+    {
+     "w": "If",
+     "s": 39.723,
+     "e": 39.89
+    },
+    {
+     "w": "absolutely",
+     "s": 39.89,
+     "e": 40.486
+    },
+    {
+     "w": "everything",
+     "s": 40.486,
+     "e": 41.035
+    },
+    {
+     "w": "stopped",
+     "s": 41.035,
+     "e": 41.393
+    },
+    {
+     "w": "even",
+     "s": 41.483,
+     "e": 41.782
+    },
+    {
+     "w": "light",
+     "s": 41.782,
+     "e": 42.036
+    },
+    {
+     "w": "and",
+     "s": 42.036,
+     "e": 42.243
+    },
+    {
+     "w": "air",
+     "s": 42.243,
+     "e": 42.45
+    },
+    {
+     "w": "would",
+     "s": 42.45,
+     "e": 42.658
+    },
+    {
+     "w": "stop",
+     "s": 42.658,
+     "e": 42.957
+    },
+    {
+     "w": "moving",
+     "s": 42.957,
+     "e": 43.303
+    },
+    {
+     "w": "You",
+     "s": 43.703,
+     "e": 43.919
+    },
+    {
+     "w": "couldn't",
+     "s": 43.919,
+     "e": 44.329
+    },
+    {
+     "w": "see",
+     "s": 44.329,
+     "e": 44.545
+    },
+    {
+     "w": "or",
+     "s": 44.545,
+     "e": 44.714
+    },
+    {
+     "w": "breathe",
+     "s": 44.714,
+     "e": 45.027
+    }
+   ],
+   "chunks": [
+    {
+     "text": "If absolutely everything stopped,",
+     "s": 39.723,
+     "e": 41.393
+    },
+    {
+     "text": "even {LIGHT} and {AIR}",
+     "s": 41.483,
+     "e": 42.45
+    },
+    {
+     "text": "would stop moving.",
+     "s": 42.45,
+     "e": 43.303
+    },
+    {
+     "text": "You couldn't {SEE} or {BREATHE.}",
+     "s": 43.703,
+     "e": 45.027
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your power would need a special field that keeps your surroundings working.",
+   "start": 46.305,
+   "end": 49.874,
+   "words": [
+    {
+     "w": "Your",
+     "s": 46.305,
+     "e": 46.522
+    },
+    {
+     "w": "power",
+     "s": 46.522,
+     "e": 46.835
+    },
+    {
+     "w": "would",
+     "s": 46.835,
+     "e": 47.052
+    },
+    {
+     "w": "need",
+     "s": 47.052,
+     "e": 47.318
+    },
+    {
+     "w": "a",
+     "s": 47.318,
+     "e": 47.438
+    },
+    {
+     "w": "special",
+     "s": 47.438,
+     "e": 47.848
+    },
+    {
+     "w": "field",
+     "s": 47.848,
+     "e": 48.162
+    },
+    {
+     "w": "that",
+     "s": 48.162,
+     "e": 48.379
+    },
+    {
+     "w": "keeps",
+     "s": 48.379,
+     "e": 48.693
+    },
+    {
+     "w": "your",
+     "s": 48.693,
+     "e": 48.91
+    },
+    {
+     "w": "surroundings",
+     "s": 48.91,
+     "e": 49.464
+    },
+    {
+     "w": "working",
+     "s": 49.464,
+     "e": 49.874
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your power would need",
+     "s": 46.305,
+     "e": 47.318
+    },
+    {
+     "text": "a special {FIELD}",
+     "s": 47.318,
+     "e": 48.162
+    },
+    {
+     "text": "that keeps your surroundings",
+     "s": 48.162,
+     "e": 49.464
+    },
+    {
+     "text": "working.",
+     "s": 49.464,
+     "e": 49.874
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the catch. Nobody can hear you.",
+   "start": 52.213,
+   "end": 54.584,
+   "words": [
+    {
+     "w": "But",
+     "s": 52.213,
+     "e": 52.502
+    },
+    {
+     "w": "here's",
+     "s": 52.502,
+     "e": 52.845
+    },
+    {
+     "w": "the",
+     "s": 52.845,
+     "e": 53.029
+    },
+    {
+     "w": "catch",
+     "s": 53.029,
+     "e": 53.319
+    },
+    {
+     "w": "Nobody",
+     "s": 53.319,
+     "e": 53.82
+    },
+    {
+     "w": "can",
+     "s": 53.82,
+     "e": 54.057
+    },
+    {
+     "w": "hear",
+     "s": 54.057,
+     "e": 54.347
+    },
+    {
+     "w": "you",
+     "s": 54.347,
+     "e": 54.584
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {CATCH.}",
+     "s": 52.213,
+     "e": 53.319
+    },
+    {
+     "text": "Nobody can {HEAR} you.",
+     "s": 53.319,
+     "e": 54.584
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You cannot simply move massive objects,",
+   "start": 56.603,
+   "end": 58.959,
+   "words": [
+    {
+     "w": "You",
+     "s": 56.603,
+     "e": 56.849
+    },
+    {
+     "w": "cannot",
+     "s": 56.849,
+     "e": 57.26
+    },
+    {
+     "w": "simply",
+     "s": 57.26,
+     "e": 57.726
+    },
+    {
+     "w": "move",
+     "s": 57.726,
+     "e": 58.027
+    },
+    {
+     "w": "massive",
+     "s": 58.027,
+     "e": 58.438
+    },
+    {
+     "w": "objects",
+     "s": 58.438,
+     "e": 58.959
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You cannot simply move",
+     "s": 56.603,
+     "e": 58.027
+    },
+    {
+     "text": "{MASSIVE} objects,",
+     "s": 58.027,
+     "e": 58.959
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and while everyone else is frozen, your body still gets tired... and keeps ageing.",
+   "start": 60.528,
+   "end": 64.498,
+   "words": [
+    {
+     "w": "and",
+     "s": 60.528,
+     "e": 60.736
+    },
+    {
+     "w": "while",
+     "s": 60.736,
+     "e": 60.99
+    },
+    {
+     "w": "everyone",
+     "s": 60.99,
+     "e": 61.428
+    },
+    {
+     "w": "else",
+     "s": 61.428,
+     "e": 61.682
+    },
+    {
+     "w": "is",
+     "s": 61.682,
+     "e": 61.844
+    },
+    {
+     "w": "frozen",
+     "s": 61.844,
+     "e": 62.236
+    },
+    {
+     "w": "your",
+     "s": 62.236,
+     "e": 62.444
+    },
+    {
+     "w": "body",
+     "s": 62.444,
+     "e": 62.744
+    },
+    {
+     "w": "still",
+     "s": 62.744,
+     "e": 63.044
+    },
+    {
+     "w": "gets",
+     "s": 63.044,
+     "e": 63.344
+    },
+    {
+     "w": "tired",
+     "s": 63.344,
+     "e": 63.69
+    },
+    {
+     "w": "and",
+     "s": 63.69,
+     "e": 63.898
+    },
+    {
+     "w": "keeps",
+     "s": 63.898,
+     "e": 64.198
+    },
+    {
+     "w": "ageing",
+     "s": 64.198,
+     "e": 64.498
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and while everyone else",
+     "s": 60.528,
+     "e": 61.682
+    },
+    {
+     "text": "is frozen, your body",
+     "s": 61.682,
+     "e": 62.744
+    },
+    {
+     "text": "still gets {TIRED...}",
+     "s": 62.744,
+     "e": 63.69
+    },
+    {
+     "text": "and keeps {AGEING.}",
+     "s": 63.69,
+     "e": 64.498
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could control the world's clock... but never escape time yourself.",
+   "start": 67.988,
+   "end": 71.448,
+   "words": [
+    {
+     "w": "You",
+     "s": 67.988,
+     "e": 68.198
+    },
+    {
+     "w": "could",
+     "s": 68.198,
+     "e": 68.408
+    },
+    {
+     "w": "control",
+     "s": 68.408,
+     "e": 68.853
+    },
+    {
+     "w": "the",
+     "s": 68.853,
+     "e": 69.016
+    },
+    {
+     "w": "world's",
+     "s": 69.016,
+     "e": 69.414
+    },
+    {
+     "w": "clock",
+     "s": 69.414,
+     "e": 69.718
+    },
+    {
+     "w": "but",
+     "s": 69.888,
+     "e": 70.129
+    },
+    {
+     "w": "never",
+     "s": 70.129,
+     "e": 70.459
+    },
+    {
+     "w": "escape",
+     "s": 70.459,
+     "e": 70.789
+    },
+    {
+     "w": "time",
+     "s": 70.789,
+     "e": 71.03
+    },
+    {
+     "w": "yourself",
+     "s": 71.03,
+     "e": 71.448
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could control",
+     "s": 67.988,
+     "e": 68.853
+    },
+    {
+     "text": "the world's {CLOCK...}",
+     "s": 68.853,
+     "e": 69.718
+    },
+    {
+     "text": "but never escape",
+     "s": 69.888,
+     "e": 70.789
+    },
+    {
+     "text": "time {YOURSELF.}",
+     "s": 70.789,
+     "e": 71.448
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you use this power, knowing you might spend eternity moving alone?",
+   "start": 71.83,
+   "end": 75.383,
+   "words": [
+    {
+     "w": "Would",
+     "s": 71.83,
+     "e": 72.051
+    },
+    {
+     "w": "you",
+     "s": 72.051,
+     "e": 72.272
+    },
+    {
+     "w": "use",
+     "s": 72.272,
+     "e": 72.541
+    },
+    {
+     "w": "this",
+     "s": 72.541,
+     "e": 72.762
+    },
+    {
+     "w": "power",
+     "s": 72.762,
+     "e": 73.08
+    },
+    {
+     "w": "knowing",
+     "s": 73.17,
+     "e": 73.467
+    },
+    {
+     "w": "you",
+     "s": 73.467,
+     "e": 73.672
+    },
+    {
+     "w": "might",
+     "s": 73.672,
+     "e": 73.923
+    },
+    {
+     "w": "spend",
+     "s": 73.923,
+     "e": 74.265
+    },
+    {
+     "w": "eternity",
+     "s": 74.265,
+     "e": 74.744
+    },
+    {
+     "w": "moving",
+     "s": 74.744,
+     "e": 75.087
+    },
+    {
+     "w": "alone",
+     "s": 75.087,
+     "e": 75.383
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you use this power,",
+     "s": 71.83,
+     "e": 73.08
+    },
+    {
+     "text": "knowing you might spend",
+     "s": 73.17,
+     "e": 74.265
+    },
+    {
+     "text": "{ETERNITY}",
+     "s": 74.265,
+     "e": 74.744
+    },
+    {
+     "text": "moving {ALONE?}",
+     "s": 74.744,
+     "e": 75.383
+    }
+   ]
+  }
+ ]
+}
