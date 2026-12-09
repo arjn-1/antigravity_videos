@@ -1,0 +1,1118 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 77.552,
+ "frames": 2327,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.828
+  },
+  "S2": {
+   "start": 8.828,
+   "end": 20.655
+  },
+  "S3": {
+   "start": 20.655,
+   "end": 35.43
+  },
+  "S4": {
+   "start": 35.43,
+   "end": 52.19
+  },
+  "S5": {
+   "start": 52.19,
+   "end": 66.518
+  },
+  "S6": {
+   "start": 66.518,
+   "end": 77.552
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could create anything just by imagining it?",
+   "start": 1.2,
+   "end": 3.918,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.453
+    },
+    {
+     "w": "if",
+     "s": 1.453,
+     "e": 1.615
+    },
+    {
+     "w": "you",
+     "s": 1.615,
+     "e": 1.822
+    },
+    {
+     "w": "could",
+     "s": 1.822,
+     "e": 2.029
+    },
+    {
+     "w": "create",
+     "s": 2.029,
+     "e": 2.375
+    },
+    {
+     "w": "anything",
+     "s": 2.375,
+     "e": 2.812
+    },
+    {
+     "w": "just",
+     "s": 2.812,
+     "e": 3.112
+    },
+    {
+     "w": "by",
+     "s": 3.112,
+     "e": 3.273
+    },
+    {
+     "w": "imagining",
+     "s": 3.273,
+     "e": 3.756
+    },
+    {
+     "w": "it",
+     "s": 3.756,
+     "e": 3.918
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could create",
+     "s": 1.2,
+     "e": 2.375
+    },
+    {
+     "text": "{ANYTHING}",
+     "s": 2.375,
+     "e": 2.812
+    },
+    {
+     "text": "just by imagining it?",
+     "s": 2.812,
+     "e": 3.918
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A phone, a meal, even a machine... appearing right in front of you!",
+   "start": 4.604,
+   "end": 7.759,
+   "words": [
+    {
+     "w": "A",
+     "s": 4.604,
+     "e": 4.725
+    },
+    {
+     "w": "phone",
+     "s": 4.725,
+     "e": 4.99
+    },
+    {
+     "w": "a",
+     "s": 4.99,
+     "e": 5.11
+    },
+    {
+     "w": "meal",
+     "s": 5.11,
+     "e": 5.375
+    },
+    {
+     "w": "even",
+     "s": 5.375,
+     "e": 5.688
+    },
+    {
+     "w": "a",
+     "s": 5.688,
+     "e": 5.809
+    },
+    {
+     "w": "machine",
+     "s": 5.809,
+     "e": 6.17
+    },
+    {
+     "w": "appearing",
+     "s": 6.17,
+     "e": 6.579
+    },
+    {
+     "w": "right",
+     "s": 6.579,
+     "e": 6.844
+    },
+    {
+     "w": "in",
+     "s": 6.844,
+     "e": 7.013
+    },
+    {
+     "w": "front",
+     "s": 7.013,
+     "e": 7.374
+    },
+    {
+     "w": "of",
+     "s": 7.374,
+     "e": 7.542
+    },
+    {
+     "w": "you",
+     "s": 7.542,
+     "e": 7.759
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A {PHONE,} a {MEAL,}",
+     "s": 4.604,
+     "e": 5.375
+    },
+    {
+     "text": "even a {MACHINE...}",
+     "s": 5.375,
+     "e": 6.17
+    },
+    {
+     "text": "appearing right",
+     "s": 6.17,
+     "e": 6.844
+    },
+    {
+     "text": "in front of you!",
+     "s": 6.844,
+     "e": 7.759
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Need something in an emergency? Just imagine it.",
+   "start": 9.178,
+   "end": 11.725,
+   "words": [
+    {
+     "w": "Need",
+     "s": 9.178,
+     "e": 9.447
+    },
+    {
+     "w": "something",
+     "s": 9.447,
+     "e": 9.912
+    },
+    {
+     "w": "in",
+     "s": 9.912,
+     "e": 10.084
+    },
+    {
+     "w": "an",
+     "s": 10.084,
+     "e": 10.255
+    },
+    {
+     "w": "emergency",
+     "s": 10.255,
+     "e": 10.818
+    },
+    {
+     "w": "Just",
+     "s": 10.818,
+     "e": 11.137
+    },
+    {
+     "w": "imagine",
+     "s": 11.137,
+     "e": 11.553
+    },
+    {
+     "w": "it",
+     "s": 11.553,
+     "e": 11.725
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need something",
+     "s": 9.178,
+     "e": 9.912
+    },
+    {
+     "text": "in an {EMERGENCY?}",
+     "s": 9.912,
+     "e": 10.818
+    },
+    {
+     "text": "Just {IMAGINE} it.",
+     "s": 10.818,
+     "e": 11.725
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Tools, equipment, food, or technology could appear in front of you within seconds.",
+   "start": 13.566,
+   "end": 17.79,
+   "words": [
+    {
+     "w": "Tools",
+     "s": 13.566,
+     "e": 13.906
+    },
+    {
+     "w": "equipment",
+     "s": 13.906,
+     "e": 14.506
+    },
+    {
+     "w": "food",
+     "s": 14.646,
+     "e": 14.903
+    },
+    {
+     "w": "or",
+     "s": 14.903,
+     "e": 15.066
+    },
+    {
+     "w": "technology",
+     "s": 15.066,
+     "e": 15.601
+    },
+    {
+     "w": "could",
+     "s": 15.601,
+     "e": 15.811
+    },
+    {
+     "w": "appear",
+     "s": 15.811,
+     "e": 16.113
+    },
+    {
+     "w": "in",
+     "s": 16.113,
+     "e": 16.276
+    },
+    {
+     "w": "front",
+     "s": 16.276,
+     "e": 16.626
+    },
+    {
+     "w": "of",
+     "s": 16.626,
+     "e": 16.789
+    },
+    {
+     "w": "you",
+     "s": 16.789,
+     "e": 16.998
+    },
+    {
+     "w": "within",
+     "s": 16.998,
+     "e": 17.348
+    },
+    {
+     "w": "seconds",
+     "s": 17.348,
+     "e": 17.79
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{TOOLS,} equipment,",
+     "s": 13.566,
+     "e": 14.506
+    },
+    {
+     "text": "{FOOD,} or {TECHNOLOGY}",
+     "s": 14.646,
+     "e": 15.601
+    },
+    {
+     "text": "could appear in front of you",
+     "s": 15.601,
+     "e": 16.998
+    },
+    {
+     "text": "within {SECONDS.}",
+     "s": 16.998,
+     "e": 17.79
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Disaster areas could get emergency shelters.",
+   "start": 21.005,
+   "end": 23.761,
+   "words": [
+    {
+     "w": "Disaster",
+     "s": 21.005,
+     "e": 21.608
+    },
+    {
+     "w": "areas",
+     "s": 21.608,
+     "e": 22.038
+    },
+    {
+     "w": "could",
+     "s": 22.038,
+     "e": 22.297
+    },
+    {
+     "w": "get",
+     "s": 22.297,
+     "e": 22.555
+    },
+    {
+     "w": "emergency",
+     "s": 22.555,
+     "e": 23.215
+    },
+    {
+     "w": "shelters",
+     "s": 23.215,
+     "e": 23.761
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Disaster areas could get",
+     "s": 21.005,
+     "e": 22.555
+    },
+    {
+     "text": "emergency {SHELTERS.}",
+     "s": 22.555,
+     "e": 23.761
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Remote communities could create essential equipment.",
+   "start": 25.376,
+   "end": 27.96,
+   "words": [
+    {
+     "w": "Remote",
+     "s": 25.376,
+     "e": 25.742
+    },
+    {
+     "w": "communities",
+     "s": 25.742,
+     "e": 26.351
+    },
+    {
+     "w": "could",
+     "s": 26.351,
+     "e": 26.57
+    },
+    {
+     "w": "create",
+     "s": 26.57,
+     "e": 26.936
+    },
+    {
+     "w": "essential",
+     "s": 26.936,
+     "e": 27.399
+    },
+    {
+     "w": "equipment",
+     "s": 27.399,
+     "e": 27.96
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Remote communities",
+     "s": 25.376,
+     "e": 26.351
+    },
+    {
+     "text": "could create",
+     "s": 26.351,
+     "e": 26.936
+    },
+    {
+     "text": "essential {EQUIPMENT.}",
+     "s": 26.936,
+     "e": 27.96
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even construction and manufacturing might change forever.",
+   "start": 29.575,
+   "end": 32.603,
+   "words": [
+    {
+     "w": "Even",
+     "s": 29.575,
+     "e": 29.89
+    },
+    {
+     "w": "construction",
+     "s": 29.89,
+     "e": 30.544
+    },
+    {
+     "w": "and",
+     "s": 30.544,
+     "e": 30.762
+    },
+    {
+     "w": "manufacturing",
+     "s": 30.762,
+     "e": 31.561
+    },
+    {
+     "w": "might",
+     "s": 31.561,
+     "e": 31.828
+    },
+    {
+     "w": "change",
+     "s": 31.828,
+     "e": 32.143
+    },
+    {
+     "w": "forever",
+     "s": 32.143,
+     "e": 32.603
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {CONSTRUCTION}",
+     "s": 29.575,
+     "e": 30.544
+    },
+    {
+     "text": "and {MANUFACTURING}",
+     "s": 30.544,
+     "e": 31.561
+    },
+    {
+     "text": "might change {FOREVER.}",
+     "s": 31.561,
+     "e": 32.603
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the secret. Matter doesn't come from nothing.",
+   "start": 35.78,
+   "end": 38.599,
+   "words": [
+    {
+     "w": "But",
+     "s": 35.78,
+     "e": 36.016
+    },
+    {
+     "w": "here's",
+     "s": 36.016,
+     "e": 36.295
+    },
+    {
+     "w": "the",
+     "s": 36.295,
+     "e": 36.445
+    },
+    {
+     "w": "secret",
+     "s": 36.445,
+     "e": 36.81
+    },
+    {
+     "w": "Matter",
+     "s": 36.96,
+     "e": 37.316
+    },
+    {
+     "w": "doesn't",
+     "s": 37.316,
+     "e": 37.72
+    },
+    {
+     "w": "come",
+     "s": 37.72,
+     "e": 37.981
+    },
+    {
+     "w": "from",
+     "s": 37.981,
+     "e": 38.243
+    },
+    {
+     "w": "nothing",
+     "s": 38.243,
+     "e": 38.599
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {SECRET.}",
+     "s": 35.78,
+     "e": 36.81
+    },
+    {
+     "text": "Matter doesn't come",
+     "s": 36.96,
+     "e": 37.981
+    },
+    {
+     "text": "from {NOTHING.}",
+     "s": 37.981,
+     "e": 38.599
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your power would collect atoms from nearby materials and rearrange them into something completely new.",
+   "start": 40.203,
+   "end": 45.697,
+   "words": [
+    {
+     "w": "Your",
+     "s": 40.203,
+     "e": 40.429
+    },
+    {
+     "w": "power",
+     "s": 40.429,
+     "e": 40.755
+    },
+    {
+     "w": "would",
+     "s": 40.755,
+     "e": 40.981
+    },
+    {
+     "w": "collect",
+     "s": 40.981,
+     "e": 41.407
+    },
+    {
+     "w": "atoms",
+     "s": 41.407,
+     "e": 41.784
+    },
+    {
+     "w": "from",
+     "s": 41.784,
+     "e": 42.06
+    },
+    {
+     "w": "nearby",
+     "s": 42.06,
+     "e": 42.486
+    },
+    {
+     "w": "materials",
+     "s": 42.486,
+     "e": 43.063
+    },
+    {
+     "w": "and",
+     "s": 43.063,
+     "e": 43.289
+    },
+    {
+     "w": "rearrange",
+     "s": 43.289,
+     "e": 43.816
+    },
+    {
+     "w": "them",
+     "s": 43.816,
+     "e": 44.091
+    },
+    {
+     "w": "into",
+     "s": 44.091,
+     "e": 44.418
+    },
+    {
+     "w": "something",
+     "s": 44.418,
+     "e": 44.894
+    },
+    {
+     "w": "completely",
+     "s": 44.894,
+     "e": 45.471
+    },
+    {
+     "w": "new",
+     "s": 45.471,
+     "e": 45.697
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your power would collect",
+     "s": 40.203,
+     "e": 41.407
+    },
+    {
+     "text": "{ATOMS} from nearby materials",
+     "s": 41.407,
+     "e": 43.063
+    },
+    {
+     "text": "and {REARRANGE} them",
+     "s": 43.063,
+     "e": 44.091
+    },
+    {
+     "text": "into something completely new.",
+     "s": 44.091,
+     "e": 45.697
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You're not creating matter. You're rearranging it.",
+   "start": 47.301,
+   "end": 49.694,
+   "words": [
+    {
+     "w": "You're",
+     "s": 47.301,
+     "e": 47.533
+    },
+    {
+     "w": "not",
+     "s": 47.533,
+     "e": 47.816
+    },
+    {
+     "w": "creating",
+     "s": 47.816,
+     "e": 48.305
+    },
+    {
+     "w": "matter",
+     "s": 48.305,
+     "e": 48.691
+    },
+    {
+     "w": "You're",
+     "s": 48.691,
+     "e": 48.922
+    },
+    {
+     "w": "rearranging",
+     "s": 48.922,
+     "e": 49.514
+    },
+    {
+     "w": "it",
+     "s": 49.514,
+     "e": 49.694
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You're not {CREATING} matter.",
+     "s": 47.301,
+     "e": 48.691
+    },
+    {
+     "text": "You're {REARRANGING} it.",
+     "s": 48.691,
+     "e": 49.694
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But creating something huge would demand enormous amounts of matter and energy.",
+   "start": 52.54,
+   "end": 56.685,
+   "words": [
+    {
+     "w": "But",
+     "s": 52.54,
+     "e": 52.805
+    },
+    {
+     "w": "creating",
+     "s": 52.805,
+     "e": 53.263
+    },
+    {
+     "w": "something",
+     "s": 53.263,
+     "e": 53.721
+    },
+    {
+     "w": "huge",
+     "s": 53.721,
+     "e": 54.034
+    },
+    {
+     "w": "would",
+     "s": 54.034,
+     "e": 54.251
+    },
+    {
+     "w": "demand",
+     "s": 54.251,
+     "e": 54.661
+    },
+    {
+     "w": "enormous",
+     "s": 54.661,
+     "e": 55.118
+    },
+    {
+     "w": "amounts",
+     "s": 55.118,
+     "e": 55.528
+    },
+    {
+     "w": "of",
+     "s": 55.528,
+     "e": 55.697
+    },
+    {
+     "w": "matter",
+     "s": 55.697,
+     "e": 56.058
+    },
+    {
+     "w": "and",
+     "s": 56.058,
+     "e": 56.275
+    },
+    {
+     "w": "energy",
+     "s": 56.275,
+     "e": 56.685
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But creating something {HUGE}",
+     "s": 52.54,
+     "e": 54.034
+    },
+    {
+     "text": "would demand enormous amounts",
+     "s": 54.034,
+     "e": 55.528
+    },
+    {
+     "text": "of {MATTER} and {ENERGY.}",
+     "s": 55.528,
+     "e": 56.685
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Create too much, and you could drain nearby resources... or exhaust yourself.",
+   "start": 59.033,
+   "end": 62.864,
+   "words": [
+    {
+     "w": "Create",
+     "s": 59.033,
+     "e": 59.402
+    },
+    {
+     "w": "too",
+     "s": 59.402,
+     "e": 59.623
+    },
+    {
+     "w": "much",
+     "s": 59.623,
+     "e": 59.893
+    },
+    {
+     "w": "and",
+     "s": 59.893,
+     "e": 60.114
+    },
+    {
+     "w": "you",
+     "s": 60.114,
+     "e": 60.335
+    },
+    {
+     "w": "could",
+     "s": 60.335,
+     "e": 60.556
+    },
+    {
+     "w": "drain",
+     "s": 60.556,
+     "e": 60.875
+    },
+    {
+     "w": "nearby",
+     "s": 60.875,
+     "e": 61.293
+    },
+    {
+     "w": "resources",
+     "s": 61.293,
+     "e": 61.808
+    },
+    {
+     "w": "or",
+     "s": 61.808,
+     "e": 61.98
+    },
+    {
+     "w": "exhaust",
+     "s": 61.98,
+     "e": 62.398
+    },
+    {
+     "w": "yourself",
+     "s": 62.398,
+     "e": 62.864
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Create too much,",
+     "s": 59.033,
+     "e": 59.893
+    },
+    {
+     "text": "and you could {DRAIN}",
+     "s": 59.893,
+     "e": 60.875
+    },
+    {
+     "text": "nearby resources...",
+     "s": 60.875,
+     "e": 61.808
+    },
+    {
+     "text": "or {EXHAUST} yourself.",
+     "s": 61.808,
+     "e": 62.864
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, if you had this power, what would you create first?",
+   "start": 66.868,
+   "end": 69.599,
+   "words": [
+    {
+     "w": "So",
+     "s": 66.868,
+     "e": 67.081
+    },
+    {
+     "w": "if",
+     "s": 67.081,
+     "e": 67.248
+    },
+    {
+     "w": "you",
+     "s": 67.248,
+     "e": 67.461
+    },
+    {
+     "w": "had",
+     "s": 67.461,
+     "e": 67.675
+    },
+    {
+     "w": "this",
+     "s": 67.675,
+     "e": 67.889
+    },
+    {
+     "w": "power",
+     "s": 67.889,
+     "e": 68.198
+    },
+    {
+     "w": "what",
+     "s": 68.198,
+     "e": 68.459
+    },
+    {
+     "w": "would",
+     "s": 68.459,
+     "e": 68.673
+    },
+    {
+     "w": "you",
+     "s": 68.673,
+     "e": 68.887
+    },
+    {
+     "w": "create",
+     "s": 68.887,
+     "e": 69.243
+    },
+    {
+     "w": "first",
+     "s": 69.243,
+     "e": 69.599
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, if you had this power,",
+     "s": 66.868,
+     "e": 68.198
+    },
+    {
+     "text": "what would you",
+     "s": 68.198,
+     "e": 68.887
+    },
+    {
+     "text": "create {FIRST?}",
+     "s": 68.887,
+     "e": 69.599
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A dream home, a spaceship, or something the world has never seen?",
+   "start": 69.982,
+   "end": 73.352,
+   "words": [
+    {
+     "w": "A",
+     "s": 69.982,
+     "e": 70.116
+    },
+    {
+     "w": "dream",
+     "s": 70.116,
+     "e": 70.466
+    },
+    {
+     "w": "home",
+     "s": 70.466,
+     "e": 70.762
+    },
+    {
+     "w": "a",
+     "s": 70.762,
+     "e": 70.897
+    },
+    {
+     "w": "spaceship",
+     "s": 70.897,
+     "e": 71.462
+    },
+    {
+     "w": "or",
+     "s": 71.652,
+     "e": 71.795
+    },
+    {
+     "w": "something",
+     "s": 71.795,
+     "e": 72.185
+    },
+    {
+     "w": "the",
+     "s": 72.185,
+     "e": 72.328
+    },
+    {
+     "w": "world",
+     "s": 72.328,
+     "e": 72.635
+    },
+    {
+     "w": "has",
+     "s": 72.635,
+     "e": 72.82
+    },
+    {
+     "w": "never",
+     "s": 72.82,
+     "e": 73.127
+    },
+    {
+     "w": "seen",
+     "s": 73.127,
+     "e": 73.352
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A {DREAM HOME,}",
+     "s": 69.982,
+     "e": 70.762
+    },
+    {
+     "text": "a {SPACESHIP,}",
+     "s": 70.762,
+     "e": 71.462
+    },
+    {
+     "text": "or something the world",
+     "s": 71.652,
+     "e": 72.635
+    },
+    {
+     "text": "has {NEVER} seen?",
+     "s": 72.635,
+     "e": 73.352
+    }
+   ]
+  }
+ ]
+}
