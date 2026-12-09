@@ -1,0 +1,1108 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 78.106,
+ "frames": 2344,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.828
+  },
+  "S2": {
+   "start": 8.828,
+   "end": 21.655
+  },
+  "S3": {
+   "start": 21.655,
+   "end": 34.998
+  },
+  "S4": {
+   "start": 34.998,
+   "end": 50.773
+  },
+  "S5": {
+   "start": 50.773,
+   "end": 66.547
+  },
+  "S6": {
+   "start": 66.547,
+   "end": 78.106
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could walk straight through solid walls?",
+   "start": 1.2,
+   "end": 3.695,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.477
+    },
+    {
+     "w": "if",
+     "s": 1.477,
+     "e": 1.654
+    },
+    {
+     "w": "you",
+     "s": 1.654,
+     "e": 1.88
+    },
+    {
+     "w": "could",
+     "s": 1.88,
+     "e": 2.107
+    },
+    {
+     "w": "walk",
+     "s": 2.107,
+     "e": 2.384
+    },
+    {
+     "w": "straight",
+     "s": 2.384,
+     "e": 2.762
+    },
+    {
+     "w": "through",
+     "s": 2.762,
+     "e": 2.989
+    },
+    {
+     "w": "solid",
+     "s": 2.989,
+     "e": 3.367
+    },
+    {
+     "w": "walls",
+     "s": 3.367,
+     "e": 3.695
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could walk",
+     "s": 1.2,
+     "e": 2.384
+    },
+    {
+     "text": "straight through {SOLID WALLS?}",
+     "s": 2.384,
+     "e": 3.695
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No doors. No keys. Just step forward... and pass through anything!",
+   "start": 4.476,
+   "end": 7.613,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.476,
+     "e": 4.685
+    },
+    {
+     "w": "doors",
+     "s": 4.685,
+     "e": 4.987
+    },
+    {
+     "w": "No",
+     "s": 4.987,
+     "e": 5.196
+    },
+    {
+     "w": "keys",
+     "s": 5.196,
+     "e": 5.452
+    },
+    {
+     "w": "Just",
+     "s": 5.452,
+     "e": 5.754
+    },
+    {
+     "w": "step",
+     "s": 5.754,
+     "e": 6.056
+    },
+    {
+     "w": "forward",
+     "s": 6.056,
+     "e": 6.498
+    },
+    {
+     "w": "and",
+     "s": 6.498,
+     "e": 6.707
+    },
+    {
+     "w": "pass",
+     "s": 6.707,
+     "e": 6.962
+    },
+    {
+     "w": "through",
+     "s": 6.962,
+     "e": 7.171
+    },
+    {
+     "w": "anything",
+     "s": 7.171,
+     "e": 7.613
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No {DOORS.} No {KEYS.}",
+     "s": 4.476,
+     "e": 5.452
+    },
+    {
+     "text": "Just step forward...",
+     "s": 5.452,
+     "e": 6.498
+    },
+    {
+     "text": "and pass through {ANYTHING!}",
+     "s": 6.498,
+     "e": 7.613
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Locked doors, security barriers, thick concrete walls... suddenly, none of them would matter.",
+   "start": 9.178,
+   "end": 13.701,
+   "words": [
+    {
+     "w": "Locked",
+     "s": 9.178,
+     "e": 9.292
+    },
+    {
+     "w": "doors",
+     "s": 9.292,
+     "e": 9.408
+    },
+    {
+     "w": "security",
+     "s": 9.538,
+     "e": 10.375
+    },
+    {
+     "w": "barriers",
+     "s": 10.375,
+     "e": 11.068
+    },
+    {
+     "w": "thick",
+     "s": 11.168,
+     "e": 11.38
+    },
+    {
+     "w": "concrete",
+     "s": 11.38,
+     "e": 11.786
+    },
+    {
+     "w": "walls",
+     "s": 11.786,
+     "e": 12.038
+    },
+    {
+     "w": "suddenly",
+     "s": 12.238,
+     "e": 12.624
+    },
+    {
+     "w": "none",
+     "s": 12.624,
+     "e": 12.847
+    },
+    {
+     "w": "of",
+     "s": 12.847,
+     "e": 12.989
+    },
+    {
+     "w": "them",
+     "s": 12.989,
+     "e": 13.213
+    },
+    {
+     "w": "would",
+     "s": 13.213,
+     "e": 13.396
+    },
+    {
+     "w": "matter",
+     "s": 13.396,
+     "e": 13.701
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{LOCKED DOORS,}",
+     "s": 9.178,
+     "e": 9.408
+    },
+    {
+     "text": "security {BARRIERS,}",
+     "s": 9.538,
+     "e": 11.068
+    },
+    {
+     "text": "thick {CONCRETE} walls...",
+     "s": 11.168,
+     "e": 12.038
+    },
+    {
+     "text": "suddenly, none of them",
+     "s": 12.238,
+     "e": 13.213
+    },
+    {
+     "text": "would matter.",
+     "s": 13.213,
+     "e": 13.701
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could move through buildings without opening a single door!",
+   "start": 15.606,
+   "end": 18.691,
+   "words": [
+    {
+     "w": "You",
+     "s": 15.606,
+     "e": 15.833
+    },
+    {
+     "w": "could",
+     "s": 15.833,
+     "e": 16.061
+    },
+    {
+     "w": "move",
+     "s": 16.061,
+     "e": 16.339
+    },
+    {
+     "w": "through",
+     "s": 16.339,
+     "e": 16.567
+    },
+    {
+     "w": "buildings",
+     "s": 16.567,
+     "e": 17.047
+    },
+    {
+     "w": "without",
+     "s": 17.047,
+     "e": 17.427
+    },
+    {
+     "w": "opening",
+     "s": 17.427,
+     "e": 17.857
+    },
+    {
+     "w": "a",
+     "s": 17.857,
+     "e": 17.983
+    },
+    {
+     "w": "single",
+     "s": 17.983,
+     "e": 18.413
+    },
+    {
+     "w": "door",
+     "s": 18.413,
+     "e": 18.691
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could move through buildings",
+     "s": 15.606,
+     "e": 17.047
+    },
+    {
+     "text": "without opening",
+     "s": 17.047,
+     "e": 17.857
+    },
+    {
+     "text": "a {SINGLE DOOR!}",
+     "s": 17.857,
+     "e": 18.691
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could explore places with no entrances, escape locked rooms,",
+   "start": 22.005,
+   "end": 25.534,
+   "words": [
+    {
+     "w": "You",
+     "s": 22.005,
+     "e": 22.239
+    },
+    {
+     "w": "could",
+     "s": 22.239,
+     "e": 22.472
+    },
+    {
+     "w": "explore",
+     "s": 22.472,
+     "e": 22.965
+    },
+    {
+     "w": "places",
+     "s": 22.965,
+     "e": 23.406
+    },
+    {
+     "w": "with",
+     "s": 23.406,
+     "e": 23.64
+    },
+    {
+     "w": "no",
+     "s": 23.64,
+     "e": 23.874
+    },
+    {
+     "w": "entrances",
+     "s": 23.874,
+     "e": 24.47
+    },
+    {
+     "w": "escape",
+     "s": 24.47,
+     "e": 24.86
+    },
+    {
+     "w": "locked",
+     "s": 24.86,
+     "e": 25.197
+    },
+    {
+     "w": "rooms",
+     "s": 25.197,
+     "e": 25.534
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could explore places",
+     "s": 22.005,
+     "e": 23.406
+    },
+    {
+     "text": "with {NO ENTRANCES,}",
+     "s": 23.406,
+     "e": 24.47
+    },
+    {
+     "text": "escape {LOCKED ROOMS,}",
+     "s": 24.47,
+     "e": 25.534
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and move through structures that ordinary people could never pass.",
+   "start": 27.575,
+   "end": 30.916,
+   "words": [
+    {
+     "w": "and",
+     "s": 27.575,
+     "e": 27.8
+    },
+    {
+     "w": "move",
+     "s": 27.8,
+     "e": 28.074
+    },
+    {
+     "w": "through",
+     "s": 28.074,
+     "e": 28.298
+    },
+    {
+     "w": "structures",
+     "s": 28.298,
+     "e": 28.872
+    },
+    {
+     "w": "that",
+     "s": 28.872,
+     "e": 29.096
+    },
+    {
+     "w": "ordinary",
+     "s": 29.096,
+     "e": 29.669
+    },
+    {
+     "w": "people",
+     "s": 29.669,
+     "e": 30.043
+    },
+    {
+     "w": "could",
+     "s": 30.043,
+     "e": 30.268
+    },
+    {
+     "w": "never",
+     "s": 30.268,
+     "e": 30.642
+    },
+    {
+     "w": "pass",
+     "s": 30.642,
+     "e": 30.916
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and move through structures",
+     "s": 27.575,
+     "e": 28.872
+    },
+    {
+     "text": "that ordinary people",
+     "s": 28.872,
+     "e": 30.043
+    },
+    {
+     "text": "could {NEVER} pass.",
+     "s": 30.043,
+     "e": 30.916
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the science.",
+   "start": 35.348,
+   "end": 36.686,
+   "words": [
+    {
+     "w": "But",
+     "s": 35.348,
+     "e": 35.668
+    },
+    {
+     "w": "here's",
+     "s": 35.668,
+     "e": 36.046
+    },
+    {
+     "w": "the",
+     "s": 36.046,
+     "e": 36.249
+    },
+    {
+     "w": "science",
+     "s": 36.249,
+     "e": 36.686
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {SCIENCE.}",
+     "s": 35.348,
+     "e": 36.686
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Atoms aren't simply empty space you can walk through.",
+   "start": 38.058,
+   "end": 40.888,
+   "words": [
+    {
+     "w": "Atoms",
+     "s": 38.058,
+     "e": 38.44
+    },
+    {
+     "w": "aren't",
+     "s": 38.44,
+     "e": 38.772
+    },
+    {
+     "w": "simply",
+     "s": 38.772,
+     "e": 39.205
+    },
+    {
+     "w": "empty",
+     "s": 39.205,
+     "e": 39.588
+    },
+    {
+     "w": "space",
+     "s": 39.588,
+     "e": 39.919
+    },
+    {
+     "w": "you",
+     "s": 39.919,
+     "e": 40.149
+    },
+    {
+     "w": "can",
+     "s": 40.149,
+     "e": 40.378
+    },
+    {
+     "w": "walk",
+     "s": 40.378,
+     "e": 40.659
+    },
+    {
+     "w": "through",
+     "s": 40.659,
+     "e": 40.888
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Atoms aren't simply",
+     "s": 38.058,
+     "e": 39.205
+    },
+    {
+     "text": "{EMPTY SPACE}",
+     "s": 39.205,
+     "e": 39.919
+    },
+    {
+     "text": "you can walk through.",
+     "s": 39.919,
+     "e": 40.888
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Their electromagnetic interactions and quantum rules prevent ordinary matter from passing through solid objects.",
+   "start": 42.26,
+   "end": 48.372,
+   "words": [
+    {
+     "w": "Their",
+     "s": 42.26,
+     "e": 42.485
+    },
+    {
+     "w": "electromagnetic",
+     "s": 42.485,
+     "e": 43.462
+    },
+    {
+     "w": "interactions",
+     "s": 43.462,
+     "e": 44.189
+    },
+    {
+     "w": "and",
+     "s": 44.189,
+     "e": 44.414
+    },
+    {
+     "w": "quantum",
+     "s": 44.414,
+     "e": 44.89
+    },
+    {
+     "w": "rules",
+     "s": 44.89,
+     "e": 45.216
+    },
+    {
+     "w": "prevent",
+     "s": 45.216,
+     "e": 45.692
+    },
+    {
+     "w": "ordinary",
+     "s": 45.692,
+     "e": 46.268
+    },
+    {
+     "w": "matter",
+     "s": 46.268,
+     "e": 46.644
+    },
+    {
+     "w": "from",
+     "s": 46.644,
+     "e": 46.919
+    },
+    {
+     "w": "passing",
+     "s": 46.919,
+     "e": 47.295
+    },
+    {
+     "w": "through",
+     "s": 47.295,
+     "e": 47.52
+    },
+    {
+     "w": "solid",
+     "s": 47.52,
+     "e": 47.896
+    },
+    {
+     "w": "objects",
+     "s": 47.896,
+     "e": 48.372
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Their {ELECTROMAGNETIC}",
+     "s": 42.26,
+     "e": 43.462
+    },
+    {
+     "text": "interactions and {QUANTUM} rules",
+     "s": 43.462,
+     "e": 45.216
+    },
+    {
+     "text": "prevent ordinary matter",
+     "s": 45.216,
+     "e": 46.644
+    },
+    {
+     "text": "from passing through",
+     "s": 46.644,
+     "e": 47.52
+    },
+    {
+     "text": "solid objects.",
+     "s": 47.52,
+     "e": 48.372
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your power would need to control those interactions perfectly.",
+   "start": 51.123,
+   "end": 54.351,
+   "words": [
+    {
+     "w": "Your",
+     "s": 51.122,
+     "e": 51.348
+    },
+    {
+     "w": "power",
+     "s": 51.348,
+     "e": 51.673
+    },
+    {
+     "w": "would",
+     "s": 51.673,
+     "e": 51.898
+    },
+    {
+     "w": "need",
+     "s": 51.898,
+     "e": 52.174
+    },
+    {
+     "w": "to",
+     "s": 52.174,
+     "e": 52.349
+    },
+    {
+     "w": "control",
+     "s": 52.349,
+     "e": 52.824
+    },
+    {
+     "w": "those",
+     "s": 52.824,
+     "e": 53.05
+    },
+    {
+     "w": "interactions",
+     "s": 53.05,
+     "e": 53.776
+    },
+    {
+     "w": "perfectly",
+     "s": 53.776,
+     "e": 54.351
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your power would need",
+     "s": 51.122,
+     "e": 52.174
+    },
+    {
+     "text": "to control those interactions",
+     "s": 52.174,
+     "e": 53.776
+    },
+    {
+     "text": "{PERFECTLY.}",
+     "s": 53.776,
+     "e": 54.351
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Switch it off inside a wall, and you'd be in serious danger.",
+   "start": 56.093,
+   "end": 59.341,
+   "words": [
+    {
+     "w": "Switch",
+     "s": 56.093,
+     "e": 56.396
+    },
+    {
+     "w": "it",
+     "s": 56.396,
+     "e": 56.56
+    },
+    {
+     "w": "off",
+     "s": 56.56,
+     "e": 56.77
+    },
+    {
+     "w": "inside",
+     "s": 56.77,
+     "e": 57.12
+    },
+    {
+     "w": "a",
+     "s": 57.12,
+     "e": 57.236
+    },
+    {
+     "w": "wall",
+     "s": 57.236,
+     "e": 57.493
+    },
+    {
+     "w": "and",
+     "s": 57.593,
+     "e": 57.824
+    },
+    {
+     "w": "you'd",
+     "s": 57.824,
+     "e": 58.107
+    },
+    {
+     "w": "be",
+     "s": 58.107,
+     "e": 58.287
+    },
+    {
+     "w": "in",
+     "s": 58.287,
+     "e": 58.467
+    },
+    {
+     "w": "serious",
+     "s": 58.467,
+     "e": 58.904
+    },
+    {
+     "w": "danger",
+     "s": 58.904,
+     "e": 59.341
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Switch it off",
+     "s": 56.093,
+     "e": 56.77
+    },
+    {
+     "text": "{INSIDE A WALL,}",
+     "s": 56.77,
+     "e": 57.493
+    },
+    {
+     "text": "and you'd be in",
+     "s": 57.593,
+     "e": 58.467
+    },
+    {
+     "text": "{SERIOUS DANGER.}",
+     "s": 58.467,
+     "e": 59.341
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And complex barriers could drain your energy.",
+   "start": 61.083,
+   "end": 63.499,
+   "words": [
+    {
+     "w": "And",
+     "s": 61.083,
+     "e": 61.303
+    },
+    {
+     "w": "complex",
+     "s": 61.303,
+     "e": 61.864
+    },
+    {
+     "w": "barriers",
+     "s": 61.864,
+     "e": 62.328
+    },
+    {
+     "w": "could",
+     "s": 62.328,
+     "e": 62.547
+    },
+    {
+     "w": "drain",
+     "s": 62.547,
+     "e": 62.865
+    },
+    {
+     "w": "your",
+     "s": 62.865,
+     "e": 63.084
+    },
+    {
+     "w": "energy",
+     "s": 63.084,
+     "e": 63.499
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And complex barriers",
+     "s": 61.083,
+     "e": 62.328
+    },
+    {
+     "text": "could {DRAIN} your energy.",
+     "s": 62.328,
+     "e": 63.499
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine a world where walls could never stop you.",
+   "start": 66.897,
+   "end": 69.653,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 66.898,
+     "e": 67.335
+    },
+    {
+     "w": "a",
+     "s": 67.335,
+     "e": 67.464
+    },
+    {
+     "w": "world",
+     "s": 67.464,
+     "e": 67.85
+    },
+    {
+     "w": "where",
+     "s": 67.85,
+     "e": 68.134
+    },
+    {
+     "w": "walls",
+     "s": 68.134,
+     "e": 68.468
+    },
+    {
+     "w": "could",
+     "s": 68.468,
+     "e": 68.7
+    },
+    {
+     "w": "never",
+     "s": 68.7,
+     "e": 69.086
+    },
+    {
+     "w": "stop",
+     "s": 69.086,
+     "e": 69.421
+    },
+    {
+     "w": "you",
+     "s": 69.421,
+     "e": 69.653
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine a world where walls",
+     "s": 66.898,
+     "e": 68.468
+    },
+    {
+     "text": "could {NEVER} stop you.",
+     "s": 68.468,
+     "e": 69.653
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you really want this power... knowing one mistake could leave you trapped?",
+   "start": 70.035,
+   "end": 73.906,
+   "words": [
+    {
+     "w": "But",
+     "s": 70.035,
+     "e": 70.265
+    },
+    {
+     "w": "would",
+     "s": 70.265,
+     "e": 70.453
+    },
+    {
+     "w": "you",
+     "s": 70.453,
+     "e": 70.641
+    },
+    {
+     "w": "really",
+     "s": 70.641,
+     "e": 70.954
+    },
+    {
+     "w": "want",
+     "s": 70.954,
+     "e": 71.226
+    },
+    {
+     "w": "this",
+     "s": 71.226,
+     "e": 71.414
+    },
+    {
+     "w": "power",
+     "s": 71.414,
+     "e": 71.685
+    },
+    {
+     "w": "knowing",
+     "s": 71.845,
+     "e": 72.16
+    },
+    {
+     "w": "one",
+     "s": 72.16,
+     "e": 72.427
+    },
+    {
+     "w": "mistake",
+     "s": 72.427,
+     "e": 72.839
+    },
+    {
+     "w": "could",
+     "s": 72.839,
+     "e": 73.057
+    },
+    {
+     "w": "leave",
+     "s": 73.057,
+     "e": 73.324
+    },
+    {
+     "w": "you",
+     "s": 73.324,
+     "e": 73.542
+    },
+    {
+     "w": "trapped",
+     "s": 73.542,
+     "e": 73.906
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you really want",
+     "s": 70.035,
+     "e": 71.226
+    },
+    {
+     "text": "this {POWER...}",
+     "s": 71.226,
+     "e": 71.685
+    },
+    {
+     "text": "knowing one mistake",
+     "s": 71.845,
+     "e": 72.839
+    },
+    {
+     "text": "could leave you {TRAPPED?}",
+     "s": 72.839,
+     "e": 73.906
+    }
+   ]
+  }
+ ]
+}
