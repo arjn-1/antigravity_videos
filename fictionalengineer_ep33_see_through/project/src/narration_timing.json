@@ -1,0 +1,1080 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 79.711,
+ "frames": 2392,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.79
+  },
+  "S2": {
+   "start": 8.79,
+   "end": 20.535
+  },
+  "S3": {
+   "start": 20.535,
+   "end": 33.325
+  },
+  "S4": {
+   "start": 33.325,
+   "end": 47.032
+  },
+  "S5": {
+   "start": 47.032,
+   "end": 62.748
+  },
+  "S6": {
+   "start": 62.748,
+   "end": 79.711
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could see through absolutely everything?",
+   "start": 1.2,
+   "end": 3.81,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.481
+    },
+    {
+     "w": "if",
+     "s": 1.481,
+     "e": 1.661
+    },
+    {
+     "w": "you",
+     "s": 1.661,
+     "e": 1.891
+    },
+    {
+     "w": "could",
+     "s": 1.891,
+     "e": 2.121
+    },
+    {
+     "w": "see",
+     "s": 2.121,
+     "e": 2.351
+    },
+    {
+     "w": "through",
+     "s": 2.351,
+     "e": 2.582
+    },
+    {
+     "w": "absolutely",
+     "s": 2.582,
+     "e": 3.221
+    },
+    {
+     "w": "everything",
+     "s": 3.221,
+     "e": 3.81
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could",
+     "s": 1.2,
+     "e": 2.121
+    },
+    {
+     "text": "see through",
+     "s": 2.121,
+     "e": 2.582
+    },
+    {
+     "text": "absolutely {EVERYTHING?}",
+     "s": 2.582,
+     "e": 3.81
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every wall, every building... nothing could ever hide from your eyes again.",
+   "start": 4.326,
+   "end": 8.102,
+   "words": [
+    {
+     "w": "Every",
+     "s": 4.326,
+     "e": 4.714
+    },
+    {
+     "w": "wall",
+     "s": 4.714,
+     "e": 4.998
+    },
+    {
+     "w": "every",
+     "s": 4.998,
+     "e": 5.386
+    },
+    {
+     "w": "building",
+     "s": 5.386,
+     "e": 5.826
+    },
+    {
+     "w": "nothing",
+     "s": 6.036,
+     "e": 6.38
+    },
+    {
+     "w": "could",
+     "s": 6.38,
+     "e": 6.587
+    },
+    {
+     "w": "ever",
+     "s": 6.587,
+     "e": 6.885
+    },
+    {
+     "w": "hide",
+     "s": 6.885,
+     "e": 7.138
+    },
+    {
+     "w": "from",
+     "s": 7.138,
+     "e": 7.39
+    },
+    {
+     "w": "your",
+     "s": 7.39,
+     "e": 7.597
+    },
+    {
+     "w": "eyes",
+     "s": 7.597,
+     "e": 7.804
+    },
+    {
+     "w": "again",
+     "s": 7.804,
+     "e": 8.102
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every {WALL,}",
+     "s": 4.326,
+     "e": 4.998
+    },
+    {
+     "text": "every {BUILDING...}",
+     "s": 4.998,
+     "e": 5.826
+    },
+    {
+     "text": "nothing could ever hide",
+     "s": 6.036,
+     "e": 7.138
+    },
+    {
+     "text": "from your {EYES} again.",
+     "s": 7.138,
+     "e": 8.102
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could inspect an engine without opening the hood,",
+   "start": 9.14,
+   "end": 11.798,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.14,
+     "e": 9.359
+    },
+    {
+     "w": "could",
+     "s": 9.359,
+     "e": 9.579
+    },
+    {
+     "w": "inspect",
+     "s": 9.579,
+     "e": 10.042
+    },
+    {
+     "w": "an",
+     "s": 10.042,
+     "e": 10.213
+    },
+    {
+     "w": "engine",
+     "s": 10.213,
+     "e": 10.579
+    },
+    {
+     "w": "without",
+     "s": 10.579,
+     "e": 10.944
+    },
+    {
+     "w": "opening",
+     "s": 10.944,
+     "e": 11.359
+    },
+    {
+     "w": "the",
+     "s": 11.359,
+     "e": 11.53
+    },
+    {
+     "w": "hood",
+     "s": 11.53,
+     "e": 11.798
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could inspect",
+     "s": 9.14,
+     "e": 10.042
+    },
+    {
+     "text": "an {ENGINE}",
+     "s": 10.042,
+     "e": 10.579
+    },
+    {
+     "text": "without opening the hood,",
+     "s": 10.579,
+     "e": 11.798
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "see through locked doors,",
+   "start": 12.757,
+   "end": 14.24,
+   "words": [
+    {
+     "w": "see",
+     "s": 12.757,
+     "e": 13.06
+    },
+    {
+     "w": "through",
+     "s": 13.06,
+     "e": 13.364
+    },
+    {
+     "w": "locked",
+     "s": 13.364,
+     "e": 13.802
+    },
+    {
+     "w": "doors",
+     "s": 13.802,
+     "e": 14.24
+    }
+   ],
+   "chunks": [
+    {
+     "text": "see through",
+     "s": 12.757,
+     "e": 13.364
+    },
+    {
+     "text": "{LOCKED DOORS,}",
+     "s": 13.364,
+     "e": 14.24
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and explore entire buildings without taking a single step inside.",
+   "start": 15.199,
+   "end": 18.83,
+   "words": [
+    {
+     "w": "and",
+     "s": 15.199,
+     "e": 15.426
+    },
+    {
+     "w": "explore",
+     "s": 15.426,
+     "e": 15.905
+    },
+    {
+     "w": "entire",
+     "s": 15.905,
+     "e": 16.334
+    },
+    {
+     "w": "buildings",
+     "s": 16.334,
+     "e": 16.813
+    },
+    {
+     "w": "without",
+     "s": 16.813,
+     "e": 17.191
+    },
+    {
+     "w": "taking",
+     "s": 17.191,
+     "e": 17.569
+    },
+    {
+     "w": "a",
+     "s": 17.569,
+     "e": 17.695
+    },
+    {
+     "w": "single",
+     "s": 17.695,
+     "e": 18.124
+    },
+    {
+     "w": "step",
+     "s": 18.124,
+     "e": 18.452
+    },
+    {
+     "w": "inside",
+     "s": 18.452,
+     "e": 18.83
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and explore entire {BUILDINGS}",
+     "s": 15.199,
+     "e": 16.813
+    },
+    {
+     "text": "without taking",
+     "s": 16.813,
+     "e": 17.569
+    },
+    {
+     "text": "a single step {INSIDE.}",
+     "s": 17.569,
+     "e": 18.83
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could even see inside the human body...",
+   "start": 20.885,
+   "end": 23.31,
+   "words": [
+    {
+     "w": "You",
+     "s": 20.885,
+     "e": 21.122
+    },
+    {
+     "w": "could",
+     "s": 21.122,
+     "e": 21.359
+    },
+    {
+     "w": "even",
+     "s": 21.359,
+     "e": 21.702
+    },
+    {
+     "w": "see",
+     "s": 21.702,
+     "e": 21.939
+    },
+    {
+     "w": "inside",
+     "s": 21.939,
+     "e": 22.335
+    },
+    {
+     "w": "the",
+     "s": 22.335,
+     "e": 22.519
+    },
+    {
+     "w": "human",
+     "s": 22.519,
+     "e": 22.967
+    },
+    {
+     "w": "body",
+     "s": 22.967,
+     "e": 23.31
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could even see inside",
+     "s": 20.885,
+     "e": 22.335
+    },
+    {
+     "text": "the {HUMAN BODY...}",
+     "s": 22.335,
+     "e": 23.31
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "bones, muscles, blood vessels and nerves, all without an X-ray machine.",
+   "start": 25.931,
+   "end": 29.83,
+   "words": [
+    {
+     "w": "bones",
+     "s": 25.931,
+     "e": 26.282
+    },
+    {
+     "w": "muscles",
+     "s": 26.282,
+     "e": 26.742
+    },
+    {
+     "w": "blood",
+     "s": 26.742,
+     "e": 27.093
+    },
+    {
+     "w": "vessels",
+     "s": 27.093,
+     "e": 27.553
+    },
+    {
+     "w": "and",
+     "s": 27.553,
+     "e": 27.796
+    },
+    {
+     "w": "nerves",
+     "s": 27.796,
+     "e": 28.201
+    },
+    {
+     "w": "all",
+     "s": 28.331,
+     "e": 28.545
+    },
+    {
+     "w": "without",
+     "s": 28.545,
+     "e": 28.902
+    },
+    {
+     "w": "an",
+     "s": 28.902,
+     "e": 29.069
+    },
+    {
+     "w": "X-ray",
+     "s": 29.069,
+     "e": 29.473
+    },
+    {
+     "w": "machine",
+     "s": 29.473,
+     "e": 29.83
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{BONES,} {MUSCLES,}",
+     "s": 25.931,
+     "e": 26.742
+    },
+    {
+     "text": "{BLOOD VESSELS}",
+     "s": 26.742,
+     "e": 27.553
+    },
+    {
+     "text": "and {NERVES,}",
+     "s": 27.553,
+     "e": 28.201
+    },
+    {
+     "text": "all without",
+     "s": 28.331,
+     "e": 28.902
+    },
+    {
+     "text": "an X-ray machine.",
+     "s": 28.902,
+     "e": 29.83
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there would be a terrifying downside.",
+   "start": 33.675,
+   "end": 35.937,
+   "words": [
+    {
+     "w": "But",
+     "s": 33.675,
+     "e": 33.975
+    },
+    {
+     "w": "there",
+     "s": 33.975,
+     "e": 34.22
+    },
+    {
+     "w": "would",
+     "s": 34.22,
+     "e": 34.465
+    },
+    {
+     "w": "be",
+     "s": 34.465,
+     "e": 34.656
+    },
+    {
+     "w": "a",
+     "s": 34.656,
+     "e": 34.792
+    },
+    {
+     "w": "terrifying",
+     "s": 34.792,
+     "e": 35.419
+    },
+    {
+     "w": "downside",
+     "s": 35.419,
+     "e": 35.937
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there would be",
+     "s": 33.675,
+     "e": 34.656
+    },
+    {
+     "text": "a {TERRIFYING} downside.",
+     "s": 34.656,
+     "e": 35.937
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You would never truly see the world normally again.",
+   "start": 37.609,
+   "end": 40.398,
+   "words": [
+    {
+     "w": "You",
+     "s": 37.609,
+     "e": 37.835
+    },
+    {
+     "w": "would",
+     "s": 37.835,
+     "e": 38.061
+    },
+    {
+     "w": "never",
+     "s": 38.061,
+     "e": 38.438
+    },
+    {
+     "w": "truly",
+     "s": 38.438,
+     "e": 38.815
+    },
+    {
+     "w": "see",
+     "s": 38.815,
+     "e": 39.041
+    },
+    {
+     "w": "the",
+     "s": 39.041,
+     "e": 39.217
+    },
+    {
+     "w": "world",
+     "s": 39.217,
+     "e": 39.594
+    },
+    {
+     "w": "normally",
+     "s": 39.594,
+     "e": 40.071
+    },
+    {
+     "w": "again",
+     "s": 40.071,
+     "e": 40.398
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You would never truly see",
+     "s": 37.609,
+     "e": 39.041
+    },
+    {
+     "text": "the world {NORMALLY}",
+     "s": 39.041,
+     "e": 40.071
+    },
+    {
+     "text": "again.",
+     "s": 40.071,
+     "e": 40.398
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every surface would reveal another layer... and another.",
+   "start": 41.931,
+   "end": 44.803,
+   "words": [
+    {
+     "w": "Every",
+     "s": 41.931,
+     "e": 42.315
+    },
+    {
+     "w": "surface",
+     "s": 42.315,
+     "e": 42.751
+    },
+    {
+     "w": "would",
+     "s": 42.751,
+     "e": 42.982
+    },
+    {
+     "w": "reveal",
+     "s": 42.982,
+     "e": 43.367
+    },
+    {
+     "w": "another",
+     "s": 43.367,
+     "e": 43.803
+    },
+    {
+     "w": "layer",
+     "s": 43.803,
+     "e": 44.136
+    },
+    {
+     "w": "and",
+     "s": 44.136,
+     "e": 44.367
+    },
+    {
+     "w": "another",
+     "s": 44.367,
+     "e": 44.803
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every surface would reveal",
+     "s": 41.931,
+     "e": 43.367
+    },
+    {
+     "text": "another {LAYER...}",
+     "s": 43.367,
+     "e": 44.136
+    },
+    {
+     "text": "and {ANOTHER.}",
+     "s": 44.136,
+     "e": 44.803
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And the biggest problem?",
+   "start": 47.383,
+   "end": 48.802,
+   "words": [
+    {
+     "w": "And",
+     "s": 47.382,
+     "e": 47.628
+    },
+    {
+     "w": "the",
+     "s": 47.628,
+     "e": 47.819
+    },
+    {
+     "w": "biggest",
+     "s": 47.819,
+     "e": 48.284
+    },
+    {
+     "w": "problem",
+     "s": 48.284,
+     "e": 48.802
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And the biggest {PROBLEM?}",
+     "s": 47.382,
+     "e": 48.802
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Privacy would almost disappear.",
+   "start": 51.294,
+   "end": 53.263,
+   "words": [
+    {
+     "w": "Privacy",
+     "s": 51.294,
+     "e": 51.861
+    },
+    {
+     "w": "would",
+     "s": 51.861,
+     "e": 52.129
+    },
+    {
+     "w": "almost",
+     "s": 52.129,
+     "e": 52.637
+    },
+    {
+     "w": "disappear",
+     "s": 52.637,
+     "e": 53.263
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{PRIVACY}",
+     "s": 51.294,
+     "e": 51.861
+    },
+    {
+     "text": "would almost {DISAPPEAR.}",
+     "s": 51.861,
+     "e": 53.263
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You would have to learn when not to use your power.",
+   "start": 56.253,
+   "end": 58.761,
+   "words": [
+    {
+     "w": "You",
+     "s": 56.253,
+     "e": 56.46
+    },
+    {
+     "w": "would",
+     "s": 56.46,
+     "e": 56.667
+    },
+    {
+     "w": "have",
+     "s": 56.667,
+     "e": 56.874
+    },
+    {
+     "w": "to",
+     "s": 56.874,
+     "e": 57.035
+    },
+    {
+     "w": "learn",
+     "s": 57.035,
+     "e": 57.334
+    },
+    {
+     "w": "when",
+     "s": 57.334,
+     "e": 57.587
+    },
+    {
+     "w": "not",
+     "s": 57.587,
+     "e": 57.841
+    },
+    {
+     "w": "to",
+     "s": 57.841,
+     "e": 58.002
+    },
+    {
+     "w": "use",
+     "s": 58.002,
+     "e": 58.255
+    },
+    {
+     "w": "your",
+     "s": 58.255,
+     "e": 58.462
+    },
+    {
+     "w": "power",
+     "s": 58.462,
+     "e": 58.761
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You would have to learn",
+     "s": 56.253,
+     "e": 57.334
+    },
+    {
+     "text": "when {NOT}",
+     "s": 57.334,
+     "e": 57.841
+    },
+    {
+     "text": "to use your power.",
+     "s": 57.841,
+     "e": 58.761
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But imagine discovering something hidden deep beneath the Earth...",
+   "start": 63.098,
+   "end": 66.389,
+   "words": [
+    {
+     "w": "But",
+     "s": 63.098,
+     "e": 63.374
+    },
+    {
+     "w": "imagine",
+     "s": 63.374,
+     "e": 63.801
+    },
+    {
+     "w": "discovering",
+     "s": 63.801,
+     "e": 64.429
+    },
+    {
+     "w": "something",
+     "s": 64.429,
+     "e": 64.907
+    },
+    {
+     "w": "hidden",
+     "s": 64.907,
+     "e": 65.284
+    },
+    {
+     "w": "deep",
+     "s": 65.284,
+     "e": 65.56
+    },
+    {
+     "w": "beneath",
+     "s": 65.56,
+     "e": 65.937
+    },
+    {
+     "w": "the",
+     "s": 65.937,
+     "e": 66.113
+    },
+    {
+     "w": "Earth",
+     "s": 66.113,
+     "e": 66.389
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But imagine discovering",
+     "s": 63.098,
+     "e": 64.429
+    },
+    {
+     "text": "something {HIDDEN}",
+     "s": 64.429,
+     "e": 65.284
+    },
+    {
+     "text": "deep beneath",
+     "s": 65.284,
+     "e": 65.937
+    },
+    {
+     "text": "the {EARTH...}",
+     "s": 65.937,
+     "e": 66.389
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "something humanity was never supposed to find.",
+   "start": 67.409,
+   "end": 70.395,
+   "words": [
+    {
+     "w": "something",
+     "s": 67.409,
+     "e": 67.96
+    },
+    {
+     "w": "humanity",
+     "s": 67.96,
+     "e": 68.627
+    },
+    {
+     "w": "was",
+     "s": 68.627,
+     "e": 68.888
+    },
+    {
+     "w": "never",
+     "s": 68.888,
+     "e": 69.322
+    },
+    {
+     "w": "supposed",
+     "s": 69.322,
+     "e": 69.815
+    },
+    {
+     "w": "to",
+     "s": 69.815,
+     "e": 70.018
+    },
+    {
+     "w": "find",
+     "s": 70.018,
+     "e": 70.395
+    }
+   ],
+   "chunks": [
+    {
+     "text": "something humanity",
+     "s": 67.409,
+     "e": 68.627
+    },
+    {
+     "text": "was {NEVER}",
+     "s": 68.627,
+     "e": 69.322
+    },
+    {
+     "text": "supposed to {FIND.}",
+     "s": 69.322,
+     "e": 70.395
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So... what would you look through first?",
+   "start": 72.605,
+   "end": 74.511,
+   "words": [
+    {
+     "w": "So",
+     "s": 72.605,
+     "e": 72.84
+    },
+    {
+     "w": "what",
+     "s": 72.84,
+     "e": 73.127
+    },
+    {
+     "w": "would",
+     "s": 73.127,
+     "e": 73.362
+    },
+    {
+     "w": "you",
+     "s": 73.362,
+     "e": 73.597
+    },
+    {
+     "w": "look",
+     "s": 73.597,
+     "e": 73.885
+    },
+    {
+     "w": "through",
+     "s": 73.885,
+     "e": 74.12
+    },
+    {
+     "w": "first",
+     "s": 74.12,
+     "e": 74.511
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So... what would you",
+     "s": 72.605,
+     "e": 73.597
+    },
+    {
+     "text": "{LOOK THROUGH}",
+     "s": 73.597,
+     "e": 74.12
+    },
+    {
+     "text": "{FIRST?}",
+     "s": 74.12,
+     "e": 74.511
+    }
+   ]
+  }
+ ]
+}
