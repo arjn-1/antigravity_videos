@@ -1,0 +1,1168 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 80.831,
+ "frames": 2425,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 10.212
+  },
+  "S2": {
+   "start": 10.212,
+   "end": 22.987
+  },
+  "S3": {
+   "start": 22.987,
+   "end": 36.322
+  },
+  "S4": {
+   "start": 36.322,
+   "end": 52.09
+  },
+  "S5": {
+   "start": 52.09,
+   "end": 67.925
+  },
+  "S6": {
+   "start": 67.925,
+   "end": 80.831
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could unlock one hundred percent of your brain's potential?",
+   "start": 1.2,
+   "end": 4.663,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.447
+    },
+    {
+     "w": "if",
+     "s": 1.447,
+     "e": 1.605
+    },
+    {
+     "w": "you",
+     "s": 1.605,
+     "e": 1.807
+    },
+    {
+     "w": "could",
+     "s": 1.807,
+     "e": 2.01
+    },
+    {
+     "w": "unlock",
+     "s": 2.01,
+     "e": 2.392
+    },
+    {
+     "w": "one",
+     "s": 2.392,
+     "e": 2.639
+    },
+    {
+     "w": "hundred",
+     "s": 2.639,
+     "e": 3.067
+    },
+    {
+     "w": "percent",
+     "s": 3.067,
+     "e": 3.494
+    },
+    {
+     "w": "of",
+     "s": 3.494,
+     "e": 3.651
+    },
+    {
+     "w": "your",
+     "s": 3.651,
+     "e": 3.854
+    },
+    {
+     "w": "brain's",
+     "s": 3.854,
+     "e": 4.191
+    },
+    {
+     "w": "potential",
+     "s": 4.191,
+     "e": 4.663
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could unlock",
+     "s": 1.2,
+     "e": 2.392
+    },
+    {
+     "text": "{ONE HUNDRED PERCENT}",
+     "s": 2.392,
+     "e": 3.494
+    },
+    {
+     "text": "of your brain's potential?",
+     "s": 3.494,
+     "e": 4.663
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine thinking faster, learning almost anything, and solving problems in seconds!",
+   "start": 5.046,
+   "end": 9.617,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 5.046,
+     "e": 5.485
+    },
+    {
+     "w": "thinking",
+     "s": 5.485,
+     "e": 5.924
+    },
+    {
+     "w": "faster",
+     "s": 5.924,
+     "e": 6.363
+    },
+    {
+     "w": "learning",
+     "s": 6.363,
+     "e": 6.802
+    },
+    {
+     "w": "almost",
+     "s": 6.802,
+     "e": 7.241
+    },
+    {
+     "w": "anything",
+     "s": 7.241,
+     "e": 7.732
+    },
+    {
+     "w": "and",
+     "s": 7.732,
+     "e": 7.964
+    },
+    {
+     "w": "solving",
+     "s": 7.964,
+     "e": 8.403
+    },
+    {
+     "w": "problems",
+     "s": 8.403,
+     "e": 8.946
+    },
+    {
+     "w": "in",
+     "s": 8.946,
+     "e": 9.127
+    },
+    {
+     "w": "seconds",
+     "s": 9.127,
+     "e": 9.617
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine thinking {FASTER,}",
+     "s": 5.046,
+     "e": 6.363
+    },
+    {
+     "text": "learning almost {ANYTHING,}",
+     "s": 6.363,
+     "e": 7.732
+    },
+    {
+     "text": "and solving problems",
+     "s": 7.732,
+     "e": 8.946
+    },
+    {
+     "text": "in {SECONDS!}",
+     "s": 8.946,
+     "e": 9.617
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Complex calculations could feel effortless.",
+   "start": 10.562,
+   "end": 13.188,
+   "words": [
+    {
+     "w": "Complex",
+     "s": 10.562,
+     "e": 11.198
+    },
+    {
+     "w": "calculations",
+     "s": 11.198,
+     "e": 12.055
+    },
+    {
+     "w": "could",
+     "s": 12.055,
+     "e": 12.303
+    },
+    {
+     "w": "feel",
+     "s": 12.303,
+     "e": 12.607
+    },
+    {
+     "w": "effortless",
+     "s": 12.607,
+     "e": 13.188
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Complex calculations",
+     "s": 10.562,
+     "e": 12.055
+    },
+    {
+     "text": "could feel {EFFORTLESS.}",
+     "s": 12.055,
+     "e": 13.188
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Patterns would become obvious.",
+   "start": 14.254,
+   "end": 15.986,
+   "words": [
+    {
+     "w": "Patterns",
+     "s": 14.254,
+     "e": 14.803
+    },
+    {
+     "w": "would",
+     "s": 14.803,
+     "e": 15.062
+    },
+    {
+     "w": "become",
+     "s": 15.062,
+     "e": 15.495
+    },
+    {
+     "w": "obvious",
+     "s": 15.495,
+     "e": 15.986
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{PATTERNS} would become",
+     "s": 14.254,
+     "e": 15.495
+    },
+    {
+     "text": "obvious.",
+     "s": 15.495,
+     "e": 15.986
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could absorb information, connect ideas, and focus like never before.",
+   "start": 17.053,
+   "end": 21.12,
+   "words": [
+    {
+     "w": "You",
+     "s": 17.053,
+     "e": 17.283
+    },
+    {
+     "w": "could",
+     "s": 17.283,
+     "e": 17.513
+    },
+    {
+     "w": "absorb",
+     "s": 17.513,
+     "e": 17.948
+    },
+    {
+     "w": "information",
+     "s": 17.948,
+     "e": 18.639
+    },
+    {
+     "w": "connect",
+     "s": 18.639,
+     "e": 19.074
+    },
+    {
+     "w": "ideas",
+     "s": 19.074,
+     "e": 19.457
+    },
+    {
+     "w": "and",
+     "s": 19.457,
+     "e": 19.688
+    },
+    {
+     "w": "focus",
+     "s": 19.688,
+     "e": 20.071
+    },
+    {
+     "w": "like",
+     "s": 20.071,
+     "e": 20.353
+    },
+    {
+     "w": "never",
+     "s": 20.353,
+     "e": 20.736
+    },
+    {
+     "w": "before",
+     "s": 20.736,
+     "e": 21.12
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could absorb information,",
+     "s": 17.053,
+     "e": 18.639
+    },
+    {
+     "text": "{CONNECT} ideas,",
+     "s": 18.639,
+     "e": 19.457
+    },
+    {
+     "text": "and {FOCUS} like never before.",
+     "s": 19.457,
+     "e": 21.12
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your memory could become incredibly powerful.",
+   "start": 23.337,
+   "end": 26.049,
+   "words": [
+    {
+     "w": "Your",
+     "s": 23.337,
+     "e": 23.597
+    },
+    {
+     "w": "memory",
+     "s": 23.597,
+     "e": 24.087
+    },
+    {
+     "w": "could",
+     "s": 24.087,
+     "e": 24.347
+    },
+    {
+     "w": "become",
+     "s": 24.347,
+     "e": 24.78
+    },
+    {
+     "w": "incredibly",
+     "s": 24.78,
+     "e": 25.501
+    },
+    {
+     "w": "powerful",
+     "s": 25.501,
+     "e": 26.049
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {MEMORY} could become",
+     "s": 23.337,
+     "e": 24.78
+    },
+    {
+     "text": "incredibly powerful.",
+     "s": 24.78,
+     "e": 26.049
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Faces, information, conversations, and experiences could be retrieved with extraordinary precision.",
+   "start": 27.76,
+   "end": 33.327,
+   "words": [
+    {
+     "w": "Faces",
+     "s": 27.76,
+     "e": 28.16
+    },
+    {
+     "w": "information",
+     "s": 28.16,
+     "e": 28.879
+    },
+    {
+     "w": "conversations",
+     "s": 28.879,
+     "e": 29.705
+    },
+    {
+     "w": "and",
+     "s": 29.705,
+     "e": 29.945
+    },
+    {
+     "w": "experiences",
+     "s": 29.945,
+     "e": 30.717
+    },
+    {
+     "w": "could",
+     "s": 30.717,
+     "e": 30.957
+    },
+    {
+     "w": "be",
+     "s": 30.957,
+     "e": 31.143
+    },
+    {
+     "w": "retrieved",
+     "s": 31.143,
+     "e": 31.649
+    },
+    {
+     "w": "with",
+     "s": 31.649,
+     "e": 31.889
+    },
+    {
+     "w": "extraordinary",
+     "s": 31.889,
+     "e": 32.768
+    },
+    {
+     "w": "precision",
+     "s": 32.768,
+     "e": 33.327
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{FACES,} information,",
+     "s": 27.76,
+     "e": 28.879
+    },
+    {
+     "text": "{CONVERSATIONS,}",
+     "s": 28.879,
+     "e": 29.705
+    },
+    {
+     "text": "and experiences",
+     "s": 29.705,
+     "e": 30.717
+    },
+    {
+     "text": "could be retrieved with",
+     "s": 30.717,
+     "e": 31.889
+    },
+    {
+     "text": "extraordinary {PRECISION.}",
+     "s": 31.889,
+     "e": 33.327
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the truth. The ten percent myth is false. We use virtually all of our brains.",
+   "start": 36.672,
+   "end": 41.335,
+   "words": [
+    {
+     "w": "But",
+     "s": 36.672,
+     "e": 36.9
+    },
+    {
+     "w": "here's",
+     "s": 36.9,
+     "e": 37.169
+    },
+    {
+     "w": "the",
+     "s": 37.169,
+     "e": 37.313
+    },
+    {
+     "w": "truth",
+     "s": 37.313,
+     "e": 37.582
+    },
+    {
+     "w": "The",
+     "s": 37.772,
+     "e": 37.93
+    },
+    {
+     "w": "ten",
+     "s": 37.93,
+     "e": 38.177
+    },
+    {
+     "w": "percent",
+     "s": 38.177,
+     "e": 38.605
+    },
+    {
+     "w": "myth",
+     "s": 38.605,
+     "e": 38.852
+    },
+    {
+     "w": "is",
+     "s": 38.852,
+     "e": 39.01
+    },
+    {
+     "w": "false",
+     "s": 39.01,
+     "e": 39.302
+    },
+    {
+     "w": "We",
+     "s": 39.472,
+     "e": 39.629
+    },
+    {
+     "w": "use",
+     "s": 39.629,
+     "e": 39.876
+    },
+    {
+     "w": "virtually",
+     "s": 39.876,
+     "e": 40.393
+    },
+    {
+     "w": "all",
+     "s": 40.393,
+     "e": 40.595
+    },
+    {
+     "w": "of",
+     "s": 40.595,
+     "e": 40.752
+    },
+    {
+     "w": "our",
+     "s": 40.752,
+     "e": 40.999
+    },
+    {
+     "w": "brains",
+     "s": 40.999,
+     "e": 41.335
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {TRUTH.}",
+     "s": 36.672,
+     "e": 37.582
+    },
+    {
+     "text": "The ten percent myth",
+     "s": 37.772,
+     "e": 38.852
+    },
+    {
+     "text": "is {FALSE.}",
+     "s": 38.852,
+     "e": 39.302
+    },
+    {
+     "text": "We use virtually",
+     "s": 39.472,
+     "e": 40.393
+    },
+    {
+     "text": "{ALL} of our brains.",
+     "s": 40.393,
+     "e": 41.335
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Different regions work together, depending on what we're doing.",
+   "start": 42.47,
+   "end": 45.566,
+   "words": [
+    {
+     "w": "Different",
+     "s": 42.47,
+     "e": 42.959
+    },
+    {
+     "w": "regions",
+     "s": 42.959,
+     "e": 43.355
+    },
+    {
+     "w": "work",
+     "s": 43.355,
+     "e": 43.657
+    },
+    {
+     "w": "together",
+     "s": 43.657,
+     "e": 44.1
+    },
+    {
+     "w": "depending",
+     "s": 44.2,
+     "e": 44.655
+    },
+    {
+     "w": "on",
+     "s": 44.655,
+     "e": 44.851
+    },
+    {
+     "w": "what",
+     "s": 44.851,
+     "e": 45.089
+    },
+    {
+     "w": "we're",
+     "s": 45.089,
+     "e": 45.284
+    },
+    {
+     "w": "doing",
+     "s": 45.284,
+     "e": 45.566
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Different {REGIONS}",
+     "s": 42.47,
+     "e": 43.355
+    },
+    {
+     "text": "work together,",
+     "s": 43.355,
+     "e": 44.1
+    },
+    {
+     "text": "depending on what",
+     "s": 44.2,
+     "e": 45.089
+    },
+    {
+     "text": "we're doing.",
+     "s": 45.089,
+     "e": 45.566
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The real superpower would be making those networks work more efficiently.",
+   "start": 46.575,
+   "end": 50.325,
+   "words": [
+    {
+     "w": "The",
+     "s": 46.575,
+     "e": 46.744
+    },
+    {
+     "w": "real",
+     "s": 46.744,
+     "e": 47.059
+    },
+    {
+     "w": "superpower",
+     "s": 47.059,
+     "e": 47.664
+    },
+    {
+     "w": "would",
+     "s": 47.664,
+     "e": 47.881
+    },
+    {
+     "w": "be",
+     "s": 47.881,
+     "e": 48.051
+    },
+    {
+     "w": "making",
+     "s": 48.051,
+     "e": 48.414
+    },
+    {
+     "w": "those",
+     "s": 48.414,
+     "e": 48.631
+    },
+    {
+     "w": "networks",
+     "s": 48.631,
+     "e": 49.188
+    },
+    {
+     "w": "work",
+     "s": 49.188,
+     "e": 49.502
+    },
+    {
+     "w": "more",
+     "s": 49.502,
+     "e": 49.768
+    },
+    {
+     "w": "efficiently",
+     "s": 49.768,
+     "e": 50.325
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The real superpower",
+     "s": 46.575,
+     "e": 47.664
+    },
+    {
+     "text": "would be making",
+     "s": 47.664,
+     "e": 48.414
+    },
+    {
+     "text": "those {NETWORKS}",
+     "s": 48.414,
+     "e": 49.188
+    },
+    {
+     "text": "work more {EFFICIENTLY.}",
+     "s": 49.188,
+     "e": 50.325
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But more processing doesn't mean infinite intelligence.",
+   "start": 52.44,
+   "end": 55.491,
+   "words": [
+    {
+     "w": "But",
+     "s": 52.44,
+     "e": 52.732
+    },
+    {
+     "w": "more",
+     "s": 52.732,
+     "e": 53.023
+    },
+    {
+     "w": "processing",
+     "s": 53.023,
+     "e": 53.58
+    },
+    {
+     "w": "doesn't",
+     "s": 53.58,
+     "e": 54.031
+    },
+    {
+     "w": "mean",
+     "s": 54.031,
+     "e": 54.323
+    },
+    {
+     "w": "infinite",
+     "s": 54.323,
+     "e": 54.827
+    },
+    {
+     "w": "intelligence",
+     "s": 54.827,
+     "e": 55.491
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But more processing",
+     "s": 52.44,
+     "e": 53.58
+    },
+    {
+     "text": "doesn't mean",
+     "s": 53.58,
+     "e": 54.323
+    },
+    {
+     "text": "{INFINITE} intelligence.",
+     "s": 54.323,
+     "e": 55.491
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Too much information could overwhelm your attention, and your brain would still need energy, sleep, and recovery.",
+   "start": 57.899,
+   "end": 63.709,
+   "words": [
+    {
+     "w": "Too",
+     "s": 57.899,
+     "e": 58.096
+    },
+    {
+     "w": "much",
+     "s": 58.096,
+     "e": 58.336
+    },
+    {
+     "w": "information",
+     "s": 58.336,
+     "e": 58.926
+    },
+    {
+     "w": "could",
+     "s": 58.926,
+     "e": 59.122
+    },
+    {
+     "w": "overwhelm",
+     "s": 59.122,
+     "e": 59.668
+    },
+    {
+     "w": "your",
+     "s": 59.668,
+     "e": 59.865
+    },
+    {
+     "w": "attention",
+     "s": 59.865,
+     "e": 60.279
+    },
+    {
+     "w": "and",
+     "s": 60.699,
+     "e": 60.918
+    },
+    {
+     "w": "your",
+     "s": 60.918,
+     "e": 61.136
+    },
+    {
+     "w": "brain",
+     "s": 61.136,
+     "e": 61.452
+    },
+    {
+     "w": "would",
+     "s": 61.452,
+     "e": 61.67
+    },
+    {
+     "w": "still",
+     "s": 61.67,
+     "e": 61.986
+    },
+    {
+     "w": "need",
+     "s": 61.986,
+     "e": 62.253
+    },
+    {
+     "w": "energy",
+     "s": 62.253,
+     "e": 62.666
+    },
+    {
+     "w": "sleep",
+     "s": 62.666,
+     "e": 62.981
+    },
+    {
+     "w": "and",
+     "s": 62.981,
+     "e": 63.2
+    },
+    {
+     "w": "recovery",
+     "s": 63.2,
+     "e": 63.709
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Too much information",
+     "s": 57.899,
+     "e": 58.926
+    },
+    {
+     "text": "could {OVERWHELM} your attention,",
+     "s": 58.926,
+     "e": 60.279
+    },
+    {
+     "text": "and your brain would still need",
+     "s": 60.699,
+     "e": 62.253
+    },
+    {
+     "text": "{ENERGY,} {SLEEP,} and {RECOVERY.}",
+     "s": 62.253,
+     "e": 63.709
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine what humanity could achieve with that kind of mental ability.",
+   "start": 68.275,
+   "end": 71.829,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 68.275,
+     "e": 68.686
+    },
+    {
+     "w": "what",
+     "s": 68.686,
+     "e": 68.952
+    },
+    {
+     "w": "humanity",
+     "s": 68.952,
+     "e": 69.508
+    },
+    {
+     "w": "could",
+     "s": 69.508,
+     "e": 69.726
+    },
+    {
+     "w": "achieve",
+     "s": 69.726,
+     "e": 70.04
+    },
+    {
+     "w": "with",
+     "s": 70.04,
+     "e": 70.258
+    },
+    {
+     "w": "that",
+     "s": 70.258,
+     "e": 70.475
+    },
+    {
+     "w": "kind",
+     "s": 70.475,
+     "e": 70.789
+    },
+    {
+     "w": "of",
+     "s": 70.789,
+     "e": 70.959
+    },
+    {
+     "w": "mental",
+     "s": 70.959,
+     "e": 71.37
+    },
+    {
+     "w": "ability",
+     "s": 71.37,
+     "e": 71.829
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine what humanity",
+     "s": 68.275,
+     "e": 69.508
+    },
+    {
+     "text": "could {ACHIEVE}",
+     "s": 69.508,
+     "e": 70.04
+    },
+    {
+     "text": "with that kind",
+     "s": 70.04,
+     "e": 70.789
+    },
+    {
+     "text": "of mental ability.",
+     "s": 70.789,
+     "e": 71.829
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But if your mind could process almost anything... would you really want that much power?",
+   "start": 72.212,
+   "end": 76.631,
+   "words": [
+    {
+     "w": "But",
+     "s": 72.212,
+     "e": 72.461
+    },
+    {
+     "w": "if",
+     "s": 72.461,
+     "e": 72.62
+    },
+    {
+     "w": "your",
+     "s": 72.62,
+     "e": 72.824
+    },
+    {
+     "w": "mind",
+     "s": 72.824,
+     "e": 73.119
+    },
+    {
+     "w": "could",
+     "s": 73.119,
+     "e": 73.324
+    },
+    {
+     "w": "process",
+     "s": 73.324,
+     "e": 73.755
+    },
+    {
+     "w": "almost",
+     "s": 73.755,
+     "e": 74.141
+    },
+    {
+     "w": "anything",
+     "s": 74.141,
+     "e": 74.572
+    },
+    {
+     "w": "would",
+     "s": 74.862,
+     "e": 75.063
+    },
+    {
+     "w": "you",
+     "s": 75.063,
+     "e": 75.265
+    },
+    {
+     "w": "really",
+     "s": 75.265,
+     "e": 75.601
+    },
+    {
+     "w": "want",
+     "s": 75.601,
+     "e": 75.892
+    },
+    {
+     "w": "that",
+     "s": 75.892,
+     "e": 76.094
+    },
+    {
+     "w": "much",
+     "s": 76.094,
+     "e": 76.34
+    },
+    {
+     "w": "power",
+     "s": 76.34,
+     "e": 76.631
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But if your mind could process",
+     "s": 72.212,
+     "e": 73.755
+    },
+    {
+     "text": "almost {ANYTHING...}",
+     "s": 73.755,
+     "e": 74.572
+    },
+    {
+     "text": "would you really want",
+     "s": 74.862,
+     "e": 75.892
+    },
+    {
+     "text": "that much {POWER?}",
+     "s": 75.892,
+     "e": 76.631
+    }
+   ]
+  }
+ ]
+}
