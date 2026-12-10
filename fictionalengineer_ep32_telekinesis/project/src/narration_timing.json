@@ -1,0 +1,1225 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 78.497,
+ "frames": 2355,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.805
+  },
+  "S2": {
+   "start": 8.805,
+   "end": 21.475
+  },
+  "S3": {
+   "start": 21.475,
+   "end": 35.28
+  },
+  "S4": {
+   "start": 35.28,
+   "end": 50.018
+  },
+  "S5": {
+   "start": 50.018,
+   "end": 66.755
+  },
+  "S6": {
+   "start": 66.755,
+   "end": 78.497
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could move anything with just your mind?",
+   "start": 1.2,
+   "end": 3.771,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.457
+    },
+    {
+     "w": "if",
+     "s": 1.457,
+     "e": 1.621
+    },
+    {
+     "w": "you",
+     "s": 1.621,
+     "e": 1.831
+    },
+    {
+     "w": "could",
+     "s": 1.831,
+     "e": 2.041
+    },
+    {
+     "w": "move",
+     "s": 2.041,
+     "e": 2.298
+    },
+    {
+     "w": "anything",
+     "s": 2.298,
+     "e": 2.742
+    },
+    {
+     "w": "with",
+     "s": 2.742,
+     "e": 2.953
+    },
+    {
+     "w": "just",
+     "s": 2.953,
+     "e": 3.257
+    },
+    {
+     "w": "your",
+     "s": 3.257,
+     "e": 3.467
+    },
+    {
+     "w": "mind",
+     "s": 3.467,
+     "e": 3.771
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could",
+     "s": 1.2,
+     "e": 2.041
+    },
+    {
+     "text": "move {ANYTHING}",
+     "s": 2.041,
+     "e": 2.742
+    },
+    {
+     "text": "with just your {MIND?}",
+     "s": 2.742,
+     "e": 3.771
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No touching. No lifting. Just think... and watch objects move!",
+   "start": 4.505,
+   "end": 7.629,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.505,
+     "e": 4.729
+    },
+    {
+     "w": "touching",
+     "s": 4.729,
+     "e": 5.1
+    },
+    {
+     "w": "No",
+     "s": 5.1,
+     "e": 5.324
+    },
+    {
+     "w": "lifting",
+     "s": 5.324,
+     "e": 5.745
+    },
+    {
+     "w": "Just",
+     "s": 5.745,
+     "e": 6.067
+    },
+    {
+     "w": "think",
+     "s": 6.067,
+     "e": 6.39
+    },
+    {
+     "w": "and",
+     "s": 6.39,
+     "e": 6.613
+    },
+    {
+     "w": "watch",
+     "s": 6.613,
+     "e": 6.886
+    },
+    {
+     "w": "objects",
+     "s": 6.886,
+     "e": 7.357
+    },
+    {
+     "w": "move",
+     "s": 7.357,
+     "e": 7.629
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No {TOUCHING.}",
+     "s": 4.505,
+     "e": 5.1
+    },
+    {
+     "text": "No {LIFTING.}",
+     "s": 5.1,
+     "e": 5.745
+    },
+    {
+     "text": "Just {THINK...}",
+     "s": 5.745,
+     "e": 6.39
+    },
+    {
+     "text": "and watch objects {MOVE!}",
+     "s": 6.39,
+     "e": 7.629
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your phone could fly into your hand.",
+   "start": 9.155,
+   "end": 11.19,
+   "words": [
+    {
+     "w": "Your",
+     "s": 9.155,
+     "e": 9.399
+    },
+    {
+     "w": "phone",
+     "s": 9.399,
+     "e": 9.698
+    },
+    {
+     "w": "could",
+     "s": 9.698,
+     "e": 9.942
+    },
+    {
+     "w": "fly",
+     "s": 9.942,
+     "e": 10.24
+    },
+    {
+     "w": "into",
+     "s": 10.24,
+     "e": 10.593
+    },
+    {
+     "w": "your",
+     "s": 10.593,
+     "e": 10.837
+    },
+    {
+     "w": "hand",
+     "s": 10.837,
+     "e": 11.19
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your {PHONE}",
+     "s": 9.155,
+     "e": 9.698
+    },
+    {
+     "text": "could fly into your hand.",
+     "s": 9.698,
+     "e": 11.19
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Books could float around you.",
+   "start": 12.093,
+   "end": 13.733,
+   "words": [
+    {
+     "w": "Books",
+     "s": 12.093,
+     "e": 12.454
+    },
+    {
+     "w": "could",
+     "s": 12.454,
+     "e": 12.704
+    },
+    {
+     "w": "float",
+     "s": 12.704,
+     "e": 13.066
+    },
+    {
+     "w": "around",
+     "s": 13.066,
+     "e": 13.483
+    },
+    {
+     "w": "you",
+     "s": 13.483,
+     "e": 13.733
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{BOOKS}",
+     "s": 12.093,
+     "e": 12.454
+    },
+    {
+     "text": "could float around you.",
+     "s": 12.454,
+     "e": 13.733
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even water could dance in the air.",
+   "start": 14.636,
+   "end": 16.578,
+   "words": [
+    {
+     "w": "Even",
+     "s": 14.636,
+     "e": 14.982
+    },
+    {
+     "w": "water",
+     "s": 14.982,
+     "e": 15.381
+    },
+    {
+     "w": "could",
+     "s": 15.381,
+     "e": 15.62
+    },
+    {
+     "w": "dance",
+     "s": 15.62,
+     "e": 15.966
+    },
+    {
+     "w": "in",
+     "s": 15.966,
+     "e": 16.153
+    },
+    {
+     "w": "the",
+     "s": 16.153,
+     "e": 16.339
+    },
+    {
+     "w": "air",
+     "s": 16.339,
+     "e": 16.578
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {WATER}",
+     "s": 14.636,
+     "e": 15.381
+    },
+    {
+     "text": "could dance in the air.",
+     "s": 15.381,
+     "e": 16.578
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You'd never have to reach for anything again!",
+   "start": 17.582,
+   "end": 19.87,
+   "words": [
+    {
+     "w": "You'd",
+     "s": 17.582,
+     "e": 17.849
+    },
+    {
+     "w": "never",
+     "s": 17.849,
+     "e": 18.215
+    },
+    {
+     "w": "have",
+     "s": 18.215,
+     "e": 18.434
+    },
+    {
+     "w": "to",
+     "s": 18.434,
+     "e": 18.604
+    },
+    {
+     "w": "reach",
+     "s": 18.604,
+     "e": 18.872
+    },
+    {
+     "w": "for",
+     "s": 18.872,
+     "e": 19.091
+    },
+    {
+     "w": "anything",
+     "s": 19.091,
+     "e": 19.553
+    },
+    {
+     "w": "again",
+     "s": 19.553,
+     "e": 19.87
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You'd never have to",
+     "s": 17.582,
+     "e": 18.604
+    },
+    {
+     "text": "{REACH} for anything",
+     "s": 18.604,
+     "e": 19.553
+    },
+    {
+     "text": "{AGAIN!}",
+     "s": 19.553,
+     "e": 19.87
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But your power wouldn't stop at small objects.",
+   "start": 21.825,
+   "end": 24.318,
+   "words": [
+    {
+     "w": "But",
+     "s": 21.825,
+     "e": 22.094
+    },
+    {
+     "w": "your",
+     "s": 22.094,
+     "e": 22.314
+    },
+    {
+     "w": "power",
+     "s": 22.314,
+     "e": 22.632
+    },
+    {
+     "w": "wouldn't",
+     "s": 22.632,
+     "e": 23.047
+    },
+    {
+     "w": "stop",
+     "s": 23.047,
+     "e": 23.365
+    },
+    {
+     "w": "at",
+     "s": 23.365,
+     "e": 23.536
+    },
+    {
+     "w": "small",
+     "s": 23.536,
+     "e": 23.854
+    },
+    {
+     "w": "objects",
+     "s": 23.854,
+     "e": 24.318
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But your power",
+     "s": 21.825,
+     "e": 22.632
+    },
+    {
+     "text": "wouldn't stop at",
+     "s": 22.632,
+     "e": 23.536
+    },
+    {
+     "text": "{SMALL OBJECTS.}",
+     "s": 23.536,
+     "e": 24.318
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine lifting massive pieces of concrete, moving heavy machinery, or controlling several objects at once!",
+   "start": 26.202,
+   "end": 32.266,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 26.202,
+     "e": 26.629
+    },
+    {
+     "w": "lifting",
+     "s": 26.629,
+     "e": 27.056
+    },
+    {
+     "w": "massive",
+     "s": 27.056,
+     "e": 27.432
+    },
+    {
+     "w": "pieces",
+     "s": 27.432,
+     "e": 27.809
+    },
+    {
+     "w": "of",
+     "s": 27.809,
+     "e": 27.985
+    },
+    {
+     "w": "concrete",
+     "s": 27.985,
+     "e": 28.512
+    },
+    {
+     "w": "moving",
+     "s": 28.912,
+     "e": 29.279
+    },
+    {
+     "w": "heavy",
+     "s": 29.279,
+     "e": 29.597
+    },
+    {
+     "w": "machinery",
+     "s": 29.597,
+     "e": 30.112
+    },
+    {
+     "w": "or",
+     "s": 30.112,
+     "e": 30.283
+    },
+    {
+     "w": "controlling",
+     "s": 30.283,
+     "e": 30.846
+    },
+    {
+     "w": "several",
+     "s": 30.846,
+     "e": 31.311
+    },
+    {
+     "w": "objects",
+     "s": 31.311,
+     "e": 31.777
+    },
+    {
+     "w": "at",
+     "s": 31.777,
+     "e": 31.948
+    },
+    {
+     "w": "once",
+     "s": 31.948,
+     "e": 32.266
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine lifting massive",
+     "s": 26.202,
+     "e": 27.432
+    },
+    {
+     "text": "pieces of {CONCRETE,}",
+     "s": 27.432,
+     "e": 28.512
+    },
+    {
+     "text": "moving heavy {MACHINERY,}",
+     "s": 28.912,
+     "e": 30.112
+    },
+    {
+     "text": "or controlling",
+     "s": 30.112,
+     "e": 30.846
+    },
+    {
+     "text": "{SEVERAL OBJECTS} at once!",
+     "s": 30.846,
+     "e": 32.266
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your brain would somehow generate an extraordinary force that moves objects without touching them.",
+   "start": 35.63,
+   "end": 40.557,
+   "words": [
+    {
+     "w": "Your",
+     "s": 35.63,
+     "e": 35.847
+    },
+    {
+     "w": "brain",
+     "s": 35.847,
+     "e": 36.161
+    },
+    {
+     "w": "would",
+     "s": 36.161,
+     "e": 36.379
+    },
+    {
+     "w": "somehow",
+     "s": 36.379,
+     "e": 36.789
+    },
+    {
+     "w": "generate",
+     "s": 36.789,
+     "e": 37.296
+    },
+    {
+     "w": "an",
+     "s": 37.296,
+     "e": 37.465
+    },
+    {
+     "w": "extraordinary",
+     "s": 37.465,
+     "e": 38.262
+    },
+    {
+     "w": "force",
+     "s": 38.262,
+     "e": 38.576
+    },
+    {
+     "w": "that",
+     "s": 38.576,
+     "e": 38.794
+    },
+    {
+     "w": "moves",
+     "s": 38.794,
+     "e": 39.108
+    },
+    {
+     "w": "objects",
+     "s": 39.108,
+     "e": 39.567
+    },
+    {
+     "w": "without",
+     "s": 39.567,
+     "e": 39.929
+    },
+    {
+     "w": "touching",
+     "s": 39.929,
+     "e": 40.291
+    },
+    {
+     "w": "them",
+     "s": 40.291,
+     "e": 40.557
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your brain would somehow",
+     "s": 35.63,
+     "e": 36.789
+    },
+    {
+     "text": "generate an extraordinary {FORCE}",
+     "s": 36.789,
+     "e": 38.576
+    },
+    {
+     "text": "that moves objects",
+     "s": 38.576,
+     "e": 39.567
+    },
+    {
+     "text": "without {TOUCHING} them.",
+     "s": 39.567,
+     "e": 40.557
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But the heavier the object, the more force you'd need.",
+   "start": 41.598,
+   "end": 44.226,
+   "words": [
+    {
+     "w": "But",
+     "s": 41.598,
+     "e": 41.856
+    },
+    {
+     "w": "the",
+     "s": 41.856,
+     "e": 42.02
+    },
+    {
+     "w": "heavier",
+     "s": 42.02,
+     "e": 42.419
+    },
+    {
+     "w": "the",
+     "s": 42.419,
+     "e": 42.583
+    },
+    {
+     "w": "object",
+     "s": 42.583,
+     "e": 42.982
+    },
+    {
+     "w": "the",
+     "s": 42.982,
+     "e": 43.146
+    },
+    {
+     "w": "more",
+     "s": 43.146,
+     "e": 43.405
+    },
+    {
+     "w": "force",
+     "s": 43.405,
+     "e": 43.71
+    },
+    {
+     "w": "you'd",
+     "s": 43.71,
+     "e": 43.968
+    },
+    {
+     "w": "need",
+     "s": 43.968,
+     "e": 44.226
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But the {HEAVIER} the object,",
+     "s": 41.598,
+     "e": 42.982
+    },
+    {
+     "text": "the more {FORCE}",
+     "s": 42.982,
+     "e": 43.71
+    },
+    {
+     "text": "you'd need.",
+     "s": 43.71,
+     "e": 44.226
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Of course, that's pure fiction. Real brains can't do this.",
+   "start": 45.163,
+   "end": 48.352,
+   "words": [
+    {
+     "w": "Of",
+     "s": 45.163,
+     "e": 45.346
+    },
+    {
+     "w": "course",
+     "s": 45.346,
+     "e": 45.686
+    },
+    {
+     "w": "that's",
+     "s": 45.686,
+     "e": 46.025
+    },
+    {
+     "w": "pure",
+     "s": 46.025,
+     "e": 46.365
+    },
+    {
+     "w": "fiction",
+     "s": 46.365,
+     "e": 46.81
+    },
+    {
+     "w": "Real",
+     "s": 46.81,
+     "e": 47.149
+    },
+    {
+     "w": "brains",
+     "s": 47.149,
+     "e": 47.542
+    },
+    {
+     "w": "can't",
+     "s": 47.542,
+     "e": 47.881
+    },
+    {
+     "w": "do",
+     "s": 47.881,
+     "e": 48.117
+    },
+    {
+     "w": "this",
+     "s": 48.117,
+     "e": 48.352
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Of course, that's",
+     "s": 45.163,
+     "e": 46.025
+    },
+    {
+     "text": "pure {FICTION.}",
+     "s": 46.025,
+     "e": 46.81
+    },
+    {
+     "text": "Real brains",
+     "s": 46.81,
+     "e": 47.542
+    },
+    {
+     "text": "{CAN'T} do this.",
+     "s": 47.542,
+     "e": 48.352
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there's a catch.",
+   "start": 50.368,
+   "end": 51.534,
+   "words": [
+    {
+     "w": "But",
+     "s": 50.368,
+     "e": 50.705
+    },
+    {
+     "w": "there's",
+     "s": 50.705,
+     "e": 51.043
+    },
+    {
+     "w": "a",
+     "s": 51.043,
+     "e": 51.196
+    },
+    {
+     "w": "catch",
+     "s": 51.196,
+     "e": 51.534
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there's a {CATCH.}",
+     "s": 50.368,
+     "e": 51.534
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Heavy objects need enormous force, and controlling too many things could overwhelm your focus.",
+   "start": 53.346,
+   "end": 58.466,
+   "words": [
+    {
+     "w": "Heavy",
+     "s": 53.346,
+     "e": 53.698
+    },
+    {
+     "w": "objects",
+     "s": 53.698,
+     "e": 54.212
+    },
+    {
+     "w": "need",
+     "s": 54.212,
+     "e": 54.51
+    },
+    {
+     "w": "enormous",
+     "s": 54.51,
+     "e": 55.024
+    },
+    {
+     "w": "force",
+     "s": 55.024,
+     "e": 55.376
+    },
+    {
+     "w": "and",
+     "s": 55.626,
+     "e": 55.831
+    },
+    {
+     "w": "controlling",
+     "s": 55.831,
+     "e": 56.353
+    },
+    {
+     "w": "too",
+     "s": 56.353,
+     "e": 56.558
+    },
+    {
+     "w": "many",
+     "s": 56.558,
+     "e": 56.853
+    },
+    {
+     "w": "things",
+     "s": 56.853,
+     "e": 57.148
+    },
+    {
+     "w": "could",
+     "s": 57.148,
+     "e": 57.353
+    },
+    {
+     "w": "overwhelm",
+     "s": 57.353,
+     "e": 57.921
+    },
+    {
+     "w": "your",
+     "s": 57.921,
+     "e": 58.125
+    },
+    {
+     "w": "focus",
+     "s": 58.125,
+     "e": 58.466
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Heavy objects need",
+     "s": 53.346,
+     "e": 54.51
+    },
+    {
+     "text": "{ENORMOUS} force,",
+     "s": 54.51,
+     "e": 55.376
+    },
+    {
+     "text": "and controlling too many things",
+     "s": 55.626,
+     "e": 57.148
+    },
+    {
+     "text": "could overwhelm your {FOCUS.}",
+     "s": 57.148,
+     "e": 58.466
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Lose control... and everything could come crashing down.",
+   "start": 60.48,
+   "end": 63.533,
+   "words": [
+    {
+     "w": "Lose",
+     "s": 60.48,
+     "e": 60.785
+    },
+    {
+     "w": "control",
+     "s": 60.785,
+     "e": 61.313
+    },
+    {
+     "w": "and",
+     "s": 61.313,
+     "e": 61.562
+    },
+    {
+     "w": "everything",
+     "s": 61.562,
+     "e": 62.201
+    },
+    {
+     "w": "could",
+     "s": 62.201,
+     "e": 62.45
+    },
+    {
+     "w": "come",
+     "s": 62.45,
+     "e": 62.756
+    },
+    {
+     "w": "crashing",
+     "s": 62.756,
+     "e": 63.228
+    },
+    {
+     "w": "down",
+     "s": 63.228,
+     "e": 63.533
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Lose {CONTROL...}",
+     "s": 60.48,
+     "e": 61.313
+    },
+    {
+     "text": "and everything could",
+     "s": 61.313,
+     "e": 62.45
+    },
+    {
+     "text": "come {CRASHING DOWN.}",
+     "s": 62.45,
+     "e": 63.533
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, would you want the ability to control objects with your mind?",
+   "start": 67.105,
+   "end": 70.372,
+   "words": [
+    {
+     "w": "So",
+     "s": 67.105,
+     "e": 67.312
+    },
+    {
+     "w": "would",
+     "s": 67.312,
+     "e": 67.519
+    },
+    {
+     "w": "you",
+     "s": 67.519,
+     "e": 67.726
+    },
+    {
+     "w": "want",
+     "s": 67.726,
+     "e": 68.025
+    },
+    {
+     "w": "the",
+     "s": 68.025,
+     "e": 68.186
+    },
+    {
+     "w": "ability",
+     "s": 68.186,
+     "e": 68.624
+    },
+    {
+     "w": "to",
+     "s": 68.624,
+     "e": 68.785
+    },
+    {
+     "w": "control",
+     "s": 68.785,
+     "e": 69.222
+    },
+    {
+     "w": "objects",
+     "s": 69.222,
+     "e": 69.659
+    },
+    {
+     "w": "with",
+     "s": 69.659,
+     "e": 69.866
+    },
+    {
+     "w": "your",
+     "s": 69.866,
+     "e": 70.073
+    },
+    {
+     "w": "mind",
+     "s": 70.073,
+     "e": 70.372
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you want",
+     "s": 67.105,
+     "e": 68.025
+    },
+    {
+     "text": "the ability to {CONTROL}",
+     "s": 68.025,
+     "e": 69.222
+    },
+    {
+     "text": "objects with your {MIND?}",
+     "s": 69.222,
+     "e": 70.372
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you start with small things... or try lifting something enormous?",
+   "start": 70.797,
+   "end": 74.297,
+   "words": [
+    {
+     "w": "Would",
+     "s": 70.797,
+     "e": 71.021
+    },
+    {
+     "w": "you",
+     "s": 71.021,
+     "e": 71.244
+    },
+    {
+     "w": "start",
+     "s": 71.244,
+     "e": 71.616
+    },
+    {
+     "w": "with",
+     "s": 71.616,
+     "e": 71.84
+    },
+    {
+     "w": "small",
+     "s": 71.84,
+     "e": 72.162
+    },
+    {
+     "w": "things",
+     "s": 72.162,
+     "e": 72.485
+    },
+    {
+     "w": "or",
+     "s": 72.485,
+     "e": 72.659
+    },
+    {
+     "w": "try",
+     "s": 72.659,
+     "e": 72.932
+    },
+    {
+     "w": "lifting",
+     "s": 72.932,
+     "e": 73.354
+    },
+    {
+     "w": "something",
+     "s": 73.354,
+     "e": 73.825
+    },
+    {
+     "w": "enormous",
+     "s": 73.825,
+     "e": 74.297
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you start with",
+     "s": 70.797,
+     "e": 71.84
+    },
+    {
+     "text": "{SMALL} things...",
+     "s": 71.84,
+     "e": 72.485
+    },
+    {
+     "text": "or try lifting",
+     "s": 72.485,
+     "e": 73.354
+    },
+    {
+     "text": "something {ENORMOUS?}",
+     "s": 73.354,
+     "e": 74.297
+    }
+   ]
+  }
+ ]
+}
