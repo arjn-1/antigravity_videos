@@ -1,0 +1,1102 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 79.054,
+ "frames": 2372,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.828
+  },
+  "S2": {
+   "start": 8.828,
+   "end": 22.102
+  },
+  "S3": {
+   "start": 22.102,
+   "end": 36.438
+  },
+  "S4": {
+   "start": 36.438,
+   "end": 50.765
+  },
+  "S5": {
+   "start": 50.765,
+   "end": 66.593
+  },
+  "S6": {
+   "start": 66.593,
+   "end": 79.054
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could see exactly one hour into the future?",
+   "start": 1.2,
+   "end": 4.089,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.454
+    },
+    {
+     "w": "if",
+     "s": 1.454,
+     "e": 1.616
+    },
+    {
+     "w": "you",
+     "s": 1.616,
+     "e": 1.824
+    },
+    {
+     "w": "could",
+     "s": 1.824,
+     "e": 2.032
+    },
+    {
+     "w": "see",
+     "s": 2.032,
+     "e": 2.24
+    },
+    {
+     "w": "exactly",
+     "s": 2.24,
+     "e": 2.725
+    },
+    {
+     "w": "one",
+     "s": 2.725,
+     "e": 2.98
+    },
+    {
+     "w": "hour",
+     "s": 2.98,
+     "e": 3.234
+    },
+    {
+     "w": "into",
+     "s": 3.234,
+     "e": 3.534
+    },
+    {
+     "w": "the",
+     "s": 3.534,
+     "e": 3.696
+    },
+    {
+     "w": "future",
+     "s": 3.696,
+     "e": 4.089
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could see exactly",
+     "s": 1.2,
+     "e": 2.725
+    },
+    {
+     "text": "{ONE HOUR}",
+     "s": 2.725,
+     "e": 3.234
+    },
+    {
+     "text": "into the {FUTURE?}",
+     "s": 3.234,
+     "e": 4.089
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine knowing what happens before it even begins!",
+   "start": 4.839,
+   "end": 7.661,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 4.839,
+     "e": 5.275
+    },
+    {
+     "w": "knowing",
+     "s": 5.275,
+     "e": 5.609
+    },
+    {
+     "w": "what",
+     "s": 5.609,
+     "e": 5.891
+    },
+    {
+     "w": "happens",
+     "s": 5.891,
+     "e": 6.327
+    },
+    {
+     "w": "before",
+     "s": 6.327,
+     "e": 6.712
+    },
+    {
+     "w": "it",
+     "s": 6.712,
+     "e": 6.891
+    },
+    {
+     "w": "even",
+     "s": 6.891,
+     "e": 7.225
+    },
+    {
+     "w": "begins",
+     "s": 7.225,
+     "e": 7.661
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine knowing",
+     "s": 4.839,
+     "e": 5.609
+    },
+    {
+     "text": "what happens",
+     "s": 5.609,
+     "e": 6.327
+    },
+    {
+     "text": "before it even {BEGINS!}",
+     "s": 6.327,
+     "e": 7.661
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could avoid accidents, prepare for unexpected events,",
+   "start": 9.178,
+   "end": 12.26,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.178,
+     "e": 9.396
+    },
+    {
+     "w": "could",
+     "s": 9.396,
+     "e": 9.614
+    },
+    {
+     "w": "avoid",
+     "s": 9.614,
+     "e": 9.93
+    },
+    {
+     "w": "accidents",
+     "s": 9.93,
+     "e": 10.488
+    },
+    {
+     "w": "prepare",
+     "s": 10.578,
+     "e": 10.975
+    },
+    {
+     "w": "for",
+     "s": 10.975,
+     "e": 11.185
+    },
+    {
+     "w": "unexpected",
+     "s": 11.185,
+     "e": 11.863
+    },
+    {
+     "w": "events",
+     "s": 11.863,
+     "e": 12.26
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could avoid {ACCIDENTS,}",
+     "s": 9.178,
+     "e": 10.488
+    },
+    {
+     "text": "prepare for",
+     "s": 10.578,
+     "e": 11.185
+    },
+    {
+     "text": "unexpected {EVENTS,}",
+     "s": 11.185,
+     "e": 12.26
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "and even know what someone is about to say.",
+   "start": 13.486,
+   "end": 15.785,
+   "words": [
+    {
+     "w": "and",
+     "s": 13.486,
+     "e": 13.699
+    },
+    {
+     "w": "even",
+     "s": 13.699,
+     "e": 14.007
+    },
+    {
+     "w": "know",
+     "s": 14.007,
+     "e": 14.22
+    },
+    {
+     "w": "what",
+     "s": 14.22,
+     "e": 14.481
+    },
+    {
+     "w": "someone",
+     "s": 14.481,
+     "e": 14.932
+    },
+    {
+     "w": "is",
+     "s": 14.932,
+     "e": 15.097
+    },
+    {
+     "w": "about",
+     "s": 15.097,
+     "e": 15.406
+    },
+    {
+     "w": "to",
+     "s": 15.406,
+     "e": 15.572
+    },
+    {
+     "w": "say",
+     "s": 15.572,
+     "e": 15.785
+    }
+   ],
+   "chunks": [
+    {
+     "text": "and even know what someone",
+     "s": 13.486,
+     "e": 14.932
+    },
+    {
+     "text": "is about to {SAY.}",
+     "s": 14.932,
+     "e": 15.785
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine always being one step ahead!",
+   "start": 17.36,
+   "end": 19.652,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 17.36,
+     "e": 17.824
+    },
+    {
+     "w": "always",
+     "s": 17.824,
+     "e": 18.288
+    },
+    {
+     "w": "being",
+     "s": 18.288,
+     "e": 18.642
+    },
+    {
+     "w": "one",
+     "s": 18.642,
+     "e": 18.942
+    },
+    {
+     "w": "step",
+     "s": 18.942,
+     "e": 19.297
+    },
+    {
+     "w": "ahead",
+     "s": 19.297,
+     "e": 19.652
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine always being",
+     "s": 17.36,
+     "e": 18.642
+    },
+    {
+     "text": "{ONE STEP AHEAD!}",
+     "s": 18.642,
+     "e": 19.652
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Important decisions would become easier.",
+   "start": 22.452,
+   "end": 24.766,
+   "words": [
+    {
+     "w": "Important",
+     "s": 22.452,
+     "e": 23.094
+    },
+    {
+     "w": "decisions",
+     "s": 23.094,
+     "e": 23.679
+    },
+    {
+     "w": "would",
+     "s": 23.679,
+     "e": 23.93
+    },
+    {
+     "w": "become",
+     "s": 23.93,
+     "e": 24.348
+    },
+    {
+     "w": "easier",
+     "s": 24.348,
+     "e": 24.766
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Important {DECISIONS}",
+     "s": 22.452,
+     "e": 23.679
+    },
+    {
+     "text": "would become easier.",
+     "s": 23.679,
+     "e": 24.766
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could prepare for conversations, avoid dangerous situations, and plan your next move before anyone else sees it coming.",
+   "start": 26.632,
+   "end": 33.172,
+   "words": [
+    {
+     "w": "You",
+     "s": 26.632,
+     "e": 26.841
+    },
+    {
+     "w": "could",
+     "s": 26.841,
+     "e": 27.05
+    },
+    {
+     "w": "prepare",
+     "s": 27.05,
+     "e": 27.444
+    },
+    {
+     "w": "for",
+     "s": 27.444,
+     "e": 27.653
+    },
+    {
+     "w": "conversations",
+     "s": 27.653,
+     "e": 28.372
+    },
+    {
+     "w": "avoid",
+     "s": 28.582,
+     "e": 28.89
+    },
+    {
+     "w": "dangerous",
+     "s": 28.89,
+     "e": 29.387
+    },
+    {
+     "w": "situations",
+     "s": 29.387,
+     "e": 29.978
+    },
+    {
+     "w": "and",
+     "s": 29.978,
+     "e": 30.191
+    },
+    {
+     "w": "plan",
+     "s": 30.191,
+     "e": 30.499
+    },
+    {
+     "w": "your",
+     "s": 30.499,
+     "e": 30.712
+    },
+    {
+     "w": "next",
+     "s": 30.712,
+     "e": 31.066
+    },
+    {
+     "w": "move",
+     "s": 31.066,
+     "e": 31.327
+    },
+    {
+     "w": "before",
+     "s": 31.327,
+     "e": 31.682
+    },
+    {
+     "w": "anyone",
+     "s": 31.682,
+     "e": 32.131
+    },
+    {
+     "w": "else",
+     "s": 32.131,
+     "e": 32.391
+    },
+    {
+     "w": "sees",
+     "s": 32.391,
+     "e": 32.652
+    },
+    {
+     "w": "it",
+     "s": 32.652,
+     "e": 32.817
+    },
+    {
+     "w": "coming",
+     "s": 32.817,
+     "e": 33.172
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could prepare for",
+     "s": 26.632,
+     "e": 27.653
+    },
+    {
+     "text": "{CONVERSATIONS,}",
+     "s": 27.653,
+     "e": 28.372
+    },
+    {
+     "text": "avoid dangerous {SITUATIONS,}",
+     "s": 28.582,
+     "e": 29.978
+    },
+    {
+     "text": "and plan your {NEXT MOVE}",
+     "s": 29.978,
+     "e": 31.327
+    },
+    {
+     "text": "before anyone else",
+     "s": 31.327,
+     "e": 32.391
+    },
+    {
+     "text": "sees it coming.",
+     "s": 32.391,
+     "e": 33.172
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your mind would somehow receive a preview of the most likely future.",
+   "start": 36.788,
+   "end": 40.248,
+   "words": [
+    {
+     "w": "Your",
+     "s": 36.788,
+     "e": 37.001
+    },
+    {
+     "w": "mind",
+     "s": 37.001,
+     "e": 37.309
+    },
+    {
+     "w": "would",
+     "s": 37.309,
+     "e": 37.522
+    },
+    {
+     "w": "somehow",
+     "s": 37.522,
+     "e": 37.925
+    },
+    {
+     "w": "receive",
+     "s": 37.925,
+     "e": 38.281
+    },
+    {
+     "w": "a",
+     "s": 38.281,
+     "e": 38.399
+    },
+    {
+     "w": "preview",
+     "s": 38.399,
+     "e": 38.85
+    },
+    {
+     "w": "of",
+     "s": 38.85,
+     "e": 39.015
+    },
+    {
+     "w": "the",
+     "s": 39.015,
+     "e": 39.181
+    },
+    {
+     "w": "most",
+     "s": 39.181,
+     "e": 39.489
+    },
+    {
+     "w": "likely",
+     "s": 39.489,
+     "e": 39.845
+    },
+    {
+     "w": "future",
+     "s": 39.845,
+     "e": 40.248
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your mind would somehow",
+     "s": 36.788,
+     "e": 37.925
+    },
+    {
+     "text": "receive a {PREVIEW}",
+     "s": 37.925,
+     "e": 38.85
+    },
+    {
+     "text": "of the most {LIKELY} future.",
+     "s": 38.85,
+     "e": 40.248
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Not every possibility... just the path events are currently heading toward.",
+   "start": 42.902,
+   "end": 46.637,
+   "words": [
+    {
+     "w": "Not",
+     "s": 42.902,
+     "e": 43.163
+    },
+    {
+     "w": "every",
+     "s": 43.163,
+     "e": 43.52
+    },
+    {
+     "w": "possibility",
+     "s": 43.52,
+     "e": 44.163
+    },
+    {
+     "w": "just",
+     "s": 44.163,
+     "e": 44.472
+    },
+    {
+     "w": "the",
+     "s": 44.472,
+     "e": 44.638
+    },
+    {
+     "w": "path",
+     "s": 44.638,
+     "e": 44.9
+    },
+    {
+     "w": "events",
+     "s": 44.9,
+     "e": 45.305
+    },
+    {
+     "w": "are",
+     "s": 45.305,
+     "e": 45.471
+    },
+    {
+     "w": "currently",
+     "s": 45.471,
+     "e": 45.971
+    },
+    {
+     "w": "heading",
+     "s": 45.971,
+     "e": 46.328
+    },
+    {
+     "w": "toward",
+     "s": 46.328,
+     "e": 46.637
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Not every {POSSIBILITY...}",
+     "s": 42.902,
+     "e": 44.163
+    },
+    {
+     "text": "just the {PATH} events",
+     "s": 44.163,
+     "e": 45.305
+    },
+    {
+     "text": "are currently heading toward.",
+     "s": 45.305,
+     "e": 46.637
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the catch. The moment you change something, the future changes too.",
+   "start": 51.115,
+   "end": 55.07,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.115,
+     "e": 51.393
+    },
+    {
+     "w": "here's",
+     "s": 51.393,
+     "e": 51.721
+    },
+    {
+     "w": "the",
+     "s": 51.721,
+     "e": 51.897
+    },
+    {
+     "w": "catch",
+     "s": 51.897,
+     "e": 52.175
+    },
+    {
+     "w": "The",
+     "s": 52.345,
+     "e": 52.511
+    },
+    {
+     "w": "moment",
+     "s": 52.511,
+     "e": 52.914
+    },
+    {
+     "w": "you",
+     "s": 52.914,
+     "e": 53.127
+    },
+    {
+     "w": "change",
+     "s": 53.127,
+     "e": 53.435
+    },
+    {
+     "w": "something",
+     "s": 53.435,
+     "e": 53.885
+    },
+    {
+     "w": "the",
+     "s": 53.885,
+     "e": 54.051
+    },
+    {
+     "w": "future",
+     "s": 54.051,
+     "e": 54.454
+    },
+    {
+     "w": "changes",
+     "s": 54.454,
+     "e": 54.857
+    },
+    {
+     "w": "too",
+     "s": 54.857,
+     "e": 55.07
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {CATCH.}",
+     "s": 51.115,
+     "e": 52.175
+    },
+    {
+     "text": "The moment you {CHANGE} something,",
+     "s": 52.345,
+     "e": 53.885
+    },
+    {
+     "text": "the future",
+     "s": 53.885,
+     "e": 54.454
+    },
+    {
+     "text": "{CHANGES} too.",
+     "s": 54.454,
+     "e": 55.07
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And the more you interfere, the harder it becomes to know what happens next.",
+   "start": 58.117,
+   "end": 61.852,
+   "words": [
+    {
+     "w": "And",
+     "s": 58.117,
+     "e": 58.305
+    },
+    {
+     "w": "the",
+     "s": 58.305,
+     "e": 58.451
+    },
+    {
+     "w": "more",
+     "s": 58.451,
+     "e": 58.68
+    },
+    {
+     "w": "you",
+     "s": 58.68,
+     "e": 58.868
+    },
+    {
+     "w": "interfere",
+     "s": 58.868,
+     "e": 59.347
+    },
+    {
+     "w": "the",
+     "s": 59.477,
+     "e": 59.632
+    },
+    {
+     "w": "harder",
+     "s": 59.632,
+     "e": 60.01
+    },
+    {
+     "w": "it",
+     "s": 60.01,
+     "e": 60.165
+    },
+    {
+     "w": "becomes",
+     "s": 60.165,
+     "e": 60.543
+    },
+    {
+     "w": "to",
+     "s": 60.543,
+     "e": 60.698
+    },
+    {
+     "w": "know",
+     "s": 60.698,
+     "e": 60.898
+    },
+    {
+     "w": "what",
+     "s": 60.898,
+     "e": 61.142
+    },
+    {
+     "w": "happens",
+     "s": 61.142,
+     "e": 61.519
+    },
+    {
+     "w": "next",
+     "s": 61.519,
+     "e": 61.852
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And the more you {INTERFERE,}",
+     "s": 58.117,
+     "e": 59.347
+    },
+    {
+     "text": "the {HARDER} it becomes",
+     "s": 59.477,
+     "e": 60.543
+    },
+    {
+     "text": "to know what happens next.",
+     "s": 60.543,
+     "e": 61.852
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So, would you want to see one hour into the future?",
+   "start": 66.942,
+   "end": 69.66,
+   "words": [
+    {
+     "w": "So",
+     "s": 66.942,
+     "e": 67.155
+    },
+    {
+     "w": "would",
+     "s": 67.155,
+     "e": 67.368
+    },
+    {
+     "w": "you",
+     "s": 67.368,
+     "e": 67.581
+    },
+    {
+     "w": "want",
+     "s": 67.581,
+     "e": 67.888
+    },
+    {
+     "w": "to",
+     "s": 67.888,
+     "e": 68.053
+    },
+    {
+     "w": "see",
+     "s": 68.053,
+     "e": 68.266
+    },
+    {
+     "w": "one",
+     "s": 68.266,
+     "e": 68.526
+    },
+    {
+     "w": "hour",
+     "s": 68.526,
+     "e": 68.786
+    },
+    {
+     "w": "into",
+     "s": 68.786,
+     "e": 69.093
+    },
+    {
+     "w": "the",
+     "s": 69.093,
+     "e": 69.258
+    },
+    {
+     "w": "future",
+     "s": 69.258,
+     "e": 69.66
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So, would you want to see",
+     "s": 66.942,
+     "e": 68.266
+    },
+    {
+     "text": "{ONE HOUR}",
+     "s": 68.266,
+     "e": 68.786
+    },
+    {
+     "text": "into the future?",
+     "s": 68.786,
+     "e": 69.66
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you use that power to control your life... or would knowing what's coming ruin the surprise?",
+   "start": 70.043,
+   "end": 74.854,
+   "words": [
+    {
+     "w": "Would",
+     "s": 70.043,
+     "e": 70.238
+    },
+    {
+     "w": "you",
+     "s": 70.238,
+     "e": 70.434
+    },
+    {
+     "w": "use",
+     "s": 70.434,
+     "e": 70.674
+    },
+    {
+     "w": "that",
+     "s": 70.674,
+     "e": 70.869
+    },
+    {
+     "w": "power",
+     "s": 70.869,
+     "e": 71.152
+    },
+    {
+     "w": "to",
+     "s": 71.152,
+     "e": 71.304
+    },
+    {
+     "w": "control",
+     "s": 71.304,
+     "e": 71.718
+    },
+    {
+     "w": "your",
+     "s": 71.718,
+     "e": 71.913
+    },
+    {
+     "w": "life",
+     "s": 71.913,
+     "e": 72.153
+    },
+    {
+     "w": "or",
+     "s": 72.483,
+     "e": 72.652
+    },
+    {
+     "w": "would",
+     "s": 72.652,
+     "e": 72.87
+    },
+    {
+     "w": "knowing",
+     "s": 72.87,
+     "e": 73.184
+    },
+    {
+     "w": "what's",
+     "s": 73.184,
+     "e": 73.499
+    },
+    {
+     "w": "coming",
+     "s": 73.499,
+     "e": 73.862
+    },
+    {
+     "w": "ruin",
+     "s": 73.862,
+     "e": 74.225
+    },
+    {
+     "w": "the",
+     "s": 74.225,
+     "e": 74.394
+    },
+    {
+     "w": "surprise",
+     "s": 74.394,
+     "e": 74.854
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you use that power",
+     "s": 70.043,
+     "e": 71.152
+    },
+    {
+     "text": "to {CONTROL} your life...",
+     "s": 71.152,
+     "e": 72.153
+    },
+    {
+     "text": "or would knowing what's coming",
+     "s": 72.483,
+     "e": 73.862
+    },
+    {
+     "text": "ruin the {SURPRISE?}",
+     "s": 73.862,
+     "e": 74.854
+    }
+   ]
+  }
+ ]
+}
