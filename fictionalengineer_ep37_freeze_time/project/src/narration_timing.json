@@ -1,0 +1,1359 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 89.817,
+ "frames": 2695,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.076
+  },
+  "S2": {
+   "start": 9.076,
+   "end": 20.956
+  },
+  "S3": {
+   "start": 20.956,
+   "end": 33.836
+  },
+  "S4": {
+   "start": 33.836,
+   "end": 46.566
+  },
+  "S5": {
+   "start": 46.566,
+   "end": 61.266
+  },
+  "S6": {
+   "start": 61.266,
+   "end": 75.019
+  },
+  "S7": {
+   "start": 75.019,
+   "end": 89.817
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could stop time for everyone except yourself?",
+   "start": 1.2,
+   "end": 4.081,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.456
+    },
+    {
+     "w": "if",
+     "s": 1.456,
+     "e": 1.618
+    },
+    {
+     "w": "you",
+     "s": 1.618,
+     "e": 1.827
+    },
+    {
+     "w": "could",
+     "s": 1.827,
+     "e": 2.037
+    },
+    {
+     "w": "stop",
+     "s": 2.037,
+     "e": 2.339
+    },
+    {
+     "w": "time",
+     "s": 2.339,
+     "e": 2.594
+    },
+    {
+     "w": "for",
+     "s": 2.594,
+     "e": 2.803
+    },
+    {
+     "w": "everyone",
+     "s": 2.803,
+     "e": 3.245
+    },
+    {
+     "w": "except",
+     "s": 3.245,
+     "e": 3.64
+    },
+    {
+     "w": "yourself",
+     "s": 3.64,
+     "e": 4.081
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could",
+     "s": 1.2,
+     "e": 2.037
+    },
+    {
+     "text": "{STOP TIME}",
+     "s": 2.037,
+     "e": 2.594
+    },
+    {
+     "text": "for everyone",
+     "s": 2.594,
+     "e": 3.245
+    },
+    {
+     "text": "except {YOURSELF?}",
+     "s": 3.245,
+     "e": 4.081
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Cars, people, even birds would freeze... while you could still move normally.",
+   "start": 4.464,
+   "end": 8.396,
+   "words": [
+    {
+     "w": "Cars",
+     "s": 4.464,
+     "e": 4.822
+    },
+    {
+     "w": "people",
+     "s": 4.822,
+     "e": 5.236
+    },
+    {
+     "w": "even",
+     "s": 5.236,
+     "e": 5.594
+    },
+    {
+     "w": "birds",
+     "s": 5.594,
+     "e": 6.007
+    },
+    {
+     "w": "would",
+     "s": 6.007,
+     "e": 6.255
+    },
+    {
+     "w": "freeze",
+     "s": 6.255,
+     "e": 6.614
+    },
+    {
+     "w": "while",
+     "s": 6.834,
+     "e": 7.072
+    },
+    {
+     "w": "you",
+     "s": 7.072,
+     "e": 7.268
+    },
+    {
+     "w": "could",
+     "s": 7.268,
+     "e": 7.463
+    },
+    {
+     "w": "still",
+     "s": 7.463,
+     "e": 7.745
+    },
+    {
+     "w": "move",
+     "s": 7.745,
+     "e": 7.984
+    },
+    {
+     "w": "normally",
+     "s": 7.984,
+     "e": 8.396
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{CARS,} {PEOPLE,}",
+     "s": 4.464,
+     "e": 5.236
+    },
+    {
+     "text": "even birds would {FREEZE...}",
+     "s": 5.236,
+     "e": 6.614
+    },
+    {
+     "text": "while you could still",
+     "s": 6.834,
+     "e": 7.745
+    },
+    {
+     "text": "move {NORMALLY.}",
+     "s": 7.745,
+     "e": 8.396
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could walk through traffic, explore crowded streets, and move through a world where absolutely nobody else could take a single step.",
+   "start": 9.426,
+   "end": 15.963,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.426,
+     "e": 9.635
+    },
+    {
+     "w": "could",
+     "s": 9.635,
+     "e": 9.845
+    },
+    {
+     "w": "walk",
+     "s": 9.845,
+     "e": 10.101
+    },
+    {
+     "w": "through",
+     "s": 10.101,
+     "e": 10.31
+    },
+    {
+     "w": "traffic",
+     "s": 10.31,
+     "e": 10.706
+    },
+    {
+     "w": "explore",
+     "s": 10.876,
+     "e": 11.324
+    },
+    {
+     "w": "crowded",
+     "s": 11.324,
+     "e": 11.725
+    },
+    {
+     "w": "streets",
+     "s": 11.725,
+     "e": 12.126
+    },
+    {
+     "w": "and",
+     "s": 12.446,
+     "e": 12.632
+    },
+    {
+     "w": "move",
+     "s": 12.632,
+     "e": 12.86
+    },
+    {
+     "w": "through",
+     "s": 12.86,
+     "e": 13.046
+    },
+    {
+     "w": "a",
+     "s": 13.046,
+     "e": 13.149
+    },
+    {
+     "w": "world",
+     "s": 13.149,
+     "e": 13.46
+    },
+    {
+     "w": "where",
+     "s": 13.46,
+     "e": 13.687
+    },
+    {
+     "w": "absolutely",
+     "s": 13.687,
+     "e": 14.205
+    },
+    {
+     "w": "nobody",
+     "s": 14.205,
+     "e": 14.598
+    },
+    {
+     "w": "else",
+     "s": 14.598,
+     "e": 14.825
+    },
+    {
+     "w": "could",
+     "s": 14.825,
+     "e": 15.011
+    },
+    {
+     "w": "take",
+     "s": 15.011,
+     "e": 15.239
+    },
+    {
+     "w": "a",
+     "s": 15.239,
+     "e": 15.342
+    },
+    {
+     "w": "single",
+     "s": 15.342,
+     "e": 15.694
+    },
+    {
+     "w": "step",
+     "s": 15.694,
+     "e": 15.963
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could walk",
+     "s": 9.426,
+     "e": 10.101
+    },
+    {
+     "text": "through {TRAFFIC,}",
+     "s": 10.101,
+     "e": 10.706
+    },
+    {
+     "text": "explore crowded streets,",
+     "s": 10.876,
+     "e": 12.126
+    },
+    {
+     "text": "and move through a world",
+     "s": 12.446,
+     "e": 13.46
+    },
+    {
+     "text": "where absolutely {NOBODY} else",
+     "s": 13.46,
+     "e": 14.825
+    },
+    {
+     "text": "could take a single step.",
+     "s": 14.825,
+     "e": 15.963
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could finish unfinished tasks, avoid almost any moving danger, explore places without crowds, and experience the entire world at your own pace.",
+   "start": 21.306,
+   "end": 29.601,
+   "words": [
+    {
+     "w": "You",
+     "s": 21.306,
+     "e": 21.525
+    },
+    {
+     "w": "could",
+     "s": 21.525,
+     "e": 21.745
+    },
+    {
+     "w": "finish",
+     "s": 21.745,
+     "e": 22.11
+    },
+    {
+     "w": "unfinished",
+     "s": 22.11,
+     "e": 22.671
+    },
+    {
+     "w": "tasks",
+     "s": 22.671,
+     "e": 23.036
+    },
+    {
+     "w": "avoid",
+     "s": 23.316,
+     "e": 23.63
+    },
+    {
+     "w": "almost",
+     "s": 23.63,
+     "e": 24.041
+    },
+    {
+     "w": "any",
+     "s": 24.041,
+     "e": 24.307
+    },
+    {
+     "w": "moving",
+     "s": 24.307,
+     "e": 24.67
+    },
+    {
+     "w": "danger",
+     "s": 24.67,
+     "e": 25.081
+    },
+    {
+     "w": "explore",
+     "s": 25.081,
+     "e": 25.54
+    },
+    {
+     "w": "places",
+     "s": 25.54,
+     "e": 25.951
+    },
+    {
+     "w": "without",
+     "s": 25.951,
+     "e": 26.313
+    },
+    {
+     "w": "crowds",
+     "s": 26.313,
+     "e": 26.676
+    },
+    {
+     "w": "and",
+     "s": 26.976,
+     "e": 27.193
+    },
+    {
+     "w": "experience",
+     "s": 27.193,
+     "e": 27.795
+    },
+    {
+     "w": "the",
+     "s": 27.795,
+     "e": 27.963
+    },
+    {
+     "w": "entire",
+     "s": 27.963,
+     "e": 28.373
+    },
+    {
+     "w": "world",
+     "s": 28.373,
+     "e": 28.734
+    },
+    {
+     "w": "at",
+     "s": 28.734,
+     "e": 28.902
+    },
+    {
+     "w": "your",
+     "s": 28.902,
+     "e": 29.119
+    },
+    {
+     "w": "own",
+     "s": 29.119,
+     "e": 29.336
+    },
+    {
+     "w": "pace",
+     "s": 29.336,
+     "e": 29.601
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could finish",
+     "s": 21.306,
+     "e": 22.11
+    },
+    {
+     "text": "unfinished tasks,",
+     "s": 22.11,
+     "e": 23.036
+    },
+    {
+     "text": "avoid almost any",
+     "s": 23.316,
+     "e": 24.307
+    },
+    {
+     "text": "moving {DANGER,}",
+     "s": 24.307,
+     "e": 25.081
+    },
+    {
+     "text": "explore places",
+     "s": 25.081,
+     "e": 25.951
+    },
+    {
+     "text": "without crowds,",
+     "s": 25.951,
+     "e": 26.676
+    },
+    {
+     "text": "and experience the entire world",
+     "s": 26.976,
+     "e": 28.734
+    },
+    {
+     "text": "at your {OWN PACE.}",
+     "s": 28.734,
+     "e": 29.601
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there would be one strange problem.",
+   "start": 34.186,
+   "end": 36.272,
+   "words": [
+    {
+     "w": "But",
+     "s": 34.186,
+     "e": 34.463
+    },
+    {
+     "w": "there",
+     "s": 34.463,
+     "e": 34.689
+    },
+    {
+     "w": "would",
+     "s": 34.689,
+     "e": 34.915
+    },
+    {
+     "w": "be",
+     "s": 34.915,
+     "e": 35.091
+    },
+    {
+     "w": "one",
+     "s": 35.091,
+     "e": 35.367
+    },
+    {
+     "w": "strange",
+     "s": 35.367,
+     "e": 35.795
+    },
+    {
+     "w": "problem",
+     "s": 35.795,
+     "e": 36.272
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there would be",
+     "s": 34.186,
+     "e": 35.091
+    },
+    {
+     "text": "one strange {PROBLEM.}",
+     "s": 35.091,
+     "e": 36.272
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Nobody could talk to you. Nobody could hear you.",
+   "start": 37.448,
+   "end": 40.013,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 37.448,
+     "e": 37.921
+    },
+    {
+     "w": "could",
+     "s": 37.921,
+     "e": 38.145
+    },
+    {
+     "w": "talk",
+     "s": 38.145,
+     "e": 38.419
+    },
+    {
+     "w": "to",
+     "s": 38.419,
+     "e": 38.593
+    },
+    {
+     "w": "you",
+     "s": 38.593,
+     "e": 38.818
+    },
+    {
+     "w": "Nobody",
+     "s": 38.818,
+     "e": 39.291
+    },
+    {
+     "w": "could",
+     "s": 39.291,
+     "e": 39.515
+    },
+    {
+     "w": "hear",
+     "s": 39.515,
+     "e": 39.789
+    },
+    {
+     "w": "you",
+     "s": 39.789,
+     "e": 40.013
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{NOBODY} could talk to you.",
+     "s": 37.448,
+     "e": 38.818
+    },
+    {
+     "text": "Nobody could {HEAR} you.",
+     "s": 38.818,
+     "e": 40.013
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even your closest friends would become completely unreachable.",
+   "start": 41.189,
+   "end": 44.685,
+   "words": [
+    {
+     "w": "Even",
+     "s": 41.189,
+     "e": 41.538
+    },
+    {
+     "w": "your",
+     "s": 41.538,
+     "e": 41.78
+    },
+    {
+     "w": "closest",
+     "s": 41.78,
+     "e": 42.291
+    },
+    {
+     "w": "friends",
+     "s": 42.291,
+     "e": 42.749
+    },
+    {
+     "w": "would",
+     "s": 42.749,
+     "e": 42.991
+    },
+    {
+     "w": "become",
+     "s": 42.991,
+     "e": 43.394
+    },
+    {
+     "w": "completely",
+     "s": 43.394,
+     "e": 44.013
+    },
+    {
+     "w": "unreachable",
+     "s": 44.013,
+     "e": 44.685
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even your closest friends",
+     "s": 41.189,
+     "e": 42.749
+    },
+    {
+     "text": "would become completely",
+     "s": 42.749,
+     "e": 44.013
+    },
+    {
+     "text": "{UNREACHABLE.}",
+     "s": 44.013,
+     "e": 44.685
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "At first, the silence would feel peaceful.",
+   "start": 46.916,
+   "end": 49.386,
+   "words": [
+    {
+     "w": "At",
+     "s": 46.916,
+     "e": 47.124
+    },
+    {
+     "w": "first",
+     "s": 47.124,
+     "e": 47.571
+    },
+    {
+     "w": "the",
+     "s": 47.571,
+     "e": 47.779
+    },
+    {
+     "w": "silence",
+     "s": 47.779,
+     "e": 48.285
+    },
+    {
+     "w": "would",
+     "s": 48.285,
+     "e": 48.553
+    },
+    {
+     "w": "feel",
+     "s": 48.553,
+     "e": 48.88
+    },
+    {
+     "w": "peaceful",
+     "s": 48.88,
+     "e": 49.386
+    }
+   ],
+   "chunks": [
+    {
+     "text": "At first, the {SILENCE}",
+     "s": 46.916,
+     "e": 48.285
+    },
+    {
+     "text": "would feel peaceful.",
+     "s": 48.285,
+     "e": 49.386
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But after a while, you might realise something terrifying...",
+   "start": 51.148,
+   "end": 54.068,
+   "words": [
+    {
+     "w": "But",
+     "s": 51.148,
+     "e": 51.409
+    },
+    {
+     "w": "after",
+     "s": 51.409,
+     "e": 51.766
+    },
+    {
+     "w": "a",
+     "s": 51.766,
+     "e": 51.884
+    },
+    {
+     "w": "while",
+     "s": 51.884,
+     "e": 52.145
+    },
+    {
+     "w": "you",
+     "s": 52.145,
+     "e": 52.359
+    },
+    {
+     "w": "might",
+     "s": 52.359,
+     "e": 52.62
+    },
+    {
+     "w": "realise",
+     "s": 52.62,
+     "e": 53.071
+    },
+    {
+     "w": "something",
+     "s": 53.071,
+     "e": 53.522
+    },
+    {
+     "w": "terrifying",
+     "s": 53.522,
+     "e": 54.068
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But after a while,",
+     "s": 51.148,
+     "e": 52.145
+    },
+    {
+     "text": "you might realise",
+     "s": 52.145,
+     "e": 53.071
+    },
+    {
+     "text": "something {TERRIFYING...}",
+     "s": 53.071,
+     "e": 54.068
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "you are the only person left experiencing life.",
+   "start": 55.537,
+   "end": 58.623,
+   "words": [
+    {
+     "w": "you",
+     "s": 55.537,
+     "e": 55.794
+    },
+    {
+     "w": "are",
+     "s": 55.794,
+     "e": 55.994
+    },
+    {
+     "w": "the",
+     "s": 55.994,
+     "e": 56.194
+    },
+    {
+     "w": "only",
+     "s": 56.194,
+     "e": 56.566
+    },
+    {
+     "w": "person",
+     "s": 56.566,
+     "e": 57.051
+    },
+    {
+     "w": "left",
+     "s": 57.051,
+     "e": 57.423
+    },
+    {
+     "w": "experiencing",
+     "s": 57.423,
+     "e": 58.308
+    },
+    {
+     "w": "life",
+     "s": 58.308,
+     "e": 58.623
+    }
+   ],
+   "chunks": [
+    {
+     "text": "you are the {ONLY PERSON}",
+     "s": 55.537,
+     "e": 57.051
+    },
+    {
+     "text": "left experiencing {LIFE.}",
+     "s": 57.051,
+     "e": 58.623
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So you would restart time.",
+   "start": 61.616,
+   "end": 63.429,
+   "words": [
+    {
+     "w": "So",
+     "s": 61.616,
+     "e": 61.902
+    },
+    {
+     "w": "you",
+     "s": 61.902,
+     "e": 62.189
+    },
+    {
+     "w": "would",
+     "s": 62.189,
+     "e": 62.475
+    },
+    {
+     "w": "restart",
+     "s": 62.475,
+     "e": 63.079
+    },
+    {
+     "w": "time",
+     "s": 63.079,
+     "e": 63.429
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So you would",
+     "s": 61.616,
+     "e": 62.475
+    },
+    {
+     "text": "{RESTART TIME.}",
+     "s": 62.475,
+     "e": 63.429
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The rain would fall, the city would move, and everyone would continue exactly where they left off...",
+   "start": 64.599,
+   "end": 69.487,
+   "words": [
+    {
+     "w": "The",
+     "s": 64.599,
+     "e": 64.763
+    },
+    {
+     "w": "rain",
+     "s": 64.763,
+     "e": 65.021
+    },
+    {
+     "w": "would",
+     "s": 65.021,
+     "e": 65.232
+    },
+    {
+     "w": "fall",
+     "s": 65.232,
+     "e": 65.49
+    },
+    {
+     "w": "the",
+     "s": 65.49,
+     "e": 65.654
+    },
+    {
+     "w": "city",
+     "s": 65.654,
+     "e": 65.959
+    },
+    {
+     "w": "would",
+     "s": 65.959,
+     "e": 66.171
+    },
+    {
+     "w": "move",
+     "s": 66.171,
+     "e": 66.429
+    },
+    {
+     "w": "and",
+     "s": 66.779,
+     "e": 66.984
+    },
+    {
+     "w": "everyone",
+     "s": 66.984,
+     "e": 67.416
+    },
+    {
+     "w": "would",
+     "s": 67.416,
+     "e": 67.621
+    },
+    {
+     "w": "continue",
+     "s": 67.621,
+     "e": 68.099
+    },
+    {
+     "w": "exactly",
+     "s": 68.099,
+     "e": 68.577
+    },
+    {
+     "w": "where",
+     "s": 68.577,
+     "e": 68.827
+    },
+    {
+     "w": "they",
+     "s": 68.827,
+     "e": 68.986
+    },
+    {
+     "w": "left",
+     "s": 68.986,
+     "e": 69.282
+    },
+    {
+     "w": "off",
+     "s": 69.282,
+     "e": 69.487
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The {RAIN} would fall,",
+     "s": 64.599,
+     "e": 65.49
+    },
+    {
+     "text": "the {CITY} would move,",
+     "s": 65.49,
+     "e": 66.429
+    },
+    {
+     "text": "and everyone would continue",
+     "s": 66.779,
+     "e": 68.099
+    },
+    {
+     "text": "exactly where they left off...",
+     "s": 68.099,
+     "e": 69.487
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "without knowing you had ever stopped the world.",
+   "start": 70.527,
+   "end": 72.939,
+   "words": [
+    {
+     "w": "without",
+     "s": 70.527,
+     "e": 70.904
+    },
+    {
+     "w": "knowing",
+     "s": 70.904,
+     "e": 71.231
+    },
+    {
+     "w": "you",
+     "s": 71.231,
+     "e": 71.457
+    },
+    {
+     "w": "had",
+     "s": 71.457,
+     "e": 71.683
+    },
+    {
+     "w": "ever",
+     "s": 71.683,
+     "e": 72.009
+    },
+    {
+     "w": "stopped",
+     "s": 72.009,
+     "e": 72.386
+    },
+    {
+     "w": "the",
+     "s": 72.386,
+     "e": 72.562
+    },
+    {
+     "w": "world",
+     "s": 72.562,
+     "e": 72.939
+    }
+   ],
+   "chunks": [
+    {
+     "text": "without knowing",
+     "s": 70.527,
+     "e": 71.231
+    },
+    {
+     "text": "you had ever",
+     "s": 71.231,
+     "e": 72.009
+    },
+    {
+     "text": "stopped the {WORLD.}",
+     "s": 72.009,
+     "e": 72.939
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But imagine having the power to stop time forever.",
+   "start": 75.369,
+   "end": 78.167,
+   "words": [
+    {
+     "w": "But",
+     "s": 75.369,
+     "e": 75.641
+    },
+    {
+     "w": "imagine",
+     "s": 75.641,
+     "e": 76.062
+    },
+    {
+     "w": "having",
+     "s": 76.062,
+     "e": 76.433
+    },
+    {
+     "w": "the",
+     "s": 76.433,
+     "e": 76.607
+    },
+    {
+     "w": "power",
+     "s": 76.607,
+     "e": 76.929
+    },
+    {
+     "w": "to",
+     "s": 76.929,
+     "e": 77.102
+    },
+    {
+     "w": "stop",
+     "s": 77.102,
+     "e": 77.424
+    },
+    {
+     "w": "time",
+     "s": 77.424,
+     "e": 77.696
+    },
+    {
+     "w": "forever",
+     "s": 77.696,
+     "e": 78.167
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But imagine having",
+     "s": 75.369,
+     "e": 76.433
+    },
+    {
+     "text": "the power to stop time",
+     "s": 76.433,
+     "e": 77.696
+    },
+    {
+     "text": "{FOREVER.}",
+     "s": 77.696,
+     "e": 78.167
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you enjoy being the only person who could move...",
+   "start": 78.592,
+   "end": 81.483,
+   "words": [
+    {
+     "w": "Would",
+     "s": 78.592,
+     "e": 78.829
+    },
+    {
+     "w": "you",
+     "s": 78.829,
+     "e": 79.065
+    },
+    {
+     "w": "enjoy",
+     "s": 79.065,
+     "e": 79.407
+    },
+    {
+     "w": "being",
+     "s": 79.407,
+     "e": 79.748
+    },
+    {
+     "w": "the",
+     "s": 79.748,
+     "e": 79.932
+    },
+    {
+     "w": "only",
+     "s": 79.932,
+     "e": 80.274
+    },
+    {
+     "w": "person",
+     "s": 80.274,
+     "e": 80.721
+    },
+    {
+     "w": "who",
+     "s": 80.721,
+     "e": 80.957
+    },
+    {
+     "w": "could",
+     "s": 80.957,
+     "e": 81.194
+    },
+    {
+     "w": "move",
+     "s": 81.194,
+     "e": 81.483
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you enjoy being",
+     "s": 78.592,
+     "e": 79.748
+    },
+    {
+     "text": "the {ONLY} person",
+     "s": 79.748,
+     "e": 80.721
+    },
+    {
+     "text": "who could {MOVE...}",
+     "s": 80.721,
+     "e": 81.483
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "or would you eventually want the world to come alive again?",
+   "start": 81.823,
+   "end": 84.917,
+   "words": [
+    {
+     "w": "or",
+     "s": 81.823,
+     "e": 81.996
+    },
+    {
+     "w": "would",
+     "s": 81.996,
+     "e": 82.219
+    },
+    {
+     "w": "you",
+     "s": 82.219,
+     "e": 82.442
+    },
+    {
+     "w": "eventually",
+     "s": 82.442,
+     "e": 82.961
+    },
+    {
+     "w": "want",
+     "s": 82.961,
+     "e": 83.283
+    },
+    {
+     "w": "the",
+     "s": 83.283,
+     "e": 83.456
+    },
+    {
+     "w": "world",
+     "s": 83.456,
+     "e": 83.828
+    },
+    {
+     "w": "to",
+     "s": 83.828,
+     "e": 84.001
+    },
+    {
+     "w": "come",
+     "s": 84.001,
+     "e": 84.273
+    },
+    {
+     "w": "alive",
+     "s": 84.273,
+     "e": 84.595
+    },
+    {
+     "w": "again",
+     "s": 84.595,
+     "e": 84.917
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or would you eventually",
+     "s": 81.823,
+     "e": 82.961
+    },
+    {
+     "text": "want the world",
+     "s": 82.961,
+     "e": 83.828
+    },
+    {
+     "text": "to come {ALIVE AGAIN?}",
+     "s": 83.828,
+     "e": 84.917
+    }
+   ]
+  }
+ ]
+}
