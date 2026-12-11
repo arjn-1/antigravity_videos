@@ -1,0 +1,1319 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 85.174,
+ "frames": 2556,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.79
+  },
+  "S2": {
+   "start": 8.79,
+   "end": 19.535
+  },
+  "S3": {
+   "start": 19.535,
+   "end": 31.415
+  },
+  "S4": {
+   "start": 31.415,
+   "end": 44.22
+  },
+  "S5": {
+   "start": 44.22,
+   "end": 58.935
+  },
+  "S6": {
+   "start": 58.935,
+   "end": 72.665
+  },
+  "S7": {
+   "start": 72.665,
+   "end": 85.174
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could rewind the entire world by exactly 24 hours?",
+   "start": 1.2,
+   "end": 5.126,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.47
+    },
+    {
+     "w": "if",
+     "s": 1.47,
+     "e": 1.642
+    },
+    {
+     "w": "you",
+     "s": 1.642,
+     "e": 1.863
+    },
+    {
+     "w": "could",
+     "s": 1.863,
+     "e": 2.083
+    },
+    {
+     "w": "rewind",
+     "s": 2.083,
+     "e": 2.501
+    },
+    {
+     "w": "the",
+     "s": 2.501,
+     "e": 2.672
+    },
+    {
+     "w": "entire",
+     "s": 2.672,
+     "e": 3.09
+    },
+    {
+     "w": "world",
+     "s": 3.09,
+     "e": 3.458
+    },
+    {
+     "w": "by",
+     "s": 3.458,
+     "e": 3.629
+    },
+    {
+     "w": "exactly",
+     "s": 3.629,
+     "e": 4.145
+    },
+    {
+     "w": "24",
+     "s": 4.145,
+     "e": 4.807
+    },
+    {
+     "w": "hours",
+     "s": 4.807,
+     "e": 5.126
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could",
+     "s": 1.2,
+     "e": 2.083
+    },
+    {
+     "text": "{REWIND}",
+     "s": 2.083,
+     "e": 2.501
+    },
+    {
+     "text": "the entire world",
+     "s": 2.501,
+     "e": 3.458
+    },
+    {
+     "text": "by exactly {24 HOURS?}",
+     "s": 3.458,
+     "e": 5.126
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every mistake, every missed chance... gone.",
+   "start": 5.7,
+   "end": 8.026,
+   "words": [
+    {
+     "w": "Every",
+     "s": 5.7,
+     "e": 6.125
+    },
+    {
+     "w": "mistake",
+     "s": 6.125,
+     "e": 6.607
+    },
+    {
+     "w": "every",
+     "s": 6.607,
+     "e": 7.033
+    },
+    {
+     "w": "missed",
+     "s": 7.033,
+     "e": 7.402
+    },
+    {
+     "w": "chance",
+     "s": 7.402,
+     "e": 7.77
+    },
+    {
+     "w": "gone",
+     "s": 7.77,
+     "e": 8.026
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every {MISTAKE,}",
+     "s": 5.7,
+     "e": 6.607
+    },
+    {
+     "text": "every missed chance...",
+     "s": 6.607,
+     "e": 7.77
+    },
+    {
+     "text": "{GONE.}",
+     "s": 7.77,
+     "e": 8.026
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "With one thought, everything would move backwards.",
+   "start": 9.14,
+   "end": 11.698,
+   "words": [
+    {
+     "w": "With",
+     "s": 9.14,
+     "e": 9.364
+    },
+    {
+     "w": "one",
+     "s": 9.364,
+     "e": 9.637
+    },
+    {
+     "w": "thought",
+     "s": 9.637,
+     "e": 9.91
+    },
+    {
+     "w": "everything",
+     "s": 10.05,
+     "e": 10.642
+    },
+    {
+     "w": "would",
+     "s": 10.642,
+     "e": 10.874
+    },
+    {
+     "w": "move",
+     "s": 10.874,
+     "e": 11.157
+    },
+    {
+     "w": "backwards",
+     "s": 11.157,
+     "e": 11.698
+    }
+   ],
+   "chunks": [
+    {
+     "text": "With one thought,",
+     "s": 9.14,
+     "e": 9.91
+    },
+    {
+     "text": "everything would",
+     "s": 10.05,
+     "e": 10.874
+    },
+    {
+     "text": "move {BACKWARDS.}",
+     "s": 10.874,
+     "e": 11.698
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Cars, conversations, people, even the rain.",
+   "start": 12.344,
+   "end": 14.906,
+   "words": [
+    {
+     "w": "Cars",
+     "s": 12.344,
+     "e": 12.714
+    },
+    {
+     "w": "conversations",
+     "s": 12.714,
+     "e": 13.597
+    },
+    {
+     "w": "people",
+     "s": 13.597,
+     "e": 14.024
+    },
+    {
+     "w": "even",
+     "s": 14.024,
+     "e": 14.394
+    },
+    {
+     "w": "the",
+     "s": 14.394,
+     "e": 14.593
+    },
+    {
+     "w": "rain",
+     "s": 14.593,
+     "e": 14.906
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{CARS,}",
+     "s": 12.344,
+     "e": 12.714
+    },
+    {
+     "text": "conversations,",
+     "s": 12.714,
+     "e": 13.597
+    },
+    {
+     "text": "{PEOPLE,}",
+     "s": 13.597,
+     "e": 14.024
+    },
+    {
+     "text": "even the {RAIN.}",
+     "s": 14.024,
+     "e": 14.906
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But you would be the only person who remembered.",
+   "start": 15.714,
+   "end": 18.242,
+   "words": [
+    {
+     "w": "But",
+     "s": 15.714,
+     "e": 15.979
+    },
+    {
+     "w": "you",
+     "s": 15.979,
+     "e": 16.196
+    },
+    {
+     "w": "would",
+     "s": 16.196,
+     "e": 16.412
+    },
+    {
+     "w": "be",
+     "s": 16.412,
+     "e": 16.581
+    },
+    {
+     "w": "the",
+     "s": 16.581,
+     "e": 16.749
+    },
+    {
+     "w": "only",
+     "s": 16.749,
+     "e": 17.063
+    },
+    {
+     "w": "person",
+     "s": 17.063,
+     "e": 17.472
+    },
+    {
+     "w": "who",
+     "s": 17.472,
+     "e": 17.689
+    },
+    {
+     "w": "remembered",
+     "s": 17.689,
+     "e": 18.242
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But you would be",
+     "s": 15.714,
+     "e": 16.581
+    },
+    {
+     "text": "the {ONLY} person",
+     "s": 16.581,
+     "e": 17.472
+    },
+    {
+     "text": "who {REMEMBERED.}",
+     "s": 17.472,
+     "e": 18.242
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could retry an interview, answer a call you ignored, fix a terrible mistake, or change a decision that once seemed impossible to undo.",
+   "start": 19.885,
+   "end": 27.243,
+   "words": [
+    {
+     "w": "You",
+     "s": 19.885,
+     "e": 20.09
+    },
+    {
+     "w": "could",
+     "s": 20.09,
+     "e": 20.295
+    },
+    {
+     "w": "retry",
+     "s": 20.295,
+     "e": 20.636
+    },
+    {
+     "w": "an",
+     "s": 20.636,
+     "e": 20.795
+    },
+    {
+     "w": "interview",
+     "s": 20.795,
+     "e": 21.318
+    },
+    {
+     "w": "answer",
+     "s": 21.318,
+     "e": 21.66
+    },
+    {
+     "w": "a",
+     "s": 21.66,
+     "e": 21.773
+    },
+    {
+     "w": "call",
+     "s": 21.773,
+     "e": 22.024
+    },
+    {
+     "w": "you",
+     "s": 22.024,
+     "e": 22.228
+    },
+    {
+     "w": "ignored",
+     "s": 22.228,
+     "e": 22.615
+    },
+    {
+     "w": "fix",
+     "s": 22.705,
+     "e": 22.97
+    },
+    {
+     "w": "a",
+     "s": 22.97,
+     "e": 23.072
+    },
+    {
+     "w": "terrible",
+     "s": 23.072,
+     "e": 23.459
+    },
+    {
+     "w": "mistake",
+     "s": 23.459,
+     "e": 23.805
+    },
+    {
+     "w": "or",
+     "s": 24.265,
+     "e": 24.433
+    },
+    {
+     "w": "change",
+     "s": 24.433,
+     "e": 24.745
+    },
+    {
+     "w": "a",
+     "s": 24.745,
+     "e": 24.865
+    },
+    {
+     "w": "decision",
+     "s": 24.865,
+     "e": 25.322
+    },
+    {
+     "w": "that",
+     "s": 25.322,
+     "e": 25.538
+    },
+    {
+     "w": "once",
+     "s": 25.538,
+     "e": 25.85
+    },
+    {
+     "w": "seemed",
+     "s": 25.85,
+     "e": 26.162
+    },
+    {
+     "w": "impossible",
+     "s": 26.162,
+     "e": 26.715
+    },
+    {
+     "w": "to",
+     "s": 26.715,
+     "e": 26.883
+    },
+    {
+     "w": "undo",
+     "s": 26.883,
+     "e": 27.243
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could retry",
+     "s": 19.885,
+     "e": 20.636
+    },
+    {
+     "text": "an {INTERVIEW,}",
+     "s": 20.636,
+     "e": 21.318
+    },
+    {
+     "text": "answer a {CALL}",
+     "s": 21.318,
+     "e": 22.024
+    },
+    {
+     "text": "you ignored,",
+     "s": 22.024,
+     "e": 22.615
+    },
+    {
+     "text": "fix a terrible {MISTAKE,}",
+     "s": 22.705,
+     "e": 23.805
+    },
+    {
+     "text": "or change a {DECISION}",
+     "s": 24.265,
+     "e": 25.322
+    },
+    {
+     "text": "that once seemed",
+     "s": 25.322,
+     "e": 26.162
+    },
+    {
+     "text": "impossible to undo.",
+     "s": 26.162,
+     "e": 27.243
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Yesterday, Noah watched his closest friend walk into a dangerous situation.",
+   "start": 31.765,
+   "end": 35.846,
+   "words": [
+    {
+     "w": "Yesterday",
+     "s": 31.765,
+     "e": 32.334
+    },
+    {
+     "w": "Noah",
+     "s": 32.334,
+     "e": 32.606
+    },
+    {
+     "w": "watched",
+     "s": 32.606,
+     "e": 32.928
+    },
+    {
+     "w": "his",
+     "s": 32.928,
+     "e": 33.15
+    },
+    {
+     "w": "closest",
+     "s": 33.15,
+     "e": 33.62
+    },
+    {
+     "w": "friend",
+     "s": 33.62,
+     "e": 33.991
+    },
+    {
+     "w": "walk",
+     "s": 33.991,
+     "e": 34.263
+    },
+    {
+     "w": "into",
+     "s": 34.263,
+     "e": 34.585
+    },
+    {
+     "w": "a",
+     "s": 34.585,
+     "e": 34.709
+    },
+    {
+     "w": "dangerous",
+     "s": 34.709,
+     "e": 35.228
+    },
+    {
+     "w": "situation",
+     "s": 35.228,
+     "e": 35.846
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{YESTERDAY,}",
+     "s": 31.765,
+     "e": 32.334
+    },
+    {
+     "text": "Noah watched",
+     "s": 32.334,
+     "e": 32.928
+    },
+    {
+     "text": "his closest friend",
+     "s": 32.928,
+     "e": 33.991
+    },
+    {
+     "text": "walk into a",
+     "s": 33.991,
+     "e": 34.709
+    },
+    {
+     "text": "{DANGEROUS} situation.",
+     "s": 34.709,
+     "e": 35.846
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "He couldn't change what happened... until he discovered this power.",
+   "start": 37.816,
+   "end": 41.068,
+   "words": [
+    {
+     "w": "He",
+     "s": 37.816,
+     "e": 37.979
+    },
+    {
+     "w": "couldn't",
+     "s": 37.979,
+     "e": 38.374
+    },
+    {
+     "w": "change",
+     "s": 38.374,
+     "e": 38.676
+    },
+    {
+     "w": "what",
+     "s": 38.676,
+     "e": 38.932
+    },
+    {
+     "w": "happened",
+     "s": 38.932,
+     "e": 39.326
+    },
+    {
+     "w": "until",
+     "s": 39.436,
+     "e": 39.838
+    },
+    {
+     "w": "he",
+     "s": 39.838,
+     "e": 40.004
+    },
+    {
+     "w": "discovered",
+     "s": 40.004,
+     "e": 40.548
+    },
+    {
+     "w": "this",
+     "s": 40.548,
+     "e": 40.761
+    },
+    {
+     "w": "power",
+     "s": 40.761,
+     "e": 41.068
+    }
+   ],
+   "chunks": [
+    {
+     "text": "He couldn't change",
+     "s": 37.816,
+     "e": 38.676
+    },
+    {
+     "text": "what happened...",
+     "s": 38.676,
+     "e": 39.326
+    },
+    {
+     "text": "until he discovered",
+     "s": 39.436,
+     "e": 40.548
+    },
+    {
+     "text": "this {POWER.}",
+     "s": 40.548,
+     "e": 41.068
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So he returned to yesterday, warned Maya, and changed their route.",
+   "start": 44.57,
+   "end": 48.042,
+   "words": [
+    {
+     "w": "So",
+     "s": 44.57,
+     "e": 44.801
+    },
+    {
+     "w": "he",
+     "s": 44.801,
+     "e": 44.981
+    },
+    {
+     "w": "returned",
+     "s": 44.981,
+     "e": 45.47
+    },
+    {
+     "w": "to",
+     "s": 45.47,
+     "e": 45.65
+    },
+    {
+     "w": "yesterday",
+     "s": 45.65,
+     "e": 46.242
+    },
+    {
+     "w": "warned",
+     "s": 46.242,
+     "e": 46.627
+    },
+    {
+     "w": "Maya",
+     "s": 46.627,
+     "e": 46.91
+    },
+    {
+     "w": "and",
+     "s": 46.91,
+     "e": 47.142
+    },
+    {
+     "w": "changed",
+     "s": 47.142,
+     "e": 47.527
+    },
+    {
+     "w": "their",
+     "s": 47.527,
+     "e": 47.759
+    },
+    {
+     "w": "route",
+     "s": 47.759,
+     "e": 48.042
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So he returned",
+     "s": 44.57,
+     "e": 45.47
+    },
+    {
+     "text": "to {YESTERDAY,}",
+     "s": 45.47,
+     "e": 46.242
+    },
+    {
+     "text": "warned Maya,",
+     "s": 46.242,
+     "e": 46.91
+    },
+    {
+     "text": "and changed their {ROUTE.}",
+     "s": 46.91,
+     "e": 48.042
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "This time, she was safe.",
+   "start": 49.836,
+   "end": 51.403,
+   "words": [
+    {
+     "w": "This",
+     "s": 49.836,
+     "e": 50.136
+    },
+    {
+     "w": "time",
+     "s": 50.136,
+     "e": 50.503
+    },
+    {
+     "w": "she",
+     "s": 50.503,
+     "e": 50.736
+    },
+    {
+     "w": "was",
+     "s": 50.736,
+     "e": 51.036
+    },
+    {
+     "w": "safe",
+     "s": 51.036,
+     "e": 51.403
+    }
+   ],
+   "chunks": [
+    {
+     "text": "This time,",
+     "s": 49.836,
+     "e": 50.503
+    },
+    {
+     "text": "she was {SAFE.}",
+     "s": 50.503,
+     "e": 51.403
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But the future was already becoming different.",
+   "start": 53.556,
+   "end": 56.064,
+   "words": [
+    {
+     "w": "But",
+     "s": 53.556,
+     "e": 53.824
+    },
+    {
+     "w": "the",
+     "s": 53.824,
+     "e": 53.994
+    },
+    {
+     "w": "future",
+     "s": 53.994,
+     "e": 54.408
+    },
+    {
+     "w": "was",
+     "s": 54.408,
+     "e": 54.627
+    },
+    {
+     "w": "already",
+     "s": 54.627,
+     "e": 55.09
+    },
+    {
+     "w": "becoming",
+     "s": 55.09,
+     "e": 55.553
+    },
+    {
+     "w": "different",
+     "s": 55.553,
+     "e": 56.064
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But the {FUTURE}",
+     "s": 53.556,
+     "e": 54.408
+    },
+    {
+     "text": "was already becoming",
+     "s": 54.408,
+     "e": 55.553
+    },
+    {
+     "text": "{DIFFERENT.}",
+     "s": 55.553,
+     "e": 56.064
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But every change creates new consequences.",
+   "start": 59.285,
+   "end": 61.86,
+   "words": [
+    {
+     "w": "But",
+     "s": 59.285,
+     "e": 59.58
+    },
+    {
+     "w": "every",
+     "s": 59.58,
+     "e": 59.982
+    },
+    {
+     "w": "change",
+     "s": 59.982,
+     "e": 60.331
+    },
+    {
+     "w": "creates",
+     "s": 60.331,
+     "e": 60.787
+    },
+    {
+     "w": "new",
+     "s": 60.787,
+     "e": 61.029
+    },
+    {
+     "w": "consequences",
+     "s": 61.029,
+     "e": 61.86
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But every change",
+     "s": 59.285,
+     "e": 60.331
+    },
+    {
+     "text": "creates new {CONSEQUENCES.}",
+     "s": 60.331,
+     "e": 61.86
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could save one moment and unknowingly change a hundred others.",
+   "start": 62.681,
+   "end": 66.309,
+   "words": [
+    {
+     "w": "You",
+     "s": 62.681,
+     "e": 62.912
+    },
+    {
+     "w": "could",
+     "s": 62.912,
+     "e": 63.144
+    },
+    {
+     "w": "save",
+     "s": 63.144,
+     "e": 63.427
+    },
+    {
+     "w": "one",
+     "s": 63.427,
+     "e": 63.71
+    },
+    {
+     "w": "moment",
+     "s": 63.71,
+     "e": 64.147
+    },
+    {
+     "w": "and",
+     "s": 64.147,
+     "e": 64.379
+    },
+    {
+     "w": "unknowingly",
+     "s": 64.379,
+     "e": 64.971
+    },
+    {
+     "w": "change",
+     "s": 64.971,
+     "e": 65.305
+    },
+    {
+     "w": "a",
+     "s": 65.305,
+     "e": 65.434
+    },
+    {
+     "w": "hundred",
+     "s": 65.434,
+     "e": 65.923
+    },
+    {
+     "w": "others",
+     "s": 65.923,
+     "e": 66.309
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could save",
+     "s": 62.681,
+     "e": 63.427
+    },
+    {
+     "text": "{ONE} moment",
+     "s": 63.427,
+     "e": 64.147
+    },
+    {
+     "text": "and unknowingly change",
+     "s": 64.147,
+     "e": 65.305
+    },
+    {
+     "text": "a {HUNDRED} others.",
+     "s": 65.305,
+     "e": 66.309
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And nobody would understand why you remembered a day that never happened.",
+   "start": 67.129,
+   "end": 71.352,
+   "words": [
+    {
+     "w": "And",
+     "s": 67.129,
+     "e": 67.367
+    },
+    {
+     "w": "nobody",
+     "s": 67.367,
+     "e": 67.868
+    },
+    {
+     "w": "would",
+     "s": 67.868,
+     "e": 68.106
+    },
+    {
+     "w": "understand",
+     "s": 68.106,
+     "e": 68.818
+    },
+    {
+     "w": "why",
+     "s": 68.818,
+     "e": 69.056
+    },
+    {
+     "w": "you",
+     "s": 69.056,
+     "e": 69.293
+    },
+    {
+     "w": "remembered",
+     "s": 69.293,
+     "e": 69.9
+    },
+    {
+     "w": "a",
+     "s": 69.9,
+     "e": 70.032
+    },
+    {
+     "w": "day",
+     "s": 70.032,
+     "e": 70.27
+    },
+    {
+     "w": "that",
+     "s": 70.27,
+     "e": 70.508
+    },
+    {
+     "w": "never",
+     "s": 70.508,
+     "e": 70.903
+    },
+    {
+     "w": "happened",
+     "s": 70.903,
+     "e": 71.352
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And nobody would understand",
+     "s": 67.129,
+     "e": 68.818
+    },
+    {
+     "text": "why you remembered",
+     "s": 68.818,
+     "e": 69.9
+    },
+    {
+     "text": "a day that",
+     "s": 69.9,
+     "e": 70.508
+    },
+    {
+     "text": "{NEVER HAPPENED.}",
+     "s": 70.508,
+     "e": 71.352
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And tomorrow, he could do it all again.",
+   "start": 73.015,
+   "end": 75.147,
+   "words": [
+    {
+     "w": "And",
+     "s": 73.015,
+     "e": 73.255
+    },
+    {
+     "w": "tomorrow",
+     "s": 73.255,
+     "e": 73.708
+    },
+    {
+     "w": "he",
+     "s": 73.708,
+     "e": 73.894
+    },
+    {
+     "w": "could",
+     "s": 73.894,
+     "e": 74.134
+    },
+    {
+     "w": "do",
+     "s": 74.134,
+     "e": 74.374
+    },
+    {
+     "w": "it",
+     "s": 74.374,
+     "e": 74.561
+    },
+    {
+     "w": "all",
+     "s": 74.561,
+     "e": 74.801
+    },
+    {
+     "w": "again",
+     "s": 74.801,
+     "e": 75.147
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And {TOMORROW,}",
+     "s": 73.015,
+     "e": 73.708
+    },
+    {
+     "text": "he could do it",
+     "s": 73.708,
+     "e": 74.561
+    },
+    {
+     "text": "all {AGAIN.}",
+     "s": 74.561,
+     "e": 75.147
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But how many times would you rewrite your life before you no longer recognized it?",
+   "start": 75.657,
+   "end": 79.974,
+   "words": [
+    {
+     "w": "But",
+     "s": 75.657,
+     "e": 75.919
+    },
+    {
+     "w": "how",
+     "s": 75.919,
+     "e": 76.134
+    },
+    {
+     "w": "many",
+     "s": 76.134,
+     "e": 76.444
+    },
+    {
+     "w": "times",
+     "s": 76.444,
+     "e": 76.754
+    },
+    {
+     "w": "would",
+     "s": 76.754,
+     "e": 76.969
+    },
+    {
+     "w": "you",
+     "s": 76.969,
+     "e": 77.183
+    },
+    {
+     "w": "rewrite",
+     "s": 77.183,
+     "e": 77.541
+    },
+    {
+     "w": "your",
+     "s": 77.541,
+     "e": 77.756
+    },
+    {
+     "w": "life",
+     "s": 77.756,
+     "e": 78.018
+    },
+    {
+     "w": "before",
+     "s": 78.018,
+     "e": 78.376
+    },
+    {
+     "w": "you",
+     "s": 78.376,
+     "e": 78.59
+    },
+    {
+     "w": "no",
+     "s": 78.59,
+     "e": 78.805
+    },
+    {
+     "w": "longer",
+     "s": 78.805,
+     "e": 79.211
+    },
+    {
+     "w": "recognized",
+     "s": 79.211,
+     "e": 79.807
+    },
+    {
+     "w": "it",
+     "s": 79.807,
+     "e": 79.974
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But how many times",
+     "s": 75.657,
+     "e": 76.754
+    },
+    {
+     "text": "would you {REWRITE}",
+     "s": 76.754,
+     "e": 77.541
+    },
+    {
+     "text": "your life",
+     "s": 77.541,
+     "e": 78.018
+    },
+    {
+     "text": "before you no longer",
+     "s": 78.018,
+     "e": 79.211
+    },
+    {
+     "text": "{RECOGNIZED} it?",
+     "s": 79.211,
+     "e": 79.974
+    }
+   ]
+  }
+ ]
+}
