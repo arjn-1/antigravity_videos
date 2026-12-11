@@ -1,0 +1,1185 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 86.228,
+ "frames": 2587,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.79
+  },
+  "S2": {
+   "start": 8.79,
+   "end": 19.595
+  },
+  "S3": {
+   "start": 19.595,
+   "end": 33.385
+  },
+  "S4": {
+   "start": 33.385,
+   "end": 47.085
+  },
+  "S5": {
+   "start": 47.085,
+   "end": 60.8
+  },
+  "S6": {
+   "start": 60.8,
+   "end": 72.575
+  },
+  "S7": {
+   "start": 72.575,
+   "end": 86.228
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if your body could regrow absolutely anything you lost?",
+   "start": 1.2,
+   "end": 4.366,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.468
+    },
+    {
+     "w": "if",
+     "s": 1.468,
+     "e": 1.638
+    },
+    {
+     "w": "your",
+     "s": 1.638,
+     "e": 1.858
+    },
+    {
+     "w": "body",
+     "s": 1.858,
+     "e": 2.174
+    },
+    {
+     "w": "could",
+     "s": 2.174,
+     "e": 2.393
+    },
+    {
+     "w": "regrow",
+     "s": 2.393,
+     "e": 2.759
+    },
+    {
+     "w": "absolutely",
+     "s": 2.759,
+     "e": 3.368
+    },
+    {
+     "w": "anything",
+     "s": 3.368,
+     "e": 3.83
+    },
+    {
+     "w": "you",
+     "s": 3.83,
+     "e": 4.05
+    },
+    {
+     "w": "lost",
+     "s": 4.05,
+     "e": 4.366
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if your body",
+     "s": 1.2,
+     "e": 2.174
+    },
+    {
+     "text": "could {REGROW}",
+     "s": 2.174,
+     "e": 2.759
+    },
+    {
+     "text": "absolutely {ANYTHING}",
+     "s": 2.759,
+     "e": 3.83
+    },
+    {
+     "text": "you lost?",
+     "s": 3.83,
+     "e": 4.366
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A finger, an entire arm... even a missing organ?",
+   "start": 5.095,
+   "end": 7.818,
+   "words": [
+    {
+     "w": "A",
+     "s": 5.095,
+     "e": 5.226
+    },
+    {
+     "w": "finger",
+     "s": 5.226,
+     "e": 5.671
+    },
+    {
+     "w": "an",
+     "s": 5.671,
+     "e": 5.854
+    },
+    {
+     "w": "entire",
+     "s": 5.854,
+     "e": 6.298
+    },
+    {
+     "w": "arm",
+     "s": 6.298,
+     "e": 6.585
+    },
+    {
+     "w": "even",
+     "s": 6.685,
+     "e": 6.992
+    },
+    {
+     "w": "a",
+     "s": 6.992,
+     "e": 7.11
+    },
+    {
+     "w": "missing",
+     "s": 7.11,
+     "e": 7.464
+    },
+    {
+     "w": "organ",
+     "s": 7.464,
+     "e": 7.818
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A {FINGER,}",
+     "s": 5.095,
+     "e": 5.671
+    },
+    {
+     "text": "an entire {ARM...}",
+     "s": 5.671,
+     "e": 6.585
+    },
+    {
+     "text": "even a missing {ORGAN?}",
+     "s": 6.685,
+     "e": 7.818
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even the smallest damage could disappear.",
+   "start": 9.14,
+   "end": 11.48,
+   "words": [
+    {
+     "w": "Even",
+     "s": 9.14,
+     "e": 9.502
+    },
+    {
+     "w": "the",
+     "s": 9.502,
+     "e": 9.697
+    },
+    {
+     "w": "smallest",
+     "s": 9.697,
+     "e": 10.227
+    },
+    {
+     "w": "damage",
+     "s": 10.227,
+     "e": 10.645
+    },
+    {
+     "w": "could",
+     "s": 10.645,
+     "e": 10.895
+    },
+    {
+     "w": "disappear",
+     "s": 10.895,
+     "e": 11.48
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even the smallest damage",
+     "s": 9.14,
+     "e": 10.645
+    },
+    {
+     "text": "could {DISAPPEAR.}",
+     "s": 10.645,
+     "e": 11.48
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would simply rebuild whatever was missing, as if it had a perfect blueprint of itself.",
+   "start": 12.625,
+   "end": 17.764,
+   "words": [
+    {
+     "w": "Your",
+     "s": 12.625,
+     "e": 12.846
+    },
+    {
+     "w": "body",
+     "s": 12.846,
+     "e": 13.165
+    },
+    {
+     "w": "would",
+     "s": 13.165,
+     "e": 13.385
+    },
+    {
+     "w": "simply",
+     "s": 13.385,
+     "e": 13.802
+    },
+    {
+     "w": "rebuild",
+     "s": 13.802,
+     "e": 14.22
+    },
+    {
+     "w": "whatever",
+     "s": 14.22,
+     "e": 14.686
+    },
+    {
+     "w": "was",
+     "s": 14.686,
+     "e": 14.907
+    },
+    {
+     "w": "missing",
+     "s": 14.907,
+     "e": 15.275
+    },
+    {
+     "w": "as",
+     "s": 15.605,
+     "e": 15.754
+    },
+    {
+     "w": "if",
+     "s": 15.754,
+     "e": 15.904
+    },
+    {
+     "w": "it",
+     "s": 15.904,
+     "e": 16.054
+    },
+    {
+     "w": "had",
+     "s": 16.054,
+     "e": 16.246
+    },
+    {
+     "w": "a",
+     "s": 16.246,
+     "e": 16.353
+    },
+    {
+     "w": "perfect",
+     "s": 16.353,
+     "e": 16.759
+    },
+    {
+     "w": "blueprint",
+     "s": 16.759,
+     "e": 17.251
+    },
+    {
+     "w": "of",
+     "s": 17.251,
+     "e": 17.401
+    },
+    {
+     "w": "itself",
+     "s": 17.401,
+     "e": 17.764
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would simply",
+     "s": 12.625,
+     "e": 13.802
+    },
+    {
+     "text": "{REBUILD}",
+     "s": 13.802,
+     "e": 14.22
+    },
+    {
+     "text": "whatever was missing,",
+     "s": 14.22,
+     "e": 15.275
+    },
+    {
+     "text": "as if it had a perfect",
+     "s": 15.605,
+     "e": 16.759
+    },
+    {
+     "text": "{BLUEPRINT} of itself.",
+     "s": 16.759,
+     "e": 17.764
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would follow an impossible internal blueprint, rebuilding structures layer by layer...",
+   "start": 19.945,
+   "end": 25.359,
+   "words": [
+    {
+     "w": "Your",
+     "s": 19.945,
+     "e": 20.174
+    },
+    {
+     "w": "body",
+     "s": 20.174,
+     "e": 20.504
+    },
+    {
+     "w": "would",
+     "s": 20.504,
+     "e": 20.733
+    },
+    {
+     "w": "follow",
+     "s": 20.733,
+     "e": 21.064
+    },
+    {
+     "w": "an",
+     "s": 21.064,
+     "e": 21.242
+    },
+    {
+     "w": "impossible",
+     "s": 21.242,
+     "e": 21.826
+    },
+    {
+     "w": "internal",
+     "s": 21.826,
+     "e": 22.36
+    },
+    {
+     "w": "blueprint",
+     "s": 22.36,
+     "e": 22.945
+    },
+    {
+     "w": "rebuilding",
+     "s": 23.255,
+     "e": 23.829
+    },
+    {
+     "w": "structures",
+     "s": 23.829,
+     "e": 24.457
+    },
+    {
+     "w": "layer",
+     "s": 24.457,
+     "e": 24.812
+    },
+    {
+     "w": "by",
+     "s": 24.812,
+     "e": 25.004
+    },
+    {
+     "w": "layer",
+     "s": 25.004,
+     "e": 25.359
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would follow",
+     "s": 19.945,
+     "e": 21.064
+    },
+    {
+     "text": "an impossible",
+     "s": 21.064,
+     "e": 21.826
+    },
+    {
+     "text": "internal {BLUEPRINT,}",
+     "s": 21.826,
+     "e": 22.945
+    },
+    {
+     "text": "rebuilding structures",
+     "s": 23.255,
+     "e": 24.457
+    },
+    {
+     "text": "{LAYER BY LAYER...}",
+     "s": 24.457,
+     "e": 25.359
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "bones, muscles, nerves and skin.",
+   "start": 27.423,
+   "end": 29.67,
+   "words": [
+    {
+     "w": "bones",
+     "s": 27.423,
+     "e": 27.859
+    },
+    {
+     "w": "muscles",
+     "s": 27.859,
+     "e": 28.429
+    },
+    {
+     "w": "nerves",
+     "s": 28.429,
+     "e": 28.932
+    },
+    {
+     "w": "and",
+     "s": 28.932,
+     "e": 29.234
+    },
+    {
+     "w": "skin",
+     "s": 29.234,
+     "e": 29.67
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{BONES,} {MUSCLES,}",
+     "s": 27.423,
+     "e": 28.429
+    },
+    {
+     "text": "{NERVES}",
+     "s": 28.429,
+     "e": 28.932
+    },
+    {
+     "text": "and {SKIN.}",
+     "s": 28.932,
+     "e": 29.67
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "An entire arm could return.",
+   "start": 33.735,
+   "end": 35.793,
+   "words": [
+    {
+     "w": "An",
+     "s": 33.735,
+     "e": 33.971
+    },
+    {
+     "w": "entire",
+     "s": 33.971,
+     "e": 34.545
+    },
+    {
+     "w": "arm",
+     "s": 34.545,
+     "e": 34.916
+    },
+    {
+     "w": "could",
+     "s": 34.916,
+     "e": 35.22
+    },
+    {
+     "w": "return",
+     "s": 35.22,
+     "e": 35.793
+    }
+   ],
+   "chunks": [
+    {
+     "text": "An entire {ARM}",
+     "s": 33.735,
+     "e": 34.916
+    },
+    {
+     "text": "could {RETURN.}",
+     "s": 34.916,
+     "e": 35.793
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A missing leg could grow back.",
+   "start": 37.794,
+   "end": 39.655,
+   "words": [
+    {
+     "w": "A",
+     "s": 37.794,
+     "e": 37.944
+    },
+    {
+     "w": "missing",
+     "s": 37.944,
+     "e": 38.394
+    },
+    {
+     "w": "leg",
+     "s": 38.394,
+     "e": 38.724
+    },
+    {
+     "w": "could",
+     "s": 38.724,
+     "e": 38.994
+    },
+    {
+     "w": "grow",
+     "s": 38.994,
+     "e": 39.324
+    },
+    {
+     "w": "back",
+     "s": 39.324,
+     "e": 39.655
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A missing {LEG}",
+     "s": 37.794,
+     "e": 38.724
+    },
+    {
+     "text": "could grow back.",
+     "s": 38.724,
+     "e": 39.655
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even organs could potentially rebuild themselves.",
+   "start": 41.655,
+   "end": 44.417,
+   "words": [
+    {
+     "w": "Even",
+     "s": 41.655,
+     "e": 42.014
+    },
+    {
+     "w": "organs",
+     "s": 42.014,
+     "e": 42.484
+    },
+    {
+     "w": "could",
+     "s": 42.484,
+     "e": 42.732
+    },
+    {
+     "w": "potentially",
+     "s": 42.732,
+     "e": 43.368
+    },
+    {
+     "w": "rebuild",
+     "s": 43.368,
+     "e": 43.837
+    },
+    {
+     "w": "themselves",
+     "s": 43.837,
+     "e": 44.417
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {ORGANS}",
+     "s": 41.655,
+     "e": 42.484
+    },
+    {
+     "text": "could potentially",
+     "s": 42.484,
+     "e": 43.368
+    },
+    {
+     "text": "rebuild themselves.",
+     "s": 43.368,
+     "e": 44.417
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there would be a price.",
+   "start": 47.435,
+   "end": 48.871,
+   "words": [
+    {
+     "w": "But",
+     "s": 47.435,
+     "e": 47.728
+    },
+    {
+     "w": "there",
+     "s": 47.728,
+     "e": 47.967
+    },
+    {
+     "w": "would",
+     "s": 47.967,
+     "e": 48.206
+    },
+    {
+     "w": "be",
+     "s": 48.206,
+     "e": 48.393
+    },
+    {
+     "w": "a",
+     "s": 48.393,
+     "e": 48.526
+    },
+    {
+     "w": "price",
+     "s": 48.526,
+     "e": 48.871
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there would be",
+     "s": 47.435,
+     "e": 48.393
+    },
+    {
+     "text": "a {PRICE.}",
+     "s": 48.393,
+     "e": 48.871
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Rebuilding your body would consume enormous amounts of energy.",
+   "start": 50.47,
+   "end": 53.803,
+   "words": [
+    {
+     "w": "Rebuilding",
+     "s": 50.47,
+     "e": 51.013
+    },
+    {
+     "w": "your",
+     "s": 51.013,
+     "e": 51.245
+    },
+    {
+     "w": "body",
+     "s": 51.245,
+     "e": 51.581
+    },
+    {
+     "w": "would",
+     "s": 51.581,
+     "e": 51.814
+    },
+    {
+     "w": "consume",
+     "s": 51.814,
+     "e": 52.253
+    },
+    {
+     "w": "enormous",
+     "s": 52.253,
+     "e": 52.744
+    },
+    {
+     "w": "amounts",
+     "s": 52.744,
+     "e": 53.183
+    },
+    {
+     "w": "of",
+     "s": 53.183,
+     "e": 53.364
+    },
+    {
+     "w": "energy",
+     "s": 53.364,
+     "e": 53.803
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Rebuilding your body",
+     "s": 50.47,
+     "e": 51.581
+    },
+    {
+     "text": "would consume",
+     "s": 51.581,
+     "e": 52.253
+    },
+    {
+     "text": "enormous amounts",
+     "s": 52.253,
+     "e": 53.183
+    },
+    {
+     "text": "of {ENERGY.}",
+     "s": 53.183,
+     "e": 53.803
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Regenerate too much, and you could become completely exhausted.",
+   "start": 55.136,
+   "end": 58.668,
+   "words": [
+    {
+     "w": "Regenerate",
+     "s": 55.136,
+     "e": 55.88
+    },
+    {
+     "w": "too",
+     "s": 55.88,
+     "e": 56.148
+    },
+    {
+     "w": "much",
+     "s": 56.148,
+     "e": 56.476
+    },
+    {
+     "w": "and",
+     "s": 56.586,
+     "e": 56.804
+    },
+    {
+     "w": "you",
+     "s": 56.804,
+     "e": 57.022
+    },
+    {
+     "w": "could",
+     "s": 57.022,
+     "e": 57.24
+    },
+    {
+     "w": "become",
+     "s": 57.24,
+     "e": 57.603
+    },
+    {
+     "w": "completely",
+     "s": 57.603,
+     "e": 58.16
+    },
+    {
+     "w": "exhausted",
+     "s": 58.16,
+     "e": 58.668
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Regenerate {TOO MUCH,}",
+     "s": 55.136,
+     "e": 56.476
+    },
+    {
+     "text": "and you could become",
+     "s": 56.586,
+     "e": 57.603
+    },
+    {
+     "text": "completely {EXHAUSTED.}",
+     "s": 57.603,
+     "e": 58.668
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You might recover from injuries that once changed your life.",
+   "start": 61.15,
+   "end": 64.199,
+   "words": [
+    {
+     "w": "You",
+     "s": 61.15,
+     "e": 61.368
+    },
+    {
+     "w": "might",
+     "s": 61.368,
+     "e": 61.634
+    },
+    {
+     "w": "recover",
+     "s": 61.634,
+     "e": 62.094
+    },
+    {
+     "w": "from",
+     "s": 62.094,
+     "e": 62.36
+    },
+    {
+     "w": "injuries",
+     "s": 62.36,
+     "e": 62.82
+    },
+    {
+     "w": "that",
+     "s": 62.82,
+     "e": 63.037
+    },
+    {
+     "w": "once",
+     "s": 63.037,
+     "e": 63.352
+    },
+    {
+     "w": "changed",
+     "s": 63.352,
+     "e": 63.715
+    },
+    {
+     "w": "your",
+     "s": 63.715,
+     "e": 63.933
+    },
+    {
+     "w": "life",
+     "s": 63.933,
+     "e": 64.199
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You might recover",
+     "s": 61.15,
+     "e": 62.094
+    },
+    {
+     "text": "from injuries",
+     "s": 62.094,
+     "e": 62.82
+    },
+    {
+     "text": "that once changed",
+     "s": 62.82,
+     "e": 63.715
+    },
+    {
+     "text": "your {LIFE.}",
+     "s": 63.715,
+     "e": 64.199
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would that truly make you immortal?",
+   "start": 66.681,
+   "end": 68.851,
+   "words": [
+    {
+     "w": "But",
+     "s": 66.681,
+     "e": 66.962
+    },
+    {
+     "w": "would",
+     "s": 66.962,
+     "e": 67.192
+    },
+    {
+     "w": "that",
+     "s": 67.192,
+     "e": 67.422
+    },
+    {
+     "w": "truly",
+     "s": 67.422,
+     "e": 67.805
+    },
+    {
+     "w": "make",
+     "s": 67.805,
+     "e": 68.085
+    },
+    {
+     "w": "you",
+     "s": 68.085,
+     "e": 68.315
+    },
+    {
+     "w": "immortal",
+     "s": 68.315,
+     "e": 68.851
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would that truly",
+     "s": 66.681,
+     "e": 67.805
+    },
+    {
+     "text": "make you {IMMORTAL?}",
+     "s": 67.805,
+     "e": 68.851
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And what if your brain had to regrow?",
+   "start": 72.925,
+   "end": 75.082,
+   "words": [
+    {
+     "w": "And",
+     "s": 72.925,
+     "e": 73.168
+    },
+    {
+     "w": "what",
+     "s": 73.168,
+     "e": 73.464
+    },
+    {
+     "w": "if",
+     "s": 73.464,
+     "e": 73.653
+    },
+    {
+     "w": "your",
+     "s": 73.653,
+     "e": 73.896
+    },
+    {
+     "w": "brain",
+     "s": 73.896,
+     "e": 74.246
+    },
+    {
+     "w": "had",
+     "s": 74.246,
+     "e": 74.489
+    },
+    {
+     "w": "to",
+     "s": 74.489,
+     "e": 74.678
+    },
+    {
+     "w": "regrow",
+     "s": 74.678,
+     "e": 75.082
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And what if",
+     "s": 72.925,
+     "e": 73.653
+    },
+    {
+     "text": "your {BRAIN}",
+     "s": 73.653,
+     "e": 74.246
+    },
+    {
+     "text": "had to {REGROW?}",
+     "s": 74.246,
+     "e": 75.082
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would your memories return with it...",
+   "start": 75.677,
+   "end": 77.644,
+   "words": [
+    {
+     "w": "Would",
+     "s": 75.677,
+     "e": 75.93
+    },
+    {
+     "w": "your",
+     "s": 75.93,
+     "e": 76.183
+    },
+    {
+     "w": "memories",
+     "s": 76.183,
+     "e": 76.717
+    },
+    {
+     "w": "return",
+     "s": 76.717,
+     "e": 77.194
+    },
+    {
+     "w": "with",
+     "s": 77.194,
+     "e": 77.447
+    },
+    {
+     "w": "it",
+     "s": 77.447,
+     "e": 77.644
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would your {MEMORIES}",
+     "s": 75.677,
+     "e": 76.717
+    },
+    {
+     "text": "return with it...",
+     "s": 76.717,
+     "e": 77.644
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "or would you become a completely different person?",
+   "start": 78.239,
+   "end": 81.028,
+   "words": [
+    {
+     "w": "or",
+     "s": 78.239,
+     "e": 78.423
+    },
+    {
+     "w": "would",
+     "s": 78.423,
+     "e": 78.66
+    },
+    {
+     "w": "you",
+     "s": 78.66,
+     "e": 78.897
+    },
+    {
+     "w": "become",
+     "s": 78.897,
+     "e": 79.291
+    },
+    {
+     "w": "a",
+     "s": 79.291,
+     "e": 79.423
+    },
+    {
+     "w": "completely",
+     "s": 79.423,
+     "e": 80.028
+    },
+    {
+     "w": "different",
+     "s": 80.028,
+     "e": 80.581
+    },
+    {
+     "w": "person",
+     "s": 80.581,
+     "e": 81.028
+    }
+   ],
+   "chunks": [
+    {
+     "text": "or would you become",
+     "s": 78.239,
+     "e": 79.291
+    },
+    {
+     "text": "a completely",
+     "s": 79.291,
+     "e": 80.028
+    },
+    {
+     "text": "{DIFFERENT PERSON?}",
+     "s": 80.028,
+     "e": 81.028
+    }
+   ]
+  }
+ ]
+}
