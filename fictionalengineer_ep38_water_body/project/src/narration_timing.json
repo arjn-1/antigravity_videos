@@ -1,0 +1,1235 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 88.489,
+ "frames": 2655,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.039
+  },
+  "S2": {
+   "start": 9.039,
+   "end": 20.919
+  },
+  "S3": {
+   "start": 20.919,
+   "end": 34.799
+  },
+  "S4": {
+   "start": 34.799,
+   "end": 47.604
+  },
+  "S5": {
+   "start": 47.604,
+   "end": 62.409
+  },
+  "S6": {
+   "start": 62.409,
+   "end": 75.214
+  },
+  "S7": {
+   "start": 75.214,
+   "end": 88.489
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could turn your entire body into water?",
+   "start": 1.2,
+   "end": 3.962,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.462
+    },
+    {
+     "w": "if",
+     "s": 1.462,
+     "e": 1.629
+    },
+    {
+     "w": "you",
+     "s": 1.629,
+     "e": 1.843
+    },
+    {
+     "w": "could",
+     "s": 1.843,
+     "e": 2.057
+    },
+    {
+     "w": "turn",
+     "s": 2.057,
+     "e": 2.367
+    },
+    {
+     "w": "your",
+     "s": 2.367,
+     "e": 2.581
+    },
+    {
+     "w": "entire",
+     "s": 2.581,
+     "e": 2.986
+    },
+    {
+     "w": "body",
+     "s": 2.986,
+     "e": 3.295
+    },
+    {
+     "w": "into",
+     "s": 3.295,
+     "e": 3.605
+    },
+    {
+     "w": "water",
+     "s": 3.605,
+     "e": 3.962
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could turn",
+     "s": 1.2,
+     "e": 2.367
+    },
+    {
+     "text": "your entire body",
+     "s": 2.367,
+     "e": 3.295
+    },
+    {
+     "text": "into {WATER?}",
+     "s": 3.295,
+     "e": 3.962
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "No bones, no muscles... just a living, flowing liquid version of yourself.",
+   "start": 4.387,
+   "end": 8.359,
+   "words": [
+    {
+     "w": "No",
+     "s": 4.387,
+     "e": 4.616
+    },
+    {
+     "w": "bones",
+     "s": 4.616,
+     "e": 4.947
+    },
+    {
+     "w": "no",
+     "s": 4.947,
+     "e": 5.176
+    },
+    {
+     "w": "muscles",
+     "s": 5.176,
+     "e": 5.609
+    },
+    {
+     "w": "just",
+     "s": 5.609,
+     "e": 5.94
+    },
+    {
+     "w": "a",
+     "s": 5.94,
+     "e": 6.067
+    },
+    {
+     "w": "living",
+     "s": 6.067,
+     "e": 6.449
+    },
+    {
+     "w": "flowing",
+     "s": 6.449,
+     "e": 6.831
+    },
+    {
+     "w": "liquid",
+     "s": 6.831,
+     "e": 7.264
+    },
+    {
+     "w": "version",
+     "s": 7.264,
+     "e": 7.697
+    },
+    {
+     "w": "of",
+     "s": 7.697,
+     "e": 7.875
+    },
+    {
+     "w": "yourself",
+     "s": 7.875,
+     "e": 8.359
+    }
+   ],
+   "chunks": [
+    {
+     "text": "No {BONES,} no {MUSCLES...}",
+     "s": 4.387,
+     "e": 5.609
+    },
+    {
+     "text": "just a living, flowing",
+     "s": 5.609,
+     "e": 6.831
+    },
+    {
+     "text": "{LIQUID} version",
+     "s": 6.831,
+     "e": 7.697
+    },
+    {
+     "text": "of yourself.",
+     "s": 7.697,
+     "e": 8.359
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could slip through locked gates, flow beneath doors, and escape places where no ordinary human could ever fit.",
+   "start": 9.389,
+   "end": 15.064,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.389,
+     "e": 9.605
+    },
+    {
+     "w": "could",
+     "s": 9.605,
+     "e": 9.822
+    },
+    {
+     "w": "slip",
+     "s": 9.822,
+     "e": 10.135
+    },
+    {
+     "w": "through",
+     "s": 10.135,
+     "e": 10.352
+    },
+    {
+     "w": "locked",
+     "s": 10.352,
+     "e": 10.665
+    },
+    {
+     "w": "gates",
+     "s": 10.665,
+     "e": 10.979
+    },
+    {
+     "w": "flow",
+     "s": 11.129,
+     "e": 11.267
+    },
+    {
+     "w": "beneath",
+     "s": 11.267,
+     "e": 11.455
+    },
+    {
+     "w": "doors",
+     "s": 11.455,
+     "e": 11.619
+    },
+    {
+     "w": "and",
+     "s": 11.719,
+     "e": 11.943
+    },
+    {
+     "w": "escape",
+     "s": 11.943,
+     "e": 12.318
+    },
+    {
+     "w": "places",
+     "s": 12.318,
+     "e": 12.742
+    },
+    {
+     "w": "where",
+     "s": 12.742,
+     "e": 13.017
+    },
+    {
+     "w": "no",
+     "s": 13.017,
+     "e": 13.242
+    },
+    {
+     "w": "ordinary",
+     "s": 13.242,
+     "e": 13.816
+    },
+    {
+     "w": "human",
+     "s": 13.816,
+     "e": 14.24
+    },
+    {
+     "w": "could",
+     "s": 14.24,
+     "e": 14.465
+    },
+    {
+     "w": "ever",
+     "s": 14.465,
+     "e": 14.79
+    },
+    {
+     "w": "fit",
+     "s": 14.79,
+     "e": 15.064
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could slip through",
+     "s": 9.389,
+     "e": 10.352
+    },
+    {
+     "text": "{LOCKED GATES,}",
+     "s": 10.352,
+     "e": 10.979
+    },
+    {
+     "text": "flow beneath doors,",
+     "s": 11.129,
+     "e": 11.619
+    },
+    {
+     "text": "and {ESCAPE} places",
+     "s": 11.719,
+     "e": 12.742
+    },
+    {
+     "text": "where no ordinary human",
+     "s": 12.742,
+     "e": 14.24
+    },
+    {
+     "text": "could ever {FIT.}",
+     "s": 14.24,
+     "e": 15.064
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could change your shape, squeeze through tiny spaces, and move through complex environments like a living river.",
+   "start": 21.269,
+   "end": 26.966,
+   "words": [
+    {
+     "w": "You",
+     "s": 21.269,
+     "e": 21.463
+    },
+    {
+     "w": "could",
+     "s": 21.463,
+     "e": 21.657
+    },
+    {
+     "w": "change",
+     "s": 21.657,
+     "e": 21.937
+    },
+    {
+     "w": "your",
+     "s": 21.937,
+     "e": 22.131
+    },
+    {
+     "w": "shape",
+     "s": 22.131,
+     "e": 22.369
+    },
+    {
+     "w": "squeeze",
+     "s": 22.529,
+     "e": 22.951
+    },
+    {
+     "w": "through",
+     "s": 22.951,
+     "e": 23.204
+    },
+    {
+     "w": "tiny",
+     "s": 23.204,
+     "e": 23.57
+    },
+    {
+     "w": "spaces",
+     "s": 23.57,
+     "e": 24.049
+    },
+    {
+     "w": "and",
+     "s": 24.359,
+     "e": 24.543
+    },
+    {
+     "w": "move",
+     "s": 24.543,
+     "e": 24.769
+    },
+    {
+     "w": "through",
+     "s": 24.769,
+     "e": 24.954
+    },
+    {
+     "w": "complex",
+     "s": 24.954,
+     "e": 25.426
+    },
+    {
+     "w": "environments",
+     "s": 25.426,
+     "e": 26.022
+    },
+    {
+     "w": "like",
+     "s": 26.022,
+     "e": 26.248
+    },
+    {
+     "w": "a",
+     "s": 26.248,
+     "e": 26.35
+    },
+    {
+     "w": "living",
+     "s": 26.35,
+     "e": 26.658
+    },
+    {
+     "w": "river",
+     "s": 26.658,
+     "e": 26.966
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could change",
+     "s": 21.269,
+     "e": 21.937
+    },
+    {
+     "text": "your {SHAPE,}",
+     "s": 21.937,
+     "e": 22.369
+    },
+    {
+     "text": "squeeze through",
+     "s": 22.529,
+     "e": 23.204
+    },
+    {
+     "text": "tiny spaces,",
+     "s": 23.204,
+     "e": 24.049
+    },
+    {
+     "text": "and move through",
+     "s": 24.359,
+     "e": 24.954
+    },
+    {
+     "text": "complex environments",
+     "s": 24.954,
+     "e": 26.022
+    },
+    {
+     "text": "like a living {RIVER.}",
+     "s": 26.022,
+     "e": 26.966
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would have no solid bones or muscles in its water form.",
+   "start": 35.149,
+   "end": 38.771,
+   "words": [
+    {
+     "w": "Your",
+     "s": 35.149,
+     "e": 35.373
+    },
+    {
+     "w": "body",
+     "s": 35.373,
+     "e": 35.698
+    },
+    {
+     "w": "would",
+     "s": 35.698,
+     "e": 35.923
+    },
+    {
+     "w": "have",
+     "s": 35.923,
+     "e": 36.148
+    },
+    {
+     "w": "no",
+     "s": 36.148,
+     "e": 36.373
+    },
+    {
+     "w": "solid",
+     "s": 36.373,
+     "e": 36.747
+    },
+    {
+     "w": "bones",
+     "s": 36.747,
+     "e": 37.072
+    },
+    {
+     "w": "or",
+     "s": 37.072,
+     "e": 37.247
+    },
+    {
+     "w": "muscles",
+     "s": 37.247,
+     "e": 37.672
+    },
+    {
+     "w": "in",
+     "s": 37.672,
+     "e": 37.847
+    },
+    {
+     "w": "its",
+     "s": 37.847,
+     "e": 38.072
+    },
+    {
+     "w": "water",
+     "s": 38.072,
+     "e": 38.446
+    },
+    {
+     "w": "form",
+     "s": 38.446,
+     "e": 38.771
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would have",
+     "s": 35.149,
+     "e": 36.148
+    },
+    {
+     "text": "no solid bones or muscles",
+     "s": 36.148,
+     "e": 37.672
+    },
+    {
+     "text": "in its {WATER FORM.}",
+     "s": 37.672,
+     "e": 38.771
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You would have to control the shape of your entire liquid body just to move around.",
+   "start": 40.497,
+   "end": 44.841,
+   "words": [
+    {
+     "w": "You",
+     "s": 40.497,
+     "e": 40.715
+    },
+    {
+     "w": "would",
+     "s": 40.715,
+     "e": 40.932
+    },
+    {
+     "w": "have",
+     "s": 40.932,
+     "e": 41.149
+    },
+    {
+     "w": "to",
+     "s": 41.149,
+     "e": 41.318
+    },
+    {
+     "w": "control",
+     "s": 41.318,
+     "e": 41.776
+    },
+    {
+     "w": "the",
+     "s": 41.776,
+     "e": 41.945
+    },
+    {
+     "w": "shape",
+     "s": 41.945,
+     "e": 42.211
+    },
+    {
+     "w": "of",
+     "s": 42.211,
+     "e": 42.38
+    },
+    {
+     "w": "your",
+     "s": 42.38,
+     "e": 42.597
+    },
+    {
+     "w": "entire",
+     "s": 42.597,
+     "e": 43.007
+    },
+    {
+     "w": "liquid",
+     "s": 43.007,
+     "e": 43.418
+    },
+    {
+     "w": "body",
+     "s": 43.418,
+     "e": 43.731
+    },
+    {
+     "w": "just",
+     "s": 43.731,
+     "e": 44.045
+    },
+    {
+     "w": "to",
+     "s": 44.045,
+     "e": 44.214
+    },
+    {
+     "w": "move",
+     "s": 44.214,
+     "e": 44.479
+    },
+    {
+     "w": "around",
+     "s": 44.479,
+     "e": 44.841
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You would have to {CONTROL}",
+     "s": 40.497,
+     "e": 41.776
+    },
+    {
+     "text": "the shape of your",
+     "s": 41.776,
+     "e": 42.597
+    },
+    {
+     "text": "entire liquid body",
+     "s": 42.597,
+     "e": 43.731
+    },
+    {
+     "text": "just to move around.",
+     "s": 43.731,
+     "e": 44.841
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But water has weaknesses.",
+   "start": 47.954,
+   "end": 49.696,
+   "words": [
+    {
+     "w": "But",
+     "s": 47.954,
+     "e": 48.296
+    },
+    {
+     "w": "water",
+     "s": 48.296,
+     "e": 48.762
+    },
+    {
+     "w": "has",
+     "s": 48.762,
+     "e": 49.042
+    },
+    {
+     "w": "weaknesses",
+     "s": 49.042,
+     "e": 49.696
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But water has",
+     "s": 47.954,
+     "e": 49.042
+    },
+    {
+     "text": "{WEAKNESSES.}",
+     "s": 49.042,
+     "e": 49.696
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Extreme heat could evaporate parts of your body, while freezing temperatures could turn your liquid form into ice.",
+   "start": 52.266,
+   "end": 58.295,
+   "words": [
+    {
+     "w": "Extreme",
+     "s": 52.266,
+     "e": 52.697
+    },
+    {
+     "w": "heat",
+     "s": 52.697,
+     "e": 52.946
+    },
+    {
+     "w": "could",
+     "s": 52.946,
+     "e": 53.149
+    },
+    {
+     "w": "evaporate",
+     "s": 53.149,
+     "e": 53.67
+    },
+    {
+     "w": "parts",
+     "s": 53.67,
+     "e": 54.01
+    },
+    {
+     "w": "of",
+     "s": 54.01,
+     "e": 54.168
+    },
+    {
+     "w": "your",
+     "s": 54.168,
+     "e": 54.372
+    },
+    {
+     "w": "body",
+     "s": 54.372,
+     "e": 54.666
+    },
+    {
+     "w": "while",
+     "s": 55.056,
+     "e": 55.315
+    },
+    {
+     "w": "freezing",
+     "s": 55.315,
+     "e": 55.714
+    },
+    {
+     "w": "temperatures",
+     "s": 55.714,
+     "e": 56.347
+    },
+    {
+     "w": "could",
+     "s": 56.347,
+     "e": 56.559
+    },
+    {
+     "w": "turn",
+     "s": 56.559,
+     "e": 56.864
+    },
+    {
+     "w": "your",
+     "s": 56.864,
+     "e": 57.075
+    },
+    {
+     "w": "liquid",
+     "s": 57.075,
+     "e": 57.474
+    },
+    {
+     "w": "form",
+     "s": 57.474,
+     "e": 57.779
+    },
+    {
+     "w": "into",
+     "s": 57.779,
+     "e": 58.084
+    },
+    {
+     "w": "ice",
+     "s": 58.084,
+     "e": 58.295
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Extreme {HEAT}",
+     "s": 52.266,
+     "e": 52.946
+    },
+    {
+     "text": "could {EVAPORATE}",
+     "s": 52.946,
+     "e": 53.67
+    },
+    {
+     "text": "parts of your body,",
+     "s": 53.67,
+     "e": 54.666
+    },
+    {
+     "text": "while freezing temperatures",
+     "s": 55.056,
+     "e": 56.347
+    },
+    {
+     "text": "could turn your",
+     "s": 56.347,
+     "e": 57.075
+    },
+    {
+     "text": "liquid form into {ICE.}",
+     "s": 57.075,
+     "e": 58.295
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every transformation would require control.",
+   "start": 62.759,
+   "end": 65.444,
+   "words": [
+    {
+     "w": "Every",
+     "s": 62.759,
+     "e": 63.183
+    },
+    {
+     "w": "transformation",
+     "s": 63.183,
+     "e": 64.115
+    },
+    {
+     "w": "would",
+     "s": 64.115,
+     "e": 64.37
+    },
+    {
+     "w": "require",
+     "s": 64.37,
+     "e": 64.907
+    },
+    {
+     "w": "control",
+     "s": 64.907,
+     "e": 65.444
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every transformation",
+     "s": 62.759,
+     "e": 64.115
+    },
+    {
+     "text": "would require {CONTROL.}",
+     "s": 64.115,
+     "e": 65.444
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "If your water body became too dispersed, too hot or too cold, returning to human form could become incredibly difficult.",
+   "start": 66.542,
+   "end": 73.456,
+   "words": [
+    {
+     "w": "If",
+     "s": 66.542,
+     "e": 66.713
+    },
+    {
+     "w": "your",
+     "s": 66.713,
+     "e": 66.932
+    },
+    {
+     "w": "water",
+     "s": 66.932,
+     "e": 67.298
+    },
+    {
+     "w": "body",
+     "s": 67.298,
+     "e": 67.615
+    },
+    {
+     "w": "became",
+     "s": 67.615,
+     "e": 67.981
+    },
+    {
+     "w": "too",
+     "s": 67.981,
+     "e": 68.2
+    },
+    {
+     "w": "dispersed",
+     "s": 68.2,
+     "e": 68.712
+    },
+    {
+     "w": "too",
+     "s": 69.072,
+     "e": 69.295
+    },
+    {
+     "w": "hot",
+     "s": 69.295,
+     "e": 69.568
+    },
+    {
+     "w": "or",
+     "s": 69.568,
+     "e": 69.741
+    },
+    {
+     "w": "too",
+     "s": 69.741,
+     "e": 69.964
+    },
+    {
+     "w": "cold",
+     "s": 69.964,
+     "e": 70.286
+    },
+    {
+     "w": "returning",
+     "s": 70.286,
+     "e": 70.806
+    },
+    {
+     "w": "to",
+     "s": 70.806,
+     "e": 70.979
+    },
+    {
+     "w": "human",
+     "s": 70.979,
+     "e": 71.4
+    },
+    {
+     "w": "form",
+     "s": 71.4,
+     "e": 71.722
+    },
+    {
+     "w": "could",
+     "s": 71.722,
+     "e": 71.945
+    },
+    {
+     "w": "become",
+     "s": 71.945,
+     "e": 72.317
+    },
+    {
+     "w": "incredibly",
+     "s": 72.317,
+     "e": 72.936
+    },
+    {
+     "w": "difficult",
+     "s": 72.936,
+     "e": 73.456
+    }
+   ],
+   "chunks": [
+    {
+     "text": "If your water body",
+     "s": 66.542,
+     "e": 67.615
+    },
+    {
+     "text": "became too {DISPERSED,}",
+     "s": 67.615,
+     "e": 68.712
+    },
+    {
+     "text": "too {HOT} or too {COLD,}",
+     "s": 69.072,
+     "e": 70.286
+    },
+    {
+     "text": "returning to human form",
+     "s": 70.286,
+     "e": 71.722
+    },
+    {
+     "text": "could become",
+     "s": 71.722,
+     "e": 72.317
+    },
+    {
+     "text": "incredibly {DIFFICULT.}",
+     "s": 72.317,
+     "e": 73.456
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could escape almost anything and move through the world like a river.",
+   "start": 75.564,
+   "end": 79.304,
+   "words": [
+    {
+     "w": "You",
+     "s": 75.564,
+     "e": 75.786
+    },
+    {
+     "w": "could",
+     "s": 75.786,
+     "e": 76.009
+    },
+    {
+     "w": "escape",
+     "s": 76.009,
+     "e": 76.381
+    },
+    {
+     "w": "almost",
+     "s": 76.381,
+     "e": 76.802
+    },
+    {
+     "w": "anything",
+     "s": 76.802,
+     "e": 77.273
+    },
+    {
+     "w": "and",
+     "s": 77.273,
+     "e": 77.495
+    },
+    {
+     "w": "move",
+     "s": 77.495,
+     "e": 77.768
+    },
+    {
+     "w": "through",
+     "s": 77.768,
+     "e": 77.991
+    },
+    {
+     "w": "the",
+     "s": 77.991,
+     "e": 78.164
+    },
+    {
+     "w": "world",
+     "s": 78.164,
+     "e": 78.536
+    },
+    {
+     "w": "like",
+     "s": 78.536,
+     "e": 78.808
+    },
+    {
+     "w": "a",
+     "s": 78.808,
+     "e": 78.932
+    },
+    {
+     "w": "river",
+     "s": 78.932,
+     "e": 79.304
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could escape",
+     "s": 75.564,
+     "e": 76.381
+    },
+    {
+     "text": "almost anything",
+     "s": 76.381,
+     "e": 77.273
+    },
+    {
+     "text": "and move through the world",
+     "s": 77.273,
+     "e": 78.536
+    },
+    {
+     "text": "like a {RIVER.}",
+     "s": 78.536,
+     "e": 79.304
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you trade your human body for a life made entirely of water?",
+   "start": 79.729,
+   "end": 83.589,
+   "words": [
+    {
+     "w": "But",
+     "s": 79.729,
+     "e": 79.994
+    },
+    {
+     "w": "would",
+     "s": 79.994,
+     "e": 80.211
+    },
+    {
+     "w": "you",
+     "s": 80.211,
+     "e": 80.428
+    },
+    {
+     "w": "trade",
+     "s": 80.428,
+     "e": 80.742
+    },
+    {
+     "w": "your",
+     "s": 80.742,
+     "e": 80.959
+    },
+    {
+     "w": "human",
+     "s": 80.959,
+     "e": 81.369
+    },
+    {
+     "w": "body",
+     "s": 81.369,
+     "e": 81.683
+    },
+    {
+     "w": "for",
+     "s": 81.683,
+     "e": 81.9
+    },
+    {
+     "w": "a",
+     "s": 81.9,
+     "e": 82.021
+    },
+    {
+     "w": "life",
+     "s": 82.021,
+     "e": 82.286
+    },
+    {
+     "w": "made",
+     "s": 82.286,
+     "e": 82.552
+    },
+    {
+     "w": "entirely",
+     "s": 82.552,
+     "e": 83.058
+    },
+    {
+     "w": "of",
+     "s": 83.058,
+     "e": 83.227
+    },
+    {
+     "w": "water",
+     "s": 83.227,
+     "e": 83.589
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you trade",
+     "s": 79.729,
+     "e": 80.742
+    },
+    {
+     "text": "your {HUMAN BODY}",
+     "s": 80.742,
+     "e": 81.683
+    },
+    {
+     "text": "for a life made",
+     "s": 81.683,
+     "e": 82.552
+    },
+    {
+     "text": "entirely of {WATER?}",
+     "s": 82.552,
+     "e": 83.589
+    }
+   ]
+  }
+ ]
+}
