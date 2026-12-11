@@ -1,0 +1,1226 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 86.105,
+ "frames": 2584,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 8.805
+  },
+  "S2": {
+   "start": 8.805,
+   "end": 20.558
+  },
+  "S3": {
+   "start": 20.558,
+   "end": 32.37
+  },
+  "S4": {
+   "start": 32.37,
+   "end": 44.115
+  },
+  "S5": {
+   "start": 44.115,
+   "end": 56.86
+  },
+  "S6": {
+   "start": 56.86,
+   "end": 71.665
+  },
+  "S7": {
+   "start": 71.665,
+   "end": 86.105
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could turn your entire body into any material?",
+   "start": 1.2,
+   "end": 4.28,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.455
+    },
+    {
+     "w": "if",
+     "s": 1.455,
+     "e": 1.617
+    },
+    {
+     "w": "you",
+     "s": 1.617,
+     "e": 1.825
+    },
+    {
+     "w": "could",
+     "s": 1.825,
+     "e": 2.034
+    },
+    {
+     "w": "turn",
+     "s": 2.034,
+     "e": 2.335
+    },
+    {
+     "w": "your",
+     "s": 2.335,
+     "e": 2.543
+    },
+    {
+     "w": "entire",
+     "s": 2.543,
+     "e": 2.937
+    },
+    {
+     "w": "body",
+     "s": 2.937,
+     "e": 3.238
+    },
+    {
+     "w": "into",
+     "s": 3.238,
+     "e": 3.539
+    },
+    {
+     "w": "any",
+     "s": 3.539,
+     "e": 3.794
+    },
+    {
+     "w": "material",
+     "s": 3.794,
+     "e": 4.28
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could",
+     "s": 1.2,
+     "e": 2.034
+    },
+    {
+     "text": "turn your entire body",
+     "s": 2.034,
+     "e": 3.238
+    },
+    {
+     "text": "into {ANY MATERIAL?}",
+     "s": 3.238,
+     "e": 4.28
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Steel, rubber, glass, even diamond!",
+   "start": 5.162,
+   "end": 7.394,
+   "words": [
+    {
+     "w": "Steel",
+     "s": 5.162,
+     "e": 5.56
+    },
+    {
+     "w": "rubber",
+     "s": 5.56,
+     "e": 6.018
+    },
+    {
+     "w": "glass",
+     "s": 6.018,
+     "e": 6.416
+    },
+    {
+     "w": "even",
+     "s": 6.416,
+     "e": 6.813
+    },
+    {
+     "w": "diamond",
+     "s": 6.813,
+     "e": 7.394
+    }
+   ],
+   "chunks": [
+    {
+     "text": "{STEEL,} {RUBBER,}",
+     "s": 5.162,
+     "e": 6.018
+    },
+    {
+     "text": "{GLASS,}",
+     "s": 6.018,
+     "e": 6.416
+    },
+    {
+     "text": "even {DIAMOND!}",
+     "s": 6.416,
+     "e": 7.394
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Need incredible strength? Become steel.",
+   "start": 9.155,
+   "end": 11.456,
+   "words": [
+    {
+     "w": "Need",
+     "s": 9.155,
+     "e": 9.467
+    },
+    {
+     "w": "incredible",
+     "s": 9.467,
+     "e": 10.178
+    },
+    {
+     "w": "strength",
+     "s": 10.178,
+     "e": 10.661
+    },
+    {
+     "w": "Become",
+     "s": 10.661,
+     "e": 11.087
+    },
+    {
+     "w": "steel",
+     "s": 11.087,
+     "e": 11.456
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need incredible {STRENGTH?}",
+     "s": 9.155,
+     "e": 10.661
+    },
+    {
+     "text": "Become {STEEL.}",
+     "s": 10.661,
+     "e": 11.456
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could lift enormous weights and resist impacts...",
+   "start": 12.473,
+   "end": 15.311,
+   "words": [
+    {
+     "w": "You",
+     "s": 12.473,
+     "e": 12.705
+    },
+    {
+     "w": "could",
+     "s": 12.705,
+     "e": 12.938
+    },
+    {
+     "w": "lift",
+     "s": 12.938,
+     "e": 13.273
+    },
+    {
+     "w": "enormous",
+     "s": 13.273,
+     "e": 13.763
+    },
+    {
+     "w": "weights",
+     "s": 13.763,
+     "e": 14.098
+    },
+    {
+     "w": "and",
+     "s": 14.098,
+     "e": 14.33
+    },
+    {
+     "w": "resist",
+     "s": 14.33,
+     "e": 14.769
+    },
+    {
+     "w": "impacts",
+     "s": 14.769,
+     "e": 15.311
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could lift",
+     "s": 12.473,
+     "e": 13.273
+    },
+    {
+     "text": "enormous weights",
+     "s": 13.273,
+     "e": 14.098
+    },
+    {
+     "text": "and resist {IMPACTS...}",
+     "s": 14.098,
+     "e": 15.311
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "but your body would become incredibly heavy.",
+   "start": 16.215,
+   "end": 18.749,
+   "words": [
+    {
+     "w": "but",
+     "s": 16.215,
+     "e": 16.508
+    },
+    {
+     "w": "your",
+     "s": 16.508,
+     "e": 16.748
+    },
+    {
+     "w": "body",
+     "s": 16.748,
+     "e": 17.095
+    },
+    {
+     "w": "would",
+     "s": 17.095,
+     "e": 17.335
+    },
+    {
+     "w": "become",
+     "s": 17.335,
+     "e": 17.735
+    },
+    {
+     "w": "incredibly",
+     "s": 17.735,
+     "e": 18.402
+    },
+    {
+     "w": "heavy",
+     "s": 18.402,
+     "e": 18.749
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but your body",
+     "s": 16.215,
+     "e": 17.095
+    },
+    {
+     "text": "would become",
+     "s": 17.095,
+     "e": 17.735
+    },
+    {
+     "text": "incredibly {HEAVY.}",
+     "s": 17.735,
+     "e": 18.749
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Want flexibility? Become rubber.",
+   "start": 20.908,
+   "end": 22.82,
+   "words": [
+    {
+     "w": "Want",
+     "s": 20.908,
+     "e": 21.244
+    },
+    {
+     "w": "flexibility",
+     "s": 21.244,
+     "e": 22.045
+    },
+    {
+     "w": "Become",
+     "s": 22.045,
+     "e": 22.432
+    },
+    {
+     "w": "rubber",
+     "s": 22.432,
+     "e": 22.82
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Want {FLEXIBILITY?}",
+     "s": 20.908,
+     "e": 22.045
+    },
+    {
+     "text": "Become {RUBBER.}",
+     "s": 22.045,
+     "e": 22.82
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could stretch, bend and bounce like never before.",
+   "start": 25.258,
+   "end": 28.036,
+   "words": [
+    {
+     "w": "You",
+     "s": 25.258,
+     "e": 25.487
+    },
+    {
+     "w": "could",
+     "s": 25.487,
+     "e": 25.717
+    },
+    {
+     "w": "stretch",
+     "s": 25.717,
+     "e": 26.099
+    },
+    {
+     "w": "bend",
+     "s": 26.099,
+     "e": 26.43
+    },
+    {
+     "w": "and",
+     "s": 26.43,
+     "e": 26.66
+    },
+    {
+     "w": "bounce",
+     "s": 26.66,
+     "e": 26.991
+    },
+    {
+     "w": "like",
+     "s": 26.991,
+     "e": 27.271
+    },
+    {
+     "w": "never",
+     "s": 27.271,
+     "e": 27.654
+    },
+    {
+     "w": "before",
+     "s": 27.654,
+     "e": 28.036
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could {STRETCH,}",
+     "s": 25.258,
+     "e": 26.099
+    },
+    {
+     "text": "{BEND}",
+     "s": 26.099,
+     "e": 26.43
+    },
+    {
+     "text": "and {BOUNCE}",
+     "s": 26.43,
+     "e": 26.991
+    },
+    {
+     "text": "like never before.",
+     "s": 26.991,
+     "e": 28.036
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Want to become invisible looking? Turn into glass.",
+   "start": 32.72,
+   "end": 35.56,
+   "words": [
+    {
+     "w": "Want",
+     "s": 32.72,
+     "e": 33.017
+    },
+    {
+     "w": "to",
+     "s": 33.017,
+     "e": 33.178
+    },
+    {
+     "w": "become",
+     "s": 33.178,
+     "e": 33.521
+    },
+    {
+     "w": "invisible",
+     "s": 33.521,
+     "e": 34.047
+    },
+    {
+     "w": "looking",
+     "s": 34.047,
+     "e": 34.39
+    },
+    {
+     "w": "Turn",
+     "s": 34.49,
+     "e": 34.847
+    },
+    {
+     "w": "into",
+     "s": 34.847,
+     "e": 35.203
+    },
+    {
+     "w": "glass",
+     "s": 35.203,
+     "e": 35.56
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Want to become",
+     "s": 32.72,
+     "e": 33.521
+    },
+    {
+     "text": "invisible looking?",
+     "s": 33.521,
+     "e": 34.39
+    },
+    {
+     "text": "Turn into {GLASS.}",
+     "s": 34.49,
+     "e": 35.56
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Light could pass through your body...",
+   "start": 36.565,
+   "end": 38.362,
+   "words": [
+    {
+     "w": "Light",
+     "s": 36.565,
+     "e": 36.884
+    },
+    {
+     "w": "could",
+     "s": 36.884,
+     "e": 37.144
+    },
+    {
+     "w": "pass",
+     "s": 37.144,
+     "e": 37.463
+    },
+    {
+     "w": "through",
+     "s": 37.463,
+     "e": 37.724
+    },
+    {
+     "w": "your",
+     "s": 37.724,
+     "e": 37.985
+    },
+    {
+     "w": "body",
+     "s": 37.985,
+     "e": 38.362
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Light could pass",
+     "s": 36.565,
+     "e": 37.463
+    },
+    {
+     "text": "through your {BODY...}",
+     "s": 37.463,
+     "e": 38.362
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "but one thing could go terribly wrong. Glass is fragile.",
+   "start": 39.366,
+   "end": 42.329,
+   "words": [
+    {
+     "w": "but",
+     "s": 39.366,
+     "e": 39.612
+    },
+    {
+     "w": "one",
+     "s": 39.612,
+     "e": 39.858
+    },
+    {
+     "w": "thing",
+     "s": 39.858,
+     "e": 40.104
+    },
+    {
+     "w": "could",
+     "s": 40.104,
+     "e": 40.305
+    },
+    {
+     "w": "go",
+     "s": 40.305,
+     "e": 40.506
+    },
+    {
+     "w": "terribly",
+     "s": 40.506,
+     "e": 40.93
+    },
+    {
+     "w": "wrong",
+     "s": 40.93,
+     "e": 41.176
+    },
+    {
+     "w": "Glass",
+     "s": 41.286,
+     "e": 41.653
+    },
+    {
+     "w": "is",
+     "s": 41.653,
+     "e": 41.85
+    },
+    {
+     "w": "fragile",
+     "s": 41.85,
+     "e": 42.329
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but one thing could go",
+     "s": 39.366,
+     "e": 40.506
+    },
+    {
+     "text": "terribly {WRONG.}",
+     "s": 40.506,
+     "e": 41.176
+    },
+    {
+     "text": "Glass is {FRAGILE.}",
+     "s": 41.286,
+     "e": 42.329
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even diamond wouldn't make you invincible.",
+   "start": 44.465,
+   "end": 46.795,
+   "words": [
+    {
+     "w": "Even",
+     "s": 44.465,
+     "e": 44.787
+    },
+    {
+     "w": "diamond",
+     "s": 44.787,
+     "e": 45.258
+    },
+    {
+     "w": "wouldn't",
+     "s": 45.258,
+     "e": 45.68
+    },
+    {
+     "w": "make",
+     "s": 45.68,
+     "e": 45.952
+    },
+    {
+     "w": "you",
+     "s": 45.952,
+     "e": 46.175
+    },
+    {
+     "w": "invincible",
+     "s": 46.175,
+     "e": 46.795
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even {DIAMOND}",
+     "s": 44.465,
+     "e": 45.258
+    },
+    {
+     "text": "wouldn't make you",
+     "s": 45.258,
+     "e": 46.175
+    },
+    {
+     "text": "{INVINCIBLE.}",
+     "s": 46.175,
+     "e": 46.795
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "It is extremely hard, but it can still chip or fracture.",
+   "start": 48.138,
+   "end": 51.162,
+   "words": [
+    {
+     "w": "It",
+     "s": 48.138,
+     "e": 48.305
+    },
+    {
+     "w": "is",
+     "s": 48.305,
+     "e": 48.472
+    },
+    {
+     "w": "extremely",
+     "s": 48.472,
+     "e": 49.019
+    },
+    {
+     "w": "hard",
+     "s": 49.019,
+     "e": 49.329
+    },
+    {
+     "w": "but",
+     "s": 49.329,
+     "e": 49.591
+    },
+    {
+     "w": "it",
+     "s": 49.591,
+     "e": 49.757
+    },
+    {
+     "w": "can",
+     "s": 49.757,
+     "e": 49.972
+    },
+    {
+     "w": "still",
+     "s": 49.972,
+     "e": 50.281
+    },
+    {
+     "w": "chip",
+     "s": 50.281,
+     "e": 50.543
+    },
+    {
+     "w": "or",
+     "s": 50.543,
+     "e": 50.71
+    },
+    {
+     "w": "fracture",
+     "s": 50.71,
+     "e": 51.162
+    }
+   ],
+   "chunks": [
+    {
+     "text": "It is extremely {HARD,}",
+     "s": 48.138,
+     "e": 49.329
+    },
+    {
+     "text": "but it can still",
+     "s": 49.329,
+     "e": 50.281
+    },
+    {
+     "text": "{CHIP} or {FRACTURE.}",
+     "s": 50.281,
+     "e": 51.162
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every material has a weakness.",
+   "start": 52.506,
+   "end": 54.472,
+   "words": [
+    {
+     "w": "Every",
+     "s": 52.506,
+     "e": 52.946
+    },
+    {
+     "w": "material",
+     "s": 52.946,
+     "e": 53.562
+    },
+    {
+     "w": "has",
+     "s": 53.562,
+     "e": 53.826
+    },
+    {
+     "w": "a",
+     "s": 53.826,
+     "e": 53.973
+    },
+    {
+     "w": "weakness",
+     "s": 53.973,
+     "e": 54.472
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every material",
+     "s": 52.506,
+     "e": 53.562
+    },
+    {
+     "text": "has a {WEAKNESS.}",
+     "s": 53.562,
+     "e": 54.472
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But switching materials again and again would drain your energy.",
+   "start": 57.21,
+   "end": 60.479,
+   "words": [
+    {
+     "w": "But",
+     "s": 57.21,
+     "e": 57.478
+    },
+    {
+     "w": "switching",
+     "s": 57.478,
+     "e": 57.893
+    },
+    {
+     "w": "materials",
+     "s": 57.893,
+     "e": 58.454
+    },
+    {
+     "w": "again",
+     "s": 58.454,
+     "e": 58.771
+    },
+    {
+     "w": "and",
+     "s": 58.771,
+     "e": 58.991
+    },
+    {
+     "w": "again",
+     "s": 58.991,
+     "e": 59.308
+    },
+    {
+     "w": "would",
+     "s": 59.308,
+     "e": 59.528
+    },
+    {
+     "w": "drain",
+     "s": 59.528,
+     "e": 59.845
+    },
+    {
+     "w": "your",
+     "s": 59.845,
+     "e": 60.064
+    },
+    {
+     "w": "energy",
+     "s": 60.064,
+     "e": 60.479
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But switching materials",
+     "s": 57.21,
+     "e": 58.454
+    },
+    {
+     "text": "again and again",
+     "s": 58.454,
+     "e": 59.308
+    },
+    {
+     "text": "would drain your {ENERGY.}",
+     "s": 59.308,
+     "e": 60.479
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And choosing the wrong material at the wrong moment could leave you at a serious disadvantage.",
+   "start": 62.968,
+   "end": 67.683,
+   "words": [
+    {
+     "w": "And",
+     "s": 62.968,
+     "e": 63.189
+    },
+    {
+     "w": "choosing",
+     "s": 63.189,
+     "e": 63.557
+    },
+    {
+     "w": "the",
+     "s": 63.557,
+     "e": 63.729
+    },
+    {
+     "w": "wrong",
+     "s": 63.729,
+     "e": 63.999
+    },
+    {
+     "w": "material",
+     "s": 63.999,
+     "e": 64.515
+    },
+    {
+     "w": "at",
+     "s": 64.515,
+     "e": 64.687
+    },
+    {
+     "w": "the",
+     "s": 64.687,
+     "e": 64.859
+    },
+    {
+     "w": "wrong",
+     "s": 64.859,
+     "e": 65.129
+    },
+    {
+     "w": "moment",
+     "s": 65.129,
+     "e": 65.546
+    },
+    {
+     "w": "could",
+     "s": 65.546,
+     "e": 65.768
+    },
+    {
+     "w": "leave",
+     "s": 65.768,
+     "e": 66.038
+    },
+    {
+     "w": "you",
+     "s": 66.038,
+     "e": 66.259
+    },
+    {
+     "w": "at",
+     "s": 66.259,
+     "e": 66.431
+    },
+    {
+     "w": "a",
+     "s": 66.431,
+     "e": 66.553
+    },
+    {
+     "w": "serious",
+     "s": 66.553,
+     "e": 66.971
+    },
+    {
+     "w": "disadvantage",
+     "s": 66.971,
+     "e": 67.683
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And choosing",
+     "s": 62.968,
+     "e": 63.557
+    },
+    {
+     "text": "the {WRONG} material",
+     "s": 63.557,
+     "e": 64.515
+    },
+    {
+     "text": "at the wrong moment",
+     "s": 64.515,
+     "e": 65.546
+    },
+    {
+     "text": "could leave you at a",
+     "s": 65.546,
+     "e": 66.553
+    },
+    {
+     "text": "serious {DISADVANTAGE.}",
+     "s": 66.553,
+     "e": 67.683
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could become almost anything...",
+   "start": 72.015,
+   "end": 74.129,
+   "words": [
+    {
+     "w": "You",
+     "s": 72.015,
+     "e": 72.291
+    },
+    {
+     "w": "could",
+     "s": 72.291,
+     "e": 72.566
+    },
+    {
+     "w": "become",
+     "s": 72.566,
+     "e": 73.026
+    },
+    {
+     "w": "almost",
+     "s": 73.026,
+     "e": 73.547
+    },
+    {
+     "w": "anything",
+     "s": 73.547,
+     "e": 74.129
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could become",
+     "s": 72.015,
+     "e": 73.026
+    },
+    {
+     "text": "almost {ANYTHING...}",
+     "s": 73.026,
+     "e": 74.129
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "but you couldn't have every advantage at once.",
+   "start": 74.554,
+   "end": 77.123,
+   "words": [
+    {
+     "w": "but",
+     "s": 74.554,
+     "e": 74.831
+    },
+    {
+     "w": "you",
+     "s": 74.831,
+     "e": 75.057
+    },
+    {
+     "w": "couldn't",
+     "s": 75.057,
+     "e": 75.485
+    },
+    {
+     "w": "have",
+     "s": 75.485,
+     "e": 75.712
+    },
+    {
+     "w": "every",
+     "s": 75.712,
+     "e": 76.09
+    },
+    {
+     "w": "advantage",
+     "s": 76.09,
+     "e": 76.619
+    },
+    {
+     "w": "at",
+     "s": 76.619,
+     "e": 76.795
+    },
+    {
+     "w": "once",
+     "s": 76.795,
+     "e": 77.123
+    }
+   ],
+   "chunks": [
+    {
+     "text": "but you couldn't have",
+     "s": 74.554,
+     "e": 75.712
+    },
+    {
+     "text": "{EVERY} advantage",
+     "s": 75.712,
+     "e": 76.619
+    },
+    {
+     "text": "at once.",
+     "s": 76.619,
+     "e": 77.123
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "So tell me, would you choose steel, rubber, glass or diamond?",
+   "start": 77.633,
+   "end": 80.905,
+   "words": [
+    {
+     "w": "So",
+     "s": 77.633,
+     "e": 77.868
+    },
+    {
+     "w": "tell",
+     "s": 77.868,
+     "e": 78.156
+    },
+    {
+     "w": "me",
+     "s": 78.156,
+     "e": 78.392
+    },
+    {
+     "w": "would",
+     "s": 78.392,
+     "e": 78.628
+    },
+    {
+     "w": "you",
+     "s": 78.628,
+     "e": 78.863
+    },
+    {
+     "w": "choose",
+     "s": 78.863,
+     "e": 79.151
+    },
+    {
+     "w": "steel",
+     "s": 79.151,
+     "e": 79.492
+    },
+    {
+     "w": "rubber",
+     "s": 79.492,
+     "e": 79.884
+    },
+    {
+     "w": "glass",
+     "s": 79.884,
+     "e": 80.225
+    },
+    {
+     "w": "or",
+     "s": 80.225,
+     "e": 80.408
+    },
+    {
+     "w": "diamond",
+     "s": 80.408,
+     "e": 80.905
+    }
+   ],
+   "chunks": [
+    {
+     "text": "So tell me,",
+     "s": 77.633,
+     "e": 78.392
+    },
+    {
+     "text": "would you choose",
+     "s": 78.392,
+     "e": 79.151
+    },
+    {
+     "text": "{STEEL,} {RUBBER,}",
+     "s": 79.151,
+     "e": 79.884
+    },
+    {
+     "text": "{GLASS} or {DIAMOND?}",
+     "s": 79.884,
+     "e": 80.905
+    }
+   ]
+  }
+ ]
+}
