@@ -1,0 +1,1226 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 88.096,
+ "frames": 2643,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 10.445
+  },
+  "S2": {
+   "start": 10.445,
+   "end": 22.258
+  },
+  "S3": {
+   "start": 22.258,
+   "end": 35.138
+  },
+  "S4": {
+   "start": 35.138,
+   "end": 48.018
+  },
+  "S5": {
+   "start": 48.018,
+   "end": 59.83
+  },
+  "S6": {
+   "start": 59.83,
+   "end": 75.575
+  },
+  "S7": {
+   "start": 75.575,
+   "end": 88.096
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if humans could survive without oxygen?",
+   "start": 1.2,
+   "end": 3.795,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.494
+    },
+    {
+     "w": "if",
+     "s": 1.494,
+     "e": 1.682
+    },
+    {
+     "w": "humans",
+     "s": 1.682,
+     "e": 2.19
+    },
+    {
+     "w": "could",
+     "s": 2.19,
+     "e": 2.431
+    },
+    {
+     "w": "survive",
+     "s": 2.431,
+     "e": 2.886
+    },
+    {
+     "w": "without",
+     "s": 2.886,
+     "e": 3.287
+    },
+    {
+     "w": "oxygen",
+     "s": 3.287,
+     "e": 3.795
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if humans",
+     "s": 1.2,
+     "e": 2.19
+    },
+    {
+     "text": "could survive",
+     "s": 2.19,
+     "e": 2.886
+    },
+    {
+     "text": "without {OXYGEN?}",
+     "s": 2.886,
+     "e": 3.795
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could stay underwater, explore places with no breathable air, and never worry about running out of breath.",
+   "start": 4.22,
+   "end": 9.765,
+   "words": [
+    {
+     "w": "You",
+     "s": 4.22,
+     "e": 4.423
+    },
+    {
+     "w": "could",
+     "s": 4.423,
+     "e": 4.625
+    },
+    {
+     "w": "stay",
+     "s": 4.625,
+     "e": 4.873
+    },
+    {
+     "w": "underwater",
+     "s": 4.873,
+     "e": 5.48
+    },
+    {
+     "w": "explore",
+     "s": 5.57,
+     "e": 6.034
+    },
+    {
+     "w": "places",
+     "s": 6.034,
+     "e": 6.449
+    },
+    {
+     "w": "with",
+     "s": 6.449,
+     "e": 6.669
+    },
+    {
+     "w": "no",
+     "s": 6.669,
+     "e": 6.888
+    },
+    {
+     "w": "breathable",
+     "s": 6.888,
+     "e": 7.401
+    },
+    {
+     "w": "air",
+     "s": 7.401,
+     "e": 7.62
+    },
+    {
+     "w": "and",
+     "s": 7.93,
+     "e": 8.106
+    },
+    {
+     "w": "never",
+     "s": 8.106,
+     "e": 8.399
+    },
+    {
+     "w": "worry",
+     "s": 8.399,
+     "e": 8.653
+    },
+    {
+     "w": "about",
+     "s": 8.653,
+     "e": 8.906
+    },
+    {
+     "w": "running",
+     "s": 8.906,
+     "e": 9.199
+    },
+    {
+     "w": "out",
+     "s": 9.199,
+     "e": 9.375
+    },
+    {
+     "w": "of",
+     "s": 9.375,
+     "e": 9.511
+    },
+    {
+     "w": "breath",
+     "s": 9.511,
+     "e": 9.765
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could stay {UNDERWATER,}",
+     "s": 4.22,
+     "e": 5.48
+    },
+    {
+     "text": "explore places",
+     "s": 5.57,
+     "e": 6.449
+    },
+    {
+     "text": "with no breathable air,",
+     "s": 6.449,
+     "e": 7.62
+    },
+    {
+     "text": "and never worry about",
+     "s": 7.93,
+     "e": 8.906
+    },
+    {
+     "text": "running out of {BREATH.}",
+     "s": 8.906,
+     "e": 9.765
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The ocean would become a completely different world for you.",
+   "start": 10.795,
+   "end": 13.716,
+   "words": [
+    {
+     "w": "The",
+     "s": 10.795,
+     "e": 10.957
+    },
+    {
+     "w": "ocean",
+     "s": 10.957,
+     "e": 11.259
+    },
+    {
+     "w": "would",
+     "s": 11.259,
+     "e": 11.467
+    },
+    {
+     "w": "become",
+     "s": 11.467,
+     "e": 11.815
+    },
+    {
+     "w": "a",
+     "s": 11.815,
+     "e": 11.931
+    },
+    {
+     "w": "completely",
+     "s": 11.931,
+     "e": 12.464
+    },
+    {
+     "w": "different",
+     "s": 12.464,
+     "e": 12.951
+    },
+    {
+     "w": "world",
+     "s": 12.951,
+     "e": 13.298
+    },
+    {
+     "w": "for",
+     "s": 13.298,
+     "e": 13.507
+    },
+    {
+     "w": "you",
+     "s": 13.507,
+     "e": 13.716
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The ocean would become",
+     "s": 10.795,
+     "e": 11.815
+    },
+    {
+     "text": "a completely",
+     "s": 11.815,
+     "e": 12.464
+    },
+    {
+     "text": "{DIFFERENT WORLD} for you.",
+     "s": 12.464,
+     "e": 13.716
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could explore underwater for as long as you wanted, without needing to surface for air.",
+   "start": 15.093,
+   "end": 19.809,
+   "words": [
+    {
+     "w": "You",
+     "s": 15.093,
+     "e": 15.284
+    },
+    {
+     "w": "could",
+     "s": 15.284,
+     "e": 15.475
+    },
+    {
+     "w": "explore",
+     "s": 15.475,
+     "e": 15.878
+    },
+    {
+     "w": "underwater",
+     "s": 15.878,
+     "e": 16.45
+    },
+    {
+     "w": "for",
+     "s": 16.45,
+     "e": 16.641
+    },
+    {
+     "w": "as",
+     "s": 16.641,
+     "e": 16.79
+    },
+    {
+     "w": "long",
+     "s": 16.79,
+     "e": 17.023
+    },
+    {
+     "w": "as",
+     "s": 17.023,
+     "e": 17.172
+    },
+    {
+     "w": "you",
+     "s": 17.172,
+     "e": 17.362
+    },
+    {
+     "w": "wanted",
+     "s": 17.362,
+     "e": 17.723
+    },
+    {
+     "w": "without",
+     "s": 18.023,
+     "e": 18.395
+    },
+    {
+     "w": "needing",
+     "s": 18.395,
+     "e": 18.767
+    },
+    {
+     "w": "to",
+     "s": 18.767,
+     "e": 18.941
+    },
+    {
+     "w": "surface",
+     "s": 18.941,
+     "e": 19.362
+    },
+    {
+     "w": "for",
+     "s": 19.362,
+     "e": 19.586
+    },
+    {
+     "w": "air",
+     "s": 19.586,
+     "e": 19.809
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could explore underwater",
+     "s": 15.093,
+     "e": 16.45
+    },
+    {
+     "text": "for as {LONG} as you wanted,",
+     "s": 16.45,
+     "e": 17.723
+    },
+    {
+     "text": "without needing",
+     "s": 18.023,
+     "e": 18.767
+    },
+    {
+     "text": "to surface for air.",
+     "s": 18.767,
+     "e": 19.809
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even high in the mountains, where the air becomes incredibly thin, you could keep moving without suffering from a lack of oxygen.",
+   "start": 22.608,
+   "end": 29.448,
+   "words": [
+    {
+     "w": "Even",
+     "s": 22.608,
+     "e": 22.932
+    },
+    {
+     "w": "high",
+     "s": 22.932,
+     "e": 23.157
+    },
+    {
+     "w": "in",
+     "s": 23.157,
+     "e": 23.332
+    },
+    {
+     "w": "the",
+     "s": 23.332,
+     "e": 23.506
+    },
+    {
+     "w": "mountains",
+     "s": 23.506,
+     "e": 23.981
+    },
+    {
+     "w": "where",
+     "s": 23.981,
+     "e": 24.255
+    },
+    {
+     "w": "the",
+     "s": 24.255,
+     "e": 24.43
+    },
+    {
+     "w": "air",
+     "s": 24.43,
+     "e": 24.655
+    },
+    {
+     "w": "becomes",
+     "s": 24.655,
+     "e": 25.079
+    },
+    {
+     "w": "incredibly",
+     "s": 25.079,
+     "e": 25.703
+    },
+    {
+     "w": "thin",
+     "s": 25.703,
+     "e": 25.978
+    },
+    {
+     "w": "you",
+     "s": 26.478,
+     "e": 26.682
+    },
+    {
+     "w": "could",
+     "s": 26.682,
+     "e": 26.886
+    },
+    {
+     "w": "keep",
+     "s": 26.886,
+     "e": 27.135
+    },
+    {
+     "w": "moving",
+     "s": 27.135,
+     "e": 27.475
+    },
+    {
+     "w": "without",
+     "s": 27.475,
+     "e": 27.815
+    },
+    {
+     "w": "suffering",
+     "s": 27.815,
+     "e": 28.246
+    },
+    {
+     "w": "from",
+     "s": 28.246,
+     "e": 28.496
+    },
+    {
+     "w": "a",
+     "s": 28.496,
+     "e": 28.609
+    },
+    {
+     "w": "lack",
+     "s": 28.609,
+     "e": 28.858
+    },
+    {
+     "w": "of",
+     "s": 28.858,
+     "e": 29.017
+    },
+    {
+     "w": "oxygen",
+     "s": 29.017,
+     "e": 29.448
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even high in the {MOUNTAINS,}",
+     "s": 22.608,
+     "e": 23.981
+    },
+    {
+     "text": "where the air becomes",
+     "s": 23.981,
+     "e": 25.079
+    },
+    {
+     "text": "incredibly {THIN,}",
+     "s": 25.079,
+     "e": 25.978
+    },
+    {
+     "text": "you could keep moving",
+     "s": 26.478,
+     "e": 27.475
+    },
+    {
+     "text": "without suffering",
+     "s": 27.475,
+     "e": 28.246
+    },
+    {
+     "text": "from a lack of oxygen.",
+     "s": 28.246,
+     "e": 29.448
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And even in an environment completely lacking oxygen, your body could keep functioning using an entirely different biological system.",
+   "start": 35.488,
+   "end": 42.783,
+   "words": [
+    {
+     "w": "And",
+     "s": 35.488,
+     "e": 35.691
+    },
+    {
+     "w": "even",
+     "s": 35.691,
+     "e": 35.984
+    },
+    {
+     "w": "in",
+     "s": 35.984,
+     "e": 36.142
+    },
+    {
+     "w": "an",
+     "s": 36.142,
+     "e": 36.301
+    },
+    {
+     "w": "environment",
+     "s": 36.301,
+     "e": 36.91
+    },
+    {
+     "w": "completely",
+     "s": 36.91,
+     "e": 37.43
+    },
+    {
+     "w": "lacking",
+     "s": 37.43,
+     "e": 37.768
+    },
+    {
+     "w": "oxygen",
+     "s": 37.768,
+     "e": 38.198
+    },
+    {
+     "w": "your",
+     "s": 38.648,
+     "e": 38.863
+    },
+    {
+     "w": "body",
+     "s": 38.863,
+     "e": 39.173
+    },
+    {
+     "w": "could",
+     "s": 39.173,
+     "e": 39.389
+    },
+    {
+     "w": "keep",
+     "s": 39.389,
+     "e": 39.652
+    },
+    {
+     "w": "functioning",
+     "s": 39.652,
+     "e": 40.201
+    },
+    {
+     "w": "using",
+     "s": 40.201,
+     "e": 40.56
+    },
+    {
+     "w": "an",
+     "s": 40.56,
+     "e": 40.727
+    },
+    {
+     "w": "entirely",
+     "s": 40.727,
+     "e": 41.229
+    },
+    {
+     "w": "different",
+     "s": 41.229,
+     "e": 41.731
+    },
+    {
+     "w": "biological",
+     "s": 41.731,
+     "e": 42.377
+    },
+    {
+     "w": "system",
+     "s": 42.377,
+     "e": 42.783
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And even in an environment",
+     "s": 35.488,
+     "e": 36.91
+    },
+    {
+     "text": "completely {LACKING OXYGEN,}",
+     "s": 36.91,
+     "e": 38.198
+    },
+    {
+     "text": "your body could keep functioning",
+     "s": 38.648,
+     "e": 40.201
+    },
+    {
+     "text": "using an entirely different",
+     "s": 40.201,
+     "e": 41.731
+    },
+    {
+     "text": "biological {SYSTEM.}",
+     "s": 41.731,
+     "e": 42.783
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your body would need an entirely new way to keep every cell working.",
+   "start": 48.368,
+   "end": 51.992,
+   "words": [
+    {
+     "w": "Your",
+     "s": 48.368,
+     "e": 48.586
+    },
+    {
+     "w": "body",
+     "s": 48.586,
+     "e": 48.903
+    },
+    {
+     "w": "would",
+     "s": 48.903,
+     "e": 49.122
+    },
+    {
+     "w": "need",
+     "s": 49.122,
+     "e": 49.389
+    },
+    {
+     "w": "an",
+     "s": 49.389,
+     "e": 49.559
+    },
+    {
+     "w": "entirely",
+     "s": 49.559,
+     "e": 50.07
+    },
+    {
+     "w": "new",
+     "s": 50.07,
+     "e": 50.289
+    },
+    {
+     "w": "way",
+     "s": 50.289,
+     "e": 50.508
+    },
+    {
+     "w": "to",
+     "s": 50.508,
+     "e": 50.678
+    },
+    {
+     "w": "keep",
+     "s": 50.678,
+     "e": 50.946
+    },
+    {
+     "w": "every",
+     "s": 50.946,
+     "e": 51.311
+    },
+    {
+     "w": "cell",
+     "s": 51.311,
+     "e": 51.578
+    },
+    {
+     "w": "working",
+     "s": 51.578,
+     "e": 51.992
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your body would need",
+     "s": 48.368,
+     "e": 49.389
+    },
+    {
+     "text": "an entirely {NEW WAY}",
+     "s": 49.389,
+     "e": 50.508
+    },
+    {
+     "text": "to keep every cell working.",
+     "s": 50.508,
+     "e": 51.992
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Oxygen would become optional, but your body would still need energy.",
+   "start": 53.543,
+   "end": 57.072,
+   "words": [
+    {
+     "w": "Oxygen",
+     "s": 53.543,
+     "e": 54.005
+    },
+    {
+     "w": "would",
+     "s": 54.005,
+     "e": 54.224
+    },
+    {
+     "w": "become",
+     "s": 54.224,
+     "e": 54.59
+    },
+    {
+     "w": "optional",
+     "s": 54.59,
+     "e": 55.052
+    },
+    {
+     "w": "but",
+     "s": 55.052,
+     "e": 55.32
+    },
+    {
+     "w": "your",
+     "s": 55.32,
+     "e": 55.539
+    },
+    {
+     "w": "body",
+     "s": 55.539,
+     "e": 55.855
+    },
+    {
+     "w": "would",
+     "s": 55.855,
+     "e": 56.074
+    },
+    {
+     "w": "still",
+     "s": 56.074,
+     "e": 56.39
+    },
+    {
+     "w": "need",
+     "s": 56.39,
+     "e": 56.658
+    },
+    {
+     "w": "energy",
+     "s": 56.658,
+     "e": 57.072
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Oxygen would become {OPTIONAL,}",
+     "s": 53.543,
+     "e": 55.052
+    },
+    {
+     "text": "but your body",
+     "s": 55.052,
+     "e": 55.855
+    },
+    {
+     "text": "would still need {ENERGY.}",
+     "s": 55.855,
+     "e": 57.072
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But there would still be dangers.",
+   "start": 60.18,
+   "end": 62.024,
+   "words": [
+    {
+     "w": "But",
+     "s": 60.18,
+     "e": 60.478
+    },
+    {
+     "w": "there",
+     "s": 60.478,
+     "e": 60.722
+    },
+    {
+     "w": "would",
+     "s": 60.722,
+     "e": 60.966
+    },
+    {
+     "w": "still",
+     "s": 60.966,
+     "e": 61.319
+    },
+    {
+     "w": "be",
+     "s": 61.319,
+     "e": 61.508
+    },
+    {
+     "w": "dangers",
+     "s": 61.508,
+     "e": 62.024
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But there would still be",
+     "s": 60.18,
+     "e": 61.508
+    },
+    {
+     "text": "{DANGERS.}",
+     "s": 61.508,
+     "e": 62.024
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Extreme heat, crushing pressure, toxic chemicals and radiation could still harm you.",
+   "start": 63.463,
+   "end": 68.203,
+   "words": [
+    {
+     "w": "Extreme",
+     "s": 63.463,
+     "e": 63.944
+    },
+    {
+     "w": "heat",
+     "s": 63.944,
+     "e": 64.223
+    },
+    {
+     "w": "crushing",
+     "s": 64.323,
+     "e": 64.748
+    },
+    {
+     "w": "pressure",
+     "s": 64.748,
+     "e": 65.173
+    },
+    {
+     "w": "toxic",
+     "s": 65.343,
+     "e": 65.769
+    },
+    {
+     "w": "chemicals",
+     "s": 65.769,
+     "e": 66.296
+    },
+    {
+     "w": "and",
+     "s": 66.296,
+     "e": 66.522
+    },
+    {
+     "w": "radiation",
+     "s": 66.522,
+     "e": 67.099
+    },
+    {
+     "w": "could",
+     "s": 67.099,
+     "e": 67.325
+    },
+    {
+     "w": "still",
+     "s": 67.325,
+     "e": 67.651
+    },
+    {
+     "w": "harm",
+     "s": 67.651,
+     "e": 67.977
+    },
+    {
+     "w": "you",
+     "s": 67.977,
+     "e": 68.203
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Extreme {HEAT,}",
+     "s": 63.463,
+     "e": 64.223
+    },
+    {
+     "text": "crushing {PRESSURE,}",
+     "s": 64.323,
+     "e": 65.173
+    },
+    {
+     "text": "toxic {CHEMICALS}",
+     "s": 65.343,
+     "e": 66.296
+    },
+    {
+     "text": "and {RADIATION}",
+     "s": 66.296,
+     "e": 67.099
+    },
+    {
+     "text": "could still harm you.",
+     "s": 67.099,
+     "e": 68.203
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Surviving without oxygen wouldn't make you indestructible.",
+   "start": 69.642,
+   "end": 73.016,
+   "words": [
+    {
+     "w": "Surviving",
+     "s": 69.642,
+     "e": 70.2
+    },
+    {
+     "w": "without",
+     "s": 70.2,
+     "e": 70.599
+    },
+    {
+     "w": "oxygen",
+     "s": 70.599,
+     "e": 71.104
+    },
+    {
+     "w": "wouldn't",
+     "s": 71.104,
+     "e": 71.555
+    },
+    {
+     "w": "make",
+     "s": 71.555,
+     "e": 71.847
+    },
+    {
+     "w": "you",
+     "s": 71.847,
+     "e": 72.087
+    },
+    {
+     "w": "indestructible",
+     "s": 72.087,
+     "e": 73.016
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Surviving without oxygen",
+     "s": 69.642,
+     "e": 71.104
+    },
+    {
+     "text": "wouldn't make you",
+     "s": 71.104,
+     "e": 72.087
+    },
+    {
+     "text": "{INDESTRUCTIBLE.}",
+     "s": 72.087,
+     "e": 73.016
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You would never need another breath to survive.",
+   "start": 75.925,
+   "end": 78.632,
+   "words": [
+    {
+     "w": "You",
+     "s": 75.925,
+     "e": 76.174
+    },
+    {
+     "w": "would",
+     "s": 76.174,
+     "e": 76.422
+    },
+    {
+     "w": "never",
+     "s": 76.422,
+     "e": 76.837
+    },
+    {
+     "w": "need",
+     "s": 76.837,
+     "e": 77.141
+    },
+    {
+     "w": "another",
+     "s": 77.141,
+     "e": 77.61
+    },
+    {
+     "w": "breath",
+     "s": 77.61,
+     "e": 77.969
+    },
+    {
+     "w": "to",
+     "s": 77.969,
+     "e": 78.163
+    },
+    {
+     "w": "survive",
+     "s": 78.163,
+     "e": 78.632
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You would never need",
+     "s": 75.925,
+     "e": 77.141
+    },
+    {
+     "text": "another {BREATH}",
+     "s": 77.141,
+     "e": 77.969
+    },
+    {
+     "text": "to survive.",
+     "s": 77.969,
+     "e": 78.632
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But would you choose a world where oxygen meant nothing to you?",
+   "start": 79.057,
+   "end": 82.296,
+   "words": [
+    {
+     "w": "But",
+     "s": 79.057,
+     "e": 79.323
+    },
+    {
+     "w": "would",
+     "s": 79.323,
+     "e": 79.541
+    },
+    {
+     "w": "you",
+     "s": 79.541,
+     "e": 79.758
+    },
+    {
+     "w": "choose",
+     "s": 79.758,
+     "e": 80.024
+    },
+    {
+     "w": "a",
+     "s": 80.024,
+     "e": 80.145
+    },
+    {
+     "w": "world",
+     "s": 80.145,
+     "e": 80.507
+    },
+    {
+     "w": "where",
+     "s": 80.507,
+     "e": 80.773
+    },
+    {
+     "w": "oxygen",
+     "s": 80.773,
+     "e": 81.233
+    },
+    {
+     "w": "meant",
+     "s": 81.233,
+     "e": 81.547
+    },
+    {
+     "w": "nothing",
+     "s": 81.547,
+     "e": 81.909
+    },
+    {
+     "w": "to",
+     "s": 81.909,
+     "e": 82.079
+    },
+    {
+     "w": "you",
+     "s": 82.079,
+     "e": 82.296
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But would you choose a world",
+     "s": 79.057,
+     "e": 80.507
+    },
+    {
+     "text": "where oxygen",
+     "s": 80.507,
+     "e": 81.233
+    },
+    {
+     "text": "meant {NOTHING} to you?",
+     "s": 81.233,
+     "e": 82.296
+    }
+   ]
+  }
+ ]
+}
