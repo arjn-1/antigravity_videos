@@ -1,0 +1,1217 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 87.279,
+ "frames": 2619,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.7
+  },
+  "S2": {
+   "start": 9.7,
+   "end": 21.58
+  },
+  "S3": {
+   "start": 21.58,
+   "end": 33.392
+  },
+  "S4": {
+   "start": 33.392,
+   "end": 46.205
+  },
+  "S5": {
+   "start": 46.205,
+   "end": 59.025
+  },
+  "S6": {
+   "start": 59.025,
+   "end": 73.77
+  },
+  "S7": {
+   "start": 73.77,
+   "end": 87.279
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you could transform into any animal on Earth?",
+   "start": 1.2,
+   "end": 4.069,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.463
+    },
+    {
+     "w": "if",
+     "s": 1.463,
+     "e": 1.63
+    },
+    {
+     "w": "you",
+     "s": 1.63,
+     "e": 1.846
+    },
+    {
+     "w": "could",
+     "s": 1.846,
+     "e": 2.061
+    },
+    {
+     "w": "transform",
+     "s": 2.061,
+     "e": 2.611
+    },
+    {
+     "w": "into",
+     "s": 2.611,
+     "e": 2.922
+    },
+    {
+     "w": "any",
+     "s": 2.922,
+     "e": 3.185
+    },
+    {
+     "w": "animal",
+     "s": 3.185,
+     "e": 3.591
+    },
+    {
+     "w": "on",
+     "s": 3.591,
+     "e": 3.806
+    },
+    {
+     "w": "Earth",
+     "s": 3.806,
+     "e": 4.069
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you could transform",
+     "s": 1.2,
+     "e": 2.611
+    },
+    {
+     "text": "into {ANY ANIMAL}",
+     "s": 2.611,
+     "e": 3.591
+    },
+    {
+     "text": "on Earth?",
+     "s": 3.591,
+     "e": 4.069
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "An eagle, a cheetah, a dolphin... you could become almost any creature you can imagine.",
+   "start": 4.494,
+   "end": 9.02,
+   "words": [
+    {
+     "w": "An",
+     "s": 4.494,
+     "e": 4.704
+    },
+    {
+     "w": "eagle",
+     "s": 4.704,
+     "e": 5.094
+    },
+    {
+     "w": "a",
+     "s": 5.094,
+     "e": 5.244
+    },
+    {
+     "w": "cheetah",
+     "s": 5.244,
+     "e": 5.634
+    },
+    {
+     "w": "a",
+     "s": 5.634,
+     "e": 5.784
+    },
+    {
+     "w": "dolphin",
+     "s": 5.784,
+     "e": 6.294
+    },
+    {
+     "w": "you",
+     "s": 6.514,
+     "e": 6.714
+    },
+    {
+     "w": "could",
+     "s": 6.714,
+     "e": 6.914
+    },
+    {
+     "w": "become",
+     "s": 6.914,
+     "e": 7.246
+    },
+    {
+     "w": "almost",
+     "s": 7.246,
+     "e": 7.623
+    },
+    {
+     "w": "any",
+     "s": 7.623,
+     "e": 7.867
+    },
+    {
+     "w": "creature",
+     "s": 7.867,
+     "e": 8.244
+    },
+    {
+     "w": "you",
+     "s": 8.244,
+     "e": 8.443
+    },
+    {
+     "w": "can",
+     "s": 8.443,
+     "e": 8.643
+    },
+    {
+     "w": "imagine",
+     "s": 8.643,
+     "e": 9.02
+    }
+   ],
+   "chunks": [
+    {
+     "text": "An {EAGLE,} a {CHEETAH,}",
+     "s": 4.494,
+     "e": 5.634
+    },
+    {
+     "text": "a {DOLPHIN...}",
+     "s": 5.634,
+     "e": 6.294
+    },
+    {
+     "text": "you could become",
+     "s": 6.514,
+     "e": 7.246
+    },
+    {
+     "text": "almost any creature",
+     "s": 7.246,
+     "e": 8.244
+    },
+    {
+     "text": "you can imagine.",
+     "s": 8.244,
+     "e": 9.02
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could soar above mountains, glide over entire valleys, and experience the world from a completely different perspective.",
+   "start": 10.05,
+   "end": 16.163,
+   "words": [
+    {
+     "w": "You",
+     "s": 10.05,
+     "e": 10.277
+    },
+    {
+     "w": "could",
+     "s": 10.277,
+     "e": 10.504
+    },
+    {
+     "w": "soar",
+     "s": 10.504,
+     "e": 10.782
+    },
+    {
+     "w": "above",
+     "s": 10.782,
+     "e": 11.11
+    },
+    {
+     "w": "mountains",
+     "s": 11.11,
+     "e": 11.59
+    },
+    {
+     "w": "glide",
+     "s": 11.72,
+     "e": 12.054
+    },
+    {
+     "w": "over",
+     "s": 12.054,
+     "e": 12.388
+    },
+    {
+     "w": "entire",
+     "s": 12.388,
+     "e": 12.825
+    },
+    {
+     "w": "valleys",
+     "s": 12.825,
+     "e": 13.21
+    },
+    {
+     "w": "and",
+     "s": 13.31,
+     "e": 13.492
+    },
+    {
+     "w": "experience",
+     "s": 13.492,
+     "e": 13.998
+    },
+    {
+     "w": "the",
+     "s": 13.998,
+     "e": 14.14
+    },
+    {
+     "w": "world",
+     "s": 14.14,
+     "e": 14.443
+    },
+    {
+     "w": "from",
+     "s": 14.443,
+     "e": 14.666
+    },
+    {
+     "w": "a",
+     "s": 14.666,
+     "e": 14.767
+    },
+    {
+     "w": "completely",
+     "s": 14.767,
+     "e": 15.232
+    },
+    {
+     "w": "different",
+     "s": 15.232,
+     "e": 15.657
+    },
+    {
+     "w": "perspective",
+     "s": 15.657,
+     "e": 16.163
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could {SOAR}",
+     "s": 10.05,
+     "e": 10.782
+    },
+    {
+     "text": "above mountains,",
+     "s": 10.782,
+     "e": 11.59
+    },
+    {
+     "text": "glide over entire valleys,",
+     "s": 11.72,
+     "e": 13.21
+    },
+    {
+     "text": "and experience the world",
+     "s": 13.31,
+     "e": 14.443
+    },
+    {
+     "text": "from a completely",
+     "s": 14.443,
+     "e": 15.232
+    },
+    {
+     "text": "different {PERSPECTIVE.}",
+     "s": 15.232,
+     "e": 16.163
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Need incredible speed? Become a cheetah.",
+   "start": 21.93,
+   "end": 24.229,
+   "words": [
+    {
+     "w": "Need",
+     "s": 21.93,
+     "e": 22.238
+    },
+    {
+     "w": "incredible",
+     "s": 22.238,
+     "e": 22.939
+    },
+    {
+     "w": "speed",
+     "s": 22.939,
+     "e": 23.304
+    },
+    {
+     "w": "Become",
+     "s": 23.304,
+     "e": 23.724
+    },
+    {
+     "w": "a",
+     "s": 23.724,
+     "e": 23.864
+    },
+    {
+     "w": "cheetah",
+     "s": 23.864,
+     "e": 24.229
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Need incredible {SPEED?}",
+     "s": 21.93,
+     "e": 23.304
+    },
+    {
+     "text": "Become a {CHEETAH.}",
+     "s": 23.304,
+     "e": 24.229
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could sprint across open landscapes with explosive acceleration and incredible agility.",
+   "start": 25.725,
+   "end": 30.734,
+   "words": [
+    {
+     "w": "You",
+     "s": 25.725,
+     "e": 25.948
+    },
+    {
+     "w": "could",
+     "s": 25.948,
+     "e": 26.171
+    },
+    {
+     "w": "sprint",
+     "s": 26.171,
+     "e": 26.592
+    },
+    {
+     "w": "across",
+     "s": 26.592,
+     "e": 26.964
+    },
+    {
+     "w": "open",
+     "s": 26.964,
+     "e": 27.287
+    },
+    {
+     "w": "landscapes",
+     "s": 27.287,
+     "e": 27.907
+    },
+    {
+     "w": "with",
+     "s": 27.907,
+     "e": 28.13
+    },
+    {
+     "w": "explosive",
+     "s": 28.13,
+     "e": 28.7
+    },
+    {
+     "w": "acceleration",
+     "s": 28.7,
+     "e": 29.419
+    },
+    {
+     "w": "and",
+     "s": 29.419,
+     "e": 29.643
+    },
+    {
+     "w": "incredible",
+     "s": 29.643,
+     "e": 30.262
+    },
+    {
+     "w": "agility",
+     "s": 30.262,
+     "e": 30.734
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could {SPRINT}",
+     "s": 25.725,
+     "e": 26.592
+    },
+    {
+     "text": "across open landscapes",
+     "s": 26.592,
+     "e": 27.907
+    },
+    {
+     "text": "with explosive {ACCELERATION}",
+     "s": 27.907,
+     "e": 29.419
+    },
+    {
+     "text": "and incredible agility.",
+     "s": 29.419,
+     "e": 30.734
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Want to explore the ocean? Become a dolphin.",
+   "start": 33.742,
+   "end": 36.116,
+   "words": [
+    {
+     "w": "Want",
+     "s": 33.742,
+     "e": 34.064
+    },
+    {
+     "w": "to",
+     "s": 34.064,
+     "e": 34.237
+    },
+    {
+     "w": "explore",
+     "s": 34.237,
+     "e": 34.707
+    },
+    {
+     "w": "the",
+     "s": 34.707,
+     "e": 34.88
+    },
+    {
+     "w": "ocean",
+     "s": 34.88,
+     "e": 35.201
+    },
+    {
+     "w": "Become",
+     "s": 35.201,
+     "e": 35.572
+    },
+    {
+     "w": "a",
+     "s": 35.572,
+     "e": 35.696
+    },
+    {
+     "w": "dolphin",
+     "s": 35.696,
+     "e": 36.116
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Want to explore the {OCEAN?}",
+     "s": 33.742,
+     "e": 35.201
+    },
+    {
+     "text": "Become a {DOLPHIN.}",
+     "s": 35.201,
+     "e": 36.116
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could swim through underwater worlds and navigate using incredible natural echolocation.",
+   "start": 37.929,
+   "end": 42.981,
+   "words": [
+    {
+     "w": "You",
+     "s": 37.929,
+     "e": 38.154
+    },
+    {
+     "w": "could",
+     "s": 38.154,
+     "e": 38.38
+    },
+    {
+     "w": "swim",
+     "s": 38.38,
+     "e": 38.705
+    },
+    {
+     "w": "through",
+     "s": 38.705,
+     "e": 38.93
+    },
+    {
+     "w": "underwater",
+     "s": 38.93,
+     "e": 39.605
+    },
+    {
+     "w": "worlds",
+     "s": 39.605,
+     "e": 40.03
+    },
+    {
+     "w": "and",
+     "s": 40.03,
+     "e": 40.255
+    },
+    {
+     "w": "navigate",
+     "s": 40.255,
+     "e": 40.78
+    },
+    {
+     "w": "using",
+     "s": 40.78,
+     "e": 41.155
+    },
+    {
+     "w": "incredible",
+     "s": 41.155,
+     "e": 41.781
+    },
+    {
+     "w": "natural",
+     "s": 41.781,
+     "e": 42.256
+    },
+    {
+     "w": "echolocation",
+     "s": 42.256,
+     "e": 42.981
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could swim",
+     "s": 37.929,
+     "e": 38.705
+    },
+    {
+     "text": "through underwater worlds",
+     "s": 38.705,
+     "e": 40.03
+    },
+    {
+     "text": "and navigate using",
+     "s": 40.03,
+     "e": 41.155
+    },
+    {
+     "text": "incredible natural {ECHOLOCATION.}",
+     "s": 41.155,
+     "e": 42.981
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Or become an octopus.",
+   "start": 46.555,
+   "end": 48.11,
+   "words": [
+    {
+     "w": "Or",
+     "s": 46.555,
+     "e": 46.782
+    },
+    {
+     "w": "become",
+     "s": 46.782,
+     "e": 47.268
+    },
+    {
+     "w": "an",
+     "s": 47.268,
+     "e": 47.494
+    },
+    {
+     "w": "octopus",
+     "s": 47.494,
+     "e": 48.11
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Or become an {OCTOPUS.}",
+     "s": 46.555,
+     "e": 48.11
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could camouflage yourself, squeeze through incredibly narrow spaces, and move through the ocean in ways humans never could.",
+   "start": 49.553,
+   "end": 56.139,
+   "words": [
+    {
+     "w": "You",
+     "s": 49.553,
+     "e": 49.757
+    },
+    {
+     "w": "could",
+     "s": 49.757,
+     "e": 49.961
+    },
+    {
+     "w": "camouflage",
+     "s": 49.961,
+     "e": 50.482
+    },
+    {
+     "w": "yourself",
+     "s": 50.482,
+     "e": 50.913
+    },
+    {
+     "w": "squeeze",
+     "s": 51.073,
+     "e": 51.477
+    },
+    {
+     "w": "through",
+     "s": 51.477,
+     "e": 51.72
+    },
+    {
+     "w": "incredibly",
+     "s": 51.72,
+     "e": 52.394
+    },
+    {
+     "w": "narrow",
+     "s": 52.394,
+     "e": 52.745
+    },
+    {
+     "w": "spaces",
+     "s": 52.745,
+     "e": 53.203
+    },
+    {
+     "w": "and",
+     "s": 53.603,
+     "e": 53.81
+    },
+    {
+     "w": "move",
+     "s": 53.81,
+     "e": 54.064
+    },
+    {
+     "w": "through",
+     "s": 54.064,
+     "e": 54.271
+    },
+    {
+     "w": "the",
+     "s": 54.271,
+     "e": 54.433
+    },
+    {
+     "w": "ocean",
+     "s": 54.433,
+     "e": 54.733
+    },
+    {
+     "w": "in",
+     "s": 54.733,
+     "e": 54.894
+    },
+    {
+     "w": "ways",
+     "s": 54.894,
+     "e": 55.148
+    },
+    {
+     "w": "humans",
+     "s": 55.148,
+     "e": 55.586
+    },
+    {
+     "w": "never",
+     "s": 55.586,
+     "e": 55.931
+    },
+    {
+     "w": "could",
+     "s": 55.931,
+     "e": 56.139
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could {CAMOUFLAGE} yourself,",
+     "s": 49.553,
+     "e": 50.913
+    },
+    {
+     "text": "{SQUEEZE} through",
+     "s": 51.073,
+     "e": 51.72
+    },
+    {
+     "text": "incredibly narrow spaces,",
+     "s": 51.72,
+     "e": 53.203
+    },
+    {
+     "text": "and move through the ocean",
+     "s": 53.603,
+     "e": 54.733
+    },
+    {
+     "text": "in ways humans",
+     "s": 54.733,
+     "e": 55.586
+    },
+    {
+     "text": "never could.",
+     "s": 55.586,
+     "e": 56.139
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But every animal has limits.",
+   "start": 59.375,
+   "end": 61.286,
+   "words": [
+    {
+     "w": "But",
+     "s": 59.375,
+     "e": 59.68
+    },
+    {
+     "w": "every",
+     "s": 59.68,
+     "e": 60.095
+    },
+    {
+     "w": "animal",
+     "s": 60.095,
+     "e": 60.566
+    },
+    {
+     "w": "has",
+     "s": 60.566,
+     "e": 60.815
+    },
+    {
+     "w": "limits",
+     "s": 60.815,
+     "e": 61.286
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But every animal",
+     "s": 59.375,
+     "e": 60.566
+    },
+    {
+     "text": "has {LIMITS.}",
+     "s": 60.566,
+     "e": 61.286
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A cheetah can't sprint forever, a dolphin needs air, and an eagle can't breathe underwater.",
+   "start": 62.53,
+   "end": 67.032,
+   "words": [
+    {
+     "w": "A",
+     "s": 62.53,
+     "e": 62.649
+    },
+    {
+     "w": "cheetah",
+     "s": 62.649,
+     "e": 62.96
+    },
+    {
+     "w": "can't",
+     "s": 62.96,
+     "e": 63.27
+    },
+    {
+     "w": "sprint",
+     "s": 63.27,
+     "e": 63.676
+    },
+    {
+     "w": "forever",
+     "s": 63.676,
+     "e": 64.13
+    },
+    {
+     "w": "a",
+     "s": 64.13,
+     "e": 64.249
+    },
+    {
+     "w": "dolphin",
+     "s": 64.249,
+     "e": 64.655
+    },
+    {
+     "w": "needs",
+     "s": 64.655,
+     "e": 64.965
+    },
+    {
+     "w": "air",
+     "s": 64.965,
+     "e": 65.18
+    },
+    {
+     "w": "and",
+     "s": 65.28,
+     "e": 65.472
+    },
+    {
+     "w": "an",
+     "s": 65.472,
+     "e": 65.622
+    },
+    {
+     "w": "eagle",
+     "s": 65.622,
+     "e": 65.9
+    },
+    {
+     "w": "can't",
+     "s": 65.9,
+     "e": 66.177
+    },
+    {
+     "w": "breathe",
+     "s": 66.177,
+     "e": 66.455
+    },
+    {
+     "w": "underwater",
+     "s": 66.455,
+     "e": 67.032
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A cheetah can't sprint {FOREVER,}",
+     "s": 62.53,
+     "e": 64.13
+    },
+    {
+     "text": "a dolphin needs {AIR,}",
+     "s": 64.13,
+     "e": 65.18
+    },
+    {
+     "text": "and an eagle can't breathe",
+     "s": 65.28,
+     "e": 66.455
+    },
+    {
+     "text": "{UNDERWATER.}",
+     "s": 66.455,
+     "e": 67.032
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your abilities would always depend on the animal you become.",
+   "start": 68.276,
+   "end": 71.558,
+   "words": [
+    {
+     "w": "Your",
+     "s": 68.276,
+     "e": 68.503
+    },
+    {
+     "w": "abilities",
+     "s": 68.503,
+     "e": 69.033
+    },
+    {
+     "w": "would",
+     "s": 69.033,
+     "e": 69.261
+    },
+    {
+     "w": "always",
+     "s": 69.261,
+     "e": 69.69
+    },
+    {
+     "w": "depend",
+     "s": 69.69,
+     "e": 70.119
+    },
+    {
+     "w": "on",
+     "s": 70.119,
+     "e": 70.346
+    },
+    {
+     "w": "the",
+     "s": 70.346,
+     "e": 70.523
+    },
+    {
+     "w": "animal",
+     "s": 70.523,
+     "e": 70.952
+    },
+    {
+     "w": "you",
+     "s": 70.952,
+     "e": 71.179
+    },
+    {
+     "w": "become",
+     "s": 71.179,
+     "e": 71.558
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your abilities would always",
+     "s": 68.276,
+     "e": 69.69
+    },
+    {
+     "text": "{DEPEND} on the animal",
+     "s": 69.69,
+     "e": 70.952
+    },
+    {
+     "text": "you become.",
+     "s": 70.952,
+     "e": 71.558
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could experience the world through hundreds of different bodies.",
+   "start": 74.12,
+   "end": 77.376,
+   "words": [
+    {
+     "w": "You",
+     "s": 74.12,
+     "e": 74.332
+    },
+    {
+     "w": "could",
+     "s": 74.332,
+     "e": 74.545
+    },
+    {
+     "w": "experience",
+     "s": 74.545,
+     "e": 75.135
+    },
+    {
+     "w": "the",
+     "s": 75.135,
+     "e": 75.3
+    },
+    {
+     "w": "world",
+     "s": 75.3,
+     "e": 75.654
+    },
+    {
+     "w": "through",
+     "s": 75.654,
+     "e": 75.866
+    },
+    {
+     "w": "hundreds",
+     "s": 75.866,
+     "e": 76.362
+    },
+    {
+     "w": "of",
+     "s": 76.362,
+     "e": 76.527
+    },
+    {
+     "w": "different",
+     "s": 76.527,
+     "e": 77.022
+    },
+    {
+     "w": "bodies",
+     "s": 77.022,
+     "e": 77.376
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could experience the world",
+     "s": 74.12,
+     "e": 75.654
+    },
+    {
+     "text": "through {HUNDREDS}",
+     "s": 75.654,
+     "e": 76.362
+    },
+    {
+     "text": "of different bodies.",
+     "s": 76.362,
+     "e": 77.376
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But if you could become just one animal first... which would you choose?",
+   "start": 77.801,
+   "end": 81.479,
+   "words": [
+    {
+     "w": "But",
+     "s": 77.801,
+     "e": 78.047
+    },
+    {
+     "w": "if",
+     "s": 78.047,
+     "e": 78.203
+    },
+    {
+     "w": "you",
+     "s": 78.203,
+     "e": 78.404
+    },
+    {
+     "w": "could",
+     "s": 78.404,
+     "e": 78.605
+    },
+    {
+     "w": "become",
+     "s": 78.605,
+     "e": 78.94
+    },
+    {
+     "w": "just",
+     "s": 78.94,
+     "e": 79.231
+    },
+    {
+     "w": "one",
+     "s": 79.231,
+     "e": 79.477
+    },
+    {
+     "w": "animal",
+     "s": 79.477,
+     "e": 79.856
+    },
+    {
+     "w": "first",
+     "s": 79.856,
+     "e": 80.191
+    },
+    {
+     "w": "which",
+     "s": 80.321,
+     "e": 80.64
+    },
+    {
+     "w": "would",
+     "s": 80.64,
+     "e": 80.9
+    },
+    {
+     "w": "you",
+     "s": 80.9,
+     "e": 81.161
+    },
+    {
+     "w": "choose",
+     "s": 81.161,
+     "e": 81.479
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But if you could become",
+     "s": 77.801,
+     "e": 78.94
+    },
+    {
+     "text": "just {ONE} animal first...",
+     "s": 78.94,
+     "e": 80.191
+    },
+    {
+     "text": "which would you {CHOOSE?}",
+     "s": 80.321,
+     "e": 81.479
+    }
+   ]
+  }
+ ]
+}
