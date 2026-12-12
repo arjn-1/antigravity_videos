@@ -1,0 +1,1329 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 89.991,
+ "frames": 2700,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 10.307
+  },
+  "S2": {
+   "start": 10.307,
+   "end": 22.187
+  },
+  "S3": {
+   "start": 22.187,
+   "end": 33.999
+  },
+  "S4": {
+   "start": 33.999,
+   "end": 46.752
+  },
+  "S5": {
+   "start": 46.752,
+   "end": 59.497
+  },
+  "S6": {
+   "start": 59.497,
+   "end": 75.309
+  },
+  "S7": {
+   "start": 75.309,
+   "end": 89.991
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if you suddenly became one thousand times stronger than a normal human?",
+   "start": 1.2,
+   "end": 5.06,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.448
+    },
+    {
+     "w": "if",
+     "s": 1.448,
+     "e": 1.606
+    },
+    {
+     "w": "you",
+     "s": 1.606,
+     "e": 1.809
+    },
+    {
+     "w": "suddenly",
+     "s": 1.809,
+     "e": 2.238
+    },
+    {
+     "w": "became",
+     "s": 2.238,
+     "e": 2.577
+    },
+    {
+     "w": "one",
+     "s": 2.577,
+     "e": 2.825
+    },
+    {
+     "w": "thousand",
+     "s": 2.825,
+     "e": 3.209
+    },
+    {
+     "w": "times",
+     "s": 3.209,
+     "e": 3.502
+    },
+    {
+     "w": "stronger",
+     "s": 3.502,
+     "e": 3.977
+    },
+    {
+     "w": "than",
+     "s": 3.977,
+     "e": 4.18
+    },
+    {
+     "w": "a",
+     "s": 4.18,
+     "e": 4.293
+    },
+    {
+     "w": "normal",
+     "s": 4.293,
+     "e": 4.676
+    },
+    {
+     "w": "human",
+     "s": 4.676,
+     "e": 5.06
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if you suddenly became",
+     "s": 1.2,
+     "e": 2.577
+    },
+    {
+     "text": "{ONE THOUSAND} times stronger",
+     "s": 2.577,
+     "e": 3.977
+    },
+    {
+     "text": "than a normal human?",
+     "s": 3.977,
+     "e": 5.06
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could lift almost anything... but controlling that strength would be a nightmare.",
+   "start": 5.485,
+   "end": 9.627,
+   "words": [
+    {
+     "w": "You",
+     "s": 5.485,
+     "e": 5.711
+    },
+    {
+     "w": "could",
+     "s": 5.711,
+     "e": 5.936
+    },
+    {
+     "w": "lift",
+     "s": 5.936,
+     "e": 6.262
+    },
+    {
+     "w": "almost",
+     "s": 6.262,
+     "e": 6.689
+    },
+    {
+     "w": "anything",
+     "s": 6.689,
+     "e": 7.165
+    },
+    {
+     "w": "but",
+     "s": 7.325,
+     "e": 7.578
+    },
+    {
+     "w": "controlling",
+     "s": 7.578,
+     "e": 8.108
+    },
+    {
+     "w": "that",
+     "s": 8.108,
+     "e": 8.315
+    },
+    {
+     "w": "strength",
+     "s": 8.315,
+     "e": 8.706
+    },
+    {
+     "w": "would",
+     "s": 8.706,
+     "e": 8.913
+    },
+    {
+     "w": "be",
+     "s": 8.913,
+     "e": 9.074
+    },
+    {
+     "w": "a",
+     "s": 9.074,
+     "e": 9.189
+    },
+    {
+     "w": "nightmare",
+     "s": 9.189,
+     "e": 9.627
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could lift",
+     "s": 5.485,
+     "e": 6.262
+    },
+    {
+     "text": "almost {ANYTHING...}",
+     "s": 6.262,
+     "e": 7.165
+    },
+    {
+     "text": "but controlling that strength",
+     "s": 7.325,
+     "e": 8.706
+    },
+    {
+     "text": "would be a {NIGHTMARE.}",
+     "s": 8.706,
+     "e": 9.627
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could lift cars, move enormous machinery and perform feats of strength that would seem completely impossible to everyone else.",
+   "start": 10.657,
+   "end": 17.6,
+   "words": [
+    {
+     "w": "You",
+     "s": 10.657,
+     "e": 10.896
+    },
+    {
+     "w": "could",
+     "s": 10.896,
+     "e": 11.135
+    },
+    {
+     "w": "lift",
+     "s": 11.135,
+     "e": 11.481
+    },
+    {
+     "w": "cars",
+     "s": 11.481,
+     "e": 11.827
+    },
+    {
+     "w": "move",
+     "s": 12.017,
+     "e": 12.286
+    },
+    {
+     "w": "enormous",
+     "s": 12.286,
+     "e": 12.751
+    },
+    {
+     "w": "machinery",
+     "s": 12.751,
+     "e": 13.266
+    },
+    {
+     "w": "and",
+     "s": 13.266,
+     "e": 13.486
+    },
+    {
+     "w": "perform",
+     "s": 13.486,
+     "e": 13.951
+    },
+    {
+     "w": "feats",
+     "s": 13.951,
+     "e": 14.27
+    },
+    {
+     "w": "of",
+     "s": 14.27,
+     "e": 14.441
+    },
+    {
+     "w": "strength",
+     "s": 14.441,
+     "e": 14.858
+    },
+    {
+     "w": "that",
+     "s": 14.858,
+     "e": 15.078
+    },
+    {
+     "w": "would",
+     "s": 15.078,
+     "e": 15.298
+    },
+    {
+     "w": "seem",
+     "s": 15.298,
+     "e": 15.568
+    },
+    {
+     "w": "completely",
+     "s": 15.568,
+     "e": 16.131
+    },
+    {
+     "w": "impossible",
+     "s": 16.131,
+     "e": 16.694
+    },
+    {
+     "w": "to",
+     "s": 16.694,
+     "e": 16.866
+    },
+    {
+     "w": "everyone",
+     "s": 16.866,
+     "e": 17.331
+    },
+    {
+     "w": "else",
+     "s": 17.331,
+     "e": 17.6
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could lift {CARS,}",
+     "s": 10.657,
+     "e": 11.827
+    },
+    {
+     "text": "move enormous {MACHINERY}",
+     "s": 12.017,
+     "e": 13.266
+    },
+    {
+     "text": "and perform feats of strength",
+     "s": 13.266,
+     "e": 14.858
+    },
+    {
+     "text": "that would seem",
+     "s": 14.858,
+     "e": 15.568
+    },
+    {
+     "text": "completely {IMPOSSIBLE}",
+     "s": 15.568,
+     "e": 16.694
+    },
+    {
+     "text": "to everyone else.",
+     "s": 16.694,
+     "e": 17.6
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Imagine multiplying your normal strength by a thousand.",
+   "start": 22.537,
+   "end": 25.601,
+   "words": [
+    {
+     "w": "Imagine",
+     "s": 22.537,
+     "e": 22.986
+    },
+    {
+     "w": "multiplying",
+     "s": 22.986,
+     "e": 23.699
+    },
+    {
+     "w": "your",
+     "s": 23.699,
+     "e": 23.937
+    },
+    {
+     "w": "normal",
+     "s": 23.937,
+     "e": 24.386
+    },
+    {
+     "w": "strength",
+     "s": 24.386,
+     "e": 24.835
+    },
+    {
+     "w": "by",
+     "s": 24.835,
+     "e": 25.02
+    },
+    {
+     "w": "a",
+     "s": 25.02,
+     "e": 25.152
+    },
+    {
+     "w": "thousand",
+     "s": 25.152,
+     "e": 25.601
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Imagine multiplying",
+     "s": 22.537,
+     "e": 23.699
+    },
+    {
+     "text": "your normal strength",
+     "s": 23.699,
+     "e": 24.835
+    },
+    {
+     "text": "by a {THOUSAND.}",
+     "s": 24.835,
+     "e": 25.601
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even everyday objects could suddenly feel incredibly light to you.",
+   "start": 27.349,
+   "end": 30.892,
+   "words": [
+    {
+     "w": "Even",
+     "s": 27.349,
+     "e": 27.673
+    },
+    {
+     "w": "everyday",
+     "s": 27.673,
+     "e": 28.147
+    },
+    {
+     "w": "objects",
+     "s": 28.147,
+     "e": 28.621
+    },
+    {
+     "w": "could",
+     "s": 28.621,
+     "e": 28.846
+    },
+    {
+     "w": "suddenly",
+     "s": 28.846,
+     "e": 29.32
+    },
+    {
+     "w": "feel",
+     "s": 29.32,
+     "e": 29.594
+    },
+    {
+     "w": "incredibly",
+     "s": 29.594,
+     "e": 30.218
+    },
+    {
+     "w": "light",
+     "s": 30.218,
+     "e": 30.493
+    },
+    {
+     "w": "to",
+     "s": 30.493,
+     "e": 30.667
+    },
+    {
+     "w": "you",
+     "s": 30.667,
+     "e": 30.892
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even everyday objects",
+     "s": 27.349,
+     "e": 28.621
+    },
+    {
+     "text": "could suddenly feel",
+     "s": 28.621,
+     "e": 29.594
+    },
+    {
+     "text": "incredibly {LIGHT} to you.",
+     "s": 29.594,
+     "e": 30.892
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But here's the problem.",
+   "start": 34.349,
+   "end": 35.716,
+   "words": [
+    {
+     "w": "But",
+     "s": 34.349,
+     "e": 34.65
+    },
+    {
+     "w": "here's",
+     "s": 34.65,
+     "e": 35.005
+    },
+    {
+     "w": "the",
+     "s": 35.005,
+     "e": 35.197
+    },
+    {
+     "w": "problem",
+     "s": 35.197,
+     "e": 35.716
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But here's the {PROBLEM.}",
+     "s": 34.349,
+     "e": 35.716
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your world wouldn't become one thousand times stronger.",
+   "start": 36.674,
+   "end": 39.558,
+   "words": [
+    {
+     "w": "Your",
+     "s": 36.674,
+     "e": 36.894
+    },
+    {
+     "w": "world",
+     "s": 36.894,
+     "e": 37.261
+    },
+    {
+     "w": "wouldn't",
+     "s": 37.261,
+     "e": 37.676
+    },
+    {
+     "w": "become",
+     "s": 37.676,
+     "e": 38.043
+    },
+    {
+     "w": "one",
+     "s": 38.043,
+     "e": 38.312
+    },
+    {
+     "w": "thousand",
+     "s": 38.312,
+     "e": 38.727
+    },
+    {
+     "w": "times",
+     "s": 38.727,
+     "e": 39.045
+    },
+    {
+     "w": "stronger",
+     "s": 39.045,
+     "e": 39.558
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your world wouldn't become",
+     "s": 36.674,
+     "e": 38.043
+    },
+    {
+     "text": "one thousand times {STRONGER.}",
+     "s": 38.043,
+     "e": 39.558
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "A simple handshake could hurt someone, and opening a door could destroy its handle.",
+   "start": 40.636,
+   "end": 44.836,
+   "words": [
+    {
+     "w": "A",
+     "s": 40.636,
+     "e": 40.747
+    },
+    {
+     "w": "simple",
+     "s": 40.747,
+     "e": 41.123
+    },
+    {
+     "w": "handshake",
+     "s": 41.123,
+     "e": 41.588
+    },
+    {
+     "w": "could",
+     "s": 41.588,
+     "e": 41.788
+    },
+    {
+     "w": "hurt",
+     "s": 41.788,
+     "e": 42.075
+    },
+    {
+     "w": "someone",
+     "s": 42.075,
+     "e": 42.496
+    },
+    {
+     "w": "and",
+     "s": 42.676,
+     "e": 42.883
+    },
+    {
+     "w": "opening",
+     "s": 42.883,
+     "e": 43.273
+    },
+    {
+     "w": "a",
+     "s": 43.273,
+     "e": 43.388
+    },
+    {
+     "w": "door",
+     "s": 43.388,
+     "e": 43.641
+    },
+    {
+     "w": "could",
+     "s": 43.641,
+     "e": 43.848
+    },
+    {
+     "w": "destroy",
+     "s": 43.848,
+     "e": 44.238
+    },
+    {
+     "w": "its",
+     "s": 44.238,
+     "e": 44.445
+    },
+    {
+     "w": "handle",
+     "s": 44.445,
+     "e": 44.836
+    }
+   ],
+   "chunks": [
+    {
+     "text": "A simple {HANDSHAKE}",
+     "s": 40.636,
+     "e": 41.588
+    },
+    {
+     "text": "could hurt someone,",
+     "s": 41.588,
+     "e": 42.496
+    },
+    {
+     "text": "and opening a door",
+     "s": 42.676,
+     "e": 43.641
+    },
+    {
+     "text": "could {DESTROY} its handle.",
+     "s": 43.641,
+     "e": 44.836
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And there's another catch.",
+   "start": 47.102,
+   "end": 48.556,
+   "words": [
+    {
+     "w": "And",
+     "s": 47.102,
+     "e": 47.374
+    },
+    {
+     "w": "there's",
+     "s": 47.374,
+     "e": 47.708
+    },
+    {
+     "w": "another",
+     "s": 47.708,
+     "e": 48.223
+    },
+    {
+     "w": "catch",
+     "s": 48.223,
+     "e": 48.556
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And there's another {CATCH.}",
+     "s": 47.102,
+     "e": 48.556
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Being stronger doesn't automatically make you faster or invincible.",
+   "start": 49.41,
+   "end": 53.206,
+   "words": [
+    {
+     "w": "Being",
+     "s": 49.41,
+     "e": 49.741
+    },
+    {
+     "w": "stronger",
+     "s": 49.741,
+     "e": 50.276
+    },
+    {
+     "w": "doesn't",
+     "s": 50.276,
+     "e": 50.709
+    },
+    {
+     "w": "automatically",
+     "s": 50.709,
+     "e": 51.448
+    },
+    {
+     "w": "make",
+     "s": 51.448,
+     "e": 51.729
+    },
+    {
+     "w": "you",
+     "s": 51.729,
+     "e": 51.958
+    },
+    {
+     "w": "faster",
+     "s": 51.958,
+     "e": 52.391
+    },
+    {
+     "w": "or",
+     "s": 52.391,
+     "e": 52.569
+    },
+    {
+     "w": "invincible",
+     "s": 52.569,
+     "e": 53.206
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Being stronger doesn't",
+     "s": 49.41,
+     "e": 50.709
+    },
+    {
+     "text": "automatically make you",
+     "s": 50.709,
+     "e": 51.958
+    },
+    {
+     "text": "{FASTER} or {INVINCIBLE.}",
+     "s": 51.958,
+     "e": 53.206
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could still get injured, and extreme exertion would still exhaust you.",
+   "start": 54.06,
+   "end": 57.978,
+   "words": [
+    {
+     "w": "You",
+     "s": 54.06,
+     "e": 54.267
+    },
+    {
+     "w": "could",
+     "s": 54.267,
+     "e": 54.474
+    },
+    {
+     "w": "still",
+     "s": 54.474,
+     "e": 54.773
+    },
+    {
+     "w": "get",
+     "s": 54.773,
+     "e": 54.98
+    },
+    {
+     "w": "injured",
+     "s": 54.98,
+     "e": 55.37
+    },
+    {
+     "w": "and",
+     "s": 55.51,
+     "e": 55.739
+    },
+    {
+     "w": "extreme",
+     "s": 55.739,
+     "e": 56.223
+    },
+    {
+     "w": "exertion",
+     "s": 56.223,
+     "e": 56.757
+    },
+    {
+     "w": "would",
+     "s": 56.757,
+     "e": 56.986
+    },
+    {
+     "w": "still",
+     "s": 56.986,
+     "e": 57.317
+    },
+    {
+     "w": "exhaust",
+     "s": 57.317,
+     "e": 57.749
+    },
+    {
+     "w": "you",
+     "s": 57.749,
+     "e": 57.978
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could still get {INJURED,}",
+     "s": 54.06,
+     "e": 55.37
+    },
+    {
+     "text": "and extreme exertion",
+     "s": 55.51,
+     "e": 56.757
+    },
+    {
+     "text": "would still {EXHAUST} you.",
+     "s": 56.757,
+     "e": 57.978
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But with enough control, you could do something incredible.",
+   "start": 59.847,
+   "end": 62.805,
+   "words": [
+    {
+     "w": "But",
+     "s": 59.847,
+     "e": 60.111
+    },
+    {
+     "w": "with",
+     "s": 60.111,
+     "e": 60.328
+    },
+    {
+     "w": "enough",
+     "s": 60.328,
+     "e": 60.64
+    },
+    {
+     "w": "control",
+     "s": 60.64,
+     "e": 61.097
+    },
+    {
+     "w": "you",
+     "s": 61.097,
+     "e": 61.314
+    },
+    {
+     "w": "could",
+     "s": 61.314,
+     "e": 61.53
+    },
+    {
+     "w": "do",
+     "s": 61.53,
+     "e": 61.747
+    },
+    {
+     "w": "something",
+     "s": 61.747,
+     "e": 62.204
+    },
+    {
+     "w": "incredible",
+     "s": 62.204,
+     "e": 62.805
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But with enough {CONTROL,}",
+     "s": 59.847,
+     "e": 61.097
+    },
+    {
+     "text": "you could do",
+     "s": 61.097,
+     "e": 61.747
+    },
+    {
+     "text": "something {INCREDIBLE.}",
+     "s": 61.747,
+     "e": 62.805
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Lift dangerous obstacles, rescue people trapped underneath heavy debris and perform feats no ordinary person could manage.",
+   "start": 64.792,
+   "end": 71.776,
+   "words": [
+    {
+     "w": "Lift",
+     "s": 64.792,
+     "e": 65.135
+    },
+    {
+     "w": "dangerous",
+     "s": 65.135,
+     "e": 65.687
+    },
+    {
+     "w": "obstacles",
+     "s": 65.687,
+     "e": 66.292
+    },
+    {
+     "w": "rescue",
+     "s": 66.642,
+     "e": 67.054
+    },
+    {
+     "w": "people",
+     "s": 67.054,
+     "e": 67.417
+    },
+    {
+     "w": "trapped",
+     "s": 67.417,
+     "e": 67.781
+    },
+    {
+     "w": "underneath",
+     "s": 67.781,
+     "e": 68.338
+    },
+    {
+     "w": "heavy",
+     "s": 68.338,
+     "e": 68.652
+    },
+    {
+     "w": "debris",
+     "s": 68.652,
+     "e": 69.016
+    },
+    {
+     "w": "and",
+     "s": 69.016,
+     "e": 69.234
+    },
+    {
+     "w": "perform",
+     "s": 69.234,
+     "e": 69.694
+    },
+    {
+     "w": "feats",
+     "s": 69.694,
+     "e": 70.009
+    },
+    {
+     "w": "no",
+     "s": 70.009,
+     "e": 70.227
+    },
+    {
+     "w": "ordinary",
+     "s": 70.227,
+     "e": 70.784
+    },
+    {
+     "w": "person",
+     "s": 70.784,
+     "e": 71.195
+    },
+    {
+     "w": "could",
+     "s": 71.195,
+     "e": 71.413
+    },
+    {
+     "w": "manage",
+     "s": 71.413,
+     "e": 71.776
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Lift dangerous obstacles,",
+     "s": 64.792,
+     "e": 66.292
+    },
+    {
+     "text": "{RESCUE} people trapped",
+     "s": 66.642,
+     "e": 67.781
+    },
+    {
+     "text": "underneath heavy debris",
+     "s": 67.781,
+     "e": 69.016
+    },
+    {
+     "text": "and perform feats",
+     "s": 69.016,
+     "e": 70.009
+    },
+    {
+     "text": "no ordinary person",
+     "s": 70.009,
+     "e": 71.195
+    },
+    {
+     "text": "could manage.",
+     "s": 71.195,
+     "e": 71.776
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could become stronger than almost anything around you.",
+   "start": 75.659,
+   "end": 78.704,
+   "words": [
+    {
+     "w": "You",
+     "s": 75.659,
+     "e": 75.882
+    },
+    {
+     "w": "could",
+     "s": 75.882,
+     "e": 76.105
+    },
+    {
+     "w": "become",
+     "s": 76.105,
+     "e": 76.476
+    },
+    {
+     "w": "stronger",
+     "s": 76.476,
+     "e": 76.996
+    },
+    {
+     "w": "than",
+     "s": 76.996,
+     "e": 77.219
+    },
+    {
+     "w": "almost",
+     "s": 77.219,
+     "e": 77.64
+    },
+    {
+     "w": "anything",
+     "s": 77.64,
+     "e": 78.11
+    },
+    {
+     "w": "around",
+     "s": 78.11,
+     "e": 78.481
+    },
+    {
+     "w": "you",
+     "s": 78.481,
+     "e": 78.704
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could become stronger",
+     "s": 75.659,
+     "e": 76.996
+    },
+    {
+     "text": "than almost anything",
+     "s": 76.996,
+     "e": 78.11
+    },
+    {
+     "text": "around you.",
+     "s": 78.11,
+     "e": 78.704
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But the real challenge wouldn't be lifting the heaviest object...",
+   "start": 79.087,
+   "end": 82.331,
+   "words": [
+    {
+     "w": "But",
+     "s": 79.087,
+     "e": 79.357
+    },
+    {
+     "w": "the",
+     "s": 79.357,
+     "e": 79.529
+    },
+    {
+     "w": "real",
+     "s": 79.529,
+     "e": 79.848
+    },
+    {
+     "w": "challenge",
+     "s": 79.848,
+     "e": 80.266
+    },
+    {
+     "w": "wouldn't",
+     "s": 80.266,
+     "e": 80.684
+    },
+    {
+     "w": "be",
+     "s": 80.684,
+     "e": 80.856
+    },
+    {
+     "w": "lifting",
+     "s": 80.856,
+     "e": 81.274
+    },
+    {
+     "w": "the",
+     "s": 81.274,
+     "e": 81.446
+    },
+    {
+     "w": "heaviest",
+     "s": 81.446,
+     "e": 81.913
+    },
+    {
+     "w": "object",
+     "s": 81.913,
+     "e": 82.331
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But the real challenge",
+     "s": 79.087,
+     "e": 80.266
+    },
+    {
+     "text": "wouldn't be lifting",
+     "s": 80.266,
+     "e": 81.274
+    },
+    {
+     "text": "the heaviest {OBJECT...}",
+     "s": 81.274,
+     "e": 82.331
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "it would be learning how to touch the world without breaking it.",
+   "start": 82.671,
+   "end": 85.591,
+   "words": [
+    {
+     "w": "it",
+     "s": 82.671,
+     "e": 82.83
+    },
+    {
+     "w": "would",
+     "s": 82.83,
+     "e": 83.036
+    },
+    {
+     "w": "be",
+     "s": 83.036,
+     "e": 83.195
+    },
+    {
+     "w": "learning",
+     "s": 83.195,
+     "e": 83.583
+    },
+    {
+     "w": "how",
+     "s": 83.583,
+     "e": 83.788
+    },
+    {
+     "w": "to",
+     "s": 83.788,
+     "e": 83.948
+    },
+    {
+     "w": "touch",
+     "s": 83.948,
+     "e": 84.199
+    },
+    {
+     "w": "the",
+     "s": 84.199,
+     "e": 84.359
+    },
+    {
+     "w": "world",
+     "s": 84.359,
+     "e": 84.701
+    },
+    {
+     "w": "without",
+     "s": 84.701,
+     "e": 85.043
+    },
+    {
+     "w": "breaking",
+     "s": 85.043,
+     "e": 85.431
+    },
+    {
+     "w": "it",
+     "s": 85.431,
+     "e": 85.591
+    }
+   ],
+   "chunks": [
+    {
+     "text": "it would be learning",
+     "s": 82.671,
+     "e": 83.583
+    },
+    {
+     "text": "how to {TOUCH} the world",
+     "s": 83.583,
+     "e": 84.701
+    },
+    {
+     "text": "without {BREAKING} it.",
+     "s": 84.701,
+     "e": 85.591
+    }
+   ]
+  }
+ ]
+}
