@@ -1,0 +1,1324 @@
+{
+ "voice": "am_onyx",
+ "fps": 30,
+ "total": 89.099,
+ "frames": 2673,
+ "scenes": {
+  "S1": {
+   "start": 0.0,
+   "end": 9.308
+  },
+  "S2": {
+   "start": 9.308,
+   "end": 21.12
+  },
+  "S3": {
+   "start": 21.12,
+   "end": 33.925
+  },
+  "S4": {
+   "start": 33.925,
+   "end": 47.805
+  },
+  "S5": {
+   "start": 47.805,
+   "end": 61.55
+  },
+  "S6": {
+   "start": 61.55,
+   "end": 74.295
+  },
+  "S7": {
+   "start": 74.295,
+   "end": 89.099
+  }
+ },
+ "lines": [
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "What if a single touch could heal another person?",
+   "start": 1.2,
+   "end": 3.771,
+   "words": [
+    {
+     "w": "What",
+     "s": 1.2,
+     "e": 1.469
+    },
+    {
+     "w": "if",
+     "s": 1.469,
+     "e": 1.641
+    },
+    {
+     "w": "a",
+     "s": 1.641,
+     "e": 1.763
+    },
+    {
+     "w": "single",
+     "s": 1.763,
+     "e": 2.18
+    },
+    {
+     "w": "touch",
+     "s": 2.18,
+     "e": 2.449
+    },
+    {
+     "w": "could",
+     "s": 2.449,
+     "e": 2.669
+    },
+    {
+     "w": "heal",
+     "s": 2.669,
+     "e": 2.939
+    },
+    {
+     "w": "another",
+     "s": 2.939,
+     "e": 3.355
+    },
+    {
+     "w": "person",
+     "s": 3.355,
+     "e": 3.771
+    }
+   ],
+   "chunks": [
+    {
+     "text": "What if a {SINGLE TOUCH}",
+     "s": 1.2,
+     "e": 2.449
+    },
+    {
+     "text": "could heal",
+     "s": 2.449,
+     "e": 2.939
+    },
+    {
+     "text": "another person?",
+     "s": 2.939,
+     "e": 3.771
+    }
+   ]
+  },
+  {
+   "scene": "S1",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "One hand could repair injuries, restore strength and change someone's life in seconds.",
+   "start": 4.196,
+   "end": 8.628,
+   "words": [
+    {
+     "w": "One",
+     "s": 4.196,
+     "e": 4.457
+    },
+    {
+     "w": "hand",
+     "s": 4.457,
+     "e": 4.766
+    },
+    {
+     "w": "could",
+     "s": 4.766,
+     "e": 4.979
+    },
+    {
+     "w": "repair",
+     "s": 4.979,
+     "e": 5.335
+    },
+    {
+     "w": "injuries",
+     "s": 5.335,
+     "e": 5.786
+    },
+    {
+     "w": "restore",
+     "s": 5.946,
+     "e": 6.353
+    },
+    {
+     "w": "strength",
+     "s": 6.353,
+     "e": 6.76
+    },
+    {
+     "w": "and",
+     "s": 6.76,
+     "e": 6.976
+    },
+    {
+     "w": "change",
+     "s": 6.976,
+     "e": 7.287
+    },
+    {
+     "w": "someone's",
+     "s": 7.287,
+     "e": 7.742
+    },
+    {
+     "w": "life",
+     "s": 7.742,
+     "e": 8.005
+    },
+    {
+     "w": "in",
+     "s": 8.005,
+     "e": 8.173
+    },
+    {
+     "w": "seconds",
+     "s": 8.173,
+     "e": 8.628
+    }
+   ],
+   "chunks": [
+    {
+     "text": "One hand could",
+     "s": 4.196,
+     "e": 4.979
+    },
+    {
+     "text": "repair injuries,",
+     "s": 4.979,
+     "e": 5.786
+    },
+    {
+     "text": "restore {STRENGTH}",
+     "s": 5.946,
+     "e": 6.76
+    },
+    {
+     "text": "and change someone's life",
+     "s": 6.76,
+     "e": 8.005
+    },
+    {
+     "text": "in {SECONDS.}",
+     "s": 8.005,
+     "e": 8.628
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "At first, you might think it was a coincidence.",
+   "start": 9.658,
+   "end": 12.105,
+   "words": [
+    {
+     "w": "At",
+     "s": 9.658,
+     "e": 9.828
+    },
+    {
+     "w": "first",
+     "s": 9.828,
+     "e": 10.191
+    },
+    {
+     "w": "you",
+     "s": 10.191,
+     "e": 10.409
+    },
+    {
+     "w": "might",
+     "s": 10.409,
+     "e": 10.675
+    },
+    {
+     "w": "think",
+     "s": 10.675,
+     "e": 10.99
+    },
+    {
+     "w": "it",
+     "s": 10.99,
+     "e": 11.16
+    },
+    {
+     "w": "was",
+     "s": 11.16,
+     "e": 11.378
+    },
+    {
+     "w": "a",
+     "s": 11.378,
+     "e": 11.499
+    },
+    {
+     "w": "coincidence",
+     "s": 11.499,
+     "e": 12.105
+    }
+   ],
+   "chunks": [
+    {
+     "text": "At first,",
+     "s": 9.658,
+     "e": 10.191
+    },
+    {
+     "text": "you might think",
+     "s": 10.191,
+     "e": 10.99
+    },
+    {
+     "text": "it was a {COINCIDENCE.}",
+     "s": 10.99,
+     "e": 12.105
+    }
+   ]
+  },
+  {
+   "scene": "S2",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But every time you touched someone, the same mysterious healing energy would appear.",
+   "start": 13.893,
+   "end": 17.941,
+   "words": [
+    {
+     "w": "But",
+     "s": 13.893,
+     "e": 14.102
+    },
+    {
+     "w": "every",
+     "s": 14.102,
+     "e": 14.387
+    },
+    {
+     "w": "time",
+     "s": 14.387,
+     "e": 14.596
+    },
+    {
+     "w": "you",
+     "s": 14.596,
+     "e": 14.766
+    },
+    {
+     "w": "touched",
+     "s": 14.766,
+     "e": 15.013
+    },
+    {
+     "w": "someone",
+     "s": 15.013,
+     "e": 15.373
+    },
+    {
+     "w": "the",
+     "s": 15.553,
+     "e": 15.729
+    },
+    {
+     "w": "same",
+     "s": 15.729,
+     "e": 16.006
+    },
+    {
+     "w": "mysterious",
+     "s": 16.006,
+     "e": 16.584
+    },
+    {
+     "w": "healing",
+     "s": 16.584,
+     "e": 16.961
+    },
+    {
+     "w": "energy",
+     "s": 16.961,
+     "e": 17.388
+    },
+    {
+     "w": "would",
+     "s": 17.388,
+     "e": 17.614
+    },
+    {
+     "w": "appear",
+     "s": 17.614,
+     "e": 17.941
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But every time",
+     "s": 13.893,
+     "e": 14.596
+    },
+    {
+     "text": "you touched someone,",
+     "s": 14.596,
+     "e": 15.373
+    },
+    {
+     "text": "the same mysterious",
+     "s": 15.553,
+     "e": 16.584
+    },
+    {
+     "text": "{HEALING ENERGY}",
+     "s": 16.584,
+     "e": 17.388
+    },
+    {
+     "text": "would appear.",
+     "s": 17.388,
+     "e": 17.941
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Your touch would release a powerful healing energy, accelerating recovery through the body.",
+   "start": 21.47,
+   "end": 26.476,
+   "words": [
+    {
+     "w": "Your",
+     "s": 21.47,
+     "e": 21.701
+    },
+    {
+     "w": "touch",
+     "s": 21.701,
+     "e": 21.982
+    },
+    {
+     "w": "would",
+     "s": 21.982,
+     "e": 22.213
+    },
+    {
+     "w": "release",
+     "s": 22.213,
+     "e": 22.597
+    },
+    {
+     "w": "a",
+     "s": 22.597,
+     "e": 22.725
+    },
+    {
+     "w": "powerful",
+     "s": 22.725,
+     "e": 23.211
+    },
+    {
+     "w": "healing",
+     "s": 23.211,
+     "e": 23.595
+    },
+    {
+     "w": "energy",
+     "s": 23.595,
+     "e": 24.03
+    },
+    {
+     "w": "accelerating",
+     "s": 24.36,
+     "e": 25.137
+    },
+    {
+     "w": "recovery",
+     "s": 25.137,
+     "e": 25.7
+    },
+    {
+     "w": "through",
+     "s": 25.7,
+     "e": 25.941
+    },
+    {
+     "w": "the",
+     "s": 25.941,
+     "e": 26.128
+    },
+    {
+     "w": "body",
+     "s": 26.128,
+     "e": 26.476
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Your touch would release",
+     "s": 21.47,
+     "e": 22.597
+    },
+    {
+     "text": "a powerful healing energy,",
+     "s": 22.597,
+     "e": 24.03
+    },
+    {
+     "text": "{ACCELERATING} recovery",
+     "s": 24.36,
+     "e": 25.7
+    },
+    {
+     "text": "through the body.",
+     "s": 25.7,
+     "e": 26.476
+    }
+   ]
+  },
+  {
+   "scene": "S3",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "The more serious the injury, the more energy it would require.",
+   "start": 28.119,
+   "end": 31.298,
+   "words": [
+    {
+     "w": "The",
+     "s": 28.119,
+     "e": 28.291
+    },
+    {
+     "w": "more",
+     "s": 28.291,
+     "e": 28.562
+    },
+    {
+     "w": "serious",
+     "s": 28.562,
+     "e": 28.981
+    },
+    {
+     "w": "the",
+     "s": 28.981,
+     "e": 29.154
+    },
+    {
+     "w": "injury",
+     "s": 29.154,
+     "e": 29.573
+    },
+    {
+     "w": "the",
+     "s": 29.573,
+     "e": 29.745
+    },
+    {
+     "w": "more",
+     "s": 29.745,
+     "e": 30.016
+    },
+    {
+     "w": "energy",
+     "s": 30.016,
+     "e": 30.435
+    },
+    {
+     "w": "it",
+     "s": 30.435,
+     "e": 30.608
+    },
+    {
+     "w": "would",
+     "s": 30.608,
+     "e": 30.829
+    },
+    {
+     "w": "require",
+     "s": 30.829,
+     "e": 31.298
+    }
+   ],
+   "chunks": [
+    {
+     "text": "The more serious the injury,",
+     "s": 28.119,
+     "e": 29.573
+    },
+    {
+     "text": "the more {ENERGY}",
+     "s": 29.573,
+     "e": 30.435
+    },
+    {
+     "text": "it would require.",
+     "s": 30.435,
+     "e": 31.298
+    }
+   ]
+  },
+  {
+   "scene": "S4",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You could help injured people recover, restore someone's ability to move comfortably, and offer hope to people who desperately need it.",
+   "start": 34.275,
+   "end": 41.207,
+   "words": [
+    {
+     "w": "You",
+     "s": 34.275,
+     "e": 34.474
+    },
+    {
+     "w": "could",
+     "s": 34.474,
+     "e": 34.673
+    },
+    {
+     "w": "help",
+     "s": 34.673,
+     "e": 34.96
+    },
+    {
+     "w": "injured",
+     "s": 34.96,
+     "e": 35.335
+    },
+    {
+     "w": "people",
+     "s": 35.335,
+     "e": 35.666
+    },
+    {
+     "w": "recover",
+     "s": 35.666,
+     "e": 36.085
+    },
+    {
+     "w": "restore",
+     "s": 36.205,
+     "e": 36.608
+    },
+    {
+     "w": "someone's",
+     "s": 36.608,
+     "e": 37.059
+    },
+    {
+     "w": "ability",
+     "s": 37.059,
+     "e": 37.509
+    },
+    {
+     "w": "to",
+     "s": 37.509,
+     "e": 37.675
+    },
+    {
+     "w": "move",
+     "s": 37.675,
+     "e": 37.936
+    },
+    {
+     "w": "comfortably",
+     "s": 37.936,
+     "e": 38.575
+    },
+    {
+     "w": "and",
+     "s": 38.985,
+     "e": 39.172
+    },
+    {
+     "w": "offer",
+     "s": 39.172,
+     "e": 39.442
+    },
+    {
+     "w": "hope",
+     "s": 39.442,
+     "e": 39.671
+    },
+    {
+     "w": "to",
+     "s": 39.671,
+     "e": 39.816
+    },
+    {
+     "w": "people",
+     "s": 39.816,
+     "e": 40.127
+    },
+    {
+     "w": "who",
+     "s": 40.127,
+     "e": 40.314
+    },
+    {
+     "w": "desperately",
+     "s": 40.314,
+     "e": 40.833
+    },
+    {
+     "w": "need",
+     "s": 40.833,
+     "e": 41.062
+    },
+    {
+     "w": "it",
+     "s": 41.062,
+     "e": 41.207
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You could help",
+     "s": 34.275,
+     "e": 34.96
+    },
+    {
+     "text": "injured people {RECOVER,}",
+     "s": 34.96,
+     "e": 36.085
+    },
+    {
+     "text": "restore someone's ability",
+     "s": 36.205,
+     "e": 37.509
+    },
+    {
+     "text": "to move comfortably,",
+     "s": 37.509,
+     "e": 38.575
+    },
+    {
+     "text": "and offer {HOPE}",
+     "s": 38.985,
+     "e": 39.671
+    },
+    {
+     "text": "to people who",
+     "s": 39.671,
+     "e": 40.314
+    },
+    {
+     "text": "desperately need it.",
+     "s": 40.314,
+     "e": 41.207
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "But healing wouldn't be unlimited.",
+   "start": 48.155,
+   "end": 50.034,
+   "words": [
+    {
+     "w": "But",
+     "s": 48.155,
+     "e": 48.431
+    },
+    {
+     "w": "healing",
+     "s": 48.431,
+     "e": 48.807
+    },
+    {
+     "w": "wouldn't",
+     "s": 48.807,
+     "e": 49.233
+    },
+    {
+     "w": "be",
+     "s": 49.233,
+     "e": 49.408
+    },
+    {
+     "w": "unlimited",
+     "s": 49.408,
+     "e": 50.034
+    }
+   ],
+   "chunks": [
+    {
+     "text": "But healing wouldn't be",
+     "s": 48.155,
+     "e": 49.408
+    },
+    {
+     "text": "{UNLIMITED.}",
+     "s": 49.408,
+     "e": 50.034
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Every person you helped would drain your own energy.",
+   "start": 51.435,
+   "end": 54.247,
+   "words": [
+    {
+     "w": "Every",
+     "s": 51.435,
+     "e": 51.808
+    },
+    {
+     "w": "person",
+     "s": 51.808,
+     "e": 52.231
+    },
+    {
+     "w": "you",
+     "s": 52.231,
+     "e": 52.455
+    },
+    {
+     "w": "helped",
+     "s": 52.455,
+     "e": 52.828
+    },
+    {
+     "w": "would",
+     "s": 52.828,
+     "e": 53.052
+    },
+    {
+     "w": "drain",
+     "s": 53.052,
+     "e": 53.376
+    },
+    {
+     "w": "your",
+     "s": 53.376,
+     "e": 53.6
+    },
+    {
+     "w": "own",
+     "s": 53.6,
+     "e": 53.824
+    },
+    {
+     "w": "energy",
+     "s": 53.824,
+     "e": 54.247
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Every person you helped",
+     "s": 51.435,
+     "e": 52.828
+    },
+    {
+     "text": "would {DRAIN}",
+     "s": 52.828,
+     "e": 53.376
+    },
+    {
+     "text": "your own energy.",
+     "s": 53.376,
+     "e": 54.247
+    }
+   ]
+  },
+  {
+   "scene": "S5",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Heal too many people, and you could become completely exhausted.",
+   "start": 55.647,
+   "end": 59.061,
+   "words": [
+    {
+     "w": "Heal",
+     "s": 55.647,
+     "e": 55.927
+    },
+    {
+     "w": "too",
+     "s": 55.927,
+     "e": 56.157
+    },
+    {
+     "w": "many",
+     "s": 56.157,
+     "e": 56.488
+    },
+    {
+     "w": "people",
+     "s": 56.488,
+     "e": 56.87
+    },
+    {
+     "w": "and",
+     "s": 56.87,
+     "e": 57.099
+    },
+    {
+     "w": "you",
+     "s": 57.099,
+     "e": 57.328
+    },
+    {
+     "w": "could",
+     "s": 57.328,
+     "e": 57.558
+    },
+    {
+     "w": "become",
+     "s": 57.558,
+     "e": 57.94
+    },
+    {
+     "w": "completely",
+     "s": 57.94,
+     "e": 58.526
+    },
+    {
+     "w": "exhausted",
+     "s": 58.526,
+     "e": 59.061
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Heal too many people,",
+     "s": 55.647,
+     "e": 56.87
+    },
+    {
+     "text": "and you could become",
+     "s": 56.87,
+     "e": 57.94
+    },
+    {
+     "text": "completely {EXHAUSTED.}",
+     "s": 57.94,
+     "e": 59.061
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "And there would be limits.",
+   "start": 61.9,
+   "end": 63.345,
+   "words": [
+    {
+     "w": "And",
+     "s": 61.9,
+     "e": 62.155
+    },
+    {
+     "w": "there",
+     "s": 62.155,
+     "e": 62.41
+    },
+    {
+     "w": "would",
+     "s": 62.41,
+     "e": 62.665
+    },
+    {
+     "w": "be",
+     "s": 62.665,
+     "e": 62.864
+    },
+    {
+     "w": "limits",
+     "s": 62.864,
+     "e": 63.345
+    }
+   ],
+   "chunks": [
+    {
+     "text": "And there would be",
+     "s": 61.9,
+     "e": 62.864
+    },
+    {
+     "text": "{LIMITS.}",
+     "s": 62.864,
+     "e": 63.345
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You couldn't bring back the dead, cure every disease or guarantee that every serious condition could be healed.",
+   "start": 64.087,
+   "end": 69.763,
+   "words": [
+    {
+     "w": "You",
+     "s": 64.087,
+     "e": 64.267
+    },
+    {
+     "w": "couldn't",
+     "s": 64.267,
+     "e": 64.607
+    },
+    {
+     "w": "bring",
+     "s": 64.607,
+     "e": 64.867
+    },
+    {
+     "w": "back",
+     "s": 64.867,
+     "e": 65.087
+    },
+    {
+     "w": "the",
+     "s": 65.087,
+     "e": 65.227
+    },
+    {
+     "w": "dead",
+     "s": 65.227,
+     "e": 65.447
+    },
+    {
+     "w": "cure",
+     "s": 65.747,
+     "e": 66.069
+    },
+    {
+     "w": "every",
+     "s": 66.069,
+     "e": 66.441
+    },
+    {
+     "w": "disease",
+     "s": 66.441,
+     "e": 66.813
+    },
+    {
+     "w": "or",
+     "s": 66.813,
+     "e": 66.986
+    },
+    {
+     "w": "guarantee",
+     "s": 66.986,
+     "e": 67.507
+    },
+    {
+     "w": "that",
+     "s": 67.507,
+     "e": 67.73
+    },
+    {
+     "w": "every",
+     "s": 67.73,
+     "e": 68.102
+    },
+    {
+     "w": "serious",
+     "s": 68.102,
+     "e": 68.523
+    },
+    {
+     "w": "condition",
+     "s": 68.523,
+     "e": 69.044
+    },
+    {
+     "w": "could",
+     "s": 69.044,
+     "e": 69.267
+    },
+    {
+     "w": "be",
+     "s": 69.267,
+     "e": 69.44
+    },
+    {
+     "w": "healed",
+     "s": 69.44,
+     "e": 69.763
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You couldn't bring back",
+     "s": 64.087,
+     "e": 65.087
+    },
+    {
+     "text": "the {DEAD,}",
+     "s": 65.087,
+     "e": 65.447
+    },
+    {
+     "text": "cure {EVERY} disease",
+     "s": 65.747,
+     "e": 66.813
+    },
+    {
+     "text": "or guarantee that",
+     "s": 66.813,
+     "e": 67.73
+    },
+    {
+     "text": "every serious condition",
+     "s": 67.73,
+     "e": 69.044
+    },
+    {
+     "text": "could be healed.",
+     "s": 69.044,
+     "e": 69.763
+    }
+   ]
+  },
+  {
+   "scene": "S6",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Even your greatest power would have boundaries.",
+   "start": 70.504,
+   "end": 72.978,
+   "words": [
+    {
+     "w": "Even",
+     "s": 70.504,
+     "e": 70.85
+    },
+    {
+     "w": "your",
+     "s": 70.85,
+     "e": 71.089
+    },
+    {
+     "w": "greatest",
+     "s": 71.089,
+     "e": 71.595
+    },
+    {
+     "w": "power",
+     "s": 71.595,
+     "e": 71.94
+    },
+    {
+     "w": "would",
+     "s": 71.94,
+     "e": 72.18
+    },
+    {
+     "w": "have",
+     "s": 72.18,
+     "e": 72.419
+    },
+    {
+     "w": "boundaries",
+     "s": 72.419,
+     "e": 72.978
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Even your greatest power",
+     "s": 70.504,
+     "e": 71.94
+    },
+    {
+     "text": "would have {BOUNDARIES.}",
+     "s": 71.94,
+     "e": 72.978
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You wouldn't become the strongest person on Earth.",
+   "start": 74.645,
+   "end": 77.234,
+   "words": [
+    {
+     "w": "You",
+     "s": 74.645,
+     "e": 74.861
+    },
+    {
+     "w": "wouldn't",
+     "s": 74.861,
+     "e": 75.269
+    },
+    {
+     "w": "become",
+     "s": 75.269,
+     "e": 75.628
+    },
+    {
+     "w": "the",
+     "s": 75.628,
+     "e": 75.796
+    },
+    {
+     "w": "strongest",
+     "s": 75.796,
+     "e": 76.347
+    },
+    {
+     "w": "person",
+     "s": 76.347,
+     "e": 76.754
+    },
+    {
+     "w": "on",
+     "s": 76.754,
+     "e": 76.97
+    },
+    {
+     "w": "Earth",
+     "s": 76.97,
+     "e": 77.234
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You wouldn't become",
+     "s": 74.645,
+     "e": 75.628
+    },
+    {
+     "text": "the strongest person",
+     "s": 75.628,
+     "e": 76.754
+    },
+    {
+     "text": "on Earth.",
+     "s": 76.754,
+     "e": 77.234
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "You would become someone capable of giving others another chance.",
+   "start": 77.616,
+   "end": 81.141,
+   "words": [
+    {
+     "w": "You",
+     "s": 77.616,
+     "e": 77.846
+    },
+    {
+     "w": "would",
+     "s": 77.846,
+     "e": 78.076
+    },
+    {
+     "w": "become",
+     "s": 78.076,
+     "e": 78.459
+    },
+    {
+     "w": "someone",
+     "s": 78.459,
+     "e": 78.944
+    },
+    {
+     "w": "capable",
+     "s": 78.944,
+     "e": 79.429
+    },
+    {
+     "w": "of",
+     "s": 79.429,
+     "e": 79.608
+    },
+    {
+     "w": "giving",
+     "s": 79.608,
+     "e": 79.991
+    },
+    {
+     "w": "others",
+     "s": 79.991,
+     "e": 80.374
+    },
+    {
+     "w": "another",
+     "s": 80.374,
+     "e": 80.809
+    },
+    {
+     "w": "chance",
+     "s": 80.809,
+     "e": 81.141
+    }
+   ],
+   "chunks": [
+    {
+     "text": "You would become someone",
+     "s": 77.616,
+     "e": 78.944
+    },
+    {
+     "text": "capable of giving others",
+     "s": 78.944,
+     "e": 80.374
+    },
+    {
+     "text": "{ANOTHER CHANCE.}",
+     "s": 80.374,
+     "e": 81.141
+    }
+   ]
+  },
+  {
+   "scene": "S7",
+   "voice": "blend:am_eric:0.7,am_onyx:0.3",
+   "text": "Would you use that power?",
+   "start": 81.651,
+   "end": 83.299,
+   "words": [
+    {
+     "w": "Would",
+     "s": 81.651,
+     "e": 81.942
+    },
+    {
+     "w": "you",
+     "s": 81.942,
+     "e": 82.233
+    },
+    {
+     "w": "use",
+     "s": 82.233,
+     "e": 82.588
+    },
+    {
+     "w": "that",
+     "s": 82.588,
+     "e": 82.879
+    },
+    {
+     "w": "power",
+     "s": 82.879,
+     "e": 83.299
+    }
+   ],
+   "chunks": [
+    {
+     "text": "Would you use",
+     "s": 81.651,
+     "e": 82.588
+    },
+    {
+     "text": "{THAT POWER?}",
+     "s": 82.588,
+     "e": 83.299
+    }
+   ]
+  }
+ ]
+}
